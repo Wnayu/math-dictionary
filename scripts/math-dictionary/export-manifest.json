@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "pages": 298,
   "articles": 287,
-  "mathExpressions": 14787,
+  "mathExpressions": 15602,
   "files": [
     {
       "destination": "二级标题清单.md",
-      "sha256": "82632c2fbe01d24d9dab27a295d4f288a4fb735b52ba275e9e31e3b880d0b8e0",
+      "sha256": "0658cfb1c174f865a2775eaf93ba629cb7016249252d3397a19e602d94cc6c56",
       "source": "二级标题清单.md",
-      "sourceSha256": "0682b00dae5896b9dd650a626107cabe5944efeb81f93549b4a792805cc800e8"
+      "sourceSha256": "2268ca92f29d715acffa0194fcb9c863b06b0abf93579453953c242dd6611445"
     },
     {
       "destination": "图解索引.md",
-      "sha256": "b07f14c3acf8b0ac776ebd2164e2e6d97891948767b85f979933dbb312397179",
+      "sha256": "00873d6d0822ba14866d50023edf5b7b09c8cc547ce63eec12c6d164dc255126",
       "source": "图解索引.md",
-      "sourceSha256": "42fbbf68f9c9ce3216aa1c3a897faaf74cb0ba565545456c51fa318a9ffbca6f"
+      "sourceSha256": "a831f0f5f0cf15c212c897a26c82af21a77a3cadbc0fbf27d23ce813e577a610"
     },
     {
       "destination": "概率论导航.md",
@@ -30,9 +30,9 @@
     },
     {
       "destination": "测度论导航.md",
-      "sha256": "0e49ba29c5ed955330bbbc16584fe26acc1e296e48f559aef95d80fd3159486c",
+      "sha256": "dc22a2c3b35ed50fe8e026cd393ce581e784d5b6ddc34f40e7b614cb8187f837",
       "source": "测度论导航.md",
-      "sourceSha256": "4bff69d75c932a3a935af325016ce2f7fc147a6a560f98fb84bcb49acd170182"
+      "sourceSha256": "67329db9b10950a08a80b98370ced1d368535a06b6893164dc4a8b248c682632"
     },
     {
       "destination": "统计学参考文献.md",
@@ -48,15 +48,15 @@
     },
     {
       "destination": "范围与来源.md",
-      "sha256": "b8468d57a9ddbe0073f749184996557629e46c96a951b2ebfc1708da29e0d330",
+      "sha256": "89d5e926bfe6766618d2576aec19421cea289487238399560da9c09d4e1db698",
       "source": "范围与来源.md",
-      "sourceSha256": "deb87489cec51f6ee5ba11168700eb8b0f708bce8e6ff13fce8c7798f7c301b0"
+      "sourceSha256": "d2ce6c01439526dd999f30e16db556f317f822ec39d5f6c2ce6c3e7e8fe062f8"
     },
     {
       "destination": "记号索引.md",
-      "sha256": "611e332f19ef176b3cc415c264f7729b2361826e25090d0d99c5ee98339a628d",
+      "sha256": "58b714760f7c1b7d5dae0b9573a4e959dd859c981cb9eca778eb5418e53d884b",
       "source": "记号索引.md",
-      "sourceSha256": "c3b126f9dbbdfaa119860206c36d2717ecee9419dff9fdd750059b4250c53759"
+      "sourceSha256": "882dfeadab701a1873a3bde1308d0d4a7d6db6f41c85aba44503a150926620e2"
     },
     {
       "destination": "词条/Absolute-continuity-of-functions.md",
@@ -78,9 +78,9 @@
     },
     {
       "destination": "词条/Almost-everywhere.md",
-      "sha256": "2b465e52464f66399bc534b0c0391f010ebe298e20202b62d728cf03ff5cf01c",
+      "sha256": "3f2659f5e273df73aeca639edde336f5ba8571f2c98f5440b01af485f9f1dd15",
       "source": "词条/Almost-everywhere.md",
-      "sourceSha256": "c5c83e1db0e51b82370cc31ef23c2f032ff9bbfedc52e51cf0094d039c485d43"
+      "sourceSha256": "80670a8599cc81c73c3e316d3d8e9003bf70d56c1bf8aae9c4cc2b2d4108cd4c"
     },
     {
       "destination": "词条/Almost-uniform-convergence.md",
@@ -90,9 +90,9 @@
     },
     {
       "destination": "词条/Atoms.md",
-      "sha256": "b785906f5a3d263af9dc286b30710cb3e7294e09db8c552605668eabba812446",
+      "sha256": "4ff2772e9fc846d0a91ebbc21a5a5f46df60a70adab182f6a9d341b53b0f4810",
       "source": "词条/Atoms.md",
-      "sourceSha256": "b9650f42d7cc51ef9e86b0211f32ea79c54154d768884b9c9dc9ace14685e96f"
+      "sourceSha256": "96f6e657a65f564a640250ed8ad6130c0ed10a6db9f1f0e668d9117cc15c9b4e"
     },
     {
       "destination": "词条/Basu-theorem.md",
@@ -132,15 +132,15 @@
     },
     {
       "destination": "词条/Borel-measure.md",
-      "sha256": "18b43e1562dc43381b09aedade1052d9b51040127381872f8a8ef3c1eca41ffb",
+      "sha256": "50d92bddbcb1529184b8c819b1c78025ae791f886d30dbb4c6164e229524a9fd",
       "source": "词条/Borel-measure.md",
-      "sourceSha256": "6b66ea7ec28c17460dedc425f3d4b58778edec8d28edc30ae6756167e4e058ec"
+      "sourceSha256": "fab79ccfbc82be3e5ea7bca57fa3f8cff105c2a3c0d4cc99aaa4df82ec77b0a5"
     },
     {
       "destination": "词条/Borel-sigma-algebra.md",
-      "sha256": "c6ca1cef640f8d3b0ec3ed9179d1c24c707e891cb2a687ec297c668e0b414415",
+      "sha256": "0b55add370b3b1fbfb2ed7b87a168a688b68e16c7c3a0bc649340cfbff44e861",
       "source": "词条/Borel-sigma-algebra.md",
-      "sourceSha256": "21b3e8a0ef10d8e2a632b975c9417e17fda3a8336de21a796a476b29188a2b0b"
+      "sourceSha256": "9bfe67e503bbb8ff578d914ad5b5c3bc079239f257b32ad0b1af2a3b6d7aec02"
     },
     {
       "destination": "词条/Bounded-linear-functional.md",
@@ -198,27 +198,27 @@
     },
     {
       "destination": "词条/Cantor-function.md",
-      "sha256": "0b33660444e56753f7de55755e9c3a1fd900e7111d075917263f833b776c2da8",
+      "sha256": "c38b936eeb1f617f592ae0c6565e446542d269a48fd8739c11f2b2a4a34bd074",
       "source": "词条/Cantor-function.md",
-      "sourceSha256": "3b86d383ab44ee6d4832224c19b30ef95603da740d83eeae069999a72d210847"
+      "sourceSha256": "97903847b06c06d239a8aae26c91a7d041cb8fd6f03ad08d1874e64947cc21cd"
     },
     {
       "destination": "词条/Cantor-set.md",
-      "sha256": "8b19f56486177db9c205d6273a4d58c204b1421cf045b03d98a16247c5b64c48",
+      "sha256": "6e378bb995390d98ca3502c9868f636c667fafeb2abc39913f6aa801dd9e28be",
       "source": "词条/Cantor-set.md",
-      "sourceSha256": "3d4161ab1c5199d460217f5fbc686a455ed8c93ac2e629bfa551c7c85f8909ec"
+      "sourceSha256": "4d3eefda17eb2f6837263b85f3dc24f0384a7fa0fceb096738041684a9180a36"
     },
     {
       "destination": "词条/Caratheodory-extension-theorem.md",
-      "sha256": "1492910ca9a28672a032558eb27a8d929652bcbbae689fd62a0e351b7641e74f",
+      "sha256": "fa96f254c479b29c0d558df3e96d4d81e2740d57531aed385e8389cf99b3f55b",
       "source": "词条/Caratheodory-extension-theorem.md",
-      "sourceSha256": "11623edc64267db867ef6dbbb9e70ceddfcbc6c78e9c4626dae5c2a56894e340"
+      "sourceSha256": "7f778aaf18313355a363754fe9afcea2cdc5750868150999c9d4cff1badbaaad"
     },
     {
       "destination": "词条/Caratheodory-measurability.md",
-      "sha256": "86194ead0365178b0d0fa297353a4ae9034672925347235e7ee887072e4e6b32",
+      "sha256": "66126a2c984ea5e8b6c4472e3c401fc4ea3a8b0d8d95261d832ea3b1cd35084c",
       "source": "词条/Caratheodory-measurability.md",
-      "sourceSha256": "2e629a0584fe811064fa182753b94f03b26cfd2ff4ef43ec8d36e28816dc18a7"
+      "sourceSha256": "52e892ee7095a547acd83d290683b8ec7364096e34eb47f7dcaccf37563f4242"
     },
     {
       "destination": "词条/Cauchy-Schwarz-inequality.md",
@@ -270,9 +270,9 @@
     },
     {
       "destination": "词条/Complete-measure.md",
-      "sha256": "d66fbafc9760d97ea9878b69a18df539d33203851bee8a13a0f1349f55b7fb07",
+      "sha256": "ea817cb408463acd3099a5da2f14153a920da3f74c2c21e12d13a74b9b2a2d91",
       "source": "词条/Complete-measure.md",
-      "sourceSha256": "76d7c8a32f09d55052eb024920842c448498bca7056274e197665e04af98d085"
+      "sourceSha256": "0f50fbeaaa00ad3070fa006d4f5da0411b0489408afe9ef839424ee2240e6ea7"
     },
     {
       "destination": "词条/Complete-statistic.md",
@@ -342,9 +342,9 @@
     },
     {
       "destination": "词条/Continuity-of-measures.md",
-      "sha256": "4db235b4e1f82de9182777bd51daa801f6a57fd5e9be74cdf8027a552ccba15d",
+      "sha256": "1ea08b00c5920588bb402068bc5643c5f6f069d1d2f9ad67a29f54177f7c6e80",
       "source": "词条/Continuity-of-measures.md",
-      "sourceSha256": "16b2040cd0375d942d99d07eb19ac0fe5ff5ca4e16c49822c88fa4a0ed3c6e17"
+      "sourceSha256": "b0140ebdead77a9e8bdeb8e89415a5b91355da60d3cf6389fc7c667f49888c92"
     },
     {
       "destination": "词条/Continuous-mapping-theorem.md",
@@ -372,9 +372,9 @@
     },
     {
       "destination": "词条/Convex-function.md",
-      "sha256": "038c9fa80fc045524f6ff22dba54725771005078f9a5e2e0af0cbae34ef57d1c",
+      "sha256": "22128ac0f72690a384a8ca886378ddb98793c0176f541313a2b9adda69a91a67",
       "source": "词条/Convex-function.md",
-      "sourceSha256": "b10d1d616292167730c8cb179d85087f1eab0a85c6eafb4d9ff6eb99fd131da0"
+      "sourceSha256": "d36ba622a227ed03847c6f0865265d2c170588bbf4eccceed21feac4c9d63ce2"
     },
     {
       "destination": "词条/Convolution-of-measures.md",
@@ -390,9 +390,9 @@
     },
     {
       "destination": "词条/Counting-measure.md",
-      "sha256": "ae82dd9f3ac10702c189a83b23248f21c86605e0dd8265ec91d1403d892adc1e",
+      "sha256": "bc6eba23a9743a93fb6e8cbbaa8204a07dcd4211dc474adfdc79a918caabf9c0",
       "source": "词条/Counting-measure.md",
-      "sourceSha256": "ad507a5c58695fd3c7cd11f18c86d04ae9ef8b4f69a9769c7eb6b7c54b50fd98"
+      "sourceSha256": "66c4fb29ea4f42bb69e37b17685f739ae0a1310822c329de6859991e9ad5ab25"
     },
     {
       "destination": "词条/Covariance.md",
@@ -438,9 +438,9 @@
     },
     {
       "destination": "词条/Dirac-measure.md",
-      "sha256": "405fdea1cdcce7a1f031b58356da6b2431e733baa26e9f035652f23ac4e06a40",
+      "sha256": "c5d85e9455933008f000ff35196655da1ba45a85c103b8fc489acd12c77ceb85",
       "source": "词条/Dirac-measure.md",
-      "sourceSha256": "406c7ef55cddd43b5e1814bd78469b92fda92e7a94bde19f1f1ab0cc5ec640e8"
+      "sourceSha256": "d2a20ee6eed9fb4e704619950e698d39ea1ba1252c798a9fbf8a8c9f5703883d"
     },
     {
       "destination": "词条/Dirichlet-problem.md",
@@ -516,9 +516,9 @@
     },
     {
       "destination": "词条/Equivalence-relation.md",
-      "sha256": "8dae4f88e99eb404d8d686d71670f928276d79c71b957d4bb80ceab6c47f1f65",
+      "sha256": "cb97ae959e2d911eb7537d796342981057be1ed24dfac2673a166866107e8fd3",
       "source": "词条/Equivalence-relation.md",
-      "sourceSha256": "16036a195f6a1fc376bf21e7a64663f3e7e5bf0f3ae261b601f72d0103f18617"
+      "sourceSha256": "acba2671431aba0268fae2094f8a9482f3d29327fc576b8252b022cc6a89d212"
     },
     {
       "destination": "词条/Ergodic-theorem.md",
@@ -588,9 +588,9 @@
     },
     {
       "destination": "词条/Finite-measure.md",
-      "sha256": "1d2bf6fc23691d7ca6733f8b4df5845bdb71f2d5f7fbb20ae719ecdca9864ebc",
+      "sha256": "bc02295ed9bbdd663a963e16aa425b8893109d6c18cef822af02abe18c55420a",
       "source": "词条/Finite-measure.md",
-      "sourceSha256": "bd5e9fa059c36919074159cd9f2b1e04dcb066425cf4725f93c580a29f378090"
+      "sourceSha256": "e0ed69c61072c026906fb19c0e9935203339d0129679fa5b036ae7eddd97a4ff"
     },
     {
       "destination": "词条/Fisher-information.md",
@@ -618,9 +618,9 @@
     },
     {
       "destination": "词条/Generated-sigma-algebra.md",
-      "sha256": "31b8d0731e5d47ba4863bdeafa8c9bfe00632b14cfe9b5c4baa411b1be7af552",
+      "sha256": "6e712469298dcbfdf2adc4d48e1e3ba558bc4d1656221eb9039a4391896bc00d",
       "source": "词条/Generated-sigma-algebra.md",
-      "sourceSha256": "ee2cb09cc8000c58764e915e5de56239286fab2855631a21607b4b44522e741c"
+      "sourceSha256": "65821fcf6293e0a461436d6b001c2d5f4321c9b0bae7fd67ff6d32fe0e61aa7d"
     },
     {
       "destination": "词条/Geometric-Brownian-motion.md",
@@ -690,9 +690,9 @@
     },
     {
       "destination": "词条/Inner-product-space.md",
-      "sha256": "7309358079a9b078d99a69c0832b9d220514aaf9c074e791f49edc042cb2e957",
+      "sha256": "e901f475693aea068c7b3ee5c7eaa7f332948c58546e244d497fcb5c9705c5e6",
       "source": "词条/Inner-product-space.md",
-      "sourceSha256": "c291fabd70a61839b7cc09b65efe60a26958582dfa116f10a940c3832da661fc"
+      "sourceSha256": "eabef5985342c05ed2d380749c9661f8f19fbb8549f8e9686525c71eab9b79d3"
     },
     {
       "destination": "词条/Integrable-function.md",
@@ -804,9 +804,9 @@
     },
     {
       "destination": "词条/Lebesgue-Stieltjes-measure.md",
-      "sha256": "ed4c1f340238a049f45e809bdb8134e83bc7226d6a004b2a06e86aab1e9e5d65",
+      "sha256": "1435139efc56409a5de6251c9c0eb1c0d0b86cbc2528f440010890b02970c347",
       "source": "词条/Lebesgue-Stieltjes-measure.md",
-      "sourceSha256": "3342bd938c1732e20ae6bca55732c2c9f571df9cf1a5af20a8bad518236af3f0"
+      "sourceSha256": "56ccc2dc0ec7f1896260dbc9e5fabc38c320d03c841df9a2f7f95e5e8aec45cb"
     },
     {
       "destination": "词条/Lebesgue-decomposition-theorem.md",
@@ -828,9 +828,9 @@
     },
     {
       "destination": "词条/Lebesgue-measure.md",
-      "sha256": "f36ae58ea8ff1ec3161ae0dd5029093286932c804d40a4d65e15f6810e4d1485",
+      "sha256": "c83531ddf74e256cee7311030bd20ef10becb0a327e2a6396d26784bb11f4d2b",
       "source": "词条/Lebesgue-measure.md",
-      "sourceSha256": "4432468f49d1758679619a48b8366f9511564b10f317a40bbbf52e4db3d1f3b7"
+      "sourceSha256": "655a96f48ff4444d4cb66b9231282d2f3415dd280ca045d7c0804c4bea94f9fb"
     },
     {
       "destination": "词条/Lebesgue-point.md",
@@ -1044,15 +1044,15 @@
     },
     {
       "destination": "词条/Measurable-space.md",
-      "sha256": "26e898f19ddf7f9be97e43b005288e15b9e05ce3ee827fe9f78350ddb2181c28",
+      "sha256": "d674bd957d2b762aa5a6a99a2da89c08b8e97923d95c4bbb6c312665a6a7a87f",
       "source": "词条/Measurable-space.md",
-      "sourceSha256": "7cb8c1061670b559762559b3d2a94cf7056165a56a23cb2566bda71e444399e6"
+      "sourceSha256": "81bbb414b9d64ff2ce2d4f915cc6f0adbeefa0f4cdce0a2746af2090ccf817fa"
     },
     {
       "destination": "词条/Measure.md",
-      "sha256": "a7c1f78a9fa1eb193e3346a2f6732e7870fc5a87273b7f48cdf1ba372c10dc23",
+      "sha256": "8b672f42ee83f026ffa32195ad490c31e4fcbfc2503f5dc86debe1f2da8a054a",
       "source": "词条/Measure.md",
-      "sourceSha256": "b1ec6cf48339565fef1f0e8f056bb0f24c5b8431a87e6dbf36836874eb7096cd"
+      "sourceSha256": "94091abeb0f9076c817e47a270ef8e4af189879dbcb948b1a038d7633833221e"
     },
     {
       "destination": "词条/Method-of-moments.md",
@@ -1062,9 +1062,9 @@
     },
     {
       "destination": "词条/Metric-space.md",
-      "sha256": "25b1c04c23e993d39d7fd153b48891c7b5ba103ecee77b660663c58bd500f458",
+      "sha256": "7288fcd251338753ce0114f3423899a988d2792b237963cabd0b842a092dd2f9",
       "source": "词条/Metric-space.md",
-      "sourceSha256": "091fbe1d40c91ca78e9bcaf2279c40eb3ebe282677fc2304271689fbed4728b5"
+      "sourceSha256": "33bd6d99621d04445214bc2198964e1e914120fcb5b0e43008c311a9c7cf8516"
     },
     {
       "destination": "词条/Minimal-sufficient-statistic.md",
@@ -1092,9 +1092,9 @@
     },
     {
       "destination": "词条/Monotone-class-theorem.md",
-      "sha256": "1a4e8bc9a256a363f16f06f174ab7ed13ce86a827aaa1fc2a86099a3b93b9fb0",
+      "sha256": "7310a9e64935399d7c8deacac60567bda6ef96e7022d5eca2b015b2606fb7b0b",
       "source": "词条/Monotone-class-theorem.md",
-      "sourceSha256": "0e651a604999995b60d49bb2b36b040cbbe4987008227b4abbea279349481323"
+      "sourceSha256": "06c1834349288b7bfa1a33d9cabec9ce98da9d29250a9490d6361d597ee9d759"
     },
     {
       "destination": "词条/Monotone-convergence-theorem.md",
@@ -1128,9 +1128,9 @@
     },
     {
       "destination": "词条/Normed-space.md",
-      "sha256": "d72341f7b34b3f38d205276a58e5dbcaff9eda55bd62ccd23bad147b41fb2be3",
+      "sha256": "a90d8738a8b7c26d8fa62305fd991c1897d70a6c6cb58662b4650bdfef114eca",
       "source": "词条/Normed-space.md",
-      "sourceSha256": "5883544b378bd01a9fb8e6d5bf21b3be984f5f9a450a8636b638a888ca9373ca"
+      "sourceSha256": "6e367a14d5b4042d0fd8b4e56bc10e0251457d485aafecdb070c9deb8824d99e"
     },
     {
       "destination": "词条/Novikov-condition.md",
@@ -1140,9 +1140,9 @@
     },
     {
       "destination": "词条/Null-set.md",
-      "sha256": "2e65e232112cd8aa8b7df826fcee35e20ca8ffbed5c05b0446013421d90ee1a8",
+      "sha256": "ad3998f06862e1fae85fa9653b0c5e083d5153cfaa701eeacca7742a65431a5c",
       "source": "词条/Null-set.md",
-      "sourceSha256": "9a8730e87ab808a72e5e999ea66b3d6903aa6914112be782e1f41a911e647426"
+      "sourceSha256": "ef67fbae71bc4a8cfe67817b6bf43e6966c9477befff0657d36ee942a0e84a87"
     },
     {
       "destination": "词条/Occupation-density-formula.md",
@@ -1170,9 +1170,9 @@
     },
     {
       "destination": "词条/Outer-measure.md",
-      "sha256": "4a204264d91bc2d6acc16ebb7cbf7113558fdcc90d1f3961f9dba114e62315ce",
+      "sha256": "5291409c38d71190b74e44b33c2d6a8b8798c6abf39dad35ecb55bd690205357",
       "source": "词条/Outer-measure.md",
-      "sourceSha256": "9f7a3cc21a1ff6c24753af056ae1b5cd72ba009fee8f1f6f0165fdb3d0327189"
+      "sourceSha256": "04e497e10b982f78c60d52deb30b60ac5b5843b7c27ffebe1dc20ecd7950cac7"
     },
     {
       "destination": "词条/P-value.md",
@@ -1182,9 +1182,9 @@
     },
     {
       "destination": "词条/Pi-lambda-theorem.md",
-      "sha256": "1c431bf725a93e88d263b8833eb00c8609e881d9fbdad3bb9663a7ad656979b5",
+      "sha256": "9210961985f99effd3dadffd61db81aadee0486e1b8100dbff45115f8048f294",
       "source": "词条/Pi-lambda-theorem.md",
-      "sourceSha256": "d2e89a98e9ad8a05595926bd8a674c83485da40e784dc47983aa027cba6fe088"
+      "sourceSha256": "dd4c70c838283d442d324faff0b5b0709d4558644100e958ff0f13b1efbbd922"
     },
     {
       "destination": "词条/Pivotal-quantity.md",
@@ -1266,9 +1266,9 @@
     },
     {
       "destination": "词条/Premeasure.md",
-      "sha256": "a7fe944a636788da3e1b0bc06bb736263bec3121148b475a457dddafb3ca1d02",
+      "sha256": "77f16faa48b9eff1133d9900c361590f842246c9d8e951b82f62f525ec55b64d",
       "source": "词条/Premeasure.md",
-      "sourceSha256": "fcba56f0c57880a65b0ae734c5ed694b502aebef8ca24595a18be6b73cefff81"
+      "sourceSha256": "978d8ef825322af66285854dcee9b56a9fadbcc81192d58c88761a6c69f16c00"
     },
     {
       "destination": "词条/Probability-generating-function.md",
@@ -1386,9 +1386,9 @@
     },
     {
       "destination": "词条/Regularity-of-measures.md",
-      "sha256": "2aa9c4333d19cdf71fa065d9cd85cdd99f42c55ba930a656ead16940cf736d02",
+      "sha256": "68596b49d252edf531c42b785fd21a4bad0709fd2907071b48d753c78bb566a5",
       "source": "词条/Regularity-of-measures.md",
-      "sourceSha256": "c9bd3fb61cf7156f269e7b2477c00b8d0fc457e69260a95db04ba248426da02a"
+      "sourceSha256": "f99398594c56a7e0e4c6ac176a1df0838113e56790874a6030d090556f6581ca"
     },
     {
       "destination": "词条/Renewal-process.md",
@@ -1410,9 +1410,9 @@
     },
     {
       "destination": "词条/Restricted-measure.md",
-      "sha256": "2a6d1be5a914b8acb34e1154aaaba1c05b0d8ba33e2c3394659a58ab2a86910c",
+      "sha256": "6ca3e753cc31b8525c565ca1f97f35d832337ca43108f503ea1e60f3d127f092",
       "source": "词条/Restricted-measure.md",
-      "sourceSha256": "aac9e7b86f026dc4751a608aef82afaef2aa90c4e5bf608a8ee6b1784f111a39"
+      "sourceSha256": "6f0f94bd44d7b80668261d589764191481cafd0d8cdc7b3ac6006b2515a6e3a2"
     },
     {
       "destination": "词条/Reverse-martingale.md",
@@ -1446,9 +1446,9 @@
     },
     {
       "destination": "词条/Semifinite-measure.md",
-      "sha256": "a8544aeaabb273a7608268a28c7fd9ad188d68c527acf799141dc85ca1530bfd",
+      "sha256": "e9fd7fe6ab720092375840ac3c6e58b0197ddbd196947c26fe5cb4722bf14dfa",
       "source": "词条/Semifinite-measure.md",
-      "sourceSha256": "41a7dba149c9f02f7368979539665f25810204be18fd72e9e1725cb19916057b"
+      "sourceSha256": "ab8fdd41c52e88044f4c2f6f921d370ab62a39226276c32f9cccc12b10298ac8"
     },
     {
       "destination": "词条/Semimartingale.md",
@@ -1458,15 +1458,15 @@
     },
     {
       "destination": "词条/Set-algebra.md",
-      "sha256": "c006e91548a5057ca2bf6a758f9d0c2ecfdefa433b306fa0f7def4d3a9e054f5",
+      "sha256": "49ddb068291b79c101addde6e3d20359c8dc34695d5890ead17fa774cf153b1d",
       "source": "词条/Set-algebra.md",
-      "sourceSha256": "c40ebda584118b8ecb48e6cac53f635d2986c0989eaedb20e2ca107f2c246479"
+      "sourceSha256": "2ae212c1c6da8a0879757ead18d13fd7f7633deceac1bad5004bd6ee1bdb4493"
     },
     {
       "destination": "词条/Set-limits.md",
-      "sha256": "26ec94c941e8727037729c179ca3e502f4af2bfb8ed2e015d2d8f9bb56bc32f3",
+      "sha256": "6df4a7790f98c5291009c7e8c1308338a1d01ba49bfeea89fb722fccbb8d3657",
       "source": "词条/Set-limits.md",
-      "sourceSha256": "1dee613849cb7c689e09b277aaf0a0f8f75c89b44b3da608248d9fa7083ab74f"
+      "sourceSha256": "85b67127c4795a6a973276b2b10ed5167a7803b2e0880b50679f45633c808471"
     },
     {
       "destination": "词条/Setwise-convergence.md",
@@ -1476,15 +1476,15 @@
     },
     {
       "destination": "词条/Sigma-algebra.md",
-      "sha256": "bd9a1719113acfa982a811fa1a3ea6749c93ca8e3cbaafcdf17c0c5927ff5166",
+      "sha256": "b1bb99757148f42b71b90a286f7635dc8da928c2db9416544241307dc397ff1b",
       "source": "词条/Sigma-algebra.md",
-      "sourceSha256": "bf72ae33bf513bab271c46c373de271640b9a8607788937b44fc5938b1d94fac"
+      "sourceSha256": "1b03a457fbca63800f39e19618437a01fb0567fd7a78d765004a2902cf86d9f4"
     },
     {
       "destination": "词条/Sigma-finite-measure.md",
-      "sha256": "68152f79d5db4b9c338889bc7519b90575a78f0bf5f0da5446fb6f39fc9d066e",
+      "sha256": "5ac7a6ad775ddd46c1ceed254821be0e2d46330c9c7f3d61b76458579c0cf619",
       "source": "词条/Sigma-finite-measure.md",
-      "sourceSha256": "28fde3452804c55f24e0858792546a45d3f4fef4c98d2d3ab603e64c272eacf5"
+      "sourceSha256": "76b336ce4dec265581c3c428388d019ad322bf49648aec6de3c60df0f198c295"
     },
     {
       "destination": "词条/Signed-measure.md",
@@ -1566,9 +1566,9 @@
     },
     {
       "destination": "词条/Steinhaus-theorem.md",
-      "sha256": "2b8f3eb74c72017b7f6c050cd6ea26c5b819e94a00f150d629dfe4560e639e34",
+      "sha256": "61cb1831d764cf67b8e83d756f095d9b247f1c2579084fffa0f362731de0ae3f",
       "source": "词条/Steinhaus-theorem.md",
-      "sourceSha256": "9223e4b4cec523ba0996f1b864ac1ba6e3442fd6a24d9494e88b4b7661c01639"
+      "sourceSha256": "e2ea70b938c843f9064fdd189e8baa185718c5f09e085b7c035c852e806bd600"
     },
     {
       "destination": "词条/Stochastic-differential-equation.md",
@@ -1656,9 +1656,9 @@
     },
     {
       "destination": "词条/Support-of-a-measure.md",
-      "sha256": "9a3eec5d058666f6c25aa6516ad0f9fdeddad8f9ef8f16783d5b8fca1b668b6c",
+      "sha256": "7d49f265fc7b68b6fd2fabba523b5f88c21e73bd804e7130658a1548310220b0",
       "source": "词条/Support-of-a-measure.md",
-      "sourceSha256": "958d3b6b486b799b252c3a663c26f2f86f5a02feda64b6cd6f549cf111478b90"
+      "sourceSha256": "f549ff56dc7dfdea3493143a910aa4ff4d841b3f0ebe7ac0cfd1b9c7fa8fc06f"
     },
     {
       "destination": "词条/Symmetrization.md",
@@ -1686,9 +1686,9 @@
     },
     {
       "destination": "词条/Topological-space.md",
-      "sha256": "6506e1b5dd28a431ae217c7fc5572ab154859e7410ca48715b2513b3f31d3af8",
+      "sha256": "715e80fd7ec4b3962fb9380a536899d1c246bb6a6d76a9a78c7ea86c0a4eead1",
       "source": "词条/Topological-space.md",
-      "sourceSha256": "84f20ac8bfea6a3f0fda485a01e349e856d9e2ba787a7373414aab5c4dad29d2"
+      "sourceSha256": "3b7aca893956f9138f5c169ae7878b06af0e51dafb51bb2c1671dfde949128bd"
     },
     {
       "destination": "词条/Total-variation-measure.md",
@@ -1716,9 +1716,9 @@
     },
     {
       "destination": "词条/Uniqueness-of-measures.md",
-      "sha256": "3f94f36323893ee0db8b4648c656539078fc512529b091dcf92b668be45122dc",
+      "sha256": "ffd9b112f5ece38e487bc151f3b015d7d9012dfaf295d44f134189f4273d5f49",
       "source": "词条/Uniqueness-of-measures.md",
-      "sourceSha256": "16418c291bdd7fbd21d4e426220e56e6c8612a6303849f25c6bcc21badd77f02"
+      "sourceSha256": "57a4bd8577e710239539a532bd630f4566cdd88c5c99a96562959e0e8f88cdf0"
     },
     {
       "destination": "词条/Upcrossing-inequality.md",
@@ -1740,9 +1740,9 @@
     },
     {
       "destination": "词条/Vitali-set.md",
-      "sha256": "bcd33243fb78e2b6b59dcaf7689539c97a2058afd0924a7fe71d8883ce4bd624",
+      "sha256": "d6564451a296d65673bfe5366237b01a1495e8728819bbfe828fe2452af28e8f",
       "source": "词条/Vitali-set.md",
-      "sourceSha256": "53268388f453bfdb1249c2ee8df56f4b8c149664b2e9219b70b658bd546ac120"
+      "sourceSha256": "b1a48b62e9bc35d6a70bc80783b747fd8e9cdd66ad6cfc02af2dfde7c9b00032"
     },
     {
       "destination": "词条/Wald-identity.md",
@@ -1764,9 +1764,9 @@
     },
     {
       "destination": "词条/Weighted-measure.md",
-      "sha256": "2c60d428dc1c6811e9622d2693a31ad0d36667e13ea4ab60bdead27346384b9e",
+      "sha256": "a40cbb0754d433505ee08f4117a8600e15ea50d13ab1073cb5a25b5e15f62adb",
       "source": "词条/Weighted-measure.md",
-      "sourceSha256": "0a584dc12653978eeb6995110a5e048463bd89d99fe58e5aeaabce8bf164b89d"
+      "sourceSha256": "dec2de8ab6321902fc7f90db56683f35b55e8c5342edef9257f1bced130ecef9"
     },
     {
       "destination": "词条/Yamada-Watanabe-theorem.md",
@@ -1782,9 +1782,9 @@
     },
     {
       "destination": "词条索引.md",
-      "sha256": "61592625316dd8626a089eefdabbe6a1c0ffbf4f41fc4a06632e71985e2fe72d",
+      "sha256": "f021e4ec32292786574a2ccb7339a10b3d7ab8790e77f620d4b3743478fb8fa8",
       "source": "词条索引.md",
-      "sourceSha256": "4e86465d76318c4e38dc88e9cb5effabea51780b06ff59429c3c772d71458f44"
+      "sourceSha256": "3eee7a09abb9e5a18b79fa85cdf1b6d35885731b4308f212fb740ad339f86bd1"
     },
     {
       "destination": "index.md",

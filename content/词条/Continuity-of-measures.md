@@ -17,7 +17,7 @@ verified: false
 
 
 
-测度的连续性把集合的单调极限转换为测度值的极限。它是可数可加性的直接推论，也是积分收敛定理的集合版本。[^3]
+当可测集列递增或递减时，测度的极限可由并集或交集的测度给出。Folland 分别称为从下连续性（continuity from below）和从上连续性（continuity from above）。递减情形需要额外的有限性假设。[^3]
 
 以下设 $(X,\mathcal X,\mu)$ 为测度空间，所有集合均属于 $\mathcal X$。递增至并集、递减至交集分别简写为 $E_n\uparrow E$、$E_n\downarrow E$，见[集合极限（Limits of sets）](Set-limits.md)；证明中的 $\sqcup,\bigsqcup$ 表示两两不交的并，$\setminus$ 表示差集，见[集合代数（Set algebra）](Set-algebra.md)。
 
@@ -27,7 +27,7 @@ verified: false
 $$
 \mu(E)=\lim_{n\to\infty}\mu(E_n).
 $$
-这里不需要有限性假设，等式两侧允许为 $+\infty$。[^1][^2]
+这里不需要有限性假设，等式两侧允许为 $+\infty$。[^1][^2][^3]
 
 > [!proof]- 证明
 > 由于序列递增，$E_1,E_2\setminus E_1,E_3\setminus E_2,\ldots$ 两两不交，而且它们的并等于 $\bigcup_nE_n$。由可数可加性，
@@ -46,9 +46,9 @@ $$
 > $$
 > 最后一步使用 $E_N=E_1\sqcup\bigsqcup_{n=2}^{N}(E_n\setminus E_{n-1})$。所有等式均允许取值 $+\infty$。
 
-## 用一次跳跃区分左右极限
+## 应用：分布函数的右连续性与跳跃
 
-若 $F(t)=\mu((-\infty,t])$ 且 $\mu$ 为概率测度，则 $t_n\downarrow t$ 时相应集合递减到 $(-\infty,t]$。若 $s_n<t$ 且 $s_n\uparrow t$，集合只递增到 $(-\infty,t)$。因此 $F$ 右连续，且 $F(t)-F(t-)=\mu(\{t\})$。
+设 $\mu$ 为实直线上的 Borel 概率测度，令 $F(t)=\mu((-\infty,t])$。若 $t_n\downarrow t$，则 $(-\infty,t_n]\downarrow(-\infty,t]$，由从上连续性，$F(t_n)\to F(t)$。若 $s_n<t$ 且 $s_n\uparrow t$，则 $(-\infty,s_n]\uparrow(-\infty,t)$，由从下连续性，$F(t-)=\mu((-\infty,t))$。故 $F$ 右连续，且 $F(t)-F(t-)=\mu(\{t\})$。[^3]
 
 ## 从上连续性（Continuity from above）
 
@@ -56,7 +56,7 @@ $$
 $$
 \mu(E)=\lim_{n\to\infty}\mu(E_n).
 $$
-通常采用较便于使用的条件 $\mu(E_1)<\infty$；某一项有限已经足够。[^1][^2]
+Folland 在 Theorem 1.8(d) 假设 $\mu(E_1)<\infty$。上述版本只需某一项有限。[^3][^1][^2]
 
 > [!proof]- 证明
 > 若有限项为第 $n_0$ 项，先丢弃前面有限项并重新编号，故可设 $\mu(E_1)<\infty$。
@@ -82,9 +82,9 @@ $$
 > $$
 > 这里所有被相减的测度都有限，因此没有出现 $\infty-\infty$。
 
-**注**：有限性在这里保证 $\mu(E_1)-\mu(E_1\setminus E_n)$ 是合法的有限量之差，从而可以把递减序列转化为补集的递增序列。实际上，只要某一项满足 $\mu(E_{n_0})<\infty$，从第 $n_0$ 项开始应用同一证明即可；丢掉前面有限项不改变交集和极限。
+**注**：有限性保证 $\mu(E_1)-\mu(E_1\setminus E_n)$ 为有限量之差。若 $n_0>1$，从第 $n_0$ 项开始应用同一证明即可。
 
-这并不意味着每个满足等式的递减序列都必须有有限测度项。例如，恒定序列 $E_n=\mathbb N$ 在计数测度下两端都等于 $+\infty$。有限性是上述一般定理的充分条件（sufficient condition）；下面的反例说明，若完全不作有限性假设，仅有递减性并不足够。[^2]
+这并不意味着每个满足等式的递减序列都必须有有限测度项。例如，恒定序列 $E_n=\mathbb N$ 在计数测度下两端都等于 $+\infty$。有限性是上述一般定理的充分条件（sufficient condition）；下面的反例说明，若完全不作有限性假设，仅有递减性并不足够。[^1][^2]
 
 取 $(X,\mathcal X,\mu)=(\mathbb N,2^{\mathbb N},\#)$，其中 $2^{\mathbb N}$ 是[幂集（Power set）](Set-algebra.md)，$\#$ 是[计数测度（Counting measure）](Counting-measure.md)。令
 $$
@@ -99,11 +99,14 @@ $$
 \mu\!\left(\bigcap_{n=1}^{\infty}E_n\right)
 =0\neq+\infty=\lim_{n\to\infty}\mu(E_n).
 $$
-这个例子表明，递减性本身不足以保证从上连续性。[^2]
+这个例子表明，递减性本身不足以保证从上连续性。[^1][^2]
 
 ## 与可数可加性的关系
 
-设 $\mu$ 是 $\sigma$-代数上的非负有限可加集合函数，$\mu(\varnothing)=0$。若它从下连续，则对不交 $A_n$ 的有限部分并取极限，立即得到可数可加性。若再有 $\mu(X)<\infty$，只检查 $E_n\downarrow\varnothing\Rightarrow\mu(E_n)\to0$ 也足够。[^1]
+设 $\mu$ 是 $\sigma$-代数上的非负有限可加集合函数，$\mu(\varnothing)=0$。则 $\mu$ 可数可加当且仅当它从下连续。若 $\mu(X)<\infty$，这还等价于 $E_n\downarrow\varnothing$ 时 $\mu(E_n)\to0$。[^1][^3]
+
+> [!proof]- 由连续性推出可数可加性
+> 对两两不交的 $(A_j)$，记 $A=\bigcup_{j\ge1}A_j$ 和 $S_n=\bigcup_{j=1}^nA_j$。有限可加性给出 $\mu(S_n)=\sum_{j=1}^n\mu(A_j)$。若从下连续，因 $S_n\uparrow A$，直接取极限即可。若只假设对递减至空集的序列连续，则 $A\setminus S_n\downarrow\varnothing$，故由 $\mu(A)=\mu(S_n)+\mu(A\setminus S_n)$ 仍得结论。这个方向无需 $\mu(X)<\infty$。总测度有限用于从可数可加性反推对每个递减至空集的序列连续。
 
 ## 相关词条
 
@@ -113,8 +116,8 @@ $$
 
 ## 参考文献
 
-[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Proposition 3.5(3)–(4)；Example 3.6；Exercises 3.1–3.2。
+[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第 18–20 页，Proposition 3.5(3)–(4)、Example 3.6 及 Exercises 3.1–3.2。
 
-[^2]: 个人笔记，*Notes on Real Analysis*，Exercise 1.21(3)–(4)。
+[^2]: 个人笔记，*Notes on Real Analysis*，第 7–9 页，Exercise 1.21(3)–(4)。
 
-[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。Theorem 1.8(c)–(d)，第 26 页。
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§1.3，第 26–27 页，Theorem 1.8(c)–(d)、Exercise 11。§1.5，第 35、39 页，Theorem 1.16 与 Exercise 28（分布函数与单点质量）。

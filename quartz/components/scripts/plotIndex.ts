@@ -50,11 +50,11 @@ export const illustrations: Record<string, { heading: string; title: string }> =
   },
   "cantor-set": {
     "heading": "构造",
-    "title": "区间个数、长度与总长"
+    "title": "Cantor 集构造中的区间个数与总长"
   },
   "cantor-function": {
     "heading": "构造",
-    "title": "从平坦区间到奇异函数"
+    "title": "Cantor 函数的分段线性逼近"
   },
   "simple-function-approximation": {
     "heading": "定理",

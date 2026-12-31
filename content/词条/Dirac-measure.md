@@ -5,6 +5,9 @@ aliases:
   - "Dirac measure"
   - "点质量"
   - "Point mass"
+  - "Dirac mass"
+  - "Discrete measure"
+  - "离散测度"
 type: concept
 tags:
   - measure-theory
@@ -17,7 +20,7 @@ verified: false
 
 
 
-Dirac 测度（Dirac measure，也称点质量 point mass）把全部质量放在指定点，是最简单的概率测度和离散测度的基本组成部分。[^3]
+给定一点 $a$，Dirac 测度（Dirac measure，亦称 Dirac mass）给每个含 $a$ 的可测集以测度 $1$，给其余可测集以测度 $0$。[^3] Folland 和 Bass 也用点质量（point mass）这一名称。[^4][^1]
 
 ## 定义
 
@@ -39,21 +42,29 @@ $$
 $$
 \int_Xf\,d\delta_a=f(a).
 $$
-对简单函数直接由定义验证，再用单调逼近推广到非负函数；可积函数用正负部分处理。
+> [!proof]- 积分公式的证明
+> 取 $f=\mathbf1_E$，等式就是定义。由有限线性组合得非负简单函数的情形，再取非负简单函数列 $s_n\uparrow f$，由[单调收敛定理（Monotone convergence theorem）](Monotone-convergence-theorem.md)及 $s_n(a)\uparrow f(a)$ 得非负可测函数的情形。对可积函数，分别处理实部、虚部的正负部分。[^1]
 
-称能写成下述可数点质量之和的非负测度为离散测度（discrete measure）。若 $w_n\ge0$，则 $\mu=\sum_nw_n\delta_{a_n}$ 是测度，且非负可测函数满足 $\int f\,d\mu=\sum_nw_nf(a_n)$，其中采用非负积分的 $0\cdot\infty=0$ 约定。若 $\sum_nw_n=1$，它是[离散概率分布（Discrete probability distribution）](Law-of-a-random-variable.md)。
+在实轴上，非负权重的可数个 Dirac 测度之和是离散测度（discrete measure）。[^1][^5] 在任意可测空间上也可作同一构造。给定点列 $(a_n)$ 及 $w_n\ge0$，对非负可测函数 $f$ 有
+$$
+\mu=\sum_{n\ge1} w_n\delta_{a_n},\qquad \int f\,d\mu=\sum_{n\ge1}w_nf(a_n).
+$$
+这里 $0\cdot\infty=0$。若 $\sum_nw_n=1$，则 $\mu$ 为概率测度。[^2]
 
-## 点值依赖代表元
+> [!proof]- 证明
+> 对两两不交的 $E_j$，交换非负二重级数 $\sum_n\sum_jw_n\delta_{a_n}(E_j)$ 的求和次序，得可数可加性。积分等式对指示函数由定义成立，按上面的简单函数逼近方法即可推广。
+
+## 例：点值与几乎处处相等
 
 在 $[0,1]$ 上，$f=0$ 与 $g=\mathbf1_{\{1/2\}}$ 代表同一个 Lebesgue $L^1$ 元素。对 $\delta_{1/2}$ 积分却分别得到 $0$ 与 $1$。因此点取值不能直接当作 Lebesgue $L^1$ 上定义良好的泛函。
 
-## 点质量与可测结构
+## 单点的可测性与 Dirac 测度
 
 在 $\{a,b,c\}$ 的幂集上，$\delta_a(\{a,c\})=1$、$\delta_a(\{b,c\})=0$。
 
-**注**：但是不同点不一定给出不同测度：若 $\mathcal A=\{\varnothing,X\}$，则所有点的 Dirac 测度都相同，因为可测集合不能区分这些点。
+**注**：$\delta_a=\delta_b$ 当且仅当对每个 $E\in\mathcal A$ 都有 $a\in E\Longleftrightarrow b\in E$。例如 $\mathcal A=\{\varnothing,X\}$ 时，所有点给出的 Dirac 测度相同。
 
-**注**：在有可测单点的空间中，$\delta_a$ 几乎处处成立的性质，只需在点 $a$ 成立并具有合适的可测零集例外描述。对任意可测空间，仍应按[几乎处处（Almost everywhere）](Almost-everywhere.md)的定义检查，不能忽略可测性。
+设某个性质的例外集为 $N$。该性质 $\delta_a$-几乎处处成立，当且仅当存在 $E\in\mathcal A$ 使 $N\subseteq E$ 且 $a\notin E$。若 $\{a\}$ 可测，只要性质在 $a$ 处成立，就可取 $E=X\setminus\{a\}$。反之，在平凡 $\sigma$-代数上，若 $X$ 至少有两个点，仅在 $a$ 成立的性质并非 $\delta_a$-几乎处处成立。
 
 在单点可测的空间，正的点质量给出[测度原子（Atom of a measure）](Atoms.md)；一般可测原子未必是单点。
 
@@ -65,8 +76,12 @@ $$
 
 ## 参考文献
 
-[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Examples 3.3–3.4；Exercise 6.4。
+[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第 18、55 页，Examples 3.3–3.4、Exercise 6.4。
 
-[^2]: 个人笔记，*Notes on Real Analysis*，Examples 1.17、1.19。
+[^2]: 个人笔记，*Notes on Real Analysis*，第 7 页，Examples 1.17、1.19（Dirac 测度及有限凸组合）。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Example 1.1.13，第 6 页。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.1.2，第 6 页，Examples 1.1.13、1.1.15（Dirac measure、Dirac mass，有限线性组合）。
+
+[^4]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§1.3，第 25 页，point mass、Dirac measure。
+
+[^5]: Michigan State University，*Computational Foundations of AI*，[Lecture 17](https://hal.cse.msu.edu/teaching/2023-fall-computational-foundations-of-ai/scribe/lecture_17.pdf#page=3)，实轴上的 discrete measure 与 Dirac measures。
