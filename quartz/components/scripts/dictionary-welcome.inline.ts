@@ -25,7 +25,23 @@ document.addEventListener("nav", () => {
       if (location.hash !== hash) return
       let id = hash.slice(1)
       try { id = decodeURIComponent(id) } catch { return }
-      document.getElementById(id)?.scrollIntoView({block:"start",behavior:"instant"})
+      // Legacy anchors on bookmarked pages survive editorial heading changes.
+      const redirects: Record<string, Record<string, string>> = {
+        "词条/independence": {
+          "分布与积分判据": "独立性、分布与期望",
+          "从两两独立到相互独立": "两两独立与相互独立"
+        },
+        "词条/conditional-independence": {
+          "等价积分判据": "条件期望",
+          "共同原因造成的相关": "例",
+          "条件化可以破坏独立性": "例",
+          "与-markov-性的关系": "Markov 性"
+        }
+      }
+      const target = redirects[slug]?.[id]
+      const node = document.getElementById(id) || (target && Array.from(article.querySelectorAll("h2"))
+        .find(h => h.textContent?.trim().replace(/\s*#$/, "") === target))
+      if (node) node.scrollIntoView({block:"start",behavior:"instant"})
     })
     window.addCleanup(() => cancelAnimationFrame(syncAnchor))
   }

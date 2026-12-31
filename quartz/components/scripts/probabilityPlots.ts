@@ -21,14 +21,14 @@ export const basicProbability: Record<string,Plot> = {
     }
   },
   independence:{
-    controls:[["独立翻转概率 r",0,.5,.01,0]],
+    controls:[["P(B = 1) = r",0,.5,.01,0]],
     draw:([r],w)=>{
       const labels=["00","01","10","11"]
-      const g=new Graph(w,-.5,3.5,0,1).axes([0,1,2,3],even(0,1),"已知两枚公平硬币的结果 XY",x=>labels[x])
+      const g=new Graph(w,-.5,3.5,0,1).axes([0,1,2,3],even(0,1),"给定 (X,Y) 的取值",x=>labels[x])
       const q=[r,1-r,1-r,r]
       q.forEach((v,i)=>g.box(i-.29,0,i+.29,v,"a",.72))
       g.line([[-.5,.5],[3.5,.5]],"b",2,"5 4")
-      return g.finish("X、Y 独立。先取它们的异或，再以概率 r 独立翻转成 Z。只知道 X 或 Y 时，Z = 1 的概率仍为 1/2。"+(r===.5?"此时三者相互独立。":"同时知道两者会改变概率，故仅两两独立。"),"P(Z = 1 ∣ X,Y)","P(Z = 1)")
+      return g.finish("X、Y 相互独立，Z = (X + Y + B) mod 2。给定 X 或给定 Y 时，Z = 1 的条件概率均为 1/2。"+(r===.5?"此时三者相互独立。":"给定 (X,Y) 时，该条件概率等于 r 或 1 − r，故三者两两独立但不相互独立。"),"P(Z = 1 ∣ X,Y)","P(Z = 1)")
     }
   },
   "characteristic-function":{

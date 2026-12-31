@@ -17,6 +17,7 @@ const titleForms: [RegExp, string][] = [
   [/^Gerald B. Folland/, "Gerald B. Folland · Real Analysis"],
   [/^Rick Durrett/, "Rick Durrett · Probability: Theory and Examples"],
   [/^David Applebaum/, "David Applebaum · Lévy Processes and Stochastic Calculus"],
+  [/^Olav Kallenberg/, "Olav Kallenberg · Foundations of Modern Probability"],
   [/^Jun Shao/, "Jun Shao · Mathematical Statistics"],
   [/^Richard F. Bass/, "Richard F. Bass · Real Analysis for Graduate Students"],
   [/^Jean-François Le Gall/, "Jean-François Le Gall · Brownian Motion, Martingales, and Stochastic Calculus"],

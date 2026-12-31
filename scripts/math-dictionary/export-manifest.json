@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "pages": 298,
   "articles": 287,
-  "mathExpressions": 12001,
+  "mathExpressions": 12077,
   "files": [
     {
       "destination": "二级标题清单.md",
-      "sha256": "c520bd3d2ce6a63e9c619b70527af12f8a4738d10ddb9278395e1de5d9e1546a",
+      "sha256": "4a62143db5f2f817a34238b9f2ea2193cb82a3518a1eb30131607f7aabc3dce9",
       "source": "二级标题清单.md",
-      "sourceSha256": "89d80ac02d7cc7be5f7e1276ac19a6f73ed68f637b14ad96b9035049d519ea0e"
+      "sourceSha256": "f4b18705e35be9c20d016c851a304f8af27336123ed2fc99c5b1026aaaa2f2d3"
     },
     {
       "destination": "图解索引.md",
@@ -312,9 +312,9 @@
     },
     {
       "destination": "词条/Conditional-independence.md",
-      "sha256": "205b8dd2d8cb3828aba665106345b53da2d2977664d091a3f002358712c9bf89",
+      "sha256": "b78d9a4bba3310cadc27ebda2b691f8aae5745996b6731d37e5f62211469c65e",
       "source": "词条/Conditional-independence.md",
-      "sourceSha256": "18b8778828aaad3cb2e2ccb8d181c8603369e44e301a963cc75fedbdb69493a6"
+      "sourceSha256": "064ddcf64f10de1e1bab77835df828cfb63de95f1f03478feca373b2d34efbbe"
     },
     {
       "destination": "词条/Conditional-probability.md",
@@ -672,9 +672,9 @@
     },
     {
       "destination": "词条/Independence.md",
-      "sha256": "70e49dbb8732a2a4b7eddea844fc519ad24cba75e5a41a62d0ec4fb9dead4bb2",
+      "sha256": "1ae913350278373a4d675147baf2608dc949e7930aa3a6645ada249fb82d8fde",
       "source": "词条/Independence.md",
-      "sourceSha256": "858ee7460797502efb2d5d9c02a7ec024e65e92bf727c8d6c0166a0b46875591"
+      "sourceSha256": "3cadc6e35110b418071f85f2b044924fd6522067af2e6e73e2930cc9a6c988e9"
     },
     {
       "destination": "词条/Infinitely-divisible-distribution.md",
