@@ -12,41 +12,54 @@ verified: false
 
 
 
-概率论研究随机现象的分布、依赖关系和极限规律，并通过随机过程描述随时间演化的不确定性。本专题以可测空间和积分为基础，继续讨论随机积分与随机微分方程。
+概率论以概率空间为基本对象。给定一个事件，概率给出它发生的可能性。给定一个随机变量，可以进一步研究它的分布、期望及其与其他随机变量的关系。[^1]
 
 ## 概率空间与随机变量
 
-[概率空间（Probability space）](Probability-measure.md)把事件组织为 σ-代数并赋予总质量为 $1$ 的测度；[随机变量（Random variable）](Random-variable.md)是从这个空间出发的可测映射。[^1][分布（Law of a random variable）](Law-of-a-random-variable.md)记录取值的概率，[期望与矩（Expectation and moments）](Expectation.md)通过积分刻画数量特征。联合信息由[随机向量（Random vector）](Random-vector.md)、[独立性（Independence）](Independence.md)及[条件期望（Conditional expectation）](Conditional-expectation.md)描述。
+[概率空间（probability space）](Probability-measure.md) $(\Omega,\mathcal F,P)$ 由样本空间、事件构成的 $\sigma$-代数和概率测度组成。实值[随机变量（Random variable）](Random-variable.md) $X$ 是从 $(\Omega,\mathcal F)$ 到 $(\mathbb R,\mathcal B(\mathbb R))$ 的可测映射。其[分布（distribution）](Law-of-a-random-variable.md)给出 $P(X\in B)$，其中 $B$ 为 Borel 集。对 $X$ 的可测函数积分可得到[期望与矩（Expectation and moments）](Expectation.md)。[^1]
 
-## 从两次投掷到极限定理
+## 例：伯努利试验
 
-令 $X_k$ 记录第 $k$ 次独立投掷公平硬币是否为正面，$S_n=X_1+\cdots+X_n$。当 $n=2$ 时，$S_2=0,1,2$ 的概率分别为 $1/4,1/2,1/4$。一般地，$S_n/n$ 的方差为 $1/(4n)$。[弱大数定律（Weak law of large numbers）](Weak-law-of-large-numbers.md)解释平均数为何集中在 $1/2$ 附近，[中心极限定理（Central limit theorem）](Central-limit-theorem.md)描述放大后的偏差 $(2S_n-n)/\sqrt n$。
+设 $X_1,X_2,\ldots$ 为相互[独立（independent）](Independence.md)的随机变量，且 $P(X_k=1)=P(X_k=0)=1/2$。它们可以表示独立重复抛掷公平硬币时正面出现的指示函数。令 $S_n=\sum_{k=1}^n X_k$。由四个等可能的结果得
+$$
+P(S_2=0)=P(S_2=2)=\tfrac14,\qquad P(S_2=1)=\tfrac12.
+$$
+由独立性，$\operatorname{Var}(S_n/n)=1/(4n)$。由[弱大数定律（Weak law of large numbers）](Weak-law-of-large-numbers.md)和[中心极限定理（Central limit theorem）](Central-limit-theorem.md)分别得到[^1]
+$$
+\frac{S_n}{n}\xrightarrow{P}\frac12,\qquad
+\frac{S_n-n/2}{\sqrt n/2}\xrightarrow{d}N(0,1).
+$$
+第一式说，对任意 $\varepsilon>0$，$P(|S_n/n-1/2|>\varepsilon)\to0$。第二式给出标准化后的极限分布。
 
-## 极限与收敛
+## 随机变量的收敛
 
-[随机变量的收敛（Convergence of random variables）](Convergence-of-random-variables.md)区分几乎必然、依概率、Lp 和依分布收敛；结论中的收敛方式不可省略。[大数定律（Strong law of large numbers）](Strong-law-of-large-numbers.md)讨论平均值，[中心极限定理（Central limit theorem）](Central-limit-theorem.md)讨论中心化和的波动尺度。[特征函数（Characteristic function）](Characteristic-function.md)、[紧性（Tightness）](Tightness.md)和[一致可积性（Uniform integrability）](Uniform-integrability.md)分别提供分布、子列与积分的控制。
+常用的[随机变量的收敛（Convergence of random variables）](Convergence-of-random-variables.md)有几乎必然收敛、依概率收敛、$L^p$ 收敛和依分布收敛。例如上例还可由[强大数定律（Strong law of large numbers）](Strong-law-of-large-numbers.md)得到 $S_n/n\to1/2$ 几乎必然成立。依分布收敛可以用[特征函数（Characteristic function）](Characteristic-function.md)研究。[紧性（Tightness）](Tightness.md)给出抽取弱收敛子列的条件，[一致可积（Uniform integrability）](Uniform-integrability.md)则可用于从依概率收敛推出 $L^1$ 收敛。[^1]
 
-## 过程、条件信息与动态结构
+## 随机过程
 
-[滤过（Filtration）](Filtration.md)规定随时间可用的信息；[鞅（Martingale）](Martingale.md)表示相对于该信息的条件均值守恒。[Markov 过程（Markov process）](Markov-process.md)用当前状态确定未来的条件规律。连续噪声以[Brownian 运动（Brownian motion）](Brownian-motion.md)为基本例，独立平稳增量及跳跃由[Lévy 过程（Lévy process）](Levy-process.md)统一描述。
+随机过程是以时间等参数为指标的一族随机变量。[滤过（Filtration）](Filtration.md)是随时间递增的一族 $\sigma$-代数 $(\mathcal F_t)$。适应于该滤过的可积过程 $M$ 是[鞅（Martingale）](Martingale.md)，如果对每个 $s\le t$，$\mathbb E[M_t\mid\mathcal F_s]=M_s$ 几乎必然成立。对[Markov 过程（Markov process）](Markov-process.md)，给定过去时未来状态的条件分布只依赖于当前状态和有关时刻。[Brownian 运动（Brownian motion）](Brownian-motion.md)是具有连续轨道的[Lévy 过程（Lévy process）](Levy-process.md)的例子。[^1][^3]
 
-## 随机积分与方程
+## 随机积分与随机微分方程
 
-[随机积分（Stochastic integral）](Stochastic-integral.md)必须说明积分器、被积过程的可测性与可积性。[Itô 公式（Itô formula）](Ito-formula.md)中的二阶项来自二次变差；[^2]跳跃时还需[带跳修正（Itô formula with jumps）](Jump-Ito-formula.md)。[随机微分方程（Stochastic differential equation）](Stochastic-differential-equation.md)的存在、强弱解和不同唯一性概念由各专门词条详细说明。[Lévy 噪声驱动方程（Lévy-driven stochastic differential equation）](Levy-driven-SDE.md)进一步包括补偿小跳与有限大跳。[^3]
+若 $X$ 是连续半鞅，$f\in C^2(\mathbb R)$，则[Itô 公式（Itô formula）](Ito-formula.md)给出[^2]
+$$
+f(X_t)-f(X_0)
+=\int_0^t f'(X_s)\,dX_s+\frac12\int_0^t f''(X_s)\,d[X]_s.
+$$
+其中第一项是[随机积分（Stochastic integral）](Stochastic-integral.md)，$[X]$ 是 $X$ 的[二次变差（Quadratic variation）](Quadratic-variation.md)。过程有跳时见[带跳 Itô 公式（Itô formula with jumps）](Jump-Ito-formula.md)。[随机微分方程（Stochastic differential equation）](Stochastic-differential-equation.md)可用积分等式定义，含跳的例子见[Lévy 噪声驱动的随机微分方程（Lévy-driven stochastic differential equation）](Levy-driven-SDE.md)。[^3]
 
-## 阅读入口
+## 相关词条
 
-按主题逐层阅读可使用[概率论](../概率论导航.md)。测度、积分及函数空间的共同基础沿用[分析学](../测度论导航.md)，不因进入概率论而重新定义同一个对象。详细来源与章节对应见[概率论范围与来源](../概率论范围与来源.md)。
+多个随机变量的联合分布见[随机向量（Random vector）](Random-vector.md)。已知一个正概率事件时，见[条件概率与 Bayes 公式（Conditional probability and Bayes formula）](Conditional-probability.md)。给定子 $\sigma$-代数时，见[条件期望（Conditional expectation）](Conditional-expectation.md)及[正则条件分布（Regular conditional distribution）](Regular-conditional-distribution.md)。
 
-
-对正概率事件的条件化与 Bayes 公式见[条件概率（Conditional probability）](Conditional-probability.md)；对零概率取值的条件化则使用正则条件分布。
+[分析学](../测度论导航.md) · [概率论范围与来源](../概率论范围与来源.md)
 
 [概率论](../概率论导航.md)
 
 ## 参考文献
 
-[^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019年1月11日，第1、10页。
+[^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§§1.1–1.3（probability spaces, distributions, random variables），§1.6，Theorems 2.2.3、3.4.1，Chapters 4–5。伯努利试验中的计算是这两条定理的特例。
 
 [^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Theorems 5.4、5.10。
 
-[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第2版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，式 (6.14)；Theorems 6.2.3、6.2.9。
+[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§1.3（Lévy processes），§6.2，式 (6.12)、(6.14) 及 Theorems 6.2.3、6.2.9。

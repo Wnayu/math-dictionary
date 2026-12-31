@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "pages": 298,
   "articles": 287,
-  "mathExpressions": 12077,
+  "mathExpressions": 12378,
   "files": [
     {
       "destination": "二级标题清单.md",
-      "sha256": "4a62143db5f2f817a34238b9f2ea2193cb82a3518a1eb30131607f7aabc3dce9",
+      "sha256": "f8a3064c0801683e2443a6c8a4749653f8ab3da628198b730226e4b1613650be",
       "source": "二级标题清单.md",
-      "sourceSha256": "f4b18705e35be9c20d016c851a304f8af27336123ed2fc99c5b1026aaaa2f2d3"
+      "sourceSha256": "06d1b502702f057235bea5ea9390bcc12d79e26a1dc07af938d18c3b20eee649"
     },
     {
       "destination": "图解索引.md",
-      "sha256": "304ab918f07b2061ded4b3f2f62f8942caa0f736d7d52012d3678ece6c4518cc",
+      "sha256": "d04ec6264ec595259ae7330813571452ec1d5ed60a96730e60342780acc4b45e",
       "source": "图解索引.md",
-      "sourceSha256": "e60a036b59199c1a322a1bb7e9acd4fc4e606dc5d9480f3b6d8906e0430ef7a8"
+      "sourceSha256": "0c548c1905f854f16c1ad6218ae0ed6c7e4235b083ca5355dead355c505299f8"
     },
     {
       "destination": "概率论导航.md",
@@ -300,15 +300,15 @@
     },
     {
       "destination": "词条/Conditional-expectation-properties.md",
-      "sha256": "fa1c54e04b2fde1fb96743d00f2c3ed8b6f49df534b6505376380694570438c2",
+      "sha256": "880315846eedcc366afd0f27868498a2a938eed2c62b137c52a0bb228241ce97",
       "source": "词条/Conditional-expectation-properties.md",
-      "sourceSha256": "ed0b1099b0485eed66205124020c6a4e5a36224d55b2de1f891939bc5b027f7e"
+      "sourceSha256": "9a513135b8bd863ebda6a7db5cdf8dd7eb29376865b0d44ac9f3a9dcade72e5c"
     },
     {
       "destination": "词条/Conditional-expectation.md",
-      "sha256": "40949706bf25d2cc39f029d6683a17d8bc98e9f6b157b9cb5dfffd930f9507a9",
+      "sha256": "392edafc602f3ea4b839364a3a364df65c83671abcf9f48bae7272866d005a38",
       "source": "词条/Conditional-expectation.md",
-      "sourceSha256": "c4f374593f4275fb0270a17ca6366f34413a87e0fba85f93ae62691ce524f921"
+      "sourceSha256": "7f4f2d2bad50b315498d7d8d6194f427d2b9c2f2f2f148bc2f945a5be575b26b"
     },
     {
       "destination": "词条/Conditional-independence.md",
@@ -318,9 +318,9 @@
     },
     {
       "destination": "词条/Conditional-probability.md",
-      "sha256": "e25e2d0b63c7542daed361c785d385aef99ae5c7af12ede1be93920d3307519d",
+      "sha256": "69b0f134e4d26dfcbbc9a71da7141a52f5f9b6c37daa7d51e2e2ec02f9cf5e77",
       "source": "词条/Conditional-probability.md",
-      "sourceSha256": "14c37e0a99d78430d099947727fb2b6cff954196ae2fbed65c0f58e993ac7aab"
+      "sourceSha256": "4cd486f3959905c39f3c18152ede7977ee49015af624f90e623bce25c80bba68"
     },
     {
       "destination": "词条/Confidence-set.md",
@@ -396,9 +396,9 @@
     },
     {
       "destination": "词条/Covariance.md",
-      "sha256": "ea080f02cca6acb98b8a253767f3e0b0631358d5102900daf46e53b6568e2e41",
+      "sha256": "3150634d4df4dd7872715af6255c537bee92596c959cfadfeb9098f687b487de",
       "source": "词条/Covariance.md",
-      "sourceSha256": "4e3af3887cf6387a46e2530a399098cc0dd4dac4656b3631dead3087650f7146"
+      "sourceSha256": "2c5ce397a92d9dad59e4bdc5817a75af2e74274327ca7851a43a77d249021cff"
     },
     {
       "destination": "词条/Cramer-Rao-inequality.md",
@@ -468,9 +468,9 @@
     },
     {
       "destination": "词条/Doob-Dynkin-lemma.md",
-      "sha256": "1f099ce969a695ed5ba6267ab5bd3f1a52e351fd04481c74a3a01991a13f79ac",
+      "sha256": "6f2d2656b312060bd45d3387ad0db3f335c086af770244fde8596b81687b27f6",
       "source": "词条/Doob-Dynkin-lemma.md",
-      "sourceSha256": "62ab2f1700c332ad06653fbc4fd8f10a578b56558bdaffb39b05f15849104cb0"
+      "sourceSha256": "32fe4bcd6415c1724452e450bfc2e4ed22971d3f2264296464cf7c84ff6fac56"
     },
     {
       "destination": "词条/Doob-Meyer-decomposition.md",
@@ -540,9 +540,9 @@
     },
     {
       "destination": "词条/Expectation.md",
-      "sha256": "e8e83071f2643d3629664ff6bf6e704b6b0b308eba3dfe5d46b0f2a9f5d0b0ba",
+      "sha256": "0e77e261a83803cb9bd72f9c8f30e1382d3e73f64a88478e2d45b0ad9b4e023f",
       "source": "词条/Expectation.md",
-      "sourceSha256": "99457a68fbf01b9634d9f6674803874f7b489f0275e4f29d61d805dec299fb84"
+      "sourceSha256": "32a04714e056bd5e3b3022dbe41a508750d390a852a9db23b1c546c6668ed3f7"
     },
     {
       "destination": "词条/Exponential-family.md",
@@ -786,9 +786,9 @@
     },
     {
       "destination": "词条/Law-of-a-random-variable.md",
-      "sha256": "da9802cbde9bd819b6ccc2814e26a0cf6e08f2f67fe634ba2ce8384a854819de",
+      "sha256": "ba4e0d710614fcbd9046e68a1aa27d39bde0eb931209d2e6e910f997b33d5695",
       "source": "词条/Law-of-a-random-variable.md",
-      "sourceSha256": "ed54b4d585ce04dfcff905dcbfc4eec9605584f687246012d983a84fda89f22b"
+      "sourceSha256": "625d9e74cbe3582f83225706073d80680bf9901a4edf7b3d75bf30a80c695a3d"
     },
     {
       "destination": "词条/Law-of-the-iterated-logarithm.md",
@@ -1230,9 +1230,9 @@
     },
     {
       "destination": "词条/Polish-space.md",
-      "sha256": "e1095ae3646a5efc9bdb5d4914bb004e25d0738315ab627296a2328697a09e5d",
+      "sha256": "5dd0bdf1c6da0d7bc77addc18f73063152bb5991337222779dec125076ecda45",
       "source": "词条/Polish-space.md",
-      "sourceSha256": "c759f9253a83b75c1db46f5d1a556a506e0df47fe9f697d6eaaac0063b77c3b2"
+      "sourceSha256": "067ab458dbc95086c3e7db7357cd40f2ba8394cc9d9c6c750a17dc096df1e039"
     },
     {
       "destination": "词条/Portmanteau-theorem.md",
@@ -1278,9 +1278,9 @@
     },
     {
       "destination": "词条/Probability-measure.md",
-      "sha256": "48dac963f4e450017c8991d75b00e1add12f518b7e056c10b1fdc9d8d8974f05",
+      "sha256": "ec7dbee78dd41cd2d2a14bb4e2a446a513bbb59783061e82527c476bdb7c7082",
       "source": "词条/Probability-measure.md",
-      "sourceSha256": "4e707ab52a6c586d91cc56e98c728d65359aa45c5d31004156267412dd1c3d66"
+      "sourceSha256": "74554e54e8c7ee82a3055481395c5bc4ce7616376c8bf71271de8e785769881f"
     },
     {
       "destination": "词条/Probability-metrics.md",
@@ -1290,9 +1290,9 @@
     },
     {
       "destination": "词条/Probability.md",
-      "sha256": "4678ed7a52d36272d9c65b7ab8931d5454a40e9d7f2ea8cca562213aa6a50ce8",
+      "sha256": "bf181c6362e497c12aadb474d98be2229552e8c3a5ba313c70acaad111f58662",
       "source": "词条/Probability.md",
-      "sourceSha256": "e96ed97026d3123c603aa1774a7d330eca342fec561d3bdd516ad0bba81602bf"
+      "sourceSha256": "14c7cc77989c4db03083648486eef5a49ef97b27b75b4ec4e230e795234f2ea9"
     },
     {
       "destination": "词条/Product-measure.md",
@@ -1344,15 +1344,15 @@
     },
     {
       "destination": "词条/Random-variable.md",
-      "sha256": "4b053177246d554e677e56cb2058a7e733aa1de65d0395a575439141945d4109",
+      "sha256": "cc3edf104ac8ae6a38d1c6234c7a5e87961b1acc0669c15e8ff6c2f8a21f016b",
       "source": "词条/Random-variable.md",
-      "sourceSha256": "bb9595fa69cf9903c1b53a93bbd7d56e03880ebb3c94684aa294232fd394eb03"
+      "sourceSha256": "2ad154845e3739817c5b546098c3dfaf1ac63efdb85bb3d0dc2ad2c7f3533bc6"
     },
     {
       "destination": "词条/Random-vector.md",
-      "sha256": "70a6b3b53360ac4d063f0088f9c35b7cbaaf3dd0a82b66f98f43e62b2a6ed51f",
+      "sha256": "4c78ef0604919fc8d823b9fb2aef20fa701cbf1b8535c4eff787b992dcfff8a5",
       "source": "词条/Random-vector.md",
-      "sourceSha256": "82e2360dc6848577e0cdaf7195cfaf13ae50034661cd17a62c623940b8c4f2f8"
+      "sourceSha256": "560d626117dfc5e30159f16b65fb071460fa7551d767a72cdfb5afb24b0e5bab"
     },
     {
       "destination": "词条/Random-walk.md",
@@ -1380,9 +1380,9 @@
     },
     {
       "destination": "词条/Regular-conditional-distribution.md",
-      "sha256": "69b0e27acc68bf11e46298c49b8c575ace6a599332c032641602c09f9b710813",
+      "sha256": "f29adbc72fc9d991a877eae4877f51790cd7884aac733b17b4e4097289aab31c",
       "source": "词条/Regular-conditional-distribution.md",
-      "sourceSha256": "b7e853df973578e4579b889aeb6951c64169527a263ad2482856f2e3397fbfc2"
+      "sourceSha256": "dfed5815faa83e72d8b3dbef6d5675685a9b3df31fc3041f6e1535c718a31978"
     },
     {
       "destination": "词条/Regularity-of-measures.md",
@@ -1524,9 +1524,9 @@
     },
     {
       "destination": "词条/Standard-Borel-space.md",
-      "sha256": "7c7ea28fb1ceabac279fcfb83f1733814340859db1c258e2d16c5625fc9df3c2",
+      "sha256": "74f54237391b66a67b1a0c8d12f5ab9dbe82459a06f7a499ad5cfa962fc5da39",
       "source": "词条/Standard-Borel-space.md",
-      "sourceSha256": "d2930012a3d599f887ac869b06063999689b2eba4ff716666fbb89580b01b7fc"
+      "sourceSha256": "11a0fdf2bc97cf6dd93238d5a201e7aa918efee227f176c6d2c22be87fc8e581"
     },
     {
       "destination": "词条/Stationary-central-limit-theorem.md",

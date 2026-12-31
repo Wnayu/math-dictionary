@@ -12,7 +12,7 @@ verified: false
 
 
 
-Doob–Dynkin 引理把“只依赖于随机变量 $X$ 提供的信息”表达为“是 $X$ 的某个可测函数”。它说明了[生成 σ-代数（Generated sigma-algebra）](Generated-sigma-algebra.md)的具体含义。[^2][^1]
+Doob–Dynkin 引理给出 $\sigma(X)$-可测函数的表示。实值函数 $Y$ 关于 $\sigma(X)$ 可测，等价于 $Y$ 可以写成 $X$ 与一个 Borel 函数的复合。[^1][^2][^3]
 
 ## 定理
 
@@ -20,7 +20,7 @@ Doob–Dynkin 引理把“只依赖于随机变量 $X$ 提供的信息”表达�
 
 这里 $\sigma(X)=\{X^{-1}(B):B\in\mathcal B(\mathbb R^d)\}$ 是 $X$ 的[生成 σ-代数（Generated sigma-algebra）](Generated-sigma-algebra.md)，$\mathcal B(\mathbb R^d)$ 为 [Borel σ-代数（Borel sigma-algebra）](Borel-sigma-algebra.md)；$X^{-1}(B)$ 是原像，$(g\circ X)(\omega)=g(X(\omega))$ 为复合，记号见[可测函数（Measurable function）](Measurable-function.md)。
 
-**注**：这里是逐点等式，使用的是实际的 $\sigma(X)$。
+这里的等式对每个 $\omega\in\Omega$ 成立，$\sigma(X)$ 未经完备化。
 
 > [!proof]- 指示函数、简单函数与逐点极限
 > 若 $Y=g\circ X$ 且 $g$ Borel 可测，结论由[可测映射的复合（composition of measurable maps）](Measurable-function.md)直接得到。
@@ -31,25 +31,25 @@ Doob–Dynkin 引理把“只依赖于随机变量 $X$ 提供的信息”表达�
 > $$
 > D=\{z\in\mathbb R^d:(g_n(z))\text{ 收敛于有限实数}\}.
 > $$
-> 例如用实数列的 Cauchy 判据可写成
+> 由实数的完备性，数列收敛于有限实数当且仅当它是 Cauchy 列。因此
 > $$
 > D=\bigcap_{r=1}^{\infty}\bigcup_{N=1}^{\infty}
 > \bigcap_{m,n\ge N}\{|g_m-g_n|<1/r\},
 > $$
-> 故 $D$ 是 Borel 集。定义 $g(z)=\lim_ng_n(z)$ 于 $D$ 上成立，$D^c$ 上取零。于是 $g$ 是有限值 Borel 函数，而 $X(\Omega)\subseteq D$，故 $g(X(\omega))=Y(\omega)$ 对所有 $\omega$ 成立。
+> 故 $D$ 是 Borel 集。在 $D$ 上定义 $g(z)=\lim_ng_n(z)$，在 $D^c$ 上定义 $g(z)=0$。于是 $g$ 是有限值 Borel 函数，而 $X(\Omega)\subseteq D$，故 $g(X(\omega))=Y(\omega)$ 对所有 $\omega$ 成立。
 > 一般实值 $Y$ 分解为 $Y^+-Y^-$，分别应用非负情形并取两个 Borel 函数之差。向量值版本对各个坐标进行同样的构造。
 
-## 同一观测值能否给出两个答案
+## 例：平方函数
 
 令 $X(\omega)=\omega^2$，$\omega\in\mathbb R$。对于 $Y(\omega)=|\omega|$ 可取 $g(x)=\sqrt{\max(x,0)}$。若 $Y(\omega)=\omega$，则 $X(-1)=X(1)$ 而 $Y(-1)\ne Y(1)$。这就排除了所有可能的 $g$，无需逐个检查可测性。
 
-## 条件期望中的应用
+## 条件期望的表示
 
 在概率空间上，若 $Y$ 可积，$\mathbb E[Y\mid X]$ 是[条件期望（Conditional expectation）](Conditional-expectation.md) $\mathbb E[Y\mid\sigma(X)]$ 的简写。取一个 $\sigma(X)$-可测[版本（Version）](Almost-everywhere.md)后，可表示为 $g(X)$。
 
-**注**：若只知道对完备化后的 σ-代数可测，通常得到的是几乎必然等于某个 $g(X)$，不能无条件要求逐点相等。
+若只知道 $Y$ 对 $\sigma(X)$ 关于 $P$ 的完备化可测，可先取一个与 $Y$ [几乎必然相等（equal almost surely）](Almost-everywhere.md)的 $\sigma(X)$-可测函数 $Y_0$，再用引理写成 $Y_0=g(X)$。因此 $Y=g(X)$ 几乎必然成立。
 
-例如 $X$ 只取两值，则任何 $\sigma(X)$-可测实函数在两个纤维上分别为常数；纤维（fiber）是单点的原像，具体为 $X^{-1}(\{a\})=\{\omega:X(\omega)=a\}$，其中 $a$ 遍历 $X$ 的两个取值。一般定义见[可测函数（Measurable function）](Measurable-function.md)。这与[简单函数（Simple function）](Simple-function.md)和分割条件期望的公式一致。
+若 $X$ 仅取两个值 $a,b$，则任意 $\sigma(X)$-可测实函数在原像 $\{X=a\}$ 和 $\{X=b\}$ 上分别为常数。对可积的 $Y$，若 $P(X=a)>0$，则 $\mathbb E[Y\mid X]$ 在 $\{X=a\}$ 上可取常数 $\mathbb E[Y\mathbf1_{\{X=a\}}]/P(X=a)$，在 $\{X=b\}$ 上同理。若某一事件概率为零，则可以在该事件上任选一个有限常数。
 
 [分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
@@ -57,6 +57,8 @@ Doob–Dynkin 引理把“只依赖于随机变量 $X$ 提供的信息”表达�
 
 ## 参考文献
 
-[^1]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，第76页。
+[^1]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，§A.2.3，Lemma A.2.3 (Doob–Dynkin)，第 187–188 页。
 
 [^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§1.3，Exercises 1.3.8–1.3.9，第 18 页，实值情形。
+
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，Lemma 1.13（functional representation, Doob），第 7 页。该版本允许 $Y$ 的取值空间为 Borel 空间。

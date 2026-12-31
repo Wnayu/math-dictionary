@@ -12,30 +12,34 @@ verified: false
 
 
 
-标准 Borel 空间把常见取值空间的可测结构统一起来，是[正则条件分布（Regular conditional distribution）](Regular-conditional-distribution.md)存在性中的常用条件。
+标准 Borel 空间（standard Borel space）是可测空间中的一类。其定义只涉及可测结构。特别地，取值空间为标准 Borel 空间时，随机元素的[正则条件分布（Regular conditional distribution）](Regular-conditional-distribution.md)存在。[^1]
 
 ## 定义
 
-可测空间 $(S,\mathcal S)$ 称为标准 Borel 空间，若它与某个 Polish 空间的 Borel 子集 $B$ 配迹 Borel σ-代数可测同构。可测同构（measurable isomorphism）是双射 $\phi:S\to B$，且 $\phi$ 和 $\phi^{-1}$ 均可测。这里的[Polish 空间（Polish space）](Polish-space.md)具有相容的可分完备度量。[^1]
+设 $(S,\mathcal S)$ 与 $(T,\mathcal T)$ 是两个[可测空间（Measurable space）](Measurable-space.md)。若双射 $\phi:S\to T$ 与其逆映射均可测，则称 $\phi$ 为可测同构（measurable isomorphism）。若 $(S,\mathcal S)$ 与 $(B,\mathcal B(B))$ 可测同构，其中 $B$ 是 $\mathbb R$ 的 Borel 子集，则称 $(S,\mathcal S)$ 为标准 Borel 空间。这里 $\mathcal B(B)=\{B\cap A:A\in\mathcal B(\mathbb R)\}$。[^1][^2]
 
-等价地，标准 Borel 空间可测同构于实直线的某个 Borel 子集。因而证明实值随机变量的条件分布存在后，可通过这个同构转移到一般标准 Borel 取值空间。此等价结论是标准 Borel 空间的结构定理，本条引用该结果，不以一句直观编码代替其证明。
+若 $B$ 是某个[Polish 空间（Polish space）](Polish-space.md)的 Borel 子集，则 $(B,\mathcal B(B))$ 是标准 Borel 空间，这是 Durrett 的 Theorem 2.1.22。反向只需取 Polish 空间为 $\mathbb R$。[^1]
 
-## 用一个实数编码硬币序列
+## 例：二值序列空间
 
-对二进制序列 $x=(x_n)_{n\ge1}$ 令 $T(x)=\sum_{n\ge1}2x_n3^{-n}$。若两列在第 $k$ 位首次不同，该位贡献的差为 $2\cdot3^{-k}$，后续各位合计最多抵消 $3^{-k}$。因此映射单射。它连续，且从紧空间映到实线，故给出到其紧像的同胚。读回各位就恢复了原序列的可测信息。
+给 $\{0,1\}^{\mathbb N}$ 赋予离散二点空间的乘积拓扑。令 $T(x)=\sum_{n\ge1}2x_n3^{-n}$。若两列在第 $k$ 位首次不同，该位造成的差的绝对值为 $2\cdot3^{-k}$，后续各项之差的绝对值之和至多为 $3^{-k}$。故 $T$ 为单射。级数一致收敛，所以 $T$ 连续。定义域紧，实直线是 Hausdorff 空间，故 $T$ 是到其像的同胚。其像为标准三分[Cantor 集（Cantor set）](Cantor-set.md)，是闭集。因此 $T$ 给出一个可测同构。
 
-## 例与可测结构的选择
+## Borel σ-代数与测度的完备化
 
-实直线、欧氏空间、可数离散空间，以及 Polish 路径空间配各自的 Borel σ-代数都是标准 Borel 空间。定义依赖的是指定的 σ-代数；把它对某个测度作完备化以后，不能自动继续沿用“标准 Borel”这一判断。例如 $[0,1]$ 的 Lebesgue 完备 σ-代数与原 Borel σ-代数不同。
+欧氏空间、可数离散空间和具有一致拓扑的 $C([0,1],\mathbb R)$ 配各自的 Borel $\sigma$-代数都是标准 Borel 空间。把 Borel $\sigma$-代数关于某个测度作[完备化（completion）](Complete-measure.md)后，所得可测空间未必仍是标准 Borel 空间。
 
-**注**：完备概率空间是关于零测子集是否已包含的测度性质；Polish 空间的完备性是关于 Cauchy 序列的度量性质。名称相近不表示同一条件。
+例如，$[0,1]$ 上的 Lebesgue $\sigma$-代数包含三分 Cantor 集的一切子集。该 Cantor 集的基数为 $\mathfrak c=|\mathbb R|$，故其幂集的基数为 $2^{\mathfrak c}>\mathfrak c$。标准 Borel 空间的可测集至多有 $\mathfrak c$ 个，因为实直线的 Borel 集至多有 $\mathfrak c$ 个。因此 $[0,1]$ 配 Lebesgue $\sigma$-代数不是标准 Borel 空间。
 
-## 与正则条件分布的关系
+测度的完备性指零测集的一切子集都可测。度量的完备性指每个 Cauchy 列都收敛到空间中的点。
 
-若 $X$ 取值于标准 Borel 空间，给定任意子 σ-代数 $\mathcal G$，可以为 $P(X\in A\mid\mathcal G)$ 选出同时满足概率测度性质的版本。这里对 $X$ 的取值空间作条件；不是声称任意原样本空间都自动具有正则条件概率。
+## 正则条件分布的存在性
+
+设 $X:(\Omega,\mathcal F,P)\to(S,\mathcal S)$ 为随机元素，$(S,\mathcal S)$ 为标准 Borel 空间，$\mathcal G\subseteq\mathcal F$ 为子 $\sigma$-代数。存在概率核 $K$，使每个 $A\in\mathcal S$ 对应的 $\mathcal G$-可测函数 $K(\cdot,A)$ 是 $P(X\in A\mid\mathcal G)$ 的一个版本，且每个 $\omega$ 对应的 $K(\omega,\cdot)$ 是概率测度。假设针对 $X$ 的取值空间。[^1]
 
 [概率论](../概率论导航.md)
 
 ## 参考文献
 
-[^1]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，第 53–54 页；Theorems 2.1.22、4.1.17–4.1.18。
+[^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§2.1，第 53–54 页。作者使用 nice space 并注明 standard Borel space 这一名称。见 Theorem 2.1.22，以及第 215 页 Theorems 4.1.17–4.1.18。
+
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 7 页，Lemma 1.13 之前的 Borel isomorphic 与 Borel space 的定义。

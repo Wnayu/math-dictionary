@@ -2,11 +2,11 @@
 export const illustrations: Record<string, { heading: string; title: string }> = {
   "conditional-expectation": {
     "heading": "可数分割下的条件期望",
-    "title": "信息变细时，条件期望怎样变化"
+    "title": "划分的加细与条件期望"
   },
   "independence": {
     "heading": "两两独立与相互独立",
-    "title": "两两独立为什么还不够"
+    "title": "两两独立与相互独立"
   },
   "characteristic-function": {
     "heading": "定义",

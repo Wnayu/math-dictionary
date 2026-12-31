@@ -16,7 +16,7 @@ verified: false
 
 
 
-条件期望（conditional expectation）在保留某个子 σ-代数所表达信息的前提下，替代原随机变量，并保持所有可见事件上的积分。其存在性来自 [Radon–Nikodym 定理（Radon–Nikodym theorem）](Radon-Nikodym-theorem.md)。[^3][^1]
+设 $X$ 可积。给定子 σ-代数 $\mathcal G$ 的条件期望（conditional expectation）是一个 $\mathcal G$-可测的可积随机变量，它在每个 $A\in\mathcal G$ 上的积分与 $X$ 相同。其存在性可由 [Radon–Nikodym 定理（Radon–Nikodym theorem）](Radon-Nikodym-theorem.md) 推出。[^3][^1]
 
 ## 定义
 
@@ -27,7 +27,7 @@ $$
 这里 $\mathbb E Z=\int_\Omega Z\,dP$ 是[期望（Expectation）](Expectation.md)，竖线 $\mid\mathcal G$ 表示以子 σ-代数 $\mathcal G$ 为条件；$L^1(P)$ 的元素与可积性约定见 [Lp 空间（Lp space）](Lp-space.md)。条件期望存在且在几乎必然意义下唯一。
 
 > [!proof]- 存在性与唯一性
-> 按照随机过程笔记的 Radon–Nikodym 构造，先设 $X$ 为实值。[^2] 记 $P_{\mathcal G}=P|_{\mathcal G}$ 为仅在 $\mathcal G$ 上取值的[定义域限制（restriction of the domain）](Restricted-measure.md)，在 $(\Omega,\mathcal G)$ 上定义
+> 先设 $X$ 为实值。记 $P_{\mathcal G}=P|_{\mathcal G}$ 为 $P$ 在 $\mathcal G$ 上的限制。在 $(\Omega,\mathcal G)$ 上定义有符号测度[^2]
 > $$
 > Q(A)=\int_A X\,dP.
 > $$
@@ -43,33 +43,32 @@ $$
 
 ## 可数分割下的条件期望
 
-若 $\mathcal G$ 由可数[划分（Partition）](Set-algebra.md) $(A_k)$ 生成，即各 $A_k$ 两两不交、可测且其并为 $\Omega$，在 $P(A_k)>0$ 的块上
+设 $\mathcal G$ 由 $\Omega$ 的一个可数可测划分 $(A_k)$ 生成。可取以下版本。[^3]
 $$
-Y=\sum_{k:P(A_k)>0}\frac{\mathbb E[X1_{A_k}]}{P(A_k)}1_{A_k};
+Y=\sum_{k:P(A_k)>0}\frac{\mathbb E[X1_{A_k}]}{P(A_k)}1_{A_k}.
 $$
-其中 $1_{A_k}$ 是[指示函数（Indicator function）](Measurable-function.md)。零概率块上可以任取一个常数；选择的[版本（Version）](Almost-everywhere.md)仍须保持 $\mathcal G$-可测。它是每个信息块上的平均值。
+其中 $1_{A_k}$ 是指示函数。在每个 $P(A_k)>0$ 的 $A_k$ 上，$Y$ 等于 $X$ 在该集合上的平均值。上式在 $P(A_k)=0$ 的 $A_k$ 上取 $0$，也可在各个这样的集合上分别指定常数。
 
-## 八个等可能的结果
+## 例：划分的加细
 
 令 $X$ 在八个等可能的结果上依次取 $1,5,3,2,6,4,2,4$。只知道结果属于前半组还是后半组时，两个条件均值是 $11/4$ 和 $4$。若细分为相邻两项一组，四个条件均值变成 $3,5/2,5,3$。把它们两两平均又回到原来的两个值，这就是[条件期望的性质（Properties of conditional expectation）](Conditional-expectation-properties.md)中的塔式性质。
 
 ## 基本性质
 
-以下是概要；各性质的条件、证明、条件收敛与因子提出规则集中在[条件期望的性质（Properties of conditional expectation）](Conditional-expectation-properties.md)。
+下列结论的证明以及条件期望与极限运算的关系见[条件期望的性质（Properties of conditional expectation）](Conditional-expectation-properties.md)。[^3]
 
-
-条件期望线性、保持非负性，且 $\mathbb E Y=\mathbb EX$。若 $\mathcal H\subseteq\mathcal G$ 也是子 σ-代数，则有塔式性质 $\mathbb E[\mathbb E(X\mid\mathcal G)\mid\mathcal H]=\mathbb E(X\mid\mathcal H)$。对 $1\le p\le\infty$，它是 $L^p$ [收缩算子（Contraction operator）](Normed-space.md)，即 $\|\mathbb E[X\mid\mathcal G]\|_p\le\|X\|_p$（当 $X\in L^p(P)$）；$p=2$ 时为到 $L^2(\mathcal G)$ 的[正交投影（Orthogonal projection）](Inner-product-space.md)：$Y\in L^2(\mathcal G)$，且 $\mathbb E[(X-Y)\overline Z]=0$ 对每个 $Z\in L^2(\mathcal G)$ 成立。这里 $L^p(\mathcal G)=L^p(\Omega,\mathcal G,P|_{\mathcal G})$ 表示具有 $\mathcal G$-可测代表的子空间，范数仍由 $P$ 计算，见 [Lp 空间（Lp space）](Lp-space.md)。
+条件期望是线性算子，保持非负性，且 $\mathbb E Y=\mathbb EX$。若 $\mathcal H\subseteq\mathcal G$ 也是子 σ-代数，则有塔式性质 $\mathbb E[\mathbb E(X\mid\mathcal G)\mid\mathcal H]=\mathbb E(X\mid\mathcal H)$。对 $1\le p\le\infty$，它是 $L^p$ [收缩算子（Contraction operator）](Normed-space.md)，即 $\|\mathbb E[X\mid\mathcal G]\|_p\le\|X\|_p$（当 $X\in L^p(P)$）；$p=2$ 时为到 $L^2(\mathcal G)$ 的[正交投影（Orthogonal projection）](Inner-product-space.md)：$Y\in L^2(\mathcal G)$，且 $\mathbb E[(X-Y)\overline Z]=0$ 对每个 $Z\in L^2(\mathcal G)$ 成立。这里 $L^p(\mathcal G)=L^p(\Omega,\mathcal G,P|_{\mathcal G})$ 表示具有 $\mathcal G$-可测代表的子空间，范数仍由 $P$ 计算，见 [Lp 空间（Lp space）](Lp-space.md)。
 
 若 $X$ [独立于（Independent of）](Independence.md) $\mathcal G$，即 $\sigma(X)$ 与 $\mathcal G$ 独立，则 $Y=\mathbb EX$；若 $X$ 已经 $\mathcal G$-可测，则 $Y=X$。[^1]
 
-**注**：本卡采用概率空间版本：一般 $\sigma$-有限测度限制到任意子 σ-代数后未必仍 $\sigma$-有限，不能直接把上面的存在性论证照搬过去。另见 [Doob–Dynkin 引理（Doob–Dynkin lemma）](Doob-Dynkin-lemma.md)。
+**注**：这里假设 $P$ 是概率测度。一般 $\sigma$-有限测度限制到任意子 σ-代数后未必仍 $\sigma$-有限，上述存在性证明因而不能直接推广。另见 [Doob–Dynkin 引理（Doob–Dynkin lemma）](Doob-Dynkin-lemma.md)。
 
 [分析学](../测度论导航.md) · [概率论](../概率论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 
-[^1]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，Theorem A.2.5；第 78–80 页。
+[^1]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，§A.2.5，第 189–191 页。Theorem A.2.8 是正测度的 Radon–Nikodym 定理，条件期望见该定理后的定义与构造。
 
-[^2]: 个人笔记，*Lecture Notes on Stochastic Processes*，Theorem 1.3 及其证明。
+[^2]: 个人笔记，*Lecture Notes on Stochastic Processes*，§1.1，Theorem 1.3 及其证明，第 15 页。
 
-[^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§4.1，第 205–206 页，定义、存在性与几乎必然唯一性。
+[^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§4.1，第 205–206 页（conditional expectation），Example 4.1.5，第 208 页，Theorems 4.1.9–4.1.15，第 210–213 页。
