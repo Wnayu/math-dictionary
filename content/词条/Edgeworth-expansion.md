@@ -12,11 +12,11 @@ verified: false
 
 
 
-Edgeworth 展开在高斯近似上增加由累积量决定的修正项，以描述中心极限定理误差的具体形状。它比形式 Taylor 展开更强，因为结论包含统一的余项控制。[^1]
+Edgeworth 展开（Edgeworth expansion）用累积量和标准正态密度的导数修正正态近似。下面的一阶展开对分布函数给出关于 $x$ 一致的 $o(n^{-1/2})$ 余项。[^1]
 
-## 一阶分布函数展开
+## 分布函数的一阶 Edgeworth 展开
 
-设 $X_1,X_2,\ldots$ 独立同分布，$\mathbb EX_1=0$、$\mathbb EX_1^2=\sigma^2>0$、$\mathbb E|X_1|^3<\infty$，且分布非格点，即不存在 $a\in\mathbb R,h>0$ 使 $P(X_1\in a+h\mathbb Z)=1$。记 $\kappa_3=\mathbb EX_1^3$，令 $S_n=\sum_{j=1}^nX_j$，并令 $F_n$ 为 $S_n/(\sigma\sqrt n)$ 的分布函数。则
+设 $X_1,X_2,\ldots$ 独立同分布，$\mathbb EX_1=0$、$\mathbb EX_1^2=\sigma^2>0$、$\mathbb E|X_1|^3<\infty$，且共同分布为非格点分布（nonlattice distribution），即不存在 $a\in\mathbb R,h>0$ 使 $P(X_1\in a+h\mathbb Z)=1$。记 $\kappa_3=\mathbb EX_1^3$，令 $S_n=\sum_{j=1}^nX_j$，并令 $F_n$ 为 $S_n/(\sigma\sqrt n)$ 的分布函数。则
 $$
 \sup_{x\in\mathbb R}\left|
 F_n(x)-\Phi(x)-\frac{\kappa_3}{6\sigma^3\sqrt n}(1-x^2)\phi(x)
@@ -24,9 +24,9 @@ F_n(x)-\Phi(x)-\frac{\kappa_3}{6\sigma^3\sqrt n}(1-x^2)\phi(x)
 $$
 其中 $\phi(x)=(2\pi)^{-1/2}e^{-x^2/2}$、$\Phi(x)=\int_{-\infty}^x\phi(u)\,du$，$o(n^{-1/2})$ 指该上确界乘 $\sqrt n$ 后趋零。
 
-## 指数分布在均值处的修正
+## 例：指数分布在均值处的一阶修正
 
-令 $Y$ 服从速率为一的指数分布，$X=Y-1$。由 $\mathbb EY^k=k!$ 得 $\sigma^2=1$、$\kappa_3=6-6+3-1=2$。在 $x=0$ 处一阶展开给出 $F_n(0)=1/2+\varphi(0)/(3\sqrt n)+o(n^{-1/2})$，可以直接看出这个修正项的符号。
+令 $Y$ 服从速率为一的指数分布，各 $X_j$ 与 $Y-1$ 同分布。由 $\mathbb EY^k=k!$ 得 $\sigma^2=1$、$\kappa_3=6-6+3-1=2$。在 $x=0$ 处一阶展开给出 $F_n(0)=1/2+\phi(0)/(3\sqrt n)+o(n^{-1/2})$，这里的一阶修正项是正的。
 
 ## 累积量与 Hermite 多项式
 
@@ -34,26 +34,26 @@ $$
 $$
 H_k(x)=(-1)^ke^{x^2/2}\frac{d^k}{dx^k}e^{-x^2/2}.
 $$
-例如 $H_2(x)=x^2-1$、$H_3(x)=x^3-3x$。所以一阶分布函数修正项也可写为 $-\kappa_3H_2(x)\phi(x)/(6\sigma^3\sqrt n)$。$\kappa_3$ 是第三[累积量（Cumulant）](Cumulant.md)，定义在其基础词条。
+例如 $H_2(x)=x^2-1$、$H_3(x)=x^3-3x$。所以一阶分布函数修正项也可写为 $-\kappa_3H_2(x)\phi(x)/(6\sigma^3\sqrt n)$。$\kappa_3$ 是三阶[累积量（Cumulant）](Cumulant.md)，因 $\mathbb EX_1=0$ 而等于三阶原点矩。
 
-> [!proof]- 证明思路
-> 零附近的对数特征函数展开为
+> [!proof]- 一阶修正项的推导与一致余项的证明思路
+> 记 $\varphi_X(t)=\mathbb E e^{itX_1}$，在原点附近取满足 $\log\varphi_X(0)=0$ 的连续对数。展开得到
 > $$
 > n\log\varphi_X(t/(\sigma\sqrt n))
 > =-t^2/2+\frac{\kappa_3(it)^3}{6\sigma^3\sqrt n}+o(n^{-1/2})
 > $$
-> （此式对固定 $t$ 成立）。保留一阶项后得到 $e^{-t^2/2}[1+\kappa_3(it)^3/(6\sigma^3\sqrt n)]$；其傅里叶反演产生 $H_3\phi$ 的密度修正，而 $\frac d{dx}[-H_2(x)\phi(x)]=H_3(x)\phi(x)$ 给出上述分布函数修正。
+> （此式对固定 $t$ 成立）。保留一阶项后得到 $e^{-t^2/2}[1+\kappa_3(it)^3/(6\sigma^3\sqrt n)]$；对这个近似式作 Fourier 反演，修正项正比于 $H_3\phi$，而 $\frac d{dx}[-H_2(x)\phi(x)]=H_3(x)\phi(x)$ 给出上述分布函数修正。
 >
-> 固定频率展开还不够得到一致余项。完整证明用 Esseen 平滑不等式，将频率积分分成零附近与远离零的部分；非格点性使特征函数在每个不含零的紧频率区间上模严格小于 $1$。有限三阶绝对矩控制零附近的余项，最终得到统一的 $o(n^{-1/2})$。详细估计见 Jing Theorem 11.4.1 的证明，尤其式 (4.13)–(4.15)。
+> 以上只对固定 $t$ 展开，并未假定 $S_n$ 有密度。为得到分布函数的一致余项，Jing 使用 Esseen 平滑引理，对 $\delta\le|t|/(\sigma\sqrt n)\le A$ 用非格点条件给出特征函数模的一致上界 $q<1$。对 $|t|/(\sigma\sqrt n)<\delta$，用有限三阶绝对矩得到的 Taylor 余项估计。具体积分界见 Theorem 11.4.1 的证明，式 (4.13)–(4.15)。[^1]
 
-## 格点修正与高阶展开
+## 格点分布与高阶展开
 
-对格点分布，分布函数有与 $n^{-1/2}$ 同阶的跳跃；不能不加修正就使用以上连续近似式，需要额外的格点振荡项。高阶 Edgeworth 展开还需要相应更高阶矩及定理所要求的平滑条件，不能把任意多个形式累积量项直接当作带误差界的渐近展开。
+对于非退化格点分布，标准化和的分布函数的最大跳跃与 $n^{-1/2}$ 同阶，连续函数的一致逼近误差至少是最大跳跃的一半。因此上面的一阶展开不能原样使用。Jing 的高阶展开（Theorem 11.4.2）另假设存在整数 $r\ge3$ 使 $\mathbb E|X_1|^r<\infty$，且 $\limsup_{|t|\to\infty}|\varphi_X(t)|<1$。这是对特征函数的条件。[^1]
 
-若第三累积量为零，本版本的一阶修正消失；这并不自动给出 $O(n^{-1})$ 的误差。与仅控制误差大小的 [Berry–Esseen 定理（Berry–Esseen theorem）](Berry-Esseen-theorem.md)相比，本条进一步确定了第一个修正项。
+若三阶累积量为零，本版本的一阶修正消失；这并不自动给出 $O(n^{-1})$ 的误差。与仅控制误差大小的 [Berry–Esseen 定理（Berry–Esseen theorem）](Berry-Esseen-theorem.md)相比，上述展开进一步确定了第一个修正项。
 
 [概率论](../概率论导航.md)
 
 ## 参考文献
 
-[^1]: Bing-Yi Jing, *Advanced Probability Theory*, lecture notes, July 2012，§11.4，式 (4.11)–(4.15)；Theorem 11.4.1。
+[^1]: Bing-Yi Jing，*Advanced Probability Theory*，July 2012，§11.4，第 210–213 页，式 (4.11)–(4.15)、Theorem 11.4.1（Edgeworth expansion for i.i.d. r.v.’s）、Theorem 11.4.2。平滑引理见第 192 页 Lemma 10.7.2。

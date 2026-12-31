@@ -13,7 +13,7 @@ export const illustrations: Record<string, { heading: string; title: string }> =
     "title": "在复平面上看特征函数的模"
   },
   "central-limit-theorem": {
-    "heading": "独立同分布有限方差版本",
+    "heading": "独立同分布情形的中心极限定理",
     "title": "二项分布的标准化"
   },
   "random-walk": {
