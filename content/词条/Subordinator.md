@@ -1,6 +1,6 @@
 ---
-title: "次协调子（Subordinator）"
-aliases: ["次协调子", "Subordinator", "递增Lévy过程", "Laplace指数", "Laplace exponent"]
+title: "隶属子（Subordinator）"
+aliases: ["隶属子", "Subordinator", "非降 Lévy 过程", "Laplace 指数", "Laplace exponent"]
 type: "concept"
 tags: ["probability"]
 draft: false
@@ -12,45 +12,47 @@ verified: false
 
 
 
-次协调子是样本路径非降的一维 Lévy 过程，可用作随机时钟。这里采用不带杀死、从零出发的版本。
+隶属子（subordinator）是样本路径非降的一维 Lévy 过程。中文译名沿用冯水的定义 2.3。该文取漂移为零，以下按 Applebaum 的约定允许非负漂移，过程从零出发，且在所有有限时刻取有限值。[^3][^1]
 
 ## 定义及等价定义
 
-次协调子 $S$ 是几乎所有路径非降的实值[Lévy 过程（Lévy process）](Levy-process.md)。等价地，其 Laplace 变换具有
+隶属子 $S$ 是几乎所有路径非降的实值[Lévy 过程（Lévy process）](Levy-process.md)。在实值、路径右连续且有左极限的 Lévy 过程中，这等价于对每个 $t\ge0$ 有如下 Laplace 变换
 $$
 Ee^{-qS_t}=e^{-t\Phi(q)},\qquad
 \Phi(q)=dq+\int_{(0,\infty)}(1-e^{-qz})\nu(dz),\quad q\ge0,
 $$
-其中 $d\ge0$，$\nu$ 集中在正半轴，且 $\int_0^\infty(1\wedge z)\nu(dz)<\infty$。$\Phi$ 称 Laplace 指数；这里用负号，与[特征指数（Characteristic exponent）](Levy-Khintchine-formula.md)的约定不同。[^1]
+其中 $d\ge0$，$\nu$ 集中在正半轴，且 $\int_0^\infty(1\wedge z)\nu(dz)<\infty$。函数 $\Phi:[0,\infty)\to[0,\infty)$ 称 Laplace 指数（Laplace exponent）；这里用负号，与[特征指数（Characteristic exponent）](Levy-Khintchine-formula.md)的约定不同。[^1]
 
-## 带固定跳幅的时钟
+## 例：固定跳幅与线性漂移
 
-取 $S_t=ct+aN_t$，其中 $c\ge0$、$a>0$，$N_t$ 为速率 $\lambda$ 的泊松过程。直接计算 $\mathbb E e^{-qS_t}=\exp\{-t[cq+\lambda(1-e^{-aq})]\}$，$q\ge0$。拉普拉斯指数中的线性部分对应匀速增长，余项来自大小为 $a$ 的跳跃。
+取 $S_t=ct+aN_t$，其中 $c\ge0$、$a>0$，$N_t$ 为速率 $\lambda>0$ 的[Poisson 过程（Poisson process）](Poisson-process.md)。直接计算 $\mathbb E e^{-qS_t}=\exp\{-t[cq+\lambda(1-e^{-aq})]\}$，$q\ge0$。拉普拉斯指数中的线性部分对应匀速增长，余项来自大小为 $a$ 的跳跃。
 
-## 漂移与单调性
+## 漂移与非降路径
 
-它没有高斯部分，且 $S_t=dt+\int_{(0,t]\times(0,\infty)}zN(ds,dz)$，该跳跃和在紧区间绝对收敛。$d$ 是去掉小跳补偿后的漂移；在本库标准截断三元组中，$b=d+\int_0^1z\nu(dz)$。
+高斯部分为零。若 $N$ 是跳跃的[Poisson 随机测度（Poisson random measure）](Poisson-random-measure.md)，则 $S_t=dt+\int_{(0,t]\times(0,\infty)}z\,N(ds,dz)$，跳跃和在紧区间上绝对收敛。$d$ 是不补偿小跳时的漂移系数。若以 $z\mathbf1_{\{|z|<1\}}$ 截断，三元组中的漂移是 $b=d+\int_{(0,1)}z\,\nu(dz)$，不包含 $z=1$ 的原子。
 
-> [!proof]- 从参数构造递增过程
-> 因为 $d$ 与所有跳幅非负，有限截断过程逐路径非降。小跳总和的期望为 $T\int_0^1z\nu(dz)<\infty$，大跳次数有限，故截断和收敛为非降有限值过程。独立平稳增量由 Poisson 随机测度给出；Laplace 泛函直接得到上述 $\Phi$。从单调 Lévy 过程反推参数条件的必要性使用[Lévy–Itô 分解（Lévy–Itô decomposition）](Levy-Ito-decomposition.md)，完整论证见来源。
+> [!proof]- 证明
+> 给定 $d\ge0$ 和满足条件的 $\nu$，上式中大跳在有限时间内只有有限项，小跳总和的期望为 $t\int_{(0,1)}z\,\nu(dz)<\infty$，故路径非降且有限。增量由互不相交时间区间上的计数给出，因而独立且平稳。由 Poisson 随机测度的 Laplace 泛函得到上式。Laplace 变换唯一性及增量的独立平稳性确定有限维分布，故满足该公式的 Lévy 过程在所有非负有理时刻几乎必然非降，再由右连续性推广至所有时刻。
+>
+> 若 $S$ 非降，它有有限变差，故由[Lévy 过程的路径变差（Path variation of Lévy processes）](Levy-path-variation.md)，高斯部分为零且小跳一阶绝对可积。没有负跳跃，故 $\nu((-\infty,0))=0$。由[Lévy–Itô 分解（Lévy–Itô decomposition）](Levy-Ito-decomposition.md)去掉小跳补偿后，路径是 $dt$ 与跳跃和之和。非降函数确定的 Lebesgue–Stieltjes 测度扣去所有原子后仍为正测度，其余部分正是 $d$ 乘以 Lebesgue 测度，故 $d\ge0$。
 
-## 例
+## Poisson 过程、稳定隶属子与 Gamma 隶属子
 
-速率 $\lambda$ 的 Poisson 过程有 $\Phi(q)=\lambda(1-e^{-q})$。对 $0<\alpha<1$，标准 $\alpha$-稳定次协调子由 $\Phi(q)=q^\alpha$ 指定，其 Lévy 测度为
+速率 $\lambda$ 的 Poisson 过程有 $\Phi(q)=\lambda(1-e^{-q})$。对 $0<\alpha<1$，标准 $\alpha$-稳定隶属子由 $\Phi(q)=q^\alpha$ 指定，其 Lévy 测度为
 $$
 \nu(dz)=\frac{\alpha}{\Gamma(1-\alpha)}1_{\{z>0\}}z^{-1-\alpha}dz.
 $$
-其中 $\Gamma(a)=\int_0^\infty x^{a-1}e^{-x}dx$，$a>0$。该常数来自换元和分部积分：$\int_0^\infty(1-e^{-qz})z^{-1-\alpha}dz=q^\alpha\Gamma(1-\alpha)/\alpha$。
+其中 $\Gamma(a)=\int_0^\infty x^{a-1}e^{-x}dx$，$a>0$。当 $q>0$ 时，先令 $u=qz$，再分部积分，得 $\int_0^\infty(1-e^{-qz})z^{-1-\alpha}dz=q^\alpha\Gamma(1-\alpha)/\alpha$。
 
-Gamma 次协调子可取 $\nu(dz)=c1_{\{z>0\}}e^{-\beta z}dz/z$，$c,\beta>0$，此时 $\Phi(q)=c\log(1+q/\beta)$。先对 $q$ 求导得到 $c/(\beta+q)$，再用 $\Phi(0)=0$ 积分即可核对。
+无漂移的 Gamma 隶属子可取 $\nu(dz)=c1_{\{z>0\}}e^{-\beta z}dz/z$，$c,\beta>0$，此时 $\Phi(q)=c\log(1+q/\beta)$。先对 $q$ 求导得到 $c/(\beta+q)$，再用 $\Phi(0)=0$ 积分即可核对。
 
-## 随机时间变换
+## 独立隶属子给出的随机时间变换
 
-若 $L$ 与 $S$ 独立，过程 $Y_t=L_{S_t}$ 仍为 Lévy 过程。条件于时钟增量，可将 $L$ 的特征指数复合为
+若 $L$ 是与 $S$ 独立的 Lévy 过程，过程 $Y_t=L_{S_t}$ 仍为 Lévy 过程。条件于时钟增量，可将 $L$ 的特征指数复合为
 $$
 \psi_Y(u)=d\psi_L(u)+\int_0^\infty(e^{s\psi_L(u)}-1)\nu_S(ds).
 $$
-独立性确保给定时间区间后还能使用 $L$ 的独立增量；任意依赖于 $L$ 的随机时钟不自动满足这一结论。此构造称 subordination（次协调），不是一般停时抽样的同义词。
+这里 $\nu_S$ 是 $S$ 的 Lévy 测度，$\psi_L,\psi_Y$ 均按 $Ee^{iu^TL_t}=e^{t\psi_L(u)}$ 的正号约定。Applebaum 称 $Y$ 为 subordinated process。独立性使给定各时间区间后仍能利用 $L$ 的独立增量，任意依赖于 $L$ 的随机时间变换未必有此性质。[^1]
 
 > [!proof]- 独立随机时间变换的证明
 > 取 $0=t_0<\cdots<t_m$，令 $\Delta S_j=S_{t_j}-S_{t_{j-1}}\ge0$。先条件于这些时钟时刻。由 $L$ 与整个 $S$ 独立，以及 $L$ 在不交确定时间区间上的独立平稳增量，
@@ -84,6 +86,8 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第2版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，式 (1.24)、(1.27)；Theorem 1.3.15、Examples 1.3.18、1.3.22、Proposition 1.3.27。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§1.3，第 51–55 页，Theorem 1.3.15，式 (1.23)–(1.24)，Examples 1.3.17–1.3.18、1.3.22。第 56–58 页，Theorem 1.3.25、Proposition 1.3.27。
 
-[^2]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，Theorem 1.2.25、Proposition 1.2.27。
+[^2]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，第 39–40 页，Theorems 1.2.28–1.2.29、Proposition 1.2.30。
+
+[^3]: 冯水，[《Dirichlet 过程及相关随机测度的渐近行为》](https://files.sciengine.com/pdfs/1674-7216/BDD0D89EC0D24EFA9CF81788E591E5EE.pdf#page=3)，《中国科学：数学》，2020，50(1)，47–58，定义 2.3、例 2.4–2.5（隶属子、Gamma 隶属子、稳定隶属子）。

@@ -25,16 +25,16 @@ export const illustrations: Record<string, { heading: string; title: string }> =
     "title": "平稳分布与周期振荡"
   },
   "poisson-process": {
-    "heading": "等待时间构造",
-    "title": "速率怎样改变到达时刻"
+    "heading": "指数等待时间与到达时刻",
+    "title": "Poisson 过程的速率与到达时刻"
   },
   "levy-ito-decomposition": {
-    "heading": "小跳极限的准确含义",
-    "title": "改变跳跃截断阈值"
+    "heading": "补偿小跳积分的收敛性",
+    "title": "补偿小跳积分的截断误差"
   },
   "brownian-motion": {
     "heading": "定义",
-    "title": "同一条路径的逐级细分"
+    "title": "不同时间网格上的 Brownian 运动"
   },
   "quadratic-variation": {
     "heading": "Brownian 运动的二次变差",
