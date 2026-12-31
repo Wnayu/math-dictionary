@@ -18,7 +18,7 @@ export const illustrations: Record<string, { heading: string; title: string }> =
   },
   "random-walk": {
     "heading": "赌徒破产问题",
-    "title": "先到上边界的概率"
+    "title": "赌徒破产问题的退出概率"
   },
   "markov-chain-convergence": {
     "heading": "周期性与时间平均",
