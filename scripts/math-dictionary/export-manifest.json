@@ -1,1562 +1,1796 @@
 {
   "schemaVersion": 1,
-  "pages": 259,
-  "articles": 251,
-  "mathExpressions": 8513,
+  "pages": 298,
+  "articles": 287,
+  "mathExpressions": 12001,
   "files": [
     {
       "destination": "二级标题清单.md",
-      "sha256": "1eff70044086c1adcd6d954f0d392ab2e009ca76a6ade813a2775938e1b7b128",
+      "sha256": "c520bd3d2ce6a63e9c619b70527af12f8a4738d10ddb9278395e1de5d9e1546a",
       "source": "二级标题清单.md",
-      "sourceSha256": "22ee832c48e47c0beb9f44ba7493c887580088231a33ff4ff3f7916ae4e9597c"
+      "sourceSha256": "89d80ac02d7cc7be5f7e1276ac19a6f73ed68f637b14ad96b9035049d519ea0e"
+    },
+    {
+      "destination": "图解索引.md",
+      "sha256": "304ab918f07b2061ded4b3f2f62f8942caa0f736d7d52012d3678ece6c4518cc",
+      "source": "图解索引.md",
+      "sourceSha256": "e60a036b59199c1a322a1bb7e9acd4fc4e606dc5d9480f3b6d8906e0430ef7a8"
     },
     {
       "destination": "概率论导航.md",
-      "sha256": "c7e4d28352f2f6e6672e9babd077a3367e3a18bcb5491210b6fc2d0aa3656d23",
+      "sha256": "6e9a6ad7ee98f3bfa7fba976118e1ccdaf561ae0b1df72d20cd66a4a1408366a",
       "source": "概率论导航.md",
-      "sourceSha256": "92a56fdd7c4757ee4c2ccde968012717a31ecef44468d4293bcc256a83f464cf"
+      "sourceSha256": "e694b1fe2edeb520d9dfc4cdd7ab7e856a192cdc84d8807de26c213eb251355b"
     },
     {
       "destination": "概率论范围与来源.md",
-      "sha256": "54214ab44d9543079fed88fedc165bfbaa1c919bb4b9f8e30b4662331a87ca43",
+      "sha256": "2c4218807c2b404bc9988d77323861caca488d5602852525a5e8474436918879",
       "source": "概率论范围与来源.md",
-      "sourceSha256": "c876dada8e3940ebb3a2d65acbaf0016a587bb2989520a91002277f8adf12383"
+      "sourceSha256": "aeb06b071f5f3f0683c74dd6814da543c5159a841fb1fab6ee51c102c4d18d35"
     },
     {
       "destination": "测度论导航.md",
-      "sha256": "1ae0d840de72b8a2568a2ad84026d2bcb8ba1c7981b0801be71cad1f48aae929",
+      "sha256": "0e49ba29c5ed955330bbbc16584fe26acc1e296e48f559aef95d80fd3159486c",
       "source": "测度论导航.md",
-      "sourceSha256": "0cbf782152b6cc41dc0804fe5e314117da1505e2b99b1ac10cd4bcbb323fe913"
+      "sourceSha256": "4bff69d75c932a3a935af325016ce2f7fc147a6a560f98fb84bcb49acd170182"
+    },
+    {
+      "destination": "统计学参考文献.md",
+      "sha256": "700ef95edc6490aff9262f81d95004dd4b2f69fd5a8278ae466954a63ff83a0f",
+      "source": "统计学参考文献.md",
+      "sourceSha256": "8a2ce9bd01cc3edc19ffc311c6796770a67e7dab804fcc4676e11f460dd34271"
+    },
+    {
+      "destination": "统计学导航.md",
+      "sha256": "dbe4f511b34edb660c6660c50dd2704dbdc859f6f187bed04984b782f7925e79",
+      "source": "统计学导航.md",
+      "sourceSha256": "5e163d3140e7a6c386e41b0427f22c652dca1035cf0344392d1f8a76d22e3180"
     },
     {
       "destination": "范围与来源.md",
-      "sha256": "d6fb975f6c8e061e4fdb5e9be6aadf236106ea5814377661706a41f39168f35b",
+      "sha256": "b8468d57a9ddbe0073f749184996557629e46c96a951b2ebfc1708da29e0d330",
       "source": "范围与来源.md",
-      "sourceSha256": "6a2c7575db81932a6c8ff2f34e15780d95760a09490fcb08458ba4abffe4439a"
+      "sourceSha256": "deb87489cec51f6ee5ba11168700eb8b0f708bce8e6ff13fce8c7798f7c301b0"
     },
     {
       "destination": "记号索引.md",
-      "sha256": "f6596f61d9885aa9165783eaa8b3805bb2cb1cc3d0643f6d2f52182cd889e509",
+      "sha256": "a2a2d6b6a1055abdf5998829d2b043edd952f7e1451f0739358648641442481b",
       "source": "记号索引.md",
-      "sourceSha256": "5c532cdb9e863353756f126a10ef2b59a3df6218c7681b8e72124abc967c93d7"
+      "sourceSha256": "8c1834ffb2217f8e46717b17c6d7e337b6a63b269e6ac0c253fca22c18324086"
     },
     {
       "destination": "词条/Absolute-continuity-of-functions.md",
-      "sha256": "950ed3c8818967285c31afa9f5a6e4e8cdb4091342d000f07abc7cfac58a400a",
+      "sha256": "37b8552741ac8dd6a7aea3db01f7148f339fbee7aaa8a4914924ce89f4bad05f",
       "source": "词条/Absolute-continuity-of-functions.md",
-      "sourceSha256": "9db4204c29b7adb6468e0ca04fffb5dbb6835e1cc3e0e40fe9dc766183b0dc17"
+      "sourceSha256": "72abc6571358c3a18a2fe8602e1bb7a0530bdeafdacbcba4152d9fe418fd5151"
     },
     {
       "destination": "词条/Absolute-continuity-of-measures.md",
-      "sha256": "5f95d1705053701859df73b1b1ad83d5e91162338f1013505640f481f2b67a19",
+      "sha256": "6171f26609e417915284c0d63bbafe9c0fc4186360945c50184fd600fca774d6",
       "source": "词条/Absolute-continuity-of-measures.md",
-      "sourceSha256": "024274ac27144cdcf657b877cfd0c9ff772abc58f0cf7412be81738c5dc7ca86"
+      "sourceSha256": "1d7a5578f5a45aaf26523cbb80120ca3a5646a1b8f77aa7f4ea69ed27bf21fd6"
     },
     {
       "destination": "词条/Almost-everywhere-convergence.md",
-      "sha256": "ae648d978eb01b7728e73d8de98d749e8cde3609a60876a409ee973b6e2c804c",
+      "sha256": "c7e851b1af20fbe088b4217b9f08fec08db54bf445d81bbeb97cb9876990cb2a",
       "source": "词条/Almost-everywhere-convergence.md",
-      "sourceSha256": "87b0faa6ac6db5b1f7174f7e43a047f587b8542a1727b4c3d9c452b1db0d29c3"
+      "sourceSha256": "7bc64eaf3b1ea3994d1d8b2bebd13c40f2d5dc1f70379fc65dbeea6d9e472a2f"
     },
     {
       "destination": "词条/Almost-everywhere.md",
-      "sha256": "a32efd13dfd70c228c75fc664af535b22e1a07b00eb6cfdf31fb55344e93cd6f",
+      "sha256": "2b465e52464f66399bc534b0c0391f010ebe298e20202b62d728cf03ff5cf01c",
       "source": "词条/Almost-everywhere.md",
-      "sourceSha256": "e7074005e9db4bb2e1882eae8a5c2caa771f2c971af24613a7fc3c90824b6409"
+      "sourceSha256": "c5c83e1db0e51b82370cc31ef23c2f032ff9bbfedc52e51cf0094d039c485d43"
     },
     {
       "destination": "词条/Almost-uniform-convergence.md",
-      "sha256": "8e596053e7a347dc603c4e8f0788fd1fb4870f8a85c66b9d7e768fa34bcc0223",
+      "sha256": "6b10a57b2700005f87bcba08cc029290f2972ba311fc03eb43cbae1dfdf47e0d",
       "source": "词条/Almost-uniform-convergence.md",
-      "sourceSha256": "9e2ab346eae99f5910d2766083c2b276677055c34af3a62e5175ecd2983f43ce"
+      "sourceSha256": "344a325dd6543090ebf2d89d07e18b3971bccf1a5a257a702773418527c2fafc"
     },
     {
       "destination": "词条/Atoms.md",
-      "sha256": "9cd5319c4d44ce3696a57c855f1ca3bdd532588ce3415f6927e908bc86893a10",
+      "sha256": "b785906f5a3d263af9dc286b30710cb3e7294e09db8c552605668eabba812446",
       "source": "词条/Atoms.md",
-      "sourceSha256": "e27861caf53dd16dec56181757c05357e57dc621c90331d0dea59640e1a8242f"
+      "sourceSha256": "b9650f42d7cc51ef9e86b0211f32ea79c54154d768884b9c9dc9ace14685e96f"
+    },
+    {
+      "destination": "词条/Basu-theorem.md",
+      "sha256": "bf9373d6bc7ca90f5e06d63f255732c3743be5f164079ef122c021acf4b0e9cb",
+      "source": "词条/Basu-theorem.md",
+      "sourceSha256": "1f5f079cf9936af49b7f162273b0d1059c96fbc811795085fa0e35538bb6c0ea"
+    },
+    {
+      "destination": "词条/Bayes-estimator.md",
+      "sha256": "7d1511307803c3d0a6d2a6c44b81924007e67f1519145fe5839ee76da27be5dc",
+      "source": "词条/Bayes-estimator.md",
+      "sourceSha256": "e163daf537df1a5ecc64dc64780d2a312b7dbc61c1b7bf6e868e4ba5865ff9d5"
     },
     {
       "destination": "词条/Berry-Esseen-theorem.md",
-      "sha256": "020caf2bc6c2dd338060533c9b3c120c31ebbacfbc7b1711fe1fdf21752bb088",
+      "sha256": "f82229927f7112fc51879a0cd368386a223ee65b437c1b335a925c82a46cd5e1",
       "source": "词条/Berry-Esseen-theorem.md",
-      "sourceSha256": "03f2f9eb23778052e646ca180f567c9dd613db8d07b7b628cd0d8d1c6fa2b9eb"
+      "sourceSha256": "c4432930cb9dcfc6d5df7e78e691961a64c00a78a2616f6eb0ebf1e42f4c9358"
+    },
+    {
+      "destination": "词条/Bootstrap.md",
+      "sha256": "5e48f4e851af42d954fa494e9f75b15037cb0ad9f01a9473fe8b0e949d34f0d1",
+      "source": "词条/Bootstrap.md",
+      "sourceSha256": "abcb294152e5668f5f7d0e134a62f111fd0457d71f19f0d3f1a80d9fd2f76d7c"
     },
     {
       "destination": "词条/Borel-Cantelli-lemma.md",
-      "sha256": "43860fa296dcba636c54924286230708be5e976ddfd8e929425b2768466bc3f9",
+      "sha256": "944ce17e9caae3bbf88a510f51d2e81fc8c78ee4c9de5c78d11b3eeb6a1b210e",
       "source": "词条/Borel-Cantelli-lemma.md",
-      "sourceSha256": "0418973e1b6b356ac22f084bdcbad63a6391c17d49f0520c134f3af6e5e40137"
+      "sourceSha256": "cb516aa1e051ef27f2b2bb1956d8ef478823b1bf2ab3ab4f9a4ff74b28a09f95"
     },
     {
       "destination": "词条/Borel-measurable-function.md",
-      "sha256": "186ff79bcc9a3f1d942a1fbeaa7111eb52d22d84b5938d7565189f1fd970b4f4",
+      "sha256": "c2a2f70e321971248fa3f9b9b8f7134839928530152bf1844cf2fc0503d9f4c4",
       "source": "词条/Borel-measurable-function.md",
-      "sourceSha256": "e6f72a97d17d3fd3b7f07c7b30924fc5eba38b44cf5c16a41ebee7c2c4222fab"
+      "sourceSha256": "bbf1377d0dee4d1b93e8fd3d17b5b76744245e2e253368821ec8a86843ef7f1e"
     },
     {
       "destination": "词条/Borel-measure.md",
-      "sha256": "465938d6307485cd7200c29aba78a537353ea823d70774d90a0d9b59007d8252",
+      "sha256": "18b43e1562dc43381b09aedade1052d9b51040127381872f8a8ef3c1eca41ffb",
       "source": "词条/Borel-measure.md",
-      "sourceSha256": "de2f146cd67da8cfc74b3630988a89cdb549c1849ebac3064de761b9e0202d75"
+      "sourceSha256": "6b66ea7ec28c17460dedc425f3d4b58778edec8d28edc30ae6756167e4e058ec"
     },
     {
       "destination": "词条/Borel-sigma-algebra.md",
-      "sha256": "77bf4ea3556e74b4e66b71a5e06930299584f6ae5ede755789c38bb34949d640",
+      "sha256": "c6ca1cef640f8d3b0ec3ed9179d1c24c707e891cb2a687ec297c668e0b414415",
       "source": "词条/Borel-sigma-algebra.md",
-      "sourceSha256": "3d77396bf03e3794e1dd771ea8554a2c8d674a588b9f338862c0cbd88d22a32f"
+      "sourceSha256": "21b3e8a0ef10d8e2a632b975c9417e17fda3a8336de21a796a476b29188a2b0b"
     },
     {
       "destination": "词条/Bounded-linear-functional.md",
-      "sha256": "f7a1ec3d67dedf7783f4df379faea1dc320caee220acf48e67c9c09db232eb4e",
+      "sha256": "9b3b8bf695c005a9f3ed2fde4d88a259ec920bbba2574509815a77a3d45a1a08",
       "source": "词条/Bounded-linear-functional.md",
-      "sourceSha256": "66a2b173b5873ad0a95f42938eb3bc81604a23d14b7ae7a5d3a2e7d95f777ffa"
+      "sourceSha256": "78435f46274a591323129a1cdee90b38a385ce426e89bb92c3208dd03aba6af7"
     },
     {
       "destination": "词条/Bounded-variation.md",
-      "sha256": "377cf18a44c8988bb133d30f792a0010fb1d9fe73a522a0b79513f81dd81d2d5",
+      "sha256": "439fec91d343c923e9483648fb016da56058ac0511fb409d56295a83c2ddc81b",
       "source": "词条/Bounded-variation.md",
-      "sourceSha256": "f8ad1badb2d4c11c6ae5f17dbec701d659ec8ca2fee314a545b7fb488698ed10"
+      "sourceSha256": "8ef27455fd7aa3a08383af201924e3499f43253265ff928d658426a610874da7"
     },
     {
       "destination": "词条/Branching-process.md",
-      "sha256": "01b39d94cc3f765624799520e7ae48417fea1650399649573f686bdd2def181a",
+      "sha256": "a1004bd64ca5e261d7b2bd59c7d9093caa14f40361a756130c1928f693b1f228",
       "source": "词条/Branching-process.md",
-      "sourceSha256": "160f873e18220bb37bfda6887b0ae381273a9baad9d38e135ba120072328d4d7"
+      "sourceSha256": "630194f06601a96088d5297e11ed01dfa71ff3056decbbda094058a51b57f316"
     },
     {
       "destination": "词条/Brownian-bridge.md",
-      "sha256": "72880c71b08309700108b3f491cd6b1e9c789fbfc72ee11f578407a9ab121779",
+      "sha256": "be204e4d1cce1d69e9c48945cc518beb1a5bd04815a884c39c9c05051b0919e2",
       "source": "词条/Brownian-bridge.md",
-      "sourceSha256": "154ba28865212414040ed5f3e84ac0c1fcd15aa2facf6868ef080955240b273c"
+      "sourceSha256": "4ec10503d6d8ab2bf309b9c0fb30757be1cc05a1cfc2eef89c179fac60693bdb"
     },
     {
       "destination": "词条/Brownian-hitting-times.md",
-      "sha256": "8e4ce6f2158b22a42204f1cffc010f7065c82ced41d3130b5fde3992f489acf4",
+      "sha256": "23f5e1f934dbb78760c17ac4d1ab5eb6dac980621834aada30c8b6dbc0a3d183",
       "source": "词条/Brownian-hitting-times.md",
-      "sourceSha256": "06fd17c8c78e37fdd01131ca9b178d387ced0a8c803beed5b7eed0ee7bc9124b"
+      "sourceSha256": "e546070d705c4ba30195fb2eb746c1fbe2b0c711b7da9f74b13bf85163162df2"
     },
     {
       "destination": "词条/Brownian-motion.md",
-      "sha256": "b816ec06400501f9d74ba1e2578bad06a5fcad191d2e0cab95d18ba0d7a75945",
+      "sha256": "e743fa70d8665a2526a0aaed55be0d6744255553812f87b270f12773089417f6",
       "source": "词条/Brownian-motion.md",
-      "sourceSha256": "60a7f623475006aed3955da3a1e7acc68a8396588cdafc04902131d82acfa20f"
+      "sourceSha256": "0a94927f0a2feac4bfad3d23be86afdb929076c39a0dfa3ed5bce14b2bc2e407"
     },
     {
       "destination": "词条/Brownian-recurrence.md",
-      "sha256": "dbf73342d3840d07a7491c497175be6939cc39401e1a438f59063b86002ddb57",
+      "sha256": "31114429716dc3f924ebf09d73728d1df298a2b65b22673a3c994bc268574c81",
       "source": "词条/Brownian-recurrence.md",
-      "sourceSha256": "36dacc2e0a3009aee6f3f2c2f739cb9b5006a026bf5065e39b6a7329e8b44b09"
+      "sourceSha256": "bade1d4bb9eb2efca83c48c15fc1c53021b4a8b6f037780586ec2ed831ae034e"
     },
     {
       "destination": "词条/Burkholder-Davis-Gundy-inequalities.md",
-      "sha256": "ba1b1e8966bf82799eaf7f55906c6bcc324d88da0d7e764742bc7df2433e8d40",
+      "sha256": "300f0352e072f9fdacda83063f2f08752665d32ab86abe9a82cf337771fc3bf1",
       "source": "词条/Burkholder-Davis-Gundy-inequalities.md",
-      "sourceSha256": "98f0a6a3fe8df6a2f8bb1453d476cdfc704774f8e955f46f84571fd5cf73c7b5"
+      "sourceSha256": "ee358c94451d9440b42e1a78e687fe88594b1640fd93901246d0dc4b90f7c128"
     },
     {
       "destination": "词条/Cameron-Martin-theorem.md",
-      "sha256": "f9ef570e8f83d955b2e80fe195e1ba64002e69cb55cb0a04b94ab5e3aee65fd9",
+      "sha256": "c50e3ede7727b49097efb5266b8a3334cafab596011160e51e678adeede1c281",
       "source": "词条/Cameron-Martin-theorem.md",
-      "sourceSha256": "9a81c540a8b3ac2be42bb75e3a822ad8fd5ca2ffa31da59d4d47ef6bff7f7d48"
+      "sourceSha256": "0e4070821b93b51c26a198f0135efe1817fbd804487f3b19fa37efa52517e410"
     },
     {
       "destination": "词条/Cantor-function.md",
-      "sha256": "b64d38d08f61833ca70aefb6200861260ba64efa373c0cd4a08ba9d66c4c20d9",
+      "sha256": "0b33660444e56753f7de55755e9c3a1fd900e7111d075917263f833b776c2da8",
       "source": "词条/Cantor-function.md",
-      "sourceSha256": "5447872ea2635ae72ccb974236e405b736fa06376844481b0277b83eab493494"
+      "sourceSha256": "3b86d383ab44ee6d4832224c19b30ef95603da740d83eeae069999a72d210847"
     },
     {
       "destination": "词条/Cantor-set.md",
-      "sha256": "35e4064e46a532534fe131d8aa5268dd8e2da4d43f3e5c226f9c6e2ec6392e64",
+      "sha256": "8b19f56486177db9c205d6273a4d58c204b1421cf045b03d98a16247c5b64c48",
       "source": "词条/Cantor-set.md",
-      "sourceSha256": "a7a6380a14510e7fdb1fb02d94815b03096183120fc2dbf7293ba3114195b7c6"
+      "sourceSha256": "3d4161ab1c5199d460217f5fbc686a455ed8c93ac2e629bfa551c7c85f8909ec"
     },
     {
       "destination": "词条/Caratheodory-extension-theorem.md",
-      "sha256": "b990b480f0bbb7029d4b9e74a9b88e4416aa8b38b7046e5c6db735cdf8067af0",
+      "sha256": "1492910ca9a28672a032558eb27a8d929652bcbbae689fd62a0e351b7641e74f",
       "source": "词条/Caratheodory-extension-theorem.md",
-      "sourceSha256": "13cd7a4750a6937ebefb06689463c8ec383577caa4d55229c2a37defed11c827"
+      "sourceSha256": "11623edc64267db867ef6dbbb9e70ceddfcbc6c78e9c4626dae5c2a56894e340"
     },
     {
       "destination": "词条/Caratheodory-measurability.md",
-      "sha256": "508bfd62123e8b82413a2314bed66ee49aa0e2dc4028a7e8cb4f942e31acb26a",
+      "sha256": "86194ead0365178b0d0fa297353a4ae9034672925347235e7ee887072e4e6b32",
       "source": "词条/Caratheodory-measurability.md",
-      "sourceSha256": "343cbe3cfe2b714584dc6432820c99e72c86c9b1db281e5f570509e87f77e555"
+      "sourceSha256": "2e629a0584fe811064fa182753b94f03b26cfd2ff4ef43ec8d36e28816dc18a7"
     },
     {
       "destination": "词条/Cauchy-Schwarz-inequality.md",
-      "sha256": "63f5be66b68e4a9042f25c1598da412e46308602c193e00022da695ef002d410",
+      "sha256": "fde2fe86cfdf30d47e2fbd8ab447d3006d452378ea8839d57c92d3a36bbf5969",
       "source": "词条/Cauchy-Schwarz-inequality.md",
-      "sourceSha256": "c66a8bb1b11c65469e87b884faa5fbc21f0cfa061577f69f965502b1321215a8"
+      "sourceSha256": "66f886d02c864559f841f223c8f6da5222783c50a790f512f58ad1eda948d96a"
     },
     {
       "destination": "词条/Central-limit-theorem.md",
-      "sha256": "aa7585740cbdc997e871c90061040453aca70f40e2da34c46052e3a98b23e447",
+      "sha256": "7f64dc97345d05e25715c0bcc77ac84636cb557c050a7083ed3df032253aa35d",
       "source": "词条/Central-limit-theorem.md",
-      "sourceSha256": "68a22dcae869a7880c7a1b9c3b5bd3b5c5edae22f78a6ba2b06e0f54f38dd62c"
+      "sourceSha256": "20e87e5dcf6fe405c0c2731f184d5075483ea5b2384f858edcf84bfa58475caa"
     },
     {
       "destination": "词条/Change-of-variables.md",
-      "sha256": "b71eaea06cd6e7ae5171f0145a5e904c7a5a6ee45516508858dae7c60f295dd0",
+      "sha256": "1c2e5f01c70a200cb63ffaac8f198008def400837c22f3fde1cad2bb874f2b29",
       "source": "词条/Change-of-variables.md",
-      "sourceSha256": "b51760583522a8295e7e9a1362f4c335ec78bce8e5b43e1f2acec1478c2b918a"
+      "sourceSha256": "2647c46823d3d49a198a1fafa6ebddf1e3d78152a28d06d2127d0046492f558e"
     },
     {
       "destination": "词条/Chapman-Kolmogorov-equations.md",
-      "sha256": "f3d1b6b7dc79d8d5bc18eb41ccd407f03dc0c552304a135d9913cd51d800de61",
+      "sha256": "972e46b9437260a23e72cdbb2212db81978f8f4ac0dc3c3a70dba061adf0ac2b",
       "source": "词条/Chapman-Kolmogorov-equations.md",
-      "sourceSha256": "d2f552e3a6b51481680f15b0321164943111cf5bcf4c38414b2a986de6270161"
+      "sourceSha256": "db6de94d21429c47f3a065c3c081ad7658d63df28a21a42e26e962d0e5256da1"
     },
     {
       "destination": "词条/Characteristic-function-inversion.md",
-      "sha256": "a1c48476e499214f928ca8e58cffcacabd0cb1ff16486d53a20bedd2433be419",
+      "sha256": "8f2c1a2ffe132176e838103382435303448dd27307fcba9d906ad1ff5cd2dcfa",
       "source": "词条/Characteristic-function-inversion.md",
-      "sourceSha256": "09e2b0345ecf1feff051956f458da2bd71161d2209155ecb50bfbf30ec0e4d65"
+      "sourceSha256": "b2c5aca23db2db6249424b214c28fdc0c2ea3f4261c009bd361bc4de27348a00"
     },
     {
       "destination": "词条/Characteristic-function.md",
-      "sha256": "53073c050e0227d2e32565ec4c66e12bf860634022e7be562b59bca0fbfb8fe0",
+      "sha256": "dbdf351c5820328e85c5b779063355c068946466026956e226895c02d218c9df",
       "source": "词条/Characteristic-function.md",
-      "sourceSha256": "ca5e29f994b4ce11f06b3281b05238d3e05e755d7681c91205fa13fadf0f7a08"
+      "sourceSha256": "700192ef04807e1211e2b8e0e57452367e6dea7ddce511ba41ae4744eaef831f"
     },
     {
       "destination": "词条/Common-probability-distributions.md",
-      "sha256": "acaa09cc14b986afe323c79035b9c24f3e220d10c03ef5264025aa26c4595244",
+      "sha256": "be7ecae9e1a3f72a7efebc12b9eac1590e1f734dbfb765d9978d68633dffe69b",
       "source": "词条/Common-probability-distributions.md",
-      "sourceSha256": "526e91b8b401aa57d78d7ec7146a0172f67e9de83fa9d727a7937b37f5cabb69"
+      "sourceSha256": "fe762a4de872fd8a4bc7383a61afe0b96b3ac44ec0dd84c5d84c71b601ef0480"
     },
     {
       "destination": "词条/Compensated-Poisson-integral.md",
-      "sha256": "66702c4fe2ae7e1c76a9d25097c09aab4cd7504a132e08514ec500b7870fe85c",
+      "sha256": "d4e8ccbf5b658ec8e06b772b2fb453b0904f233ebba81a095091ad735f26e89e",
       "source": "词条/Compensated-Poisson-integral.md",
-      "sourceSha256": "46c70e5539758ccc4398c9b69cfa0e9a23da229e6b0422033bd1ef8e16c8365d"
+      "sourceSha256": "54eb1debe7715f63e789d8666825b0c7b2bfce6b9064e197146a395468f530f2"
     },
     {
       "destination": "词条/Complete-measure.md",
-      "sha256": "1edf21789dc99500a9f8af782a0778a39fe88e1506675d09a62e93313da4e67d",
+      "sha256": "d66fbafc9760d97ea9878b69a18df539d33203851bee8a13a0f1349f55b7fb07",
       "source": "词条/Complete-measure.md",
-      "sourceSha256": "024f8fd11d4640975897c0f2e5117360d893d53aeda377ff5a0da1b1b064be93"
+      "sourceSha256": "76d7c8a32f09d55052eb024920842c448498bca7056274e197665e04af98d085"
+    },
+    {
+      "destination": "词条/Complete-statistic.md",
+      "sha256": "46554d747134d9940a1b832a9f276e45cdfdde781ba82a7a4edb634bef98eacc",
+      "source": "词条/Complete-statistic.md",
+      "sourceSha256": "56f8d66c8aef505872f1e4fbe39dd07beb51566d006fa69ed0165a24d55c74ad"
     },
     {
       "destination": "词条/Completed-product-measure.md",
-      "sha256": "c4062386d3caf9ff4b7b7ceea32c8b097b7bd9791648969fb98466b7e67f7e5b",
+      "sha256": "c33b300f309f688529eb56c6e02b59d113e96a56886b054afeaf133c95e551ec",
       "source": "词条/Completed-product-measure.md",
-      "sourceSha256": "4c4c49b996801cf8f0fd0f9e2aea5afd8e0b3833b932ee0c3559f3e29e4d9733"
+      "sourceSha256": "50de943f7d20e0c1b725c606cf088a6a25f94d7d6e767b67524fa20de149c1a5"
     },
     {
       "destination": "词条/Complex-measure.md",
-      "sha256": "0ddb80d5d0e5a1c4b155234ba7a7c3f3911852e1739851a5b4fb3bfbc4d7c23c",
+      "sha256": "0ff531a50d733079c57c34158f7201791ed60b485ae2b44337d879f9b2a03612",
       "source": "词条/Complex-measure.md",
-      "sourceSha256": "5b6b0e216845898af33a2c3e1904a9aae05dee24d4da90e5f26adcd78e5edbd6"
+      "sourceSha256": "677b6c030233ad27295cf90decab86421c0f0127057701f906c3ebb1b673ea16"
     },
     {
       "destination": "词条/Compound-Poisson-process.md",
-      "sha256": "bfd70ed52df7ba7de59bb51bba313bdb2eb09f49dd82d655f070584f5392f26e",
+      "sha256": "458a3e7f962d9fb8107e70ab86d4cf66621251f17a953b23d659f2f9b602abe8",
       "source": "词条/Compound-Poisson-process.md",
-      "sourceSha256": "8eec37fec456ae4ddcf8539c6452436941cc9b76b7a57f5f0de652123a393f39"
+      "sourceSha256": "26f23b8ead45bf4a78069501bd59f60416ff94e56f20a716dbdd0eeaf5d1c915"
     },
     {
       "destination": "词条/Conditional-expectation-properties.md",
-      "sha256": "6740bf1cc6b1bbd621cc06c63274d4a469cb747445e2709ad60b957796164820",
+      "sha256": "fa1c54e04b2fde1fb96743d00f2c3ed8b6f49df534b6505376380694570438c2",
       "source": "词条/Conditional-expectation-properties.md",
-      "sourceSha256": "7612740f24c8cc1bb61ff6cc10c856a7405883568f30bba9cec91bcf1dc49f93"
+      "sourceSha256": "ed0b1099b0485eed66205124020c6a4e5a36224d55b2de1f891939bc5b027f7e"
     },
     {
       "destination": "词条/Conditional-expectation.md",
-      "sha256": "b025193de14c678c68f420aca087a4a969cdf7f9aaca65b402cad4d13c38bbe8",
+      "sha256": "40949706bf25d2cc39f029d6683a17d8bc98e9f6b157b9cb5dfffd930f9507a9",
       "source": "词条/Conditional-expectation.md",
-      "sourceSha256": "34c589f0e7737fc99ab9fe6e16cbbe0dbd1928338313fc936b3bcf5036c51d6e"
+      "sourceSha256": "c4f374593f4275fb0270a17ca6366f34413a87e0fba85f93ae62691ce524f921"
     },
     {
       "destination": "词条/Conditional-independence.md",
-      "sha256": "664b35fc80ce798af2354eef787144210a691ebf5b16bf350df066c709afd304",
+      "sha256": "205b8dd2d8cb3828aba665106345b53da2d2977664d091a3f002358712c9bf89",
       "source": "词条/Conditional-independence.md",
-      "sourceSha256": "eac877bbffcda5f5366b32df19b46e96949b98fa9cac86d7c08a3c1579b552ca"
+      "sourceSha256": "18b8778828aaad3cb2e2ccb8d181c8603369e44e301a963cc75fedbdb69493a6"
     },
     {
       "destination": "词条/Conditional-probability.md",
-      "sha256": "cecc526c5d987585dadbf1b9d835e24909d0da4564e18b0b1bfb5dcb1db4390e",
+      "sha256": "e25e2d0b63c7542daed361c785d385aef99ae5c7af12ede1be93920d3307519d",
       "source": "词条/Conditional-probability.md",
-      "sourceSha256": "b073df2da6ee960d39f4a9b64522dcb7ba8fd89673824876ae1aad99ec2298c0"
+      "sourceSha256": "14c37e0a99d78430d099947727fb2b6cff954196ae2fbed65c0f58e993ac7aab"
+    },
+    {
+      "destination": "词条/Confidence-set.md",
+      "sha256": "c795656cc3bba70f174412c0965d693d0d22c9cacd6c50e0d12371e622cd85cb",
+      "source": "词条/Confidence-set.md",
+      "sourceSha256": "0d7055fccc8e8c36c0d69e1efc20265773310e2b8a0eb20baacdf582cb747a78"
     },
     {
       "destination": "词条/Conjugate-exponent.md",
-      "sha256": "4c3911761f9bffc9644d61da7e102edc93b70a9723a88536a794fe9fab1728bf",
+      "sha256": "19a1f7dbee08a614c0bdd832ce172f4660aa80ffd188549f8fb3a571d6da5315",
       "source": "词条/Conjugate-exponent.md",
-      "sourceSha256": "3996c70e5865e1d3661bfb1d931f06d702c4b9767b84c653c85d9fe95725b312"
+      "sourceSha256": "ab6102694f0d1bdb55193e5606a97b0b3e4b53a552807dc9e800eff7a6d45789"
+    },
+    {
+      "destination": "词条/Consistency-of-estimators.md",
+      "sha256": "f5def0ff05be9d94308e29b1fc4bfc2e63f22f15943bb642a2e4d14448f33a83",
+      "source": "词条/Consistency-of-estimators.md",
+      "sourceSha256": "470afcbe3f480f476149be9d6d120b77ec1c0347df9411cf65156a382b7efd32"
     },
     {
       "destination": "词条/Continuity-of-measures.md",
-      "sha256": "a1124995f750c9014f71efdeff1167cd4f0b1fb5b83088ae85196d6323d163e3",
+      "sha256": "4db235b4e1f82de9182777bd51daa801f6a57fd5e9be74cdf8027a552ccba15d",
       "source": "词条/Continuity-of-measures.md",
-      "sourceSha256": "bef2618784ac4eaefaa543536ebf3427c0ba912510006f41f2127a7bfcce3135"
+      "sourceSha256": "16b2040cd0375d942d99d07eb19ac0fe5ff5ca4e16c49822c88fa4a0ed3c6e17"
     },
     {
       "destination": "词条/Continuous-mapping-theorem.md",
-      "sha256": "3053f882a7dfaf4d162ea8da8ed20ce0b550f42be18532d40a0fdb428901ab85",
+      "sha256": "83aaf5aaf5e43364c634d84258330191009d2b536769b73caa4396cd381b65dc",
       "source": "词条/Continuous-mapping-theorem.md",
-      "sourceSha256": "2cbfde5d637b74235d2e0b270a04bacecdf71c89597304cb37d1cb7406191b40"
+      "sourceSha256": "3c395a10cc0810313024fe6f419a2e1329d08ac60903bbfc95ada0fac090715b"
     },
     {
       "destination": "词条/Convergence-in-L1.md",
-      "sha256": "8831b1f1c993522c658f9d31848a88ddc53d31cf37816afee190acc53bdb7860",
+      "sha256": "c2ea68a5e5b669539f55538d2c699a02fa0fc103c47f64cb99536b7686f03082",
       "source": "词条/Convergence-in-L1.md",
-      "sourceSha256": "55b6cc4ac8142b9d72a008fd9fd522ff9ec452096622e50d39ba81dbf9fa4ed4"
+      "sourceSha256": "9ffd4d192eb60f4814089055939f62bfe76f1e70b190e3318d03f54a0346078c"
     },
     {
       "destination": "词条/Convergence-in-measure.md",
-      "sha256": "103c6b0541ec2388e5b4b313d64dfb13a8e6154f50891a294f31e69ef3189649",
+      "sha256": "8b3890f0550d871f7801f3ebfb7e9e53593a6a08e99ab14bd2a3d3f2eb637fd6",
       "source": "词条/Convergence-in-measure.md",
-      "sourceSha256": "97bffbbc938386f8cc77b66b4f4d7b8684a5d8a516f9fc0e0d969e537da49896"
+      "sourceSha256": "780e5d6a76f3aa1c8ac27ebe00d72a208bdd66e76623abea8a6b393ae71cdecc"
     },
     {
       "destination": "词条/Convergence-of-random-variables.md",
-      "sha256": "01962d1689111fd2bd4ea9f3b50f1f86514b2aea9e6e6b090fc38b4ca08a5b5a",
+      "sha256": "f623802780c5428fdc3da9183c4787c06d424fbbc8d7690e66ba80b37e953f87",
       "source": "词条/Convergence-of-random-variables.md",
-      "sourceSha256": "d71a57b6ab1aa073547ff05f4ce238fd3cfa051b5195c95b387cf35682173b89"
+      "sourceSha256": "ff36d09d039d9d42d75aa1e60dde8c2504fe87212af38c485e5690c0dadd4041"
     },
     {
       "destination": "词条/Convex-function.md",
-      "sha256": "a0e4080de1053299661f2514ef220aabc2096d750fff899c620adec1a57cfc56",
+      "sha256": "038c9fa80fc045524f6ff22dba54725771005078f9a5e2e0af0cbae34ef57d1c",
       "source": "词条/Convex-function.md",
-      "sourceSha256": "f04a701c58449e56d97ff50330a3f31337499ec2e42931427a6b5fd9f1297968"
+      "sourceSha256": "b10d1d616292167730c8cb179d85087f1eab0a85c6eafb4d9ff6eb99fd131da0"
     },
     {
       "destination": "词条/Convolution-of-measures.md",
-      "sha256": "648b26c57788c1aed60393c8d16c7b0f7eafeaa1db32e79d7b15378ce9390ccf",
+      "sha256": "f38edbf55cf36095fbcfd9d5599545107b19563c580812a98c5c13e2cf051432",
       "source": "词条/Convolution-of-measures.md",
-      "sourceSha256": "625a9292769e4127fb199004de01248295bc27216726c885540641baa1b21082"
+      "sourceSha256": "03f41245dfc55d858dd6d090afdfcb5584f34df49fa31cb5dde21283453d06d9"
     },
     {
       "destination": "词条/Convolution-semigroup.md",
-      "sha256": "f25eac199679a22b5f3f807767a49d944111a57aea3364dc8bf67852594717a4",
+      "sha256": "21db00ba42b894f558cddb5bbab64d9af39f1af83eb1a80552d8f64c2faea599",
       "source": "词条/Convolution-semigroup.md",
-      "sourceSha256": "8e52265ec6a9fcdf150b945179eb703b72ade7e2fbcf82b6b9025f74ea4df860"
+      "sourceSha256": "696b1be9746da4b116a27851bbdcad8082fd3a19daaac50724c3015dc39800eb"
     },
     {
       "destination": "词条/Counting-measure.md",
-      "sha256": "cb81147c8be0eabe16fdd067fa65cfa474845159dd6e0b8b032734a4a2853ff9",
+      "sha256": "ae82dd9f3ac10702c189a83b23248f21c86605e0dd8265ec91d1403d892adc1e",
       "source": "词条/Counting-measure.md",
-      "sourceSha256": "4a7bebd437cd184c8ef4ed7aa1f270eb1d3a6b740524fc3e87b298675cb45460"
+      "sourceSha256": "ad507a5c58695fd3c7cd11f18c86d04ae9ef8b4f69a9769c7eb6b7c54b50fd98"
     },
     {
       "destination": "词条/Covariance.md",
-      "sha256": "0762cda364512a89e123fe253f5eaed477745f2a6422771bd6399b2bcc869e2e",
+      "sha256": "ea080f02cca6acb98b8a253767f3e0b0631358d5102900daf46e53b6568e2e41",
       "source": "词条/Covariance.md",
-      "sourceSha256": "e773a1dba2ce87ce02e9deddea1b3e441905b284fede55abea514c0209f94ac1"
+      "sourceSha256": "4e3af3887cf6387a46e2530a399098cc0dd4dac4656b3631dead3087650f7146"
+    },
+    {
+      "destination": "词条/Cramer-Rao-inequality.md",
+      "sha256": "0cc9bf7ecdd250bd6b5aa12aa83581d978a6848819f65b5a1913bf24c685e87d",
+      "source": "词条/Cramer-Rao-inequality.md",
+      "sourceSha256": "c283e83440535b9fb6cb358ce9104b457b19af0ce8c18be59db16e38615607ed"
     },
     {
       "destination": "词条/Cumulant.md",
-      "sha256": "2f2e717482518dc18b7d410e3bf489535bcec5200c9c969ebfd3c2c3a904ed9b",
+      "sha256": "41d19f2027f7fc3cb877a5deb5dbed49379db9aa186d52f490dd2877d0778555",
       "source": "词条/Cumulant.md",
-      "sourceSha256": "bb2cb8eb08578679912d7796de1d33345d957ac20ad0ac943ad6d1e3fb84487c"
+      "sourceSha256": "0885d6c3cbe36b57179771d3d248b5897db878948e7e09502fe87390d5e497e6"
     },
     {
       "destination": "词条/Dambis-Dubins-Schwarz-theorem.md",
-      "sha256": "47d30ce701f98d7d03fc8fbfddf790d07fc6f31c87fe70eeb1415c900226d4b8",
+      "sha256": "8d7cbe5a48d985525b4354d47d4063274dd0202a028aaa62637a9ea36f2bc4ba",
       "source": "词条/Dambis-Dubins-Schwarz-theorem.md",
-      "sourceSha256": "d8aae0fa87e2294fc528b82b6010e5e22a083373777ce1b9369b1a5d05bea3d9"
+      "sourceSha256": "898a863b181bd95bb443d95486f78cd1b27123215aed330f832a84df6481c37b"
+    },
+    {
+      "destination": "词条/Delta-method.md",
+      "sha256": "52a9fa471697db4c9bc0cd51164c2c62c62e3eeba25be6e1f25fdb9ade27f208",
+      "source": "词条/Delta-method.md",
+      "sourceSha256": "a176646bc21a5be72ce8b2385b35db813d2076806e8a210ba527a8e5c6d40d1b"
     },
     {
       "destination": "词条/Differentiation-of-measures.md",
-      "sha256": "4878e339c7ab7ddb40d15225b8ceeb8ff09e193d9bdcb8f3df741e912a449ecf",
+      "sha256": "4573c1a75974691fdc9c369c929ef2a05e16cf67e1f38ed897ead1046bbbaae7",
       "source": "词条/Differentiation-of-measures.md",
-      "sourceSha256": "35d3534e8e82a7cb20acfc1cbcb9671598f8a40f179254e3870be6fe49a48ffd"
+      "sourceSha256": "fd1e19667b80f29ac7698f77ad22d28636eb2684c59c5219bfed0a45a8a27bd1"
     },
     {
       "destination": "词条/Differentiation-under-integral.md",
-      "sha256": "affc881328b83a255160e54aa31c9782df9570f32934bcfa55d09456220a2393",
+      "sha256": "e772604d2880f89823b9762f654fbd445f7d667406e8fa35b62ca2410582d3da",
       "source": "词条/Differentiation-under-integral.md",
-      "sourceSha256": "2516cb8b23a4e2d13af31997249802bbdc87d8a332d365738cab0d5749e4caca"
+      "sourceSha256": "a9a7fe2a6c4615a2fd5c53572d7127c53cb0e296be2ed291f2395a577d73f809"
     },
     {
       "destination": "词条/Dirac-measure.md",
-      "sha256": "34dc4499184360e514f010d284fcaec614a02226238809789a219efdfb7ead17",
+      "sha256": "405fdea1cdcce7a1f031b58356da6b2431e733baa26e9f035652f23ac4e06a40",
       "source": "词条/Dirac-measure.md",
-      "sourceSha256": "1c82bbfc2738e0891698c3740dbf50a3300753725605bb54b86ef1275d08a636"
+      "sourceSha256": "406c7ef55cddd43b5e1814bd78469b92fda92e7a94bde19f1f1ab0cc5ec640e8"
     },
     {
       "destination": "词条/Dirichlet-problem.md",
-      "sha256": "aeeac0b16658f1e1e1423e94ff09a8c940d5d30dbb7105df803db6efb61ba04a",
+      "sha256": "541c04959518c605464db0bd6647a7f4e094333701072a1160e5a4d5a974085c",
       "source": "词条/Dirichlet-problem.md",
-      "sourceSha256": "5ae544451e8d42de04a64fcffce14be9785af188ea7b13fe4191504c0eb95593"
+      "sourceSha256": "3ac8c31a2c55d910d3a78c91f16e0e53e570749fb8ea6bd9cb21707ae332be45"
     },
     {
       "destination": "词条/Discrete-continuous-decomposition.md",
-      "sha256": "d5c507f24a2c0f21ef2ce571cf947c11b427cd74506b64074f96e53ab556c6c9",
+      "sha256": "977a9e1a0fb1936a8bf205a6abc92e88a1c74679e26fae9f1ed8002094669c68",
       "source": "词条/Discrete-continuous-decomposition.md",
-      "sourceSha256": "cbdf35f32a721948a9e03a7d1abb02a9f06197a0684e3acebd7203c6d502a624"
+      "sourceSha256": "7ffbc53df2083e66ec8d58b43cf6e6de23cf10238e8121a0055a9ecf50c46637"
     },
     {
       "destination": "词条/Dominated-convergence-theorem.md",
-      "sha256": "d54ad7e61b640959bdb745ed71d7d7905ab8cbe4ab108a3f91174af998556002",
+      "sha256": "25323eec20026b39dcd6b63ab16cda807fd0eccf3d5863500d9b5efdc9aa19d1",
       "source": "词条/Dominated-convergence-theorem.md",
-      "sourceSha256": "78ec0be705b6d31f50c56dee2f0b51b1124cb22a74d4c7c96a74e23e12bd4ce4"
+      "sourceSha256": "c27fab01d3d9c49dcd03f4a6fc014946639e52b74a86aed770d5cf1c09578988"
     },
     {
       "destination": "词条/Donsker-theorem.md",
-      "sha256": "c8774aa8620d5f6fe5121e60f6d6cf87fe41a1f73769ec0374031419f76470d1",
+      "sha256": "4dd102e221d04146ec31671345bf68f8c01b4c316da9034ba41972a95343afa2",
       "source": "词条/Donsker-theorem.md",
-      "sourceSha256": "fd505591f852e355949f32d3a820a12775478ec10ef8c8c4622384661e72433c"
+      "sourceSha256": "7371c85f98342909a78fc385d2e060af0ca9a36f66e02da5dbe845acd8b664fe"
     },
     {
       "destination": "词条/Doob-Dynkin-lemma.md",
-      "sha256": "9fb163e8cbed2a30b45a95dc803866adfa78c4ffc27fb6956298c6fb36ed700b",
+      "sha256": "1f099ce969a695ed5ba6267ab5bd3f1a52e351fd04481c74a3a01991a13f79ac",
       "source": "词条/Doob-Dynkin-lemma.md",
-      "sourceSha256": "9803e7e7336224019a9242a46828b0cd5b939e1483a79efa1bcbb9fae903eadf"
+      "sourceSha256": "62ab2f1700c332ad06653fbc4fd8f10a578b56558bdaffb39b05f15849104cb0"
     },
     {
       "destination": "词条/Doob-Meyer-decomposition.md",
-      "sha256": "05762fd23ca85389d1c50a7c6c93177784853c73f0a8d84a235d77be6b43a4d6",
+      "sha256": "cd3c9b9b918d6914ab7374ff38cd11d68c3092e8006a1b4b5daa1c2616dd2ebc",
       "source": "词条/Doob-Meyer-decomposition.md",
-      "sourceSha256": "8a754fb512c7379c9a5e5b348756d5c9341b4957ffe1c4b91b4cd180ccdf3afb"
+      "sourceSha256": "62bedfb4e5d0ac4a41b0361e5e001fb3a983f0164f7e21dd548b0a83584eaa46"
     },
     {
       "destination": "词条/Doob-maximal-inequality.md",
-      "sha256": "7149f59071cdb71af33f84364600c90e9834fdf84b8551440843fe6391d6140a",
+      "sha256": "61e963e0907282753c9b6bd8e2f68bc5bd17428d6bee2fe41c20fd1ffd442966",
       "source": "词条/Doob-maximal-inequality.md",
-      "sourceSha256": "b46a4523736514f42b11f1479195760b3d90547cf61a8573be9f77f5aae7027f"
+      "sourceSha256": "56e3b0b81c2c7807f413df2cecc8595f25f04c229a39c7ad5f5c267386f31159"
+    },
+    {
+      "destination": "词条/EM-algorithm.md",
+      "sha256": "1200c63b169634a865c11a6df5593b69d12ca4504334d4f7e57aad485f441dc4",
+      "source": "词条/EM-algorithm.md",
+      "sourceSha256": "298b24fd76ebf4a9631be9034431349d4308b3b68c1d16d4aad145bcbefbe1a4"
     },
     {
       "destination": "词条/Edgeworth-expansion.md",
-      "sha256": "6e501906a574062e08f1d527ad7e64fd2ca577b4da15f6b007b0d48319bd384d",
+      "sha256": "d687950f94f67f68f85ea9d71f2a11730dddf135e9ced5eabdd71113438cde2f",
       "source": "词条/Edgeworth-expansion.md",
-      "sourceSha256": "ff94f61cf2a5055db508267cf17ca9289f232f116116e1c7742688ec7475a669"
+      "sourceSha256": "f2032ea04750fe06c92925e28beba341f975ded32f13e400d3a0782a5d4a28dc"
     },
     {
       "destination": "词条/Egorov-theorem.md",
-      "sha256": "df0c8fcfc0f9da520a8f4b6a90a358e5e8dff2f0d190f2f63a9e2f1b6f7bf429",
+      "sha256": "33bf2ead4d25b2020ae08e16bf891c346b3364c4ca0e413a331912cb8960e949",
       "source": "词条/Egorov-theorem.md",
-      "sourceSha256": "3a2e4430d13f369474dec6a8e1f67a261dcb9b02fbff5208c409e194557ae1f3"
+      "sourceSha256": "0637a5b3e8fb28af0da08ee21619cc171e253a3621d2bb449d686448c61f88d5"
     },
     {
       "destination": "词条/Empirical-distribution.md",
-      "sha256": "b1dc59cf06c8242675a80642170518640e8e57881690ab7acddd490dda278318",
+      "sha256": "29bc06f5e456335e65acf4890ef33cdc62420d506a74269d50a15f1dd16d08b5",
       "source": "词条/Empirical-distribution.md",
-      "sourceSha256": "5f08a60ba1b438bdc3a34e82e2737700671a98f86673e0d8cc336624f67c1d71"
+      "sourceSha256": "4d0c371976df67b962e08896aff346fcb0b7a66e9955de093d006f563b1cb865"
+    },
+    {
+      "destination": "词条/Empirical-likelihood.md",
+      "sha256": "1cce17102552a55952370b2460b8ba8b4bbdd4af421e31624cc1439101454527",
+      "source": "词条/Empirical-likelihood.md",
+      "sourceSha256": "b9929d883d38a956a0df3da072fe9f77d28a9706cc3470be455be99fb1a8ab60"
     },
     {
       "destination": "词条/Equivalence-relation.md",
-      "sha256": "4211b6f5c1f8033c56a742a4812234e38f0053e2c090e5b4ac1dca31c8df8499",
+      "sha256": "8dae4f88e99eb404d8d686d71670f928276d79c71b957d4bb80ceab6c47f1f65",
       "source": "词条/Equivalence-relation.md",
-      "sourceSha256": "4ea657704bc24f3751017fd6d8d1be3835a9c905e3f1e37dbe65194a0c7e9761"
+      "sourceSha256": "16036a195f6a1fc376bf21e7a64663f3e7e5bf0f3ae261b601f72d0103f18617"
     },
     {
       "destination": "词条/Ergodic-theorem.md",
-      "sha256": "f0341b3bcc17d15c5a32ba6c62b7819183bdc92c9f9c5aa66bfd9ed52f68d697",
+      "sha256": "6e728dbddd3f5adb52d9fecfac9dfedbc06a7458163858b407704791bba0241a",
       "source": "词条/Ergodic-theorem.md",
-      "sourceSha256": "f2a7e2699d09e08113fb18ec33a297e662838a4a6ee56ca62671ee46293d9c1e"
+      "sourceSha256": "60386921e3f8852b37c254113c3777396d514e8ad988cefc9fb61fddb618a581"
     },
     {
       "destination": "词条/Essential-supremum.md",
-      "sha256": "23a5cdcde6fede7d8ce4b63a76d6b96af46954d8cbf24c44f5ddc768b52f0907",
+      "sha256": "9d6b4e97473aad68054f9e5d63c914d0f71848aa7d3499bacdfc3552dc034c40",
       "source": "词条/Essential-supremum.md",
-      "sourceSha256": "a44ab89e078ff9758a84fa5178fd5743284f84822932cfeb6d8ca0c053df48d2"
+      "sourceSha256": "209506e265473f9963e1cea670c1d5540ecda18e86b7d6060a8ffd6abe3b8989"
     },
     {
       "destination": "词条/Existence-and-uniqueness-of-SDEs.md",
-      "sha256": "c33839f864a9e36a27d80ba29df8a4df85494a694ff25e97a518073ee279f798",
+      "sha256": "1d58da3458ff4b01d22c56611dee632f84c8f32c4247fef6c38ef76e1a6c1878",
       "source": "词条/Existence-and-uniqueness-of-SDEs.md",
-      "sourceSha256": "ece7019af19425bb62a56d079f604ba88d6071fce2f276ec1f22f7f33ddcab79"
+      "sourceSha256": "0f2dd138f380f3958a9e4a50ab52a9724b83cd32ebc83012ab76c04599623559"
     },
     {
       "destination": "词条/Expectation.md",
-      "sha256": "b9cb655f29c104de1966cec3a9189226893fbbb8d71834be19fe8e08d2d887b1",
+      "sha256": "e8e83071f2643d3629664ff6bf6e704b6b0b308eba3dfe5d46b0f2a9f5d0b0ba",
       "source": "词条/Expectation.md",
-      "sourceSha256": "2c513258e19e4431ac37fb7f8a0ceb2f97052227b4d17346250c28497df3dd78"
+      "sourceSha256": "99457a68fbf01b9634d9f6674803874f7b489f0275e4f29d61d805dec299fb84"
+    },
+    {
+      "destination": "词条/Exponential-family.md",
+      "sha256": "26b87142c299d77b0c4c3fd6c6fa186a78885d250ca4c7f46baef5ecb4e23f91",
+      "source": "词条/Exponential-family.md",
+      "sourceSha256": "5db9cea7c8fa61df2ed748a0f7bf937c5ba407063bb59db3a416a088d113e1ff"
+    },
+    {
+      "destination": "词条/Factorization-theorem.md",
+      "sha256": "88f4af821613508a1368dbffa7a654c5646aa7cbd428f827d709cbe3f27e357d",
+      "source": "词条/Factorization-theorem.md",
+      "sourceSha256": "6c3fce05b0d767103ca6e16985726854ee3868a306aa9821c34691bef5b33206"
     },
     {
       "destination": "词条/Fatou-lemma.md",
-      "sha256": "1eaf00551649369920ef458b6f0fe68c6a9bcc9ebc0a623746235ac567b7c30b",
+      "sha256": "6fb6297d5197948f389b06c8cb30bfa455cfe93d0b7085eb4055bddcadeef3a1",
       "source": "词条/Fatou-lemma.md",
-      "sourceSha256": "7051a4658b817c46d4a222d8d1dba26b124cc7afb506a48c434579c7d82201f6"
+      "sourceSha256": "0e169d93c3ca9b6178d2b30fe98b074b0534f5b254f750a041599d8e02fef016"
     },
     {
       "destination": "词条/Feller-semigroup.md",
-      "sha256": "1cbe91099934497424d595f10c34d023b06088259584e1503916071abc6dc6ad",
+      "sha256": "2e7ff1948dea28170302685657aa45b9e337b1bc040b8f4f1177d927c4e0b73f",
       "source": "词条/Feller-semigroup.md",
-      "sourceSha256": "d7a81ca715901176f36aac36df3e7957557809cb9a803a5f6dea397e18efb09e"
+      "sourceSha256": "b4f6405bf934b73d5e765899ab8e359c791aa9ad6d03c24a12df91f80cc28144"
     },
     {
       "destination": "词条/Feynman-Kac-formula.md",
-      "sha256": "d5069fba05dc86cb50f3cf204528fd490053324472d0b12116726b96f54f0db2",
+      "sha256": "98c0960633193464a9fff9c7cecdfedf1839546387842eb4e51e409ed9042312",
       "source": "词条/Feynman-Kac-formula.md",
-      "sourceSha256": "dc813ef1c3fba6cb9bf253c51f910797a4dc644c0b222cfca7f18edc460ba92b"
+      "sourceSha256": "d462786bf21f7a577c347b482a4ab604d6f5904384dd6318d8bb256799521d39"
     },
     {
       "destination": "词条/Filtration.md",
-      "sha256": "0b405fe2deba6ec02f37ea7783a185014127e0730db7cc1bfa5d2dc157f98a50",
+      "sha256": "131d46c2597dbdd096d10a1c81e27940b48bd1316d3d3473696aafaa466dcb15",
       "source": "词条/Filtration.md",
-      "sourceSha256": "74b7343f3612c56b8b1344f7ed243139c699a1094db0d194f2e0286d8b71f7e0"
+      "sourceSha256": "3d4750a44b3d92053ece224a9772989f2631a84c2e3b4a8e9e22f8ff3c447f00"
     },
     {
       "destination": "词条/Finitary-Lebesgue-decomposition.md",
-      "sha256": "e235150d54ed32e41fde643d3e7329e157fcb6ba337e9e7ace875fc88face814",
+      "sha256": "b2e44763cece1da6e1918130d432091b6fac003b309ba0d04b4b138b25f2ffb2",
       "source": "词条/Finitary-Lebesgue-decomposition.md",
-      "sourceSha256": "6bc4762b95508ee6b366147ba9f76b7c6f9378879042bb58f92ea43b86a2a4a5"
+      "sourceSha256": "db4f6f29decd948046a0deac21f50ad355489af6e16df306cdb78fdd3a2ec6de"
     },
     {
       "destination": "词条/Finite-measure.md",
-      "sha256": "abdd586b63b05d614ef91b99fec9f0f0a6afb6919671216ca8666bec80580ae8",
+      "sha256": "1d2bf6fc23691d7ca6733f8b4df5845bdb71f2d5f7fbb20ae719ecdca9864ebc",
       "source": "词条/Finite-measure.md",
-      "sourceSha256": "90fd31525c213486a6dd5ba1604ddda93f7699601885f4c026a663679db8424c"
+      "sourceSha256": "bd5e9fa059c36919074159cd9f2b1e04dcb066425cf4725f93c580a29f378090"
+    },
+    {
+      "destination": "词条/Fisher-information.md",
+      "sha256": "c6ff6062f9b3717bc3e5df51836e5d0a7529c1370efd8486db6533b5d2b5caac",
+      "source": "词条/Fisher-information.md",
+      "sourceSha256": "6a643e925891a5c1349ee0b030e6eae9fc7955315dd552cb8e8c2a49ad54e1e0"
     },
     {
       "destination": "词条/Fubini-theorem.md",
-      "sha256": "74355f3d93bafd4ccc1de791fd9db14bc0a645b0c65426123521cd2c9ff3e579",
+      "sha256": "919f8cd89ffb7fb72558b2738af4d8b63831a316d1edb25c1bedab478b70cc93",
       "source": "词条/Fubini-theorem.md",
-      "sourceSha256": "9ffa0c7e9141f99e6ae854eb655ca4e440139ac98b32f46504c19335d8da6637"
+      "sourceSha256": "4c6f997c93284c00d1e18c63398034d8f5233183c81d890aa4b1af7ba6a53c88"
     },
     {
       "destination": "词条/Fundamental-theorem-of-Lebesgue-calculus.md",
-      "sha256": "1ca1e2f656269e0b85a551816f4bc871a97ec2856bf9f053d60bb31868ce100e",
+      "sha256": "246ae2111ecad63c5c8219c6d882aa824bf10fc8364eb5316134b911ba9507b8",
       "source": "词条/Fundamental-theorem-of-Lebesgue-calculus.md",
-      "sourceSha256": "764fd989d4bafd64abef5f9b069815660d607adaf717e3c92846defa7278e1c7"
+      "sourceSha256": "e6287c20c75b31a8ca6679a2eea1ba0d97f49edafbd580b440980f1a23157aa2"
     },
     {
       "destination": "词条/Gaussian-process.md",
-      "sha256": "98071f1c7e36a673cd00cdf8d39a29851d2ae7378e81ee6aca1da4c4ce87a10b",
+      "sha256": "3f8c020aa3f505e4d46cd3d1f7a5c18a7d92934ef39c00a4b68f64b11ed71ea1",
       "source": "词条/Gaussian-process.md",
-      "sourceSha256": "9c334b5dd5fd86ba4b1c6eb0638017e06c20779a122a8ae1cf95804650e9e8b5"
+      "sourceSha256": "0eee0ea1c54c6a4b10e58a33453d17717ecf1a6cd650ebf8906b62050b1444f8"
     },
     {
       "destination": "词条/Generated-sigma-algebra.md",
-      "sha256": "e1addff4c659e6d9d7af6cd382f8d3362a15eaed52e21dc9f4e1896e815e98cd",
+      "sha256": "31b8d0731e5d47ba4863bdeafa8c9bfe00632b14cfe9b5c4baa411b1be7af552",
       "source": "词条/Generated-sigma-algebra.md",
-      "sourceSha256": "f8796b71fee458319dd880c9cd24d1fb7d8b7bf9afbedbc2aaeac55fa53fc9df"
+      "sourceSha256": "ee2cb09cc8000c58764e915e5de56239286fab2855631a21607b4b44522e741c"
     },
     {
       "destination": "词条/Geometric-Brownian-motion.md",
-      "sha256": "2ab74d4c71f3671a2c2ef495a813aa8a5e6dc22393ede654e485299cf55e4a04",
+      "sha256": "b76a3129570bbc6ca0cd5d9b6bbdbac76697b93b7f8aa711d53e623ba41e6a96",
       "source": "词条/Geometric-Brownian-motion.md",
-      "sourceSha256": "21e6105ec66d9b1b8317908c04dee3fca5adc4e599a10daca5e7e83eccceb7a9"
+      "sourceSha256": "0f237d4965285c6da9c7a43750cfafe5fdc0ab3500820d791782c71dfc5e043b"
     },
     {
       "destination": "词条/Girsanov-theorem.md",
-      "sha256": "23494046230690b28a86d055005bd614e65d9b7089c610440f12db7b54041331",
+      "sha256": "a966f41c1de548628253cdee7635b5d5107b9f15aab95edda9017bbb0b11e94a",
       "source": "词条/Girsanov-theorem.md",
-      "sourceSha256": "69830033ed7b2387360c8156a247c8ef79645dad0a8ad35c3424a94cfaddb677"
+      "sourceSha256": "1db6f1c13e347ca07a44a4708ab2bbfc3e6ad6c33c3cdb305ebab801e823356c"
     },
     {
       "destination": "词条/Gronwall-inequality.md",
-      "sha256": "1542b79158bd2594c74469143987bd4efcd7a9bb206b94311096fddee141e4c4",
+      "sha256": "b0945051df8fa472d42295113f735fd343c497fd355c29327b2784bb8cd3bee0",
       "source": "词条/Gronwall-inequality.md",
-      "sourceSha256": "f053fa3785c498fe4e5088905e8ac9ba971fa7100ad6e3471d232f8f019214c7"
+      "sourceSha256": "c5fbb1bb35f736b8ac68c2d895840e8caf69acbd71e8cdd453bc55509112d0df"
     },
     {
       "destination": "词条/Hahn-decomposition-theorem.md",
-      "sha256": "91a5765473f747bfba46f6ef05db4b485d34f6933d992afe4c4125fdcbf804af",
+      "sha256": "6d4ed40fdd065ae916b9376b503c2e756a415d5d6ddc193abed0d1f9e82da466",
       "source": "词条/Hahn-decomposition-theorem.md",
-      "sourceSha256": "6a03d2e889f20cc0c48d7a6153a4d207a24dc39ba8169dbb0234b3a5cee9c5e7"
+      "sourceSha256": "2ac1a66eabf77307f0c72f126f5af7217f994bef3fccc7e9a1558142120a3dcb"
     },
     {
       "destination": "词条/Hardy-Littlewood-maximal-function.md",
-      "sha256": "a1181aafcd16178c99b6a6399583c42271e3b6ffea3a755b4765dd094549db8c",
+      "sha256": "7f40cb746a8e272e57517f95fa166722f3fe3320cf8c8a5f86b037e8babe3935",
       "source": "词条/Hardy-Littlewood-maximal-function.md",
-      "sourceSha256": "ccf7ef640882cfbbe43b5efc1ea90b320a722d119063e3d1200c0e14f2c7b11a"
+      "sourceSha256": "bb463d57f47e2d488034a3c71c7351cb591eca3aba88ea507a69433d6d8f36d9"
     },
     {
       "destination": "词条/Hoeffding-inequality.md",
-      "sha256": "81f0f0bc612d1babbb26033f369e3ac7bcbb66ccf35b5f170636a3f09ddcf713",
+      "sha256": "b26778f2fdf9dd2058ae2f28ab709df2575b5838512d969a69a7c5a20d553cd0",
       "source": "词条/Hoeffding-inequality.md",
-      "sourceSha256": "86d91da0a6faf5c9a190814d2b39664fc9c88f241f0f23922a47d543b2039874"
+      "sourceSha256": "aacb24772fec6284c9c9497223cb1ce7e11495771ab839daae5c402abf06a333"
     },
     {
       "destination": "词条/Holder-inequality.md",
-      "sha256": "80df22ea2c287a6e28b2b9da61df23d95907cdd75d80c73dc2621ea109febcb1",
+      "sha256": "f1ac64415e9dea4f188c08b2a512a349d9051a8aa7f8d5da4800fb5ba234568c",
       "source": "词条/Holder-inequality.md",
-      "sourceSha256": "3b0bf618131e30ad28f0e457272303dfb5a2e83fe63328aca513485534201eda"
+      "sourceSha256": "b1549240f4193384d5c5df653f78a6bd9102188aab30f1026ffad9fe48fdd8c2"
+    },
+    {
+      "destination": "词条/Hypothesis-test.md",
+      "sha256": "b8645ddcaf5223ac232ac4a37092d220fc37c0a4dd713f140caae92cf5af00eb",
+      "source": "词条/Hypothesis-test.md",
+      "sourceSha256": "256b780e8b877cc9fd1ac0b565c81b243e0363889a215f3effecc6eed6595db3"
     },
     {
       "destination": "词条/Independence.md",
-      "sha256": "c9bd53eb493ea8387615543e9c6c202999dfeb7879a9162cf3e55f6d7db5639e",
+      "sha256": "70e49dbb8732a2a4b7eddea844fc519ad24cba75e5a41a62d0ec4fb9dead4bb2",
       "source": "词条/Independence.md",
-      "sourceSha256": "d69bf79ceba0e68609cfe516a854efc34eda9e72656b056aab9b6de4ae39013f"
+      "sourceSha256": "858ee7460797502efb2d5d9c02a7ec024e65e92bf727c8d6c0166a0b46875591"
     },
     {
       "destination": "词条/Infinitely-divisible-distribution.md",
-      "sha256": "8ad238f45f51810f24377af5214182c406767759ed45ed18473e6aef687167d4",
+      "sha256": "181685a04b11e1359f377709838ddb7da33e590b8f4b8aa9b14e7c64cfcf17fb",
       "source": "词条/Infinitely-divisible-distribution.md",
-      "sourceSha256": "7ba084a601b73d11bda220386d7ed706d2657b8c92ed80e662e3380322626271"
+      "sourceSha256": "c15382dd66ef538cb6aa91565674bf1c56dccfff31426af81579122b98dd703c"
     },
     {
       "destination": "词条/Infinitesimal-generator.md",
-      "sha256": "34b072395ae992c234b5226da3ab1a1b305792810ee1a9f07abe742a91a608cc",
+      "sha256": "1f90cd6151ea3c2c073a7dd9dcced80844af24811bae160a41fa3dd2ae42bd4c",
       "source": "词条/Infinitesimal-generator.md",
-      "sourceSha256": "5b2a2090bdc8c7cd839c4838a6388bab59ced2d3a31b4909c3114c402900dcfe"
+      "sourceSha256": "f7cb8c9d6f7e97c0633fa9407d3f7671e20394f46c26ea10c01efaad4ea2b3a3"
     },
     {
       "destination": "词条/Inner-product-space.md",
-      "sha256": "146daabc3b9ec3d4e7cbec8bfbd020fc041c1d911b1424a0a086dddf4456ca09",
+      "sha256": "7309358079a9b078d99a69c0832b9d220514aaf9c074e791f49edc042cb2e957",
       "source": "词条/Inner-product-space.md",
-      "sourceSha256": "7d220dd9f7cdcf57756b9cb2d5bb0957fab09d423c5f2350b1c4e34f5d924134"
+      "sourceSha256": "c291fabd70a61839b7cc09b65efe60a26958582dfa116f10a940c3832da661fc"
     },
     {
       "destination": "词条/Integrable-function.md",
-      "sha256": "7665b70b39d0a40e2a992b21e860c670ab8e6da3c74d4594d166adb20a624f04",
+      "sha256": "dc8ff6f2b51dbde1a0be8601f8e1e14aac0b9af0eeb7b7cddc8cdcac10f9ebad",
       "source": "词条/Integrable-function.md",
-      "sourceSha256": "31de23a12c20a5215a4c8fe28b5113e06cb80b546ca641c4f06ecf4215f2931e"
+      "sourceSha256": "c3d04c325ae235af46e5d94b59ae1d1bfeb2fe09fe39d58f79d78e64f505dff8"
     },
     {
       "destination": "词条/Integral-zero-criterion.md",
-      "sha256": "bf63bd40f6e449fc0d871ff887022ecca05a5c38034e2c21720c592341701990",
+      "sha256": "af3fc98f405c2c8bcefbb9b493bdc15ebc84f203b8abd73560aff592ec3a11a9",
       "source": "词条/Integral-zero-criterion.md",
-      "sourceSha256": "47c2e00eef1e6b66062316073c486449e7ce57b4043703c651fbb1e8348d4d71"
+      "sourceSha256": "19a1836888faa39b7d67c8dd88a293acd06c4d53f6acf3abadbb95704ec214ef"
     },
     {
       "destination": "词条/Integration-by-parts.md",
-      "sha256": "0fdf65a5c7d569da1012975b18a73f92a95e848ac8a9be6be6fc0cff120ab311",
+      "sha256": "da3b4d40c13bc8db5469652b867186028ed33cf040af7acee111bf5ac97c50b4",
       "source": "词条/Integration-by-parts.md",
-      "sourceSha256": "1fce374662288277bd7422d910a638d2cb42ebbda6995d4918399746ba59938f"
+      "sourceSha256": "7490e3543d660ef904d5a6e54c53aed3f42a3909953f36d204405dd972b97fa3"
     },
     {
       "destination": "词条/Ito-formula.md",
-      "sha256": "98e297616931caecad736c8afe324329893c10edd7cd1ee3199abac85258cce9",
+      "sha256": "76f86b127f0112fd91546a20b14a000e2bf0c3db0317c73613e47c10300fc0fb",
       "source": "词条/Ito-formula.md",
-      "sourceSha256": "76ac1dea22c78baa1a317d215c476f0d93f26cc71e44b88f6c063b2969afc000"
+      "sourceSha256": "ea302e49ea52e3d3e186c659871c1752f19da88ee04ef3819277ac9dfa626b3a"
     },
     {
       "destination": "词条/Ito-isometry.md",
-      "sha256": "474857e9f61605b952f08f2750414a0db15fd6a161ec5a4cad2f5a3f0738935b",
+      "sha256": "3b4b1188fd87249a4e4506de6223d6717356f83c48ac8e593c9081f28f5b022f",
       "source": "词条/Ito-isometry.md",
-      "sourceSha256": "72fdd07d48673fcf2b51eb9fadf659109f7804b32b9134ef72a51b5891cc537b"
+      "sourceSha256": "12161fb885c680f73a0079c26860367f643980bf3379c82584369e51620fdac8"
     },
     {
       "destination": "词条/Jensen-inequality.md",
-      "sha256": "86a82a765430892c512811b0c7f5a9fc96837d53a4c49cb4b5cb2b952b445569",
+      "sha256": "c1b5036cbdc9e0f58d412ff4597173f4de6a57ffa12b42dccba410c6bb4bd653",
       "source": "词条/Jensen-inequality.md",
-      "sourceSha256": "d5c420ae4298225a8fca124da3bc3472c222e8c6c579fdf6ffef6080fbcd1bf8"
+      "sourceSha256": "228acc1b6330669515f6916db4e9c148dc17df4538d08b8c24b3d4bfab134a0e"
     },
     {
       "destination": "词条/Jordan-decomposition-theorem.md",
-      "sha256": "2b930d9fddf1056a9e098240200812dfd5103bce658d153717aaf1ba69acc0e6",
+      "sha256": "c4918e13fd1dc1ede692da5faf637d86992e3f58f5921e909f0d77f2a1774004",
       "source": "词条/Jordan-decomposition-theorem.md",
-      "sourceSha256": "e46da77adae018752179ecac20f9f1b76498605b3b3362a438db3dfdc56b575f"
+      "sourceSha256": "928805e27e89de5f0780111b14aa3a20736d183c7aab0087915c9e1ce5d1de0b"
     },
     {
       "destination": "词条/Jump-Ito-formula.md",
-      "sha256": "c5aac26d1a32db50b10e680af4662c4b350f19b3caab772f3dea37443fc6af3e",
+      "sha256": "63bb2bf0541bac2c1f7aae052e226c540419c9026e57798bfb757c289d877eed",
       "source": "词条/Jump-Ito-formula.md",
-      "sourceSha256": "ca002e77ec17001cb56b1cf8beb1a8bb53eaea8907c486920d44a20e64c8de40"
+      "sourceSha256": "5db36b99e5c0bdec47443206d6576d7726d0ebd3f57bc1970ec40f537e5e59b7"
+    },
+    {
+      "destination": "词条/Kernel-density-estimator.md",
+      "sha256": "d3e6c095300bce7a9649383ad3f94a1a60775f8c814bf80fac2c67c775790143",
+      "source": "词条/Kernel-density-estimator.md",
+      "sourceSha256": "0efc5fb54f07e7b05217c2248cf3335ee894254a0652cfa7a27d7ca7240b31af"
     },
     {
       "destination": "词条/Kolmogorov-continuity-theorem.md",
-      "sha256": "dc465b62ea1158960f3bba79bef000cbc9630fd3e9b6665cb28db55dcac858c3",
+      "sha256": "d9014cb2b6c4a2155b11658ed0a8170b5083b7ddb8f625a7fa04a92d0ff51ab2",
       "source": "词条/Kolmogorov-continuity-theorem.md",
-      "sourceSha256": "d146140565497b649749d1e6c80540507bc321698f03425f172b44e4de442e07"
+      "sourceSha256": "69b1451a139f1d6c2bd33181a304726fd0713ae924745200b6292b07136f080d"
     },
     {
       "destination": "词条/Kolmogorov-extension-theorem.md",
-      "sha256": "19d56a7d892a94523ef465e0b6a573f1d86cefb97ad4330dc69f3891e96fd8ce",
+      "sha256": "203821adc500598481634b6e1eecd29689114263f70a4fae75945e6f4065987b",
       "source": "词条/Kolmogorov-extension-theorem.md",
-      "sourceSha256": "5c55709f75d0655a28707be0036815e493e54df7a581f63a43c2a69557164377"
+      "sourceSha256": "fda96806f615eac01f88f9eb95e7ba0c7fd0b7c87d49452ac1d724195fc46589"
     },
     {
       "destination": "词条/Kolmogorov-maximal-inequality.md",
-      "sha256": "016e7ef542fa42357dd641c1af5ff9d4856865486ad219e69f450c71f9d8bb92",
+      "sha256": "c06e3a811a5da98edba004aef680d73a8632a63914bdc89e3a0f20b4305e2f76",
       "source": "词条/Kolmogorov-maximal-inequality.md",
-      "sourceSha256": "173634f12af7261ec091a8473c7e5f9b02aefe7baf96df496623ed0b534c70d0"
+      "sourceSha256": "9eb9b919facc3b0f1a0e29905ae25226faaa1024f31afb6fdceda94738f3dc1f"
     },
     {
       "destination": "词条/Kolmogorov-three-series-theorem.md",
-      "sha256": "9e52a8cdafe600c2f896299eb2fad21f71cc716ef78b34e5b9a48c2135d16c1f",
+      "sha256": "bf1f4418f3ae8ac290eb837b041ef7aab19e0e52614727370fab8bd7cfb03b03",
       "source": "词条/Kolmogorov-three-series-theorem.md",
-      "sourceSha256": "df01eb1a37eed2279cd96cb56ea6261c63fbffa366a5b58dbe13b895d41e3127"
+      "sourceSha256": "02ff5ae0ae9a77c8a0c17ef3c69bdbeff2763ba60728037b0e3c176e1a3fe858"
     },
     {
       "destination": "词条/Kronecker-lemma.md",
-      "sha256": "995f5e2f32c5a97ce0da1f5d0c638fda99c2b40d623877e6793ca7ef7f646632",
+      "sha256": "4f70307e38b225ecc269c4f7ab29b99ead2e1bb0c2dfe3fc7d9c60250a76b3f7",
       "source": "词条/Kronecker-lemma.md",
-      "sourceSha256": "8a1ad6ae843c9fcd6100d37d3547ea2e42486fc17b2a3eb0a7d3537202903106"
+      "sourceSha256": "397b849b2ee4f53fbba54f83bd77c08a9d830767b84fb09d2a74526a69df2a8b"
     },
     {
       "destination": "词条/Large-deviations.md",
-      "sha256": "8d56369e60944f4d6cc2f43a45b80878e1f880b197436310a0d436d09c2fdca0",
+      "sha256": "5bc806e44c15ac04ab611ea8526fa92718ca14366106d976060c9a9709f4ff79",
       "source": "词条/Large-deviations.md",
-      "sourceSha256": "9baa15b08e23dad48969eb8e41ae23cf1afddf39138f5c62e04c32fef7989a67"
+      "sourceSha256": "a13a08d4b7e39db2ce042ca2ea357d207ea1105c0e9d408bedb04fda25eedb3d"
     },
     {
       "destination": "词条/Law-of-a-random-variable.md",
-      "sha256": "4c1640a24f22aa08384617dc4d7f35219c59f98e2b159e2769dfb3735d0cee5b",
+      "sha256": "da9802cbde9bd819b6ccc2814e26a0cf6e08f2f67fe634ba2ce8384a854819de",
       "source": "词条/Law-of-a-random-variable.md",
-      "sourceSha256": "f7bc9a17d904171dcc6c01ef22bce237c08bd707d92cbc04f0fa2cf1f35e51aa"
+      "sourceSha256": "ed54b4d585ce04dfcff905dcbfc4eec9605584f687246012d983a84fda89f22b"
     },
     {
       "destination": "词条/Law-of-the-iterated-logarithm.md",
-      "sha256": "1def4be711e0a857e02f3a62a1d61b12f95b2ed59261d51d975d537b9f917d4c",
+      "sha256": "187bd2adc1e7858cbfbcd00ce6b8e96a9f8a19118b5c260cd4b926525f796d49",
       "source": "词条/Law-of-the-iterated-logarithm.md",
-      "sourceSha256": "c44d1158371d2766786c7de04ac13333f697bc78664c1b97a385efb6fce196c5"
+      "sourceSha256": "aaf8cfa28da92dc6cbf0b14fe415039a6ce2f7cad5806621513013eb04331e13"
     },
     {
       "destination": "词条/Layer-cake-formula.md",
-      "sha256": "e5cea81dd14da1809f9f4db46b5d9b9af5eab20e245723e7f9ed32267e1cf47d",
+      "sha256": "7cfa6f0397e663e1c4529b19e1cf8609ea7abe27fbed83c6f00a2faa57fe43c9",
       "source": "词条/Layer-cake-formula.md",
-      "sourceSha256": "1ef64c573e65ac29ae96b328f609ec89e81c6763e6036abf1c1b41fd1445cd88"
+      "sourceSha256": "e24e2172179175a7bd81ed8f4f0dae3cd0edbcf998829f90bbcb7ee70122baea"
     },
     {
       "destination": "词条/Lebesgue-Stieltjes-measure.md",
-      "sha256": "ea9e79c0cd63eb713b7cf2b2c9e208e85ccb9291a9a63d6b08603b815cf01110",
+      "sha256": "ed4c1f340238a049f45e809bdb8134e83bc7226d6a004b2a06e86aab1e9e5d65",
       "source": "词条/Lebesgue-Stieltjes-measure.md",
-      "sourceSha256": "b850708414b5688bc37024f443c1ee241d1406b3e650f7a4b3c0f42636aa76d1"
+      "sourceSha256": "3342bd938c1732e20ae6bca55732c2c9f571df9cf1a5af20a8bad518236af3f0"
     },
     {
       "destination": "词条/Lebesgue-decomposition-theorem.md",
-      "sha256": "f8edf50c9dda86b82b9df3b18b1cb2e70fae0ad1221f1c498ccfbb7a3b183679",
+      "sha256": "151c7ef88a407e364e5e13059b953eaa4a8dc8f3578a5cbaa4f9cfac0865076a",
       "source": "词条/Lebesgue-decomposition-theorem.md",
-      "sourceSha256": "256a12ff57e0e459b324dbbebe755baf035be78a30da72f76d04e11a34b8a860"
+      "sourceSha256": "ed0d39763072fbbb85a4a8591bdf9c62c7d6ce469a893d6737aa8e4e90ef55d1"
     },
     {
       "destination": "词条/Lebesgue-differentiation-theorem.md",
-      "sha256": "07ea991563a677f9d3acae1df9651d4753e8f48f6edd079ed71e9fc7adf87134",
+      "sha256": "ba143bb77d0280a4d525beaa906d693661e9515773bfdced9eb42c95ccf6013f",
       "source": "词条/Lebesgue-differentiation-theorem.md",
-      "sourceSha256": "3a440267074743777e22634d0d50281db1535af74919366233a40ac204773c78"
+      "sourceSha256": "60484df713ab490dccc382199a5c797b236e6f931c13661d7a7cc560faaea020"
     },
     {
       "destination": "词条/Lebesgue-integral.md",
-      "sha256": "0f7e4afca1855782a6323fde472737d72d74e6d17df409f2ed56f178cc258c5b",
+      "sha256": "e209c4eef2599073ed65788ec7c3994b709af9fd300d5a73fc8f879dc8ae9ac0",
       "source": "词条/Lebesgue-integral.md",
-      "sourceSha256": "ca3e4fe1dbcaa6a54e78448a2a3a86fd58507c4ed8fa7e3c013370af0634327a"
+      "sourceSha256": "f379101f3ba40da22a48288f8a62050dc37e5d8272f653e40f3d4e11e4df3954"
     },
     {
       "destination": "词条/Lebesgue-measure.md",
-      "sha256": "ddee5a3860b8b09c4c42223039ab265a15f42475f97b12a4389c42a963a8776e",
+      "sha256": "f36ae58ea8ff1ec3161ae0dd5029093286932c804d40a4d65e15f6810e4d1485",
       "source": "词条/Lebesgue-measure.md",
-      "sourceSha256": "3bc19623b641c731032e8a8eac800f59b5a72a58c3a3f1595eec5c0dfc2d1662"
+      "sourceSha256": "4432468f49d1758679619a48b8366f9511564b10f317a40bbbf52e4db3d1f3b7"
     },
     {
       "destination": "词条/Lebesgue-point.md",
-      "sha256": "931636c88835c8200cd59d9efe60e33fb8b61818753d25aa5df88ee13670ad97",
+      "sha256": "4d9e482d4c0e1cadcbe935a1e969f42f11c1a21aded24c25a5d3f06b17162a78",
       "source": "词条/Lebesgue-point.md",
-      "sourceSha256": "88a21368042fa391eb139208c5d7482898f3bf90a93aad6fcffc2ae566e280b7"
+      "sourceSha256": "3692f73e80e59f68b73a3547d89194b68054e40ad97b7c84cc16f79c69df0d43"
+    },
+    {
+      "destination": "词条/Lehmann-Scheffe-theorem.md",
+      "sha256": "fba5052444fed6e01dcb4643d9c0405c21fdbaab370792d8f9970c1c4ba2b595",
+      "source": "词条/Lehmann-Scheffe-theorem.md",
+      "sourceSha256": "ec9adeabf72254ab1a9a12e3b5113e97796447cadbafe9a3cf59fd5dc2c2e1cb"
     },
     {
       "destination": "词条/Levy-Ito-decomposition.md",
-      "sha256": "7da2d4662eecba9a5890c668ebb55e3fd1dfbf6aa3c6b25f4256139dfd799540",
+      "sha256": "48dfefcb8051ec66941c0c5ca9dc77a883724b548e6c86c402d9b0298e9b25d0",
       "source": "词条/Levy-Ito-decomposition.md",
-      "sourceSha256": "b6be06608d5e44fb41205a5e49a4da628676a0dcb9d787011df70b7d84c68311"
+      "sourceSha256": "a51103f980aadf4c191749d85fac8aa0ff27161d80c129b17ac0a83b5289d6c8"
     },
     {
       "destination": "词条/Levy-Khintchine-formula.md",
-      "sha256": "65a70aef5473756a6e57b27e03d9ef04c691261be7abc5233d8c031656dd370f",
+      "sha256": "a8672fc20e07b7f17422490bf88090e1da421dd75c7550ec6c77515e83f3ee7e",
       "source": "词条/Levy-Khintchine-formula.md",
-      "sourceSha256": "2b29c665fa4afd222aa10fdd4e85df5e9ab3544790c4c70b5110d8a4282aa9c0"
+      "sourceSha256": "cbe1c1f2316d7e160775ad3bc82d163bdd24497692c3e2e62cfaed576d619093"
     },
     {
       "destination": "词条/Levy-characterization.md",
-      "sha256": "e1bf1030b7de7f20c1e17c8fff9fdefc3064bac4ae748191b784e9f5ac30743e",
+      "sha256": "a2f0bd929571501f12996708e66a893924055d87a92608f32ca8d66064591168",
       "source": "词条/Levy-characterization.md",
-      "sourceSha256": "60a26745f0f4911e42342ecc3fa196f631c7649b2f5a4b58b3f28a485a4c4c79"
+      "sourceSha256": "269647075eda82872092c9ac0e07fbca9981647ded42dbe2653bc320df8335e8"
     },
     {
       "destination": "词条/Levy-continuity-theorem.md",
-      "sha256": "52221309b69f7a8a36cd82d642001587f02f18869b2d38793c1e1ed857030e1a",
+      "sha256": "d39fc2818a985cd392f61354ef299fd058f29962d930c5689e1b4b63d99652a5",
       "source": "词条/Levy-continuity-theorem.md",
-      "sourceSha256": "a686c20988c0507a98d2d5e947fdb19d5b78af216e6c6322425dfd9a579edd5e"
+      "sourceSha256": "bc607513d0249ddfdbf9527b2db0d457f8ce7ce64edd9f38c628ef6521314c28"
     },
     {
       "destination": "词条/Levy-driven-SDE.md",
-      "sha256": "ed6b1b3c6ae3192e9d3fbabd7275acb3a913944de123d3aada3b3be9c3704dc6",
+      "sha256": "e0bf1378c9e7c73afcd57e114fd1ac6da91d8c844358e263656f4a26db34c1a5",
       "source": "词条/Levy-driven-SDE.md",
-      "sourceSha256": "c18f0cfb51c36eb474fbcb444b29263ce040fe52d13ebf18db635930c351afe6"
+      "sourceSha256": "02fc48ff8ed3ff213573dca37a693fdc36de869bcbcaf91a986b5702a0bf4963"
     },
     {
       "destination": "词条/Levy-generator.md",
-      "sha256": "d25879eaaafc8c1595dfdcbc4e8d7311b8d4de6b4e0cc961d74ba85baa2e632d",
+      "sha256": "d679a9ea9446c4967c54bfc042b6d4a8657d4834752fe723b5d0102a210502bc",
       "source": "词条/Levy-generator.md",
-      "sourceSha256": "7cc066cc2b978c6494baaafd43d9d63a4f35f193b5424bd33a65bcfddae703db"
+      "sourceSha256": "1798ad572d28b75e209e2c470e0532c1b325abb83f6e8450f7ac1af168de8ba1"
     },
     {
       "destination": "词条/Levy-measure.md",
-      "sha256": "63cb9ffe85d89c1ffbba434ff7502251269908e8120686092e533d10cc6c8f04",
+      "sha256": "caf4ecf7f281d2396d719b2fb77b695c3f16800fde531595b630544501ca4ef0",
       "source": "词条/Levy-measure.md",
-      "sourceSha256": "15cd97cf4bf5684e9d85a519a57a548da68d1e2aaa52fe9a33ad64ad27245486"
+      "sourceSha256": "048e17431e74af111e052d68ea6eff426e8d845e9ef2f7ed5fda9b9e896be021"
     },
     {
       "destination": "词条/Levy-path-variation.md",
-      "sha256": "aa05fb345aba38a7203014730b2d9c73e710216471af7131f8b2a49e29d2a070",
+      "sha256": "699adbc38dfcee47f2252b56f8ccf1752a85fda4fc53008e7ae04bc379c47166",
       "source": "词条/Levy-path-variation.md",
-      "sourceSha256": "c21d2550ec4356159a60e899aba51d1c81545dba0ec5160b7a12da89d031e4af"
+      "sourceSha256": "bfdb08a6c1456ad26ade89fb7b991ae7da467f011f19b247b655ef33d57a7345"
     },
     {
       "destination": "词条/Levy-process.md",
-      "sha256": "edeea57ce503acc6078fdfe4e9683472de35253f86c27af473dd719f89d63594",
+      "sha256": "236466d8b833628775a6e0b78d3b60374d5c80937294bcd70cd2dce5f0c128d5",
       "source": "词条/Levy-process.md",
-      "sourceSha256": "99b81eb917ef2c60f0634bfa6f7f1aa8b4119c58e028013294a1a78c3a16a077"
+      "sourceSha256": "93a700a75c30628b37a468633099d8858f973e98a75ecfa0cca734c2682d5cc4"
+    },
+    {
+      "destination": "词条/Likelihood-function.md",
+      "sha256": "6d3554fcb92564b4e8e2497c94c3f441ecad8b83509eff7dd5e9ec9d5fc7d496",
+      "source": "词条/Likelihood-function.md",
+      "sourceSha256": "36b95c4120997da530d095e2a199dbbdfee7d6a797a25c61e35cd5419850365d"
+    },
+    {
+      "destination": "词条/Likelihood-ratio-test.md",
+      "sha256": "b2bee613d98d463a4f0ddd502af9fd500b43c904e73a9ff6dce95f0b0849d20b",
+      "source": "词条/Likelihood-ratio-test.md",
+      "sourceSha256": "779fed1d336ede4eb6d9fd2282db5f1d1893ebbf8fa02d5587193f4df95a73cd"
     },
     {
       "destination": "词条/Lindeberg-Feller-theorem.md",
-      "sha256": "488139050a6c5a9cc68fe8c24940cd71fba9d5692154726bbf6ed3755b8e8abb",
+      "sha256": "e33cce20023fb17e5b85cfdb40d5aade24dd9fc90c1547aa15453911975ea355",
       "source": "词条/Lindeberg-Feller-theorem.md",
-      "sourceSha256": "8d4a7b64a7fae673df3c60243f68279a5e33fca84dc7b78f2cf504f83ee369cf"
+      "sourceSha256": "152931bf0ec041bd46fc8ec088ab62c650fc0735bd9e6a9f7132eca3740f924a"
     },
     {
       "destination": "词条/Local-limit-theorem.md",
-      "sha256": "bf233d4911050bc52e61e5e34e15f33caec147e58f17f41b8a008fec94cfb454",
+      "sha256": "94b21a7b202660a63ed13e234abf8fc8d67cf6ee5238dba661a934a3f864c2b9",
       "source": "词条/Local-limit-theorem.md",
-      "sourceSha256": "3680034434276d29ad000b73784f6732998715939c1fd780be45cc62922fcf48"
+      "sourceSha256": "21e34db14cb4d970cf547b5c5f366e61c660dea672b6bc321c9dc4cfe7114eeb"
     },
     {
       "destination": "词条/Local-martingale.md",
-      "sha256": "53ae431bbd586cec02c54d1381ad4b112ddf3693ae53407cf64c5425515c3f18",
+      "sha256": "4d58a692b44a393c181c94fe218f12a54fa365f0b808673ab0d031ed0c8d3ead",
       "source": "词条/Local-martingale.md",
-      "sourceSha256": "cc5e707a3763468e53eaa38e132664901d40705c307fc3cf419af1417d3bb937"
+      "sourceSha256": "80851c9a32e088b334db781fe3e66683d31f3ff16e5b520a9238dd4c058942fb"
     },
     {
       "destination": "词条/Local-time.md",
-      "sha256": "31692ef510194e62844efb08b6a57dd1e9ddf1139afcfb42b9bacc9d8aad2ac9",
+      "sha256": "13b9191cbdb521974c1b68a094e841580e204a91696b27a42e2edb408234542f",
       "source": "词条/Local-time.md",
-      "sourceSha256": "db23f707bde6398de4b226cd1e3be8db77442069cd962999beb9a43033e15ce0"
+      "sourceSha256": "afb040bad6f86d44e945f36827323c099bd4e2d36ced211add811f9707541f22"
     },
     {
       "destination": "词条/Lp-completeness.md",
-      "sha256": "07e6c488ca24f24dc3bb4abe4ad3af7365f09743edd6860216dec3d2105f7719",
+      "sha256": "f12391b27e63b45fe41ff49773f0e909e95d92f7dd084098d0a6aa13d9542008",
       "source": "词条/Lp-completeness.md",
-      "sourceSha256": "97162e5f86a9e551ea22204c9ab46c92c61c717a83c497f461981cfc48d631ed"
+      "sourceSha256": "9efbb4c8bbc283e2770299999bf46291de300021f0df5575256a0e9e1c74a057"
     },
     {
       "destination": "词条/Lp-density.md",
-      "sha256": "aa9b7bfab16939de367e567ab76434475adc607dfece1ff7a82dd7831c630549",
+      "sha256": "8a53bc0e5bfdc039331a01b76de517417abccd21f0efcfbdef67d759a701d467",
       "source": "词条/Lp-density.md",
-      "sourceSha256": "6f85a55cb3a36e86d5466f8c3fad69b0445b52b700c41d33803c344a3715d7ca"
+      "sourceSha256": "dcef094f7d4f2742ef5ab1fd78281aac542ab15d46cc3a4bbbc1057162e5ef01"
     },
     {
       "destination": "词条/Lp-duality.md",
-      "sha256": "fd623e6d019d868865b819be2a9862ba62ef44bfbd48a7fb4304f6556084e98d",
+      "sha256": "877b4a9a66611994c091ec86d8e05d7aa63e5181b1e8289cb9fceb8a4e4285c8",
       "source": "词条/Lp-duality.md",
-      "sourceSha256": "59636ad801e3702202ee594647d9bd26dffdaa67a77636b693cb9702b46b33e1"
+      "sourceSha256": "9cf0157e701f7a7e124144c3e5d2716fc52a395580e13f8ea7a209ab9bc38c1e"
     },
     {
       "destination": "词条/Lp-inclusions.md",
-      "sha256": "f79230bf4523ce4fd283f5f3e7f1fc8e78e95564b8e7d3a0f8973a3191afd008",
+      "sha256": "5181f6bd2e3c2603b921a85773c7c1cf8bb59f52903752ee090573eddee0b522",
       "source": "词条/Lp-inclusions.md",
-      "sourceSha256": "657d18a17d29c2980ab1c2200b81202c415cadee4d770226b877b18d2c3b1ef9"
+      "sourceSha256": "60a11e327b21faddeb7fdadb17e8df438624bacccd5f3ec0565449eb213bf957"
     },
     {
       "destination": "词条/Lp-space.md",
-      "sha256": "17f284833784d0632bcd1280d9bfac3979334339ff7ddd9523a15a6ed97415cb",
+      "sha256": "02c7db222d26f7db3aa02a93563d4e58f1eac7e5e30da39ad86ea230b595e27d",
       "source": "词条/Lp-space.md",
-      "sourceSha256": "53ee759fd25a494dabb5ebb1a45f83f2af152339bdf84c1f5352a8f3f5a51a8a"
+      "sourceSha256": "b503258e68298ec32984b99dc073ff72191399861f4959aed1402337f23f52a7"
     },
     {
       "destination": "词条/Lusin-theorem.md",
-      "sha256": "5fda55da0aa6c3d09404825cd90aa026b221782402e47aeca1ccec5732726686",
+      "sha256": "674bcd863bb7440463f32821ced4f5981355ff417bf78d349da4daf59173d529",
       "source": "词条/Lusin-theorem.md",
-      "sourceSha256": "baa80fc556ce0f770d2f8e16e87d5d3a24b465895c6ccd5f04264eca995bfe74"
+      "sourceSha256": "160a7828c51836d77a1335ca6ee5b8a19b20544414e741114b19f47dcdce77ef"
     },
     {
       "destination": "词条/Markov-chain-convergence.md",
-      "sha256": "30a2c72b59d2b06350a3043f84cfb1e1a5ffb5b69a19c2b2ecb6be5c212a6908",
+      "sha256": "2ce81111f59f1fdf66c99ee9a1b897eef2ed840d0249ff60cbc806cc56304fdd",
       "source": "词条/Markov-chain-convergence.md",
-      "sourceSha256": "cd8fcca64f09a4b9c68e8766716ef3fdf136e8229863a7fb46a7399412fa28b9"
+      "sourceSha256": "f5fed0fb73535da56fb61a3d9d9b9ff540155de5cf7273bc79cf50c462b88167"
     },
     {
       "destination": "词条/Markov-chain.md",
-      "sha256": "926902b386220c5f5cb2302233ca28e178f18e963fdb8e1a72f8b518ac0bc10b",
+      "sha256": "cba3833a688be18900ade35699be6d959dacee1866d6cae6ef6590e815897f0b",
       "source": "词条/Markov-chain.md",
-      "sourceSha256": "f10c32ec5053472c6ec213c4478bfc8c8e5665004b1723428dab5f266c8457f7"
+      "sourceSha256": "1b37fa957ebde82885832f4b1761170bc609185bb2d4a307946c10eb8db38810"
     },
     {
       "destination": "词条/Markov-inequality.md",
-      "sha256": "cf7d8f04c71a8f401b279c7b1dce1fe67eed52e84689d2aaedb16d4d3ea354d2",
+      "sha256": "e56dcd7e9504f5acfaee5235d59b0d43bddfce25defce5d349e6d118d3bc65ad",
       "source": "词条/Markov-inequality.md",
-      "sourceSha256": "06256eb2b1fadf6df3f138f63d13fd9aca164527e3cb5bfe2170c63bf037c733"
+      "sourceSha256": "cbaeebe29409372eff4e73c463d2980638e1062b550e2cce8c252533570f978d"
     },
     {
       "destination": "词条/Markov-process.md",
-      "sha256": "9f8b8cd0ebfdce9c2dba768ad7e31ff455ee4b83f0af205e524ead8d37c67a87",
+      "sha256": "37e98304e430a09aca6546cbbb0afb08fe6e5a22108f3a72386da21e57ff007e",
       "source": "词条/Markov-process.md",
-      "sourceSha256": "554242799c84d464399fc4513c4b13edcf48e4dcba7c4059121a7fc1fffe7e16"
+      "sourceSha256": "d813916408e9e8069eae310319e826883519034323a727bfd6c4c3eeac0322f9"
     },
     {
       "destination": "词条/Martingale-central-limit-theorem.md",
-      "sha256": "0e9acfc5c6462e35e88866ee32817595cf65044a83889df1a2806bfa9734e386",
+      "sha256": "312b2db4ab06116ee5cab5da8cb4492659fd746c68de8aec623e0637a9025aba",
       "source": "词条/Martingale-central-limit-theorem.md",
-      "sourceSha256": "c94958718bb1d535666041720aaf05943aefd816ba2f1b0670a0311c829bc447"
+      "sourceSha256": "f02bfea2d013548c4067cdffc8f9f9ac7a8810ce2d5cb34b8765f81ae276e05b"
     },
     {
       "destination": "词条/Martingale-convergence-theorem.md",
-      "sha256": "141fbd2234668de2ba52b56f7a02c9e71b8eb9ad7be5b7ad545fbb0f11dfaf69",
+      "sha256": "d534e44990dcba34def25b7a014a4c9fadb9b24dbd7307e2428e2b6ccb2ff356",
       "source": "词条/Martingale-convergence-theorem.md",
-      "sourceSha256": "55e448ff149a1fd65a626e870ce7cd8af25386f18d0a8afbd8d5d756c4e41cb0"
+      "sourceSha256": "a726144fd60fe47b20e9fcc4c75cf8e1d968455cb8bafd1f76a0eb220f230384"
     },
     {
       "destination": "词条/Martingale-representation-theorem.md",
-      "sha256": "e3e678f049071c8d44d0bed63fee63bb0105ebf41a1dcb7271e702f9d1fb5b3d",
+      "sha256": "0eb53018e067e62e8c4094f7139ce757da303dd822a145ac01fbcde8b3235f38",
       "source": "词条/Martingale-representation-theorem.md",
-      "sourceSha256": "03b79e549ddc4f2163a43f524df56758d65f5f66f3f53fbf59d24eb74e7aa976"
+      "sourceSha256": "0ea8aad6833e7300da119c22e38f725b8d26da6cee7c6e926739a945d4c24e8b"
     },
     {
       "destination": "词条/Martingale.md",
-      "sha256": "c9b2b5f9326941810dc7c1882ec9b0c54cf9dd591c33c9c192d4e93c9e842cca",
+      "sha256": "c7c8c611387e3b00e831cd98b4de8eba68e9c8529820ef9f675c270c1c4955ee",
       "source": "词条/Martingale.md",
-      "sourceSha256": "87c1c3eaafadd4c578068a94ec01beda18aa8c793a9a2bcfd4b37480bc087c47"
+      "sourceSha256": "0e4e417b21dc3ba20c30545ef5be1d751f1b5f94cd123ee02784386297d29da2"
     },
     {
       "destination": "词条/Maximal-inequality.md",
-      "sha256": "7e4d09336a25f2fc3f41e9726e659af0a99793f3639378c2f6adac6ae1def5aa",
+      "sha256": "7e0b31f35eac20420526518763a4161a5a978bd7e6bd4cf7a24eeb78284d25f8",
       "source": "词条/Maximal-inequality.md",
-      "sourceSha256": "38d1ad2d451fbeb1ec40ba1bb5089c76aa8540b7c9ca97b0fc7e98e5ac4be68e"
+      "sourceSha256": "6c5e5528d10602d1dfdc389d99a04735395f793c54f62a099b4746a8b1d91335"
+    },
+    {
+      "destination": "词条/Maximum-likelihood-estimator.md",
+      "sha256": "6803818222d2c6c6ec5260021e4fc76e94e60645273f4a07bf182f57ad57a5ff",
+      "source": "词条/Maximum-likelihood-estimator.md",
+      "sourceSha256": "cd486169fdda5777c51f4428e0245842b76c59abdb14f2fd768bf186202828b6"
+    },
+    {
+      "destination": "词条/Mean-squared-error.md",
+      "sha256": "a629452f4bf1585c9f7d567709563469d432f2e7dffec3ed33d80489f000605b",
+      "source": "词条/Mean-squared-error.md",
+      "sourceSha256": "113a1052b81f6222e794a781951f4fc43d5e0b1084c8dda624ab52db87283b8f"
     },
     {
       "destination": "词条/Measurable-function.md",
-      "sha256": "8f85bb9b517a1dfdb6fd025b1a830f0fbff013826958b88f9fadcef97e1e5a23",
+      "sha256": "5215c9a7c4934cc6be122f0219a47ef1e57dea605be460f3d7a59ab68887781e",
       "source": "词条/Measurable-function.md",
-      "sourceSha256": "096a3aa3cfd6287a182ca59147eb3ed4e10991edcfe3d20d1e3627da2f672f92"
+      "sourceSha256": "8366ef4496ca626ec48ce3277a10590168ced9ef4b43f52ce10f26bb27d2a465"
     },
     {
       "destination": "词条/Measurable-space.md",
-      "sha256": "bed5f8c57edb9bb65eb66f4db4afbd6f325552650a2300710aa94078a1b8d163",
+      "sha256": "26e898f19ddf7f9be97e43b005288e15b9e05ce3ee827fe9f78350ddb2181c28",
       "source": "词条/Measurable-space.md",
-      "sourceSha256": "362a85f099fe8ccbac5da6f9d9e3b5a3e3aa7e25c5e15dd7590ac0bc1ee470bc"
+      "sourceSha256": "7cb8c1061670b559762559b3d2a94cf7056165a56a23cb2566bda71e444399e6"
     },
     {
       "destination": "词条/Measure.md",
-      "sha256": "8b499ba950058d9ffa8d9dc35a63f80999c31c761fb5eabe5db76632ff45902f",
+      "sha256": "a7c1f78a9fa1eb193e3346a2f6732e7870fc5a87273b7f48cdf1ba372c10dc23",
       "source": "词条/Measure.md",
-      "sourceSha256": "c7164ef62855de1ec4117664f6fc44ca83ff231a75b5f50d9de6ca8608c432bf"
+      "sourceSha256": "b1ec6cf48339565fef1f0e8f056bb0f24c5b8431a87e6dbf36836874eb7096cd"
+    },
+    {
+      "destination": "词条/Method-of-moments.md",
+      "sha256": "ad677d6f65767ebe132343533adeadbc35c841c0050d5df1162a504c5bfd7226",
+      "source": "词条/Method-of-moments.md",
+      "sourceSha256": "b564c6c24380cfaa554c575901146d830478d5b7f7dd21ed957d803e3294b640"
     },
     {
       "destination": "词条/Metric-space.md",
-      "sha256": "1f05da95b87dbe26f3172d8237adc035fb05fc402eccccfe6cc883976be133a3",
+      "sha256": "25b1c04c23e993d39d7fd153b48891c7b5ba103ecee77b660663c58bd500f458",
       "source": "词条/Metric-space.md",
-      "sourceSha256": "510ed4b80ec8b894d8fcf32a499733377148245736f6ca788d73ed815e5edf23"
+      "sourceSha256": "091fbe1d40c91ca78e9bcaf2279c40eb3ebe282677fc2304271689fbed4728b5"
+    },
+    {
+      "destination": "词条/Minimal-sufficient-statistic.md",
+      "sha256": "95bab5f0d8c69ff839186587958d5732c538e4f52055bc08e5bbfe98d474a353",
+      "source": "词条/Minimal-sufficient-statistic.md",
+      "sourceSha256": "89af2270de43cd342be67166e12ea5b0e9ab2fd2ddcd965c7df9583438e34df5"
     },
     {
       "destination": "词条/Minkowski-inequality.md",
-      "sha256": "d0f0a8d5d1a9263d1f8ddc80a9311922f3b45b79a62c8b5603fe72bdec88ff05",
+      "sha256": "48fc44ec403be7a53c2fa0359e684c32cae7fc4c091f9a412fc41d9cefcf061f",
       "source": "词条/Minkowski-inequality.md",
-      "sourceSha256": "4b17652e724a142890d0ce4f531e1f791974dd319d5283c7fd5b070a948e1fd4"
+      "sourceSha256": "b09c9dde1e67a12302b7f543f19a6c36e39b0f6fcb17fde33587934214d28c68"
     },
     {
       "destination": "词条/Mixing-processes.md",
-      "sha256": "18b32e3706467c9529112666ba2d1333d57b5d41d4c6bc5f0d99ed4eb4cf963c",
+      "sha256": "f6d6a67977029f6c3d9c6375c96d06154578ce0582c05ac9c6cbd41fe695e5b1",
       "source": "词条/Mixing-processes.md",
-      "sourceSha256": "6d95213bc9bc89d50c7a969ae77025aab0993c5fb2981f441f6f5d7466e3f5dd"
+      "sourceSha256": "215088d07184a3ced3929322427bcedb63387d87f81cc56cedb665a47d62e20e"
     },
     {
       "destination": "词条/Moment-generating-function.md",
-      "sha256": "805d01614731be5d9ba694d28bb5d222574fb3dbe96afd17a7da030278cab4d6",
+      "sha256": "03f266ccdd1c4dfa8214fca820e77a009b846584b3c321219bd3579636cc30ed",
       "source": "词条/Moment-generating-function.md",
-      "sourceSha256": "f6eb70d0cd4fcaf082015a0e01bf81e772c5a42657a5eae62d476a3e7665d991"
+      "sourceSha256": "31ebcc2f7bfbec5b7f415245f998021d4b7ae2267d893a16a74190b81cb7143d"
     },
     {
       "destination": "词条/Monotone-class-theorem.md",
-      "sha256": "1d377ae441e96516bd49d06267bf52eb96efcef54a271b66973d809d84631548",
+      "sha256": "1a4e8bc9a256a363f16f06f174ab7ed13ce86a827aaa1fc2a86099a3b93b9fb0",
       "source": "词条/Monotone-class-theorem.md",
-      "sourceSha256": "0c1f3dce525789fc25e246ae90f11cb18369e6e987a5c0b2ec9720aff778ea31"
+      "sourceSha256": "0e651a604999995b60d49bb2b36b040cbbe4987008227b4abbea279349481323"
     },
     {
       "destination": "词条/Monotone-convergence-theorem.md",
-      "sha256": "28ebceacb44f4c3052de6fcde3083952da28cf10fa9b9206b496cf5fe5b69cc2",
+      "sha256": "9a719c7c8c89ea5d976a41a529575bd23a253812e2742a418011ffe060969e0c",
       "source": "词条/Monotone-convergence-theorem.md",
-      "sourceSha256": "45415e80dac651f1e18e66b29261889c2d9d08c4b3238ce8fa3bc8eff947b91b"
+      "sourceSha256": "db9700d818fa8884b57b7980359b4bc511c69c67db1391ed3ca668af35bbe5e3"
     },
     {
       "destination": "词条/Monotone-function-differentiation.md",
-      "sha256": "c30847af2b249e77a6592e46163996f7cb6a5f9b46caf51067ef33e07e3813b6",
+      "sha256": "1527633ce1a36bfbbe21a421cd4803b5c9785e644002bd690e6e01853d654300",
       "source": "词条/Monotone-function-differentiation.md",
-      "sourceSha256": "87114b96fe8d6e16f6e6f75e75fea16ba5dd4b6b53c375392d795a4968c0bb76"
+      "sourceSha256": "3b0d4f331eb2773e4a713874e32f1550318df7ddb21757545edd033122efab28"
+    },
+    {
+      "destination": "词条/Monotone-likelihood-ratio.md",
+      "sha256": "45cf60479b42ae83119f789a2e8e88afea62af371566324d3df68341161e7d78",
+      "source": "词条/Monotone-likelihood-ratio.md",
+      "sourceSha256": "982af72b4ec46ea0da94d38941c250793c14683f8dc96c17c67ec054222e46f1"
     },
     {
       "destination": "词条/Mutually-singular-measures.md",
-      "sha256": "ab81ed578bb2ac64584aafbd57931eb5c7ae1f06936a0d75a558520c8e4b1516",
+      "sha256": "c0856fa14c756a096ec056cb457ead55e24ed060608c5ae5dc045178bbd47749",
       "source": "词条/Mutually-singular-measures.md",
-      "sourceSha256": "541be5d0ea229071c50157c99c43b01457174845b6c2b9b7c8f037ad6a85c95c"
+      "sourceSha256": "2bbf609942c0411bf9eb971479fca3bfbbc0b7b0164672bd22bc34e07defa834"
+    },
+    {
+      "destination": "词条/Neyman-Pearson-lemma.md",
+      "sha256": "5bc04a1ffa004b50734c4245fd035bdf64a663cb783db1d78a47bcab1b24368d",
+      "source": "词条/Neyman-Pearson-lemma.md",
+      "sourceSha256": "5500d46dc84e25a349e208d0ac9be3b4fafc4fa15439943fd31c2a5fa4cc5157"
     },
     {
       "destination": "词条/Normed-space.md",
-      "sha256": "bb7f898350f61ef56d1a47800d7f65a5c35b842dbed354dfc23297d36241e9bf",
+      "sha256": "d72341f7b34b3f38d205276a58e5dbcaff9eda55bd62ccd23bad147b41fb2be3",
       "source": "词条/Normed-space.md",
-      "sourceSha256": "72fbdd107c84a672085ea5e111561695c3ba1ce4b06c8c3f8cdec488c6ee05af"
+      "sourceSha256": "5883544b378bd01a9fb8e6d5bf21b3be984f5f9a450a8636b638a888ca9373ca"
     },
     {
       "destination": "词条/Novikov-condition.md",
-      "sha256": "9a8da5290e2b984add37e366b619358f0cf267a179257435bab41671975b2723",
+      "sha256": "0fbb14673350af5a26b71a07bebec2b40b5e38b27176121e060f9a5bea08e170",
       "source": "词条/Novikov-condition.md",
-      "sourceSha256": "3e833b76285b74324d99755aa245bdca40895c4d970f79808613501472c05170"
+      "sourceSha256": "f644d651cd0178453b48d739db14cd961536b2ee7cc9e4ba603c3cbc4e883147"
     },
     {
       "destination": "词条/Null-set.md",
-      "sha256": "7c9af08ff2279e68fdddfa7c25cca77c44fd3792db12d68946f4a3d519ea34ca",
+      "sha256": "2e65e232112cd8aa8b7df826fcee35e20ca8ffbed5c05b0446013421d90ee1a8",
       "source": "词条/Null-set.md",
-      "sourceSha256": "050b88827e0a12f1deca6ae43ad4b9b11edf518ab42b21c84c438709ca47c0c1"
+      "sourceSha256": "9a8730e87ab808a72e5e999ea66b3d6903aa6914112be782e1f41a911e647426"
     },
     {
       "destination": "词条/Occupation-density-formula.md",
-      "sha256": "6a7db07daa99f007ca6ce6684eed0323ee9fb7ed9fbfa610a30e50238e10423a",
+      "sha256": "bb550322baac6cc79a4d9d79e57fa03dcc3bb63c131aca130aaf16421ce7a515",
       "source": "词条/Occupation-density-formula.md",
-      "sourceSha256": "787eec997969b81d4df61ba098a8748d98d336f502f89436b795b33c8ff1869b"
+      "sourceSha256": "7dcfb3e1f98976272de3783310742a6f137c673c15395e3c7c87a41acba3005e"
     },
     {
       "destination": "词条/Optional-stopping-theorem.md",
-      "sha256": "8c7a093d40e4898b684df8fe571accae73b04688c1937902b67fd9af5330551b",
+      "sha256": "6e8850f2d601973f82f7dd59ad5f77f016df52fbfecd0a3edb9a47ba0fe0281a",
       "source": "词条/Optional-stopping-theorem.md",
-      "sourceSha256": "8bbe293e07f01a93b8b039c80847977c47e2ef4da5afa0398c81b68efae0aab1"
+      "sourceSha256": "d46b91c39a9de18193a9eb44914c161845d651e06085a553713d9201ffba12d0"
+    },
+    {
+      "destination": "词条/Order-statistic.md",
+      "sha256": "aff8a2a70688b140edba1b2662da8262f221d4b73412f83595fe0660931d0f7b",
+      "source": "词条/Order-statistic.md",
+      "sourceSha256": "4da88079cd1d72cf03c0f1d1fa2206cb2179464249f20993da5b00446154a9c6"
     },
     {
       "destination": "词条/Ornstein-Uhlenbeck-process.md",
-      "sha256": "5a237676334b2053b3eefa60ece25bf432b4197e2040b71a64ba341414f47fc2",
+      "sha256": "fb2c8d3369db764451757cb138b5fcc424c227151c4ec6f799dda01cd6ac82e1",
       "source": "词条/Ornstein-Uhlenbeck-process.md",
-      "sourceSha256": "90f2b2bb32321239e3fc421c06a9eeb38ff454ae4acd3c9a637ed9142f64826b"
+      "sourceSha256": "af41817adb5b79d9f3883576792f046179def899611e70110a22691deb14b923"
     },
     {
       "destination": "词条/Outer-measure.md",
-      "sha256": "fd2f6a41b89f7697e0d6378ef89c9f94108e66f4071f58e0e5671e47a06485c4",
+      "sha256": "4a204264d91bc2d6acc16ebb7cbf7113558fdcc90d1f3961f9dba114e62315ce",
       "source": "词条/Outer-measure.md",
-      "sourceSha256": "e5d0de9c2578be3052d20de0d09b2a3342fcd9952e1d48c96b4c1f69f2dcc3f7"
+      "sourceSha256": "9f7a3cc21a1ff6c24753af056ae1b5cd72ba009fee8f1f6f0165fdb3d0327189"
+    },
+    {
+      "destination": "词条/P-value.md",
+      "sha256": "92392665e131aed81932fb13f5b2f2c506dfe76323dbb7ae7038cf2dd2bc6b19",
+      "source": "词条/P-value.md",
+      "sourceSha256": "bfe1404a3f191b5953935d173b0be8dc05d6fa3dc6e9fbc938a4067bb9e6dd6a"
     },
     {
       "destination": "词条/Pi-lambda-theorem.md",
-      "sha256": "807f2c4449514248591436619d57bad7937e890eb716249776ddfb57beebe9af",
+      "sha256": "1c431bf725a93e88d263b8833eb00c8609e881d9fbdad3bb9663a7ad656979b5",
       "source": "词条/Pi-lambda-theorem.md",
-      "sourceSha256": "5110a8f975f298e9503debb9c0b387c2b04013ddd6415442d497a83e4a74eac4"
+      "sourceSha256": "d2e89a98e9ad8a05595926bd8a674c83485da40e784dc47983aa027cba6fe088"
+    },
+    {
+      "destination": "词条/Pivotal-quantity.md",
+      "sha256": "77ada2f4626ccb9d17f5aed342acfbb5345fb4ca3d652f82c8b850beaf692ac3",
+      "source": "词条/Pivotal-quantity.md",
+      "sourceSha256": "35249b43e9f283e6ff48aed82b7276a892d150038480fa01394a4a1f8e0a7552"
+    },
+    {
+      "destination": "词条/Point-estimator.md",
+      "sha256": "d19f35d74d58514a2a47a3f9ad9186bb6bfa15ea3aed886732dd96456f695fdd",
+      "source": "词条/Point-estimator.md",
+      "sourceSha256": "1eeef3e23b694b057c14a5190e263ebcff517becfd39302352693c668d9cb350"
     },
     {
       "destination": "词条/Poisson-limit-theorem.md",
-      "sha256": "9cf4d7d4e1b215e812bde5bde1201d2c56ddc24e431357ea3b6fc4384d58c174",
+      "sha256": "2dc6dec325e78328cf53a2a9ec503ddbca1a376fad86a9239be62148ce3877e0",
       "source": "词条/Poisson-limit-theorem.md",
-      "sourceSha256": "2b12e486ea6f107f2f63fb857bb61b0d7d14d1528c614247287259c27624e191"
+      "sourceSha256": "a28c1dd9b559aabc829781227dacdfa7af404bf9405b0b7677d998ad7301132a"
     },
     {
       "destination": "词条/Poisson-process.md",
-      "sha256": "df5ef375241ca7bcc03fae9ff2d93821efc6b1e0d75a1394af0d0e4357dcbe6d",
+      "sha256": "742fb4dbc98286491abdf70ea7ed020213bdfdc6b1a8981820dc8a63dbbd9c9c",
       "source": "词条/Poisson-process.md",
-      "sourceSha256": "a13765114ab5656100a8ebdac73f98405983a46fa33d6f40da7bfe80be4496cd"
+      "sourceSha256": "6018b9989f46a8ab915a0cd53ba82539d725b0b814ad13be50e90d7aa491998d"
     },
     {
       "destination": "词条/Poisson-random-measure.md",
-      "sha256": "00f73527040132bee3e7e89f721e49a4cd98fb8dbc21724baf81d37e231471f9",
+      "sha256": "3604dc1fd23effae5d18a4613399534f67fb421dec220e00812f71cba24635cb",
       "source": "词条/Poisson-random-measure.md",
-      "sourceSha256": "194eb28b36c43729905c073174bca7aad9ddd5948e4bde38a83db200d5737883"
+      "sourceSha256": "658d94b4de1dac916e9f9c4522de09c8c7cff34bb46a76a13fea9b092374df3f"
     },
     {
       "destination": "词条/Polar-coordinates.md",
-      "sha256": "929ffadc239a479b9ca45c3384f73a598f43a6f03b9ffa46bb48b57c1435ac38",
+      "sha256": "c93714b057cb4affac9fdb309bc71890ad73d5da7e22e3acbdd50e3cf092696e",
       "source": "词条/Polar-coordinates.md",
-      "sourceSha256": "d0275db49b8f74cb16cfed50346dfad86bf81abd2cafc63992aa6330c5b651e6"
+      "sourceSha256": "a8c59275c09d615f42c7923fd052673f9199e3bcb451f0b552ffc48690591f29"
     },
     {
       "destination": "词条/Polar-decomposition-of-measures.md",
-      "sha256": "ffe0f3930b67e5a928b6bd2fd89b72bdd157dcc61199ad8b7282affb5808b384",
+      "sha256": "d81842e4735cc001c626b0350050e74a29488165018d1bfe804edbef188b19af",
       "source": "词条/Polar-decomposition-of-measures.md",
-      "sourceSha256": "a6dd5da6dc6ea29c083358e595e28500c43da4f8b0dd78861d8f8e22a29cc3fe"
+      "sourceSha256": "eee6a835fcc7eccc4a60d64902b83b2404cb0cc94dc186e9de205fc3ec62319f"
     },
     {
       "destination": "词条/Polish-space.md",
-      "sha256": "d2be754b04ce54a585e6cf0bcd44ac917b60f4a320d343087769f1d50bfb56af",
+      "sha256": "e1095ae3646a5efc9bdb5d4914bb004e25d0738315ab627296a2328697a09e5d",
       "source": "词条/Polish-space.md",
-      "sourceSha256": "34e5166e3cd5fb8477792eec73d3260a88ef7135b0587a2369939004c25a61c7"
+      "sourceSha256": "c759f9253a83b75c1db46f5d1a556a506e0df47fe9f697d6eaaac0063b77c3b2"
     },
     {
       "destination": "词条/Portmanteau-theorem.md",
-      "sha256": "ee56759aab717ef79bca7f7e135adefa6d7c03e7b8ba01e029e042aa41164db0",
+      "sha256": "a6073087ad9ac5da211eee015a84c1bbb61a34dbaea592f9c9d88c609ba91c24",
       "source": "词条/Portmanteau-theorem.md",
-      "sourceSha256": "69606b4cd2cc2c654661375c49c20ecb9ced7a2957146f8edd4b7fed5ef647e6"
+      "sourceSha256": "312593897f98f310ddc18bd34c4cc10d62efe903c0921e462e907aff4adf8f8b"
     },
     {
       "destination": "词条/Positive-and-negative-sets.md",
-      "sha256": "4568a4d7703715bdd03e4cd295cf93487f6c675d3bf253a6ed5aa52592b5d83b",
+      "sha256": "f8653b9098d9056cd59b7a4170aeb21541c065757d74af02bcbd8baba4ff617d",
       "source": "词条/Positive-and-negative-sets.md",
-      "sourceSha256": "de644e953d6f3b2e94af6b4bd1f055b9b80e8e04c28be14d1a9f02ba54530a99"
+      "sourceSha256": "aeb69fd05ea516698b1c524db6372da720c6f797dfd9b86be4ee4b9af7d554a3"
+    },
+    {
+      "destination": "词条/Power-function.md",
+      "sha256": "8ed6c0b1496c4211bc39de69147fd3144087f7ac3869972138dc90ac50a1c356",
+      "source": "词条/Power-function.md",
+      "sourceSha256": "f5a81260808565837ad69efc80786ae23060da430dd4f640145fa08a458dd6c0"
     },
     {
       "destination": "词条/Predictable-process.md",
-      "sha256": "3cfd3a9d0a21d4bf02f043f7df89260714145d19cf122fa6879f80c54398ca98",
+      "sha256": "c0beb750fa79dfd15431783cbd2a4dfb19c94bfe719d8a894e84dd613de39aea",
       "source": "词条/Predictable-process.md",
-      "sourceSha256": "0a55116fbc6e34ee5d1e7ad608c0603bd4752402b88b9f248cec9cfab905f2ca"
+      "sourceSha256": "241e28af6cb70a3d9c83152ecfda0be6abf2f470b1e50f8346843d344671d75a"
     },
     {
       "destination": "词条/Predictable-quadratic-variation.md",
-      "sha256": "e7a9b152a5919d79a22b6f4397203657ecb9dd8f1f7dcc470168c7411c53659c",
+      "sha256": "9f0589fc1f3b08d7529b28011042544447c074e4baeac4cdb1aa578d7e0e0e73",
       "source": "词条/Predictable-quadratic-variation.md",
-      "sourceSha256": "a9da26bcad66ec4a366954a6fef6d750fa991ccd6c7af3962c5917ecba55ed3e"
+      "sourceSha256": "ac2c5650369c0ff45f4f5711cdd04333640967e15dc4622e8c5b249632a05a54"
     },
     {
       "destination": "词条/Premeasure.md",
-      "sha256": "2855ced9dfd78e7f5ff4c47ded56b888764531e91b7f6790b9ba9207cbe54ce5",
+      "sha256": "a7fe944a636788da3e1b0bc06bb736263bec3121148b475a457dddafb3ca1d02",
       "source": "词条/Premeasure.md",
-      "sourceSha256": "3a2e6eeb7b4d502410340923b49e0f8e31ad5fc3224dfa9f42c8d2be09876fdb"
+      "sourceSha256": "fcba56f0c57880a65b0ae734c5ed694b502aebef8ca24595a18be6b73cefff81"
     },
     {
       "destination": "词条/Probability-generating-function.md",
-      "sha256": "18f0735fd8a6d825a1ab78a17a4ee4d22a547d0cb8519306570796465430c526",
+      "sha256": "d33cd67a962ff8dd218a31d210b5aa17de1d1add7937fc1c06746d4972f85a20",
       "source": "词条/Probability-generating-function.md",
-      "sourceSha256": "9bfcfddeca63426314447e50f721075b4b31a59ce72921324c5a50f2bbcba507"
+      "sourceSha256": "41057f3d3a1d0cd6158f1346e05b2456a90b1478c285ddd9f8f10abf0793f5f8"
     },
     {
       "destination": "词条/Probability-measure.md",
-      "sha256": "f627932867f3aec415e51e0961babe62db22743734a1bb208d2e90a78d19b324",
+      "sha256": "48dac963f4e450017c8991d75b00e1add12f518b7e056c10b1fdc9d8d8974f05",
       "source": "词条/Probability-measure.md",
-      "sourceSha256": "583e8508f85bf51c1a20072fa69f534ab025dee7f036216b215298aef40661fb"
+      "sourceSha256": "4e707ab52a6c586d91cc56e98c728d65359aa45c5d31004156267412dd1c3d66"
     },
     {
       "destination": "词条/Probability-metrics.md",
-      "sha256": "1f215eb45df7349e22a31de3c388508f16cb9edb389da02826758cf56ae3669c",
+      "sha256": "3bf17810e570971bb65e404c3acab9b1d0ac7238da50d9e2228ee4cc56ae3cc7",
       "source": "词条/Probability-metrics.md",
-      "sourceSha256": "908b446a8dbb4c79dbe8723585afb05fd771202b421a1112898831311164c39e"
+      "sourceSha256": "4b890cca0377903fe69f4c82564c1e314d1ec45abbddb66f13504f87300391a4"
     },
     {
       "destination": "词条/Probability.md",
-      "sha256": "58dbd7bd4e5d3ff38a3aa5b3413e28eba6c7a2dc3bdf9fb3beacb5bedeeb66c1",
+      "sha256": "4678ed7a52d36272d9c65b7ab8931d5454a40e9d7f2ea8cca562213aa6a50ce8",
       "source": "词条/Probability.md",
-      "sourceSha256": "b1df07e82d62aa9223d3f8c4c231018f16bfdfd4b87d1dcfcccdab6fef75cbb0"
+      "sourceSha256": "e96ed97026d3123c603aa1774a7d330eca342fec561d3bdd516ad0bba81602bf"
     },
     {
       "destination": "词条/Product-measure.md",
-      "sha256": "0cef7968e3eb6a6cb787a61c67358aafe31f70669ceda7d0208b4da0249d3dc5",
+      "sha256": "feb79bc4bf16ed39896c8f61ffb7fbc9fd540687c26a54dd22e90218dd941bee",
       "source": "词条/Product-measure.md",
-      "sourceSha256": "10089e2bfb1a1ca994c2446fb9ef4453a81da5192eb5162d7c2a8e60e53717d9"
+      "sourceSha256": "0a16d70dfa139bf0cc1c7947af507455f830a50592ecd8bcfd09c1fa388c0a84"
     },
     {
       "destination": "词条/Product-sigma-algebra.md",
-      "sha256": "f16e96bac80adfc816d683870cd70be1b9d7f912af9741d9c2acdd14038f7a79",
+      "sha256": "4735210df4a35a208a9a37d3931b488e6faf0c69abfedfa4a9fbe6819823f4d9",
       "source": "词条/Product-sigma-algebra.md",
-      "sourceSha256": "695958fc110a73be273544689abafe3bbac0bcfbc1a887c07ddc8025fdb10850"
+      "sourceSha256": "5835e806469b48be4c7187e6db87e9d3ccd9eabd643dd335e001bf74a7ef8703"
     },
     {
       "destination": "词条/Prohorov-theorem.md",
-      "sha256": "fe5844ad5b2741428b171bc1e04ca9f2a76449f76b8ed38643de389d1ecee70f",
+      "sha256": "0233c612343921be50e8c7b4a92af5d6fb1baf1aaddbf560722d252f18d576cb",
       "source": "词条/Prohorov-theorem.md",
-      "sourceSha256": "6d738a96175e2368a1b5d91a9facdfbadedc01f7b4c2fc4f8f260a0c569f305f"
+      "sourceSha256": "223c0586cc130794a9f255549b0da873653c38a9dc448be24fa7b8330313e97c"
     },
     {
       "destination": "词条/Pushforward-measure.md",
-      "sha256": "5fb208390e519a5f4d1693e69dc24ab4ab64a0e252c8377b6d134d1d1a18743d",
+      "sha256": "245a6c7bd4b4a32405dbee6ef84ba4837ce01df1ff8acb957e17966be4ead3ad",
       "source": "词条/Pushforward-measure.md",
-      "sourceSha256": "d6d35ab48d22aad74277385821a4ed51c8b4b602e8f291b7c308c09c4cba8120"
+      "sourceSha256": "da9ac3fbec9def29289a9f7fca3bf80b33ec208d676a14eb3737dd7a32827682"
     },
     {
       "destination": "词条/Quadratic-covariation.md",
-      "sha256": "14f81fc17c01bb5fccba7b239f132973ce157008bbe295ce289b60b1414cc5a2",
+      "sha256": "37280d3302cfb5837e7a221dd6c0b99f55146925b27059ea22a99aabd929f2fa",
       "source": "词条/Quadratic-covariation.md",
-      "sourceSha256": "25e78a847b1c46c6f85bc29c7a64c9967d73b4d9436fef670ed4ee17eb9845e5"
+      "sourceSha256": "cc1147caaa2667ab6d30b4091f16141d109bb526a300bb79a31e5459bd1285a7"
     },
     {
       "destination": "词条/Quadratic-variation.md",
-      "sha256": "24008164d64902f3f93dfc77ecce6f98a6171b1c97450ee87fb2dbb088905f04",
+      "sha256": "3c6159f30948928795864293f92ca1c4e292c6e74f1c7c1dc4f3faf5cab82640",
       "source": "词条/Quadratic-variation.md",
-      "sourceSha256": "3d1c0fe3886aff00a3462ab4daea275a9346bba314109d2c128e8fb4e273cd7c"
+      "sourceSha256": "53c105f9009e5adae3b9b7cdb6a9c0f7f39df305f9b22fca49df99dd4a9b0724"
     },
     {
       "destination": "词条/Radon-Nikodym-derivative.md",
-      "sha256": "ef4436551bad5a2f898f3380ba2f2857db6ab06dc933d1847340c75b6e020c60",
+      "sha256": "b42e3781c8689523cf31158d1153345438381601d5225d040b0964add2a30750",
       "source": "词条/Radon-Nikodym-derivative.md",
-      "sourceSha256": "c10ee2b731d0a528ccb23945a3a4eb275f6311bd2fdb7c61f52b8106075fc8a2"
+      "sourceSha256": "33a00fe228cd6ceb549307a3b0ac070275e30cc743713c761038ecf359265b1e"
     },
     {
       "destination": "词条/Radon-Nikodym-theorem.md",
-      "sha256": "6d98d9c35bfc7ebb82aa235cdc950193633e049c906d8f1393796acdc4780aee",
+      "sha256": "8f43f183da34960e302e4a3531d69a9bd938e6e321062ee6a8988fd24953a868",
       "source": "词条/Radon-Nikodym-theorem.md",
-      "sourceSha256": "9c7b55e6613b868729918f23f06274e3963edeea7fa756affa4bc353418366ad"
+      "sourceSha256": "738c7b1b2017ca8135bd05b31a4d65aeaade5eba3b12ae3bc3fabcc840a343c9"
     },
     {
       "destination": "词条/Random-variable.md",
-      "sha256": "745a636081f3997cc8476d7dd0f4961a3ebc7b6ab3011b5008c529b7bf5b9e1a",
+      "sha256": "4b053177246d554e677e56cb2058a7e733aa1de65d0395a575439141945d4109",
       "source": "词条/Random-variable.md",
-      "sourceSha256": "7c181580a6978978c1d3a17cf53a6904a96b2e57041fa4f61059b97588f78bb2"
+      "sourceSha256": "bb9595fa69cf9903c1b53a93bbd7d56e03880ebb3c94684aa294232fd394eb03"
     },
     {
       "destination": "词条/Random-vector.md",
-      "sha256": "dade1dd7e2a96c3db38c259a6aee043b59ede195d361a5c44a8004edace61475",
+      "sha256": "70a6b3b53360ac4d063f0088f9c35b7cbaaf3dd0a82b66f98f43e62b2a6ed51f",
       "source": "词条/Random-vector.md",
-      "sourceSha256": "ab5b25bbd06d8d4802eaa9db7e5fc6b69ed094b8db6d74e18f818d8e7d42da98"
+      "sourceSha256": "82e2360dc6848577e0cdaf7195cfaf13ae50034661cd17a62c623940b8c4f2f8"
     },
     {
       "destination": "词条/Random-walk.md",
-      "sha256": "6197e1ffd256093a84ecc5f61bf8910befb6f0bd26a4deb9dbe0cd0ca36fc940",
+      "sha256": "cbcc1b69346c311212bbfa1f301c8bd9dc287eff2c225ef40dca69b1c64107a0",
       "source": "词条/Random-walk.md",
-      "sourceSha256": "5bd5a4353270a6286db1e2b348a4ecf77a701e064c702ef80a2ec19471194677"
+      "sourceSha256": "3dd1d9a4188a36a952be9363e03615bf29fd66d8598cc2899714450e45ca2a93"
+    },
+    {
+      "destination": "词条/Rao-Blackwell-theorem.md",
+      "sha256": "7e683174b75464abee9ce1082b4b80c0cd67310a2fca9ddbbdcb7eb14b7bc848",
+      "source": "词条/Rao-Blackwell-theorem.md",
+      "sourceSha256": "307d39a97e88dcd7e94728fb70f7bab2151fa3699d0d5776e11b312cce4aae45"
     },
     {
       "destination": "词条/Recurrence-and-transience.md",
-      "sha256": "1f0b588688d5a9b8867fed0bc9013dc750c2b49b7b36acc919df71d4b4cc5fd3",
+      "sha256": "fb83f331b2787f4f3e6c37f144272ab564a57c76decd949bf5c1faca8a018d65",
       "source": "词条/Recurrence-and-transience.md",
-      "sourceSha256": "6b17cc50b923f5c5b77572c376f278b13eb0694e5ce6029ddc9071d3ff2a33dd"
+      "sourceSha256": "e4073b1e06cf580857d8ea026e40c3a23c134063838b7c5c26726411815a1d5b"
     },
     {
       "destination": "词条/Reflection-principle.md",
-      "sha256": "6768bf8c0153b323f749229110f11586e08a5e94567aa9cc4e261bddfefe4915",
+      "sha256": "bd086220d48878673e3c008196b6adbb4573bd982fd05001df7670b41954306b",
       "source": "词条/Reflection-principle.md",
-      "sourceSha256": "e1b1b3445c9e1c3f1075f9f83459e380aab0e51214cfe92094352b89331672be"
+      "sourceSha256": "3b7fa01f8afa32cd6de38eac975d3924653272bc9456d48e601bf0bc1e488628"
     },
     {
       "destination": "词条/Regular-conditional-distribution.md",
-      "sha256": "888fd5dbc8d9cb123ddf6886c6caa2583e68191d59ccaf7744a271cb87f02987",
+      "sha256": "69b0e27acc68bf11e46298c49b8c575ace6a599332c032641602c09f9b710813",
       "source": "词条/Regular-conditional-distribution.md",
-      "sourceSha256": "169e5b9db422acd1a2aba3e9e6766d52488d13457208bfe4da86e94485bc4aaf"
+      "sourceSha256": "b7e853df973578e4579b889aeb6951c64169527a263ad2482856f2e3397fbfc2"
     },
     {
       "destination": "词条/Regularity-of-measures.md",
-      "sha256": "bcd47645214a138ddb4942313bfaa23a77283894abdfc27ffd36293a716b4204",
+      "sha256": "2aa9c4333d19cdf71fa065d9cd85cdd99f42c55ba930a656ead16940cf736d02",
       "source": "词条/Regularity-of-measures.md",
-      "sourceSha256": "e5f00799703cae186e0ff10e197befa75ccadb2f69bff1c517958d649cfd17bf"
+      "sourceSha256": "c9bd3fb61cf7156f269e7b2477c00b8d0fc457e69260a95db04ba248426da02a"
     },
     {
       "destination": "词条/Renewal-process.md",
-      "sha256": "b0c39959f01a5fd14e3c1a7e41a0dfce4963b83e3851249a046002be39238af4",
+      "sha256": "7fa93cd29207afcf907f9a4eab9755efcce161c7169919ba2ca18ccbc4599700",
       "source": "词条/Renewal-process.md",
-      "sourceSha256": "663fc615193d64f87d728e11c3fcc125f4360a020374bb075b22d4ee543636a0"
+      "sourceSha256": "fbf3a3a5cc435a8dd643a6ab7c977e754e062a61279c9f23ceb4f49241586a64"
     },
     {
       "destination": "词条/Renewal-theorem.md",
-      "sha256": "f551da59b8e9fd7fd95ed651e84cf9c37086a91fdfacd1d294bb6087cb8b004f",
+      "sha256": "a45ce7ab2f57da2044e2fdfe2e2e4acbc8c7b5304573cee4a8f0dfe5c891d507",
       "source": "词条/Renewal-theorem.md",
-      "sourceSha256": "d38fe57a6e1ef00de8cbcaf31bb9d72453d3a6c153518bd719eda403e82dfc61"
+      "sourceSha256": "285f8461d78458b7f2243a31bd7579d8ce06c7387c62db53670431baeb4b1601"
     },
     {
       "destination": "词条/Resolvent.md",
-      "sha256": "0e9e051057fff6c79acc4a9a9c55cc9fd243d45886d98919e705de4aa8c8e571",
+      "sha256": "aff25a2d9bb33d77c3ff1b22247a22893015388bd77ececfd789e1e8e46edb16",
       "source": "词条/Resolvent.md",
-      "sourceSha256": "decfaf941514e8af887a9a46f8adf64afd6079a4ef9e76fa3780e9d5bb662233"
+      "sourceSha256": "cfd07bb10abdf1970d25295842f35f67ab8c4078aadcba30c8bb92a6fdf99ff7"
     },
     {
       "destination": "词条/Restricted-measure.md",
-      "sha256": "82ed09e443914827b44d5428bf076a99cdaa2641939def1bf5ef26636689aab9",
+      "sha256": "2a6d1be5a914b8acb34e1154aaaba1c05b0d8ba33e2c3394659a58ab2a86910c",
       "source": "词条/Restricted-measure.md",
-      "sourceSha256": "b128fae30b5dfa8c1db5dfa66439847c6d8374eca221f391e32117a88c1768aa"
+      "sourceSha256": "aac9e7b86f026dc4751a608aef82afaef2aa90c4e5bf608a8ee6b1784f111a39"
     },
     {
       "destination": "词条/Reverse-martingale.md",
-      "sha256": "41d6bfae7c1e000d3d046a8644d8b6011d521783dd54d00cddc66f99e16b673b",
+      "sha256": "bc4f321c0cad1139c9d0a155d7ef64a245094e612942649718c3c643d1c149e4",
       "source": "词条/Reverse-martingale.md",
-      "sourceSha256": "4defb08d2556037dcce49ec3b6ec15cc0162c6a8263a2861aa7ee1422327ad6b"
+      "sourceSha256": "d68f34ddbdafd717fc9a598141465eeb7f2889e7a26b29a5a1a5dacd8f65b833"
     },
     {
       "destination": "词条/Riemann-Lebesgue-comparison.md",
-      "sha256": "7010e07b56c67a5b5c37d5cccbd83fd01daac7a9015c727a55316f31f4665eb6",
+      "sha256": "6ab70d830c16e910b861113aa0b7afde8b2465b2db158ccc271be417479e3b3a",
       "source": "词条/Riemann-Lebesgue-comparison.md",
-      "sourceSha256": "36f3c783ffb8b8a3efe63b9523a00182bd35d7e10c8bea39d69f546290468ac6"
+      "sourceSha256": "59a8f09df7043599c5c0a0329a5efe7b227728d1acfd5de7b52a8038922e62c4"
+    },
+    {
+      "destination": "词条/Sample-quantile.md",
+      "sha256": "c96ed4a9628a12eaf0c7f538cd9e286dedc5ab3c57ecc46f1da3708d5972e65e",
+      "source": "词条/Sample-quantile.md",
+      "sourceSha256": "b7d9284fb9737f188fcd192df163b8de5a15b9f845dcf3d63deb41afb7e559e0"
     },
     {
       "destination": "词条/Scheffe-lemma.md",
-      "sha256": "b39a3fa7310676ddd591d54dc3fce3673d28f6edcbfcd8746b855d1d7200018e",
+      "sha256": "33998d3b3988a45381253fc27197a5e098d0e12bd640491e376f3f735172925d",
       "source": "词条/Scheffe-lemma.md",
-      "sourceSha256": "cf4b2b78dff71181c70c830c6158ed075f3c90f40c7a8708d865a726ae9a3e09"
+      "sourceSha256": "b4d2a352942ddee191a8cc9cba073d573f0d37b3d7dc23f44e1c4d4140528a52"
     },
     {
       "destination": "词条/Section-of-a-set.md",
-      "sha256": "e217425df3f5f54c23e48a6b38b449151f2d232237087751c946cf82ab7ba265",
+      "sha256": "7ae279351c9b1cce7e20f2772c2eb6b81d6c25674625fcdd186408d335844dce",
       "source": "词条/Section-of-a-set.md",
-      "sourceSha256": "970df2c7bf77a1fef8b4e1026c2b187e560388d60dd2119bb2888972f10206fd"
+      "sourceSha256": "5d9f15f775f22439fc9953dd985b1b4109eab5eadaba629327d579c8166d145c"
     },
     {
       "destination": "词条/Semifinite-measure.md",
-      "sha256": "fa8032a3c01c0756689c375720abde08e6e26651e6c018c4fd7046fc2760cc7a",
+      "sha256": "a8544aeaabb273a7608268a28c7fd9ad188d68c527acf799141dc85ca1530bfd",
       "source": "词条/Semifinite-measure.md",
-      "sourceSha256": "8e3d54329e16e244a297ac02098f2910863a5456eb422c7edf299478fba08602"
+      "sourceSha256": "41a7dba149c9f02f7368979539665f25810204be18fd72e9e1725cb19916057b"
     },
     {
       "destination": "词条/Semimartingale.md",
-      "sha256": "431dd7b896c4acabd6e6313e231af63baec21cd12bc5aa375362cccd83388d1b",
+      "sha256": "4009d870c7064a4f19905dfa79ae9a648200e659f85adf9c0dec2953b3fd3857",
       "source": "词条/Semimartingale.md",
-      "sourceSha256": "0e1f6e2afcaf8c449993d33961b484249b4a7a63a3919003403bc45b93427e24"
+      "sourceSha256": "fc49be3f67920d4ddd69b1be83c9ce850f666456c92190771582c116a400b8e3"
     },
     {
       "destination": "词条/Set-algebra.md",
-      "sha256": "bb7809010b74cbff4734de62559cf4c834c8b3416f62582130c88aa122c391b6",
+      "sha256": "c006e91548a5057ca2bf6a758f9d0c2ecfdefa433b306fa0f7def4d3a9e054f5",
       "source": "词条/Set-algebra.md",
-      "sourceSha256": "6632430a2ae2979f46de8f57eb65647c1e29ac90b35447768d521729a71ba24e"
+      "sourceSha256": "c40ebda584118b8ecb48e6cac53f635d2986c0989eaedb20e2ca107f2c246479"
     },
     {
       "destination": "词条/Set-limits.md",
-      "sha256": "9754644b1f2b87f738db700034b28685439c073b0bfcc12688dc58879138b450",
+      "sha256": "26ec94c941e8727037729c179ca3e502f4af2bfb8ed2e015d2d8f9bb56bc32f3",
       "source": "词条/Set-limits.md",
-      "sourceSha256": "7b9e846fb2cf0744f182f28608d0dfd7aaa6770799d62ea3c0e8dc92bd7fd55c"
+      "sourceSha256": "1dee613849cb7c689e09b277aaf0a0f8f75c89b44b3da608248d9fa7083ab74f"
     },
     {
       "destination": "词条/Setwise-convergence.md",
-      "sha256": "344ee8d3b81673ce1d65ace8ab89798cd7394db913974cc91886c64e0d771fd4",
+      "sha256": "595c6a65823dc08144b6d05d7812846a833193d7bd67390f495f44dd9935463d",
       "source": "词条/Setwise-convergence.md",
-      "sourceSha256": "9018cfed572adcd4f9ae9b3786553b2371458c69bddc81f5290b28a9231fdeaa"
+      "sourceSha256": "d13b0159eb0f88d79cdf0115a7662d1914bb34fb1a1042799d92f1d4c6382ec3"
     },
     {
       "destination": "词条/Sigma-algebra.md",
-      "sha256": "20ca2b3353faaab63e3939d9344646d889d257d4c398c4b705cf17cf76428afb",
+      "sha256": "bd9a1719113acfa982a811fa1a3ea6749c93ca8e3cbaafcdf17c0c5927ff5166",
       "source": "词条/Sigma-algebra.md",
-      "sourceSha256": "141fbcab4b3d252112d74b57a93ff4eed63c35165bf98d284159134f28416e41"
+      "sourceSha256": "bf72ae33bf513bab271c46c373de271640b9a8607788937b44fc5938b1d94fac"
     },
     {
       "destination": "词条/Sigma-finite-measure.md",
-      "sha256": "fc7f691d3d065000ca4c84d785cb020750897301bd79ab0d03077e4f767fc05c",
+      "sha256": "68152f79d5db4b9c338889bc7519b90575a78f0bf5f0da5446fb6f39fc9d066e",
       "source": "词条/Sigma-finite-measure.md",
-      "sourceSha256": "ab24f8c4f396ea48a7e9ffaf84eb9aab34ec65c8e67f2630dbd7b6754f8ea4b2"
+      "sourceSha256": "28fde3452804c55f24e0858792546a45d3f4fef4c98d2d3ab603e64c272eacf5"
     },
     {
       "destination": "词条/Signed-measure.md",
-      "sha256": "21676717b232cc24008ffab81eef2a84374673bcb148eac1c9ec3bf05fcd5223",
+      "sha256": "4d164bec74e7bf372ad640e70b03baae6d28780283c87b91bff6e4cfebedc5b2",
       "source": "词条/Signed-measure.md",
-      "sourceSha256": "8737b2fdc7bb947bf61dd5eafacee204f20c9f9985f514d857a9a5a4faf2c86e"
+      "sourceSha256": "51f84bcd4764b61dadec90b3707ceb65be2950da3b408e39d5a30de04324a4d5"
     },
     {
       "destination": "词条/Simple-function-approximation.md",
-      "sha256": "f21d1b077c13b40657628c006d5b77a7f1f849d6e49ca73c039bb99fcd844060",
+      "sha256": "865b2277eaa3bb1942fec886afc3f4ffbcefa6cf8751c889d216d28f4742944b",
       "source": "词条/Simple-function-approximation.md",
-      "sourceSha256": "f1164d248d6e06c4e9ca9d153b128f7e9cb86a94cf1317564549530ef3375db1"
+      "sourceSha256": "c0746af54c1f370f80701e22c1cd57dd1b6f2b8cbadd9aef1133a780b722828f"
     },
     {
       "destination": "词条/Simple-function.md",
-      "sha256": "87b178929adafd8b7e5056f782da0962e9456e9c2361c428632c8a69b93597a3",
+      "sha256": "70ed4bece564f92fb2809429f574cfa080251549b5081cbbb28658a30fd7e581",
       "source": "词条/Simple-function.md",
-      "sourceSha256": "ad01a61878f10cacba27aca081357dc1569eea82c99e30a2408398b0d33eed35"
+      "sourceSha256": "beb1e88132079a7c22dd647ce72f208e342192498d77d7c5a10daf9bf535bd47"
     },
     {
       "destination": "词条/Skorohod-representation-theorem.md",
-      "sha256": "d6965eb507f81bf9a334bbb7f80803f0929e037194884d80591f0e28ba0a3503",
+      "sha256": "103daa218c2de3217a5e496720e8587574fa6214c68ded2dcd83501f32408be6",
       "source": "词条/Skorohod-representation-theorem.md",
-      "sourceSha256": "e07cba8809c123c5c271e29f3e91f961754748c3cc6f7e89825abfa80d660543"
+      "sourceSha256": "220d75954bf476c21a146c12591278c0b2dfc859bea40288db9f82f0ef5e1b17"
     },
     {
       "destination": "词条/Slutsky-theorem.md",
-      "sha256": "a7a2ea426d9dba13b056877650ef7a294d1aa49c9e95c241a84ff55510facd39",
+      "sha256": "00d16570a2fedaca56bc4720ee125f7e6865d7fb5dbb0979b518154bb7d3638c",
       "source": "词条/Slutsky-theorem.md",
-      "sourceSha256": "70642892597fa2dbfd171ba6f974dce273f1641c7caf136942cf8eac98f1d70f"
+      "sourceSha256": "989269129557992018828232232ed6e431fcf3bdff7af34a2795edbbeb346110"
     },
     {
       "destination": "词条/Stable-distribution.md",
-      "sha256": "b05d09ceaa37f033b900526c2a91039f44be78ec8ad2dd45b5e4d613927c0168",
+      "sha256": "7635f32db8db0b32760cd83d91919631aa300341a3823610c861d8ad96799889",
       "source": "词条/Stable-distribution.md",
-      "sourceSha256": "a62ee5e8ee938c5cad41e1d04761441c8372a2dc4f63b0b410c7934a3e897ff5"
+      "sourceSha256": "e74e9a4e51839cf8d34a7f33e950388493968993e9d7453cba7c7a0b4a2bb42f"
     },
     {
       "destination": "词条/Standard-Borel-space.md",
-      "sha256": "71762bbddee16bf44eda4420fdc3ececb27c4beb2f09443be52ecfcbe0109c94",
+      "sha256": "7c7ea28fb1ceabac279fcfb83f1733814340859db1c258e2d16c5625fc9df3c2",
       "source": "词条/Standard-Borel-space.md",
-      "sourceSha256": "203269f62af017d8ea186a9b885eaba525dd765506651ccc69ac706e314fc0e4"
+      "sourceSha256": "d2930012a3d599f887ac869b06063999689b2eba4ff716666fbb89580b01b7fc"
     },
     {
       "destination": "词条/Stationary-central-limit-theorem.md",
-      "sha256": "7c7bc92dc872cf52a8dc0580eb6f332058cfab41185b817ff5ae0f16bb4ad2ce",
+      "sha256": "595e7ae8a263d179725ecc9329eccbcc52170d4d1b751734254c69f55cc11ede",
       "source": "词条/Stationary-central-limit-theorem.md",
-      "sourceSha256": "29815a0a250135e098f0812398577ded37a79bf3898ee1b9fd0d5dbfdcac0d0f"
+      "sourceSha256": "ccfd1153e1b2e0f4d7da0cd6b2d39343d4df1e58928fd39ebca7f97676257224"
     },
     {
       "destination": "词条/Stationary-distribution.md",
-      "sha256": "59aeb074b69a0e33c92dc831d8d610a3355f58b7525960286acab9aec29155ee",
+      "sha256": "b1a9dabf3d7f85342eeafe9f41121721cec39bca6f711bab5ecd67ce20e5594c",
       "source": "词条/Stationary-distribution.md",
-      "sourceSha256": "22bbdf2b2811d85be1ca8b95cd500f0ac2b5033b2ee80f3d385c178c8c2cdbce"
+      "sourceSha256": "485fcf1bbf099890b40cd7f9a4f7ad2d50e901172c3bd337c1fc2bee56b056fd"
     },
     {
       "destination": "词条/Stationary-process.md",
-      "sha256": "c26c526cd04041a2d72a2149cbe9e45dd2f19c63e3dfa657162a6f0c788f86ec",
+      "sha256": "7f18be528dab00517443b3fbe2c4f38a16b01f70296867b78ee6e24914f7be0c",
       "source": "词条/Stationary-process.md",
-      "sourceSha256": "1950bc5729327e699a5ba908d0ecefe3bda9ac8bcac8f184cbec6731a489d98b"
+      "sourceSha256": "692bed05a21ec53a35054938392b0f2e25089d9dcbc00fa72e15298d8cf3d93a"
+    },
+    {
+      "destination": "词条/Statistic.md",
+      "sha256": "f08873e66d074382be56b1f5ff6102d56a995b0a7cf84f0b81a04bff3dca54d5",
+      "source": "词条/Statistic.md",
+      "sourceSha256": "35a7ec001121fe316e963dfdb0cd440fbd2edd8cb6e0ba84e6a837b345976be7"
+    },
+    {
+      "destination": "词条/Statistical-model.md",
+      "sha256": "9dd8ce8983e1bad0d2ef1370cc9953457229d08e489d7a68a53fadd585c2f0d0",
+      "source": "词条/Statistical-model.md",
+      "sourceSha256": "2737dbf5aefba1a0e39efd9c0220aae15009ea36fdd7778df12221b0b8cd4272"
+    },
+    {
+      "destination": "词条/Statistical-risk.md",
+      "sha256": "7607151d2f6cd4d3923fc7049086fde756db7f13eebaa988c41762ea7f654032",
+      "source": "词条/Statistical-risk.md",
+      "sourceSha256": "71efbfe6d686bd1fca45aaaab595d16edff2b4d7f3f0633b3aba71506289de04"
     },
     {
       "destination": "词条/Steinhaus-theorem.md",
-      "sha256": "3d4559a40c4e26b608f6a38348df83fc8076359972961e6d8c3f6dda88f14173",
+      "sha256": "2b8f3eb74c72017b7f6c050cd6ea26c5b819e94a00f150d629dfe4560e639e34",
       "source": "词条/Steinhaus-theorem.md",
-      "sourceSha256": "3c04a03fdf999b690614999fc41526565ed0691582997fa207804c8207d72200"
+      "sourceSha256": "9223e4b4cec523ba0996f1b864ac1ba6e3442fd6a24d9494e88b4b7661c01639"
     },
     {
       "destination": "词条/Stochastic-differential-equation.md",
-      "sha256": "2115f3d8bd098572122e9244690f1bda9b5d4542e3bc66e3a01a7cec954ae739",
+      "sha256": "3a05972d4edcdba0d137be09f26f176e1086f044b5a51f6c53cfc83727b723de",
       "source": "词条/Stochastic-differential-equation.md",
-      "sourceSha256": "74cd4530d7424f76cfbea7b6f703f5efdb9ae7ed84f4188694bdb83d08a788cd"
+      "sourceSha256": "100a83cb96c31ff5b44d1cb46d79354fe2e8a622cdc3831366800d6daa3e88a5"
     },
     {
       "destination": "词条/Stochastic-exponential.md",
-      "sha256": "9205eabd8a3f12fc3c5df2f70c7882a3c6eb1f69142f22a03f09dbaa7f2ff357",
+      "sha256": "50cc2d0ff3d2d4de6deb2c6da4706623c9e83edd408ebe74caa0ac7fa62963d9",
       "source": "词条/Stochastic-exponential.md",
-      "sourceSha256": "6416fd4e6b01553332010b5b161680c35c953bc01bb0d82801fe861fec0875c1"
+      "sourceSha256": "f95589f697ec8dbb679f95ae0fededeb7f973a7bdbc5c0dacd61aa7d84596593"
     },
     {
       "destination": "词条/Stochastic-integral.md",
-      "sha256": "c1b433d6a0bb5add5faa98aaacbf407ed425dce28dab32957c1ee6899be39a32",
+      "sha256": "9ed6c4a707102c4e34d9815bd887991578ff3c646206c887efc00b5503d7e039",
       "source": "词条/Stochastic-integral.md",
-      "sourceSha256": "2133a250606a84883308834ffd853286af3434dc9042117977ca7cec9712e014"
+      "sourceSha256": "12bb755451af5f726ec6306526e4177f103ffc687cf2d3c3c6be0ba14ed17178"
     },
     {
       "destination": "词条/Stochastic-integration-by-parts.md",
-      "sha256": "218753edf383cb1c4c4c6e56e64e7317055fa94e2f6ab9595a9b2719d4cb253a",
+      "sha256": "c21e6a35170ed4ae01e9a2e5bcbb5c4b2f6defbe0add40a7dd29463aaad5ab0e",
       "source": "词条/Stochastic-integration-by-parts.md",
-      "sourceSha256": "535d4a0b31922fa5962e12e5055d90a8b2c5e7d2f86fad1b53649f0deadbe8c3"
+      "sourceSha256": "2041ee185a7452a186418bd03f6ef67cb6464caa75b1dc3c800cd0e92724d15e"
     },
     {
       "destination": "词条/Stochastic-process.md",
-      "sha256": "6d634d4037062128ada5a84ff26f92620ea20ab987d9b06db8567db082399a60",
+      "sha256": "771ce537e286bd2d81e1d5d1d42bef44ce3f3386e582185fd7f24d6caf411592",
       "source": "词条/Stochastic-process.md",
-      "sourceSha256": "aa9c728c6ca89d106a22e20d30d0f1da9981acf29cf2f9d360cf198016dc35d3"
+      "sourceSha256": "2af4a9e5f12293d03c823bd08e236d4461ef331cf31f71bd37cae9248ac141f2"
     },
     {
       "destination": "词条/Stopping-time.md",
-      "sha256": "573fef5bdd46db10d6e5f180e4acf7f22d913dda4a489696cea211639ee2950c",
+      "sha256": "dadb55a26428a0c9ebf52d2342e59c5e6d391d21dc39576cc49fda7f8b1a4cf9",
       "source": "词条/Stopping-time.md",
-      "sourceSha256": "ce0d1c73202e32bf4498a10d3529781baf63bd3ebcc50de29d2ea2a565fff1fb"
+      "sourceSha256": "287b289f5c56fac747976072b719db25143c89235c35e36a12f19b9c649a7691"
     },
     {
       "destination": "词条/Stratonovich-integral.md",
-      "sha256": "8e17a0207f17b792c6c1dd88ff1d2011b2bed80671b106f441376065cab253a1",
+      "sha256": "b06b6ddf9859899e0ca343ff34f88abe7eab9213cc16fd4fe60f9bb489c8e192",
       "source": "词条/Stratonovich-integral.md",
-      "sourceSha256": "4acf42ad00ae5e5502873757219b4d1795f54c22fb5154bf2d977cecc4634826"
+      "sourceSha256": "5f091d6986fee7faf398164daaae5ccbf3dc2a351cf7175d3b9e93aa7ac84c79"
     },
     {
       "destination": "词条/Strong-Markov-property.md",
-      "sha256": "de6cbc7497f4e32e1e700e8d8c051f8c1af3842d5725b4d448b18cdda5fc4905",
+      "sha256": "c86b081f2e97fe66731c67a51e19eded86cd093e41f952e9cee8543079aa087f",
       "source": "词条/Strong-Markov-property.md",
-      "sourceSha256": "351e8706a5cc4dd11a71d9096b38bdd03056cc198470721a1f198f4fa3c1429f"
+      "sourceSha256": "18b5c61b85db5c1b5b71e46ad89ed8a202bd4d6beb62e31f1d43570ff9fa2822"
     },
     {
       "destination": "词条/Strong-and-weak-solutions.md",
-      "sha256": "407aa36ee26a0072fea1fb314ee4938df36309ca4745d0501fd3201be4cb9f2f",
+      "sha256": "6d8d5114b4103b3d3ec59e218579c5c9f78973de29b50261a45bbf92b78afd12",
       "source": "词条/Strong-and-weak-solutions.md",
-      "sourceSha256": "7d04dd840688a38d05ab7106d59d69c17b2fd73fe565f0ce8961429032b4e48e"
+      "sourceSha256": "3767fe29df91c597271c532afa77e64850ab365ea7a80c54dcf204630b078412"
     },
     {
       "destination": "词条/Strong-law-of-large-numbers.md",
-      "sha256": "8bfbd95510cfbdad28841ea1dc654b605b4bda1b0cf8e4b0a58d0adc1f4338f7",
+      "sha256": "2e76ee08590a38be2846259a6abeef7ec81ca70f173b4219d33f0ac357cffd2d",
       "source": "词条/Strong-law-of-large-numbers.md",
-      "sourceSha256": "89e40ea4a5c5bd4b1646eeb58faa8d631e19c9a569d61b1c59e540f55f3baee6"
+      "sourceSha256": "3ed66c8cc327a027465cdefec570fc9b87e3afa42cec0688721fe18d7181ea7d"
     },
     {
       "destination": "词条/Subadditive-ergodic-theorem.md",
-      "sha256": "f8be63b9e36253e98708d9b0dd6c31d461a58e9be2f18538cf5f71577fff60ae",
+      "sha256": "b1ee1581bf1a1ad8ee7c9a04aaae852543d6991edf91c8df90f4416f616eadfa",
       "source": "词条/Subadditive-ergodic-theorem.md",
-      "sourceSha256": "ca9310c7d5f42b607c4b545b516ee1810be23a3c554eb0d51c791c21b52b8a55"
+      "sourceSha256": "a3f4ab424ffe5a8672681ba2f996119613eeee5c632fac4de98577a902a70533"
     },
     {
       "destination": "词条/Subordinator.md",
-      "sha256": "2600ca3798790b2f36c4d26b86e2b23be1a6f00c0fcc48abec7a26b77a260702",
+      "sha256": "5052005483dbc0f918a9a455533207e91f80d3d56e09679f38116b7b1cfe41f5",
       "source": "词条/Subordinator.md",
-      "sourceSha256": "b023841bc83decc731968b9e59d6e7f6ad111ab64a39e55b5dcebe3f20fa6f53"
+      "sourceSha256": "b91049324cf772073ec3b8dffa3061a68e8f779382bc183771303ad929cd96e2"
     },
     {
       "destination": "词条/Subsequence-principle.md",
-      "sha256": "26e9f8ca3a020fbf32d96b5fb5caf1e31430449476c32e1ed8a2fa42b3b92033",
+      "sha256": "6795241c10dba531e89489e7c4841459298c16e8d71a91d73d483a50e2227992",
       "source": "词条/Subsequence-principle.md",
-      "sourceSha256": "e03abf857acaab20d5af1ca2db8ecfb9a5eab8e7147acf8492c2d7e6ecfd6622"
+      "sourceSha256": "01652ceb62e16eed874821417b0f42e0c0ebbecf9ec02d0167d49a727649649a"
+    },
+    {
+      "destination": "词条/Sufficient-statistic.md",
+      "sha256": "00e2045b495f2cf470d0388cf3d78719c9e8d8b5119c332823b9cab36893d725",
+      "source": "词条/Sufficient-statistic.md",
+      "sourceSha256": "5986e85d838512d35110dd448dfc3c5170dd4b6f51131e2ba32fafda3c2eb0dc"
     },
     {
       "destination": "词条/Support-of-a-measure.md",
-      "sha256": "9ec263ef8ce4e35cbb8ac9250accc829a1a9567c4809e9aced316b530a8c145a",
+      "sha256": "9a3eec5d058666f6c25aa6516ad0f9fdeddad8f9ef8f16783d5b8fca1b668b6c",
       "source": "词条/Support-of-a-measure.md",
-      "sourceSha256": "26db38e57c3dd3b915fceea273c24e615bafdb3c610655c78aa55c78f1ef7900"
+      "sourceSha256": "958d3b6b486b799b252c3a663c26f2f86f5a02feda64b6cd6f549cf111478b90"
     },
     {
       "destination": "词条/Symmetrization.md",
-      "sha256": "e7d17e1ea33c9a5df7dfc3b502911003b62d7f83ada403902903df45786c3096",
+      "sha256": "e0874f721b2f50c2e5f70b6b3e265542a49c71dd33dcefa93e1e051e4e79e030",
       "source": "词条/Symmetrization.md",
-      "sourceSha256": "f67a3dbc21b48781a3fb7e8f8a03686ed5e2ab8c4e6f44cf2c443d28153baac7"
+      "sourceSha256": "1586539b2d7721aaffed0ea8d78b9263cb5ebe30791ddbe44c724c084e10c3cf"
     },
     {
       "destination": "词条/Tanaka-formula.md",
-      "sha256": "d3d83db89eac3f1d6f6e5b6cadb4a58b6ccfec945fb84e54e2482d0da6b892d6",
+      "sha256": "bfa0d1907ffbb556e0628e92bf8d52f8f29e0d04e656959f458ea33ddb7fa522",
       "source": "词条/Tanaka-formula.md",
-      "sourceSha256": "7eaeee3f2b0bf843a9d782f6323f3cac911f4fcfc342dfc8200b5ea54f98cbcc"
+      "sourceSha256": "470a575a6eb13587f48764a39db2d0498a0bfedc9cdea3c72a4fd40641c96a7d"
     },
     {
       "destination": "词条/Tightness.md",
-      "sha256": "09c10394c6dd502cd7c6c8d2d69dc1637a78fef7170f78304113f18d57ba38a8",
+      "sha256": "b76d21fb38497cb574215ff0ffcfbe29363507da3ba4ebea2d333fbafbea1da3",
       "source": "词条/Tightness.md",
-      "sourceSha256": "f6c7d5cd331b43ea4221414806c30a85a4a4ffc061e396380b0927004396ed76"
+      "sourceSha256": "3900e641c6494ba92ed073e3215e1034a560c45a1b1178e115d987b4dc5ea599"
     },
     {
       "destination": "词条/Tonelli-theorem.md",
-      "sha256": "af1906f29620099c338073273d10af512d5542ae8f8581ffbb701274ad0cb494",
+      "sha256": "5e9c6d422e6df510bd2455fb4839cfe106c6a3056054d25a52026bcb14a8d94a",
       "source": "词条/Tonelli-theorem.md",
-      "sourceSha256": "c47004e7e409350f697cf7629db0db375a43751318132b32f5d76b4044345dc9"
+      "sourceSha256": "53064fa62459da10a8598c18903000e5e2efe80e10c4ce58657fbc59adef4252"
     },
     {
       "destination": "词条/Topological-space.md",
-      "sha256": "6a28c419ca623c6bfbc1199992f269e8906137048137a8c0c963dadd9d41bebc",
+      "sha256": "6506e1b5dd28a431ae217c7fc5572ab154859e7410ca48715b2513b3f31d3af8",
       "source": "词条/Topological-space.md",
-      "sourceSha256": "5ba5fffe0548707e872b4f0a9a57cb894247ae7f6ca7df4b263b8daba3d78caf"
+      "sourceSha256": "84f20ac8bfea6a3f0fda485a01e349e856d9e2ba787a7373414aab5c4dad29d2"
     },
     {
       "destination": "词条/Total-variation-measure.md",
-      "sha256": "881c072de3aafeaf0def2ffbd4391da560dfd1187ec028c8ce40449d726b6544",
+      "sha256": "8b031ce8286a7348d0a0acefad593eaf7ae8d4b5b9ee6d752e2320130aacfb2b",
       "source": "词条/Total-variation-measure.md",
-      "sourceSha256": "bd200f95dc4c58c86b28e57b71df170fb0a3cf748c9d71896621e39da3aecee5"
+      "sourceSha256": "68d88851d54f4a62c40a7e7ae3d6e9124932067748f842d309b382227d2cdf59"
     },
     {
       "destination": "词条/Transition-kernel.md",
-      "sha256": "32696f1b98effb07b7e76442117fa2298505c765f01dc1188bd1e8d5aa67ebcc",
+      "sha256": "a813e552159a6855c93e3f57171e90354d332b833f9dfa45801dcbaeffff6de7",
       "source": "词条/Transition-kernel.md",
-      "sourceSha256": "3f07a45d937d4fcf7edd4e727d9d659dc515b6b5966f40caaee7648f09b6beb0"
+      "sourceSha256": "0c45415199bc532ed2dc7c2980aeb59325ed6a7c5574ff93f683bf374f86dfb2"
+    },
+    {
+      "destination": "词条/U-statistic.md",
+      "sha256": "37ef1aea218f69679105bc2e6a836800ed151feea828538adee0fab5c344803f",
+      "source": "词条/U-statistic.md",
+      "sourceSha256": "455d71860bacfa9bf4c5205b0d56e8580ddd54a5c3ea010613b8bae21d52d47d"
     },
     {
       "destination": "词条/Uniform-integrability.md",
-      "sha256": "f5ec72a88efc51bbd6f2d2bf29b7cbe9d7e6d1cd6531ebfc7436f85d092657a3",
+      "sha256": "7b7b7697357135a397ce201da3370ee64b4ecd4d4f7b5c88a9e5d78a583fa0ef",
       "source": "词条/Uniform-integrability.md",
-      "sourceSha256": "9db2ebdd92dce280056358e62a19cbedcb753ba52a5275188c8b9d4f91a3381d"
+      "sourceSha256": "c0864a99c0ddce9f99924dc2ee8ed87ae6bfe3a88ae7a61119a256f7b2096242"
     },
     {
       "destination": "词条/Uniqueness-of-measures.md",
-      "sha256": "6e06e366d8a2c08c8433fd4ae0d910bf2302fabdcb12c0cef0db915f9992122d",
+      "sha256": "3f94f36323893ee0db8b4648c656539078fc512529b091dcf92b668be45122dc",
       "source": "词条/Uniqueness-of-measures.md",
-      "sourceSha256": "5d0e31c23f4d48346e001222985033657089c5c34db4c364b38e1a2bd49f7117"
+      "sourceSha256": "16418c291bdd7fbd21d4e426220e56e6c8612a6303849f25c6bcc21badd77f02"
     },
     {
       "destination": "词条/Upcrossing-inequality.md",
-      "sha256": "174ba508350a742a4305eeeb67b45aa0cd135249e0838dddc663e3b541b158ac",
+      "sha256": "b6b97e5b5d11686666370c0628307c5c8fc8f66e583784ee8cf9d4412a2368c1",
       "source": "词条/Upcrossing-inequality.md",
-      "sourceSha256": "56a97d2ed03a1e03e04c5b9e0b638a9cdd4c5b39848c078931c69d5dd105e906"
+      "sourceSha256": "4ae77ae0542267798ef7e0b2ca45fd7347761b24f53c2c036fb709c67305ad39"
     },
     {
       "destination": "词条/Vitali-convergence-theorem.md",
-      "sha256": "d9945387ad6d8839401685e9675ac9e0194a7b515ad7042464f8d91c5a6260df",
+      "sha256": "4288c48c13e2dc0510dc5dd1e4c66c7ecb232d60e9b5323d57a8ff6dfcf1ab9f",
       "source": "词条/Vitali-convergence-theorem.md",
-      "sourceSha256": "84e6bf3715c032a311a354697c5d21b19cebc0aa3b516b7ebe2e5d41a364c974"
+      "sourceSha256": "cf2538868a2a989f3719f9fee7d10de99bcbfdaf080e779a1f6d857b6bbe9787"
     },
     {
       "destination": "词条/Vitali-covering-lemma.md",
-      "sha256": "47f41c779a43db62f54953396691d84529d1cdf7080810569745b00897a32717",
+      "sha256": "b909e9a239b773e3ed0d87af2d41ac120a33bdf1951156fab804fc111f1e6d65",
       "source": "词条/Vitali-covering-lemma.md",
-      "sourceSha256": "ef2927d1e3d30420e22c9dd580d265577acd3fd8c306ca1e0066e504147079f4"
+      "sourceSha256": "d7613ad8456c071826f0dd131e99aa3333ea76ec515b08705c3e662730d3491d"
     },
     {
       "destination": "词条/Vitali-set.md",
-      "sha256": "d192fefa86fa2151c7ef9639cacd06660a66a220409d7a3b80adc7cbe47f9394",
+      "sha256": "bcd33243fb78e2b6b59dcaf7689539c97a2058afd0924a7fe71d8883ce4bd624",
       "source": "词条/Vitali-set.md",
-      "sourceSha256": "fe19bf62d01698333bc27649aad331fc96067be1fc78a1b371afe3e5006529c8"
+      "sourceSha256": "53268388f453bfdb1249c2ee8df56f4b8c149664b2e9219b70b658bd546ac120"
     },
     {
       "destination": "词条/Wald-identity.md",
-      "sha256": "b9e6d2b468f1fc476301aea98a3a1a0e9ebfa12d288b9471096ed3159808ed75",
+      "sha256": "fee3fc9da57789098a281eadd7725e2677cd9a603447ae6cfd1a8cdd05aba2b4",
       "source": "词条/Wald-identity.md",
-      "sourceSha256": "473ae418029dcc4132d090dd26868530fd3f758dad96045f8c23a49250072eb6"
+      "sourceSha256": "345452340d065dba3608a1d7b08188822319c10e426627c4053aa08f9a66fa76"
     },
     {
       "destination": "词条/Weak-convergence-of-measures.md",
-      "sha256": "0849c076e03910d2aaf6f4100831204960a50cf8bf248205e727b3b84f2a3934",
+      "sha256": "21d25620d0d000d070ac5bcfcb22c0c22b630e0dd86c68e53815bf0be8b01c05",
       "source": "词条/Weak-convergence-of-measures.md",
-      "sourceSha256": "5cf3f5b361a931cba32bcc3493437b4a8c9055dd9684aa757e3bdce19cb8ecfc"
+      "sourceSha256": "6189beabd51d52869a155abe85d13687d4105f90b5ef057554432b89eb65c687"
     },
     {
       "destination": "词条/Weak-law-of-large-numbers.md",
-      "sha256": "420ee77e2e4b386bc3d7efa908ffe25525a316065bcd5cf8bde09a5ef8f9bff1",
+      "sha256": "ad33bb23cdbf380bdf387b409ea1d54d4527b8d3c4075ba03b199b316a651163",
       "source": "词条/Weak-law-of-large-numbers.md",
-      "sourceSha256": "28d2199c2b683ff65bb2dc65e1094eef53af9f8175c0256c4b6c46028e9a99a5"
+      "sourceSha256": "fb868bec3d51c9876bd77aa0212b6385fd00a5628b12cc189d783faf893b5ccc"
     },
     {
       "destination": "词条/Weighted-measure.md",
-      "sha256": "8ec04d34cfb87589698017cee31f19d710ab831d895d170a9b57631d3364a5d2",
+      "sha256": "2c60d428dc1c6811e9622d2693a31ad0d36667e13ea4ab60bdead27346384b9e",
       "source": "词条/Weighted-measure.md",
-      "sourceSha256": "f49775f5997df08c00b2e319ff6cf27e35e7d7e63acfb9fe991858c02f1dcddc"
+      "sourceSha256": "0a584dc12653978eeb6995110a5e048463bd89d99fe58e5aeaabce8bf164b89d"
     },
     {
       "destination": "词条/Yamada-Watanabe-theorem.md",
-      "sha256": "b15d7f6a6e8cb0c6a0ca6469ed0791215327ea9482109a620a56ffe8373e8133",
+      "sha256": "a756636f536f8db194fa7b8be65eb5e0ee140348292732ca0244bfb28d5bd856",
       "source": "词条/Yamada-Watanabe-theorem.md",
-      "sourceSha256": "9f8cbc5aac57c8cac2c40d6b56307dcd1f87e351b5bf52cb1f759f6bca6bbaed"
+      "sourceSha256": "11f13a36549a1dfeccba61ec0eeb47334ec7760a9acd8f89e5fd0356a4ee2c76"
     },
     {
       "destination": "词条/Zero-one-laws.md",
-      "sha256": "796e4e691e889ccf3179285fab98bc6d44649941b4e7432565e7e9ea2928c66e",
+      "sha256": "ec5b84fe08aa50e4df967f57a485784a00105de4101bc1c698e56f7aca987c48",
       "source": "词条/Zero-one-laws.md",
-      "sourceSha256": "7de24aeb5f401d756d77c0182699ff019fa3b261ace9adaf22d4f31140ef551d"
+      "sourceSha256": "ba30e8da44ff5762d218843c58e9ccf86b196247d03df52e318b6bd2acf815aa"
     },
     {
       "destination": "词条索引.md",
-      "sha256": "4d5cb5be7323aec41b1bae28118a4f099cfce12e86471fface0eb8331601ddbf",
+      "sha256": "70b49acc3081872e0e7e20369c96fd07881f0262a7f94c6e4fdd305da477e6a1",
       "source": "词条索引.md",
-      "sourceSha256": "f6d70f138591016cf2e1955dae1a8a353bfcef58b4a974d1fa510f991233f1e6"
+      "sourceSha256": "c03e4ab0bd65a4a3cb81d4728f722d2e108eece7f4451fda5ea45a0dc85c8d90"
     },
     {
       "destination": "index.md",
-      "sha256": "9f676168fc4cc8075987949ea7e84ade2d1ec93dd9e307d335a7bec29c4a9d10",
+      "sha256": "42a34e21f73f29aa178cbbef6846df950b451aa0eeba7a6acd39c47c0e01e9ac",
       "source": "首页.md",
-      "sourceSha256": "4c5c90167a7047ad6c42c2b70d449ed49a57213142e4897437346ee8e90e19c2"
+      "sourceSha256": "eeda492e46211dad41b54d16ad122cbb9bb5ad20a50bf27a3a3378613c8ff513"
     }
   ]
 }

@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-外测度（outer measure）给所有子集赋值，是从简单集合的“成本”构造[测度（Measure）](Measure.md)的中间步骤。它保留单调性和可数次可加性，但一般不满足不交集合的可加性。
+外测度（outer measure）给所有子集赋值，是从简单集合的“成本”构造[测度（Measure）](Measure.md)的中间步骤。它保留单调性和可数次可加性，但一般不满足不交集合的可加性。[^2]
 
 ## 定义
 
@@ -42,6 +43,10 @@ $$
 
 取半开区间和长度，就得到 Lebesgue 外测度。要从 $\mu^*$ 得到真正测度，选出能把任意测试集合无损分割的[Carathéodory 可测集（Carathéodory measurable set）](Caratheodory-measurability.md)。
 
+## 三点集合的最便宜覆盖
+
+令 $X=\{a,b,c\}$。空集成本为零，每个两点集成本为 $1$，全集成本为 $3$，只允许用这些集合覆盖。单点的外测度为 $1$，全集的外测度却为 $2$，因为任选两个不同的两点集即可覆盖全集。即使 $X$ 自身是合法覆盖，它的报价也未必是覆盖成本的下确界。
+
 ## 外测度与可加性
 
 当 $X$ 至少有两个点时，令空集值为 $0$、每个非空集值为 $1$，这是外测度。若 $A,B$ 是不交非空集，则 $\mu^*(A\cup B)=1<2=\mu^*(A)+\mu^*(B)$。其 Carathéodory 可测集只有 $\varnothing$ 和 $X$。
@@ -50,8 +55,10 @@ $$
 
 [Carathéodory 可测性（Carathéodory measurability）](Caratheodory-measurability.md) · [前测度（Premeasure）](Premeasure.md) · [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Definition 4.1；式 (4.1)（Proposition 4.2）；Example 4.3。
+
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§1.4，Proposition 1.10，第 28–29 页。

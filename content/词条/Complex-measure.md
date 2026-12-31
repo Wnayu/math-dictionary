@@ -19,6 +19,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -37,6 +38,10 @@ $$
 右侧绝对收敛（absolutely convergent），即 $\sum_j|\nu(E_j)|<\infty$。逐集取实部、虚部，即 $\nu_r(E)=\operatorname{Re}(\nu(E))$、$\nu_i(E)=\operatorname{Im}(\nu(E))$（数值记号见[可测函数（Measurable function）](Measurable-function.md)），所得 $\nu_r,\nu_i$ 是有限有符号测度，且 $\nu=\nu_r+i\nu_i$。[^1]
 
 **注**：非负测度只有在总质量有限时才是复测度；实数轴上的整个 Lebesgue 测度不属于这一类。
+
+## 不同相位怎样相加
+
+令 $\nu=\delta_a+i\delta_b$，其中 $a\ne b$。总质量是 $1+i$，模长为 $\sqrt2$。把两点分开后，两个复数的模长之和为 $2$。对可测函数 $f$，积分化为 $f(a)+if(b)$，因而 $|\int f\,d\nu|\le |f(a)|+|f(b)|$。
 
 ## 由密度构造复测度
 
@@ -68,7 +73,7 @@ $$
 
 [有符号测度（Signed measure）](Signed-measure.md) · [全变差测度（Total variation measure）](Total-variation-measure.md) · [极分解（Polar decomposition of measures）](Polar-decomposition-of-measures.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 

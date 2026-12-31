@@ -26,12 +26,13 @@ tags: [measure-theory]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-度量为两点指定距离，从而给出收敛、连续、Cauchy 序列和完备性的精确定义。[Lp 空间（Lp space）](Lp-space.md)的完备性、[几乎一致收敛（Almost uniform convergence）](Almost-uniform-convergence.md)中的一致收敛，都使用这一层基础语言。[^1]
+度量为两点指定距离，从而给出收敛、连续、Cauchy 序列和完备性的精确定义。[Lp 空间（Lp space）](Lp-space.md)的完备性、[几乎一致收敛（Almost uniform convergence）](Almost-uniform-convergence.md)中的一致收敛，都使用这一层基础语言。[^3][^1]
 
 ## 定义
 
@@ -52,6 +53,10 @@ $$
 **注**：一般度量空间中，闭球不一定等于开球的闭包；例如只有两点、不同点间距离为 $1$ 的空间，半径为 $1$ 的开球是单点，闭球却是整个空间。
 
 非空集合 $A$ 有界（bounded），指存在 $x_0\in X$ 和有限 $R$ 使 $d(x,x_0)\le R$ 对所有 $x\in A$ 成立；空集约定为有界集。非空集合的直径（diameter）为 $\operatorname{diam}A=\sup_{x,y\in A}d(x,y)$，允许为 $+\infty$；规定空集直径为 $0$。
+
+## 相同的开集与不同的完备性
+
+在 $(0,1)$ 上比较 $d(x,y)=|x-y|$ 与 $\rho(x,y)=|\log(x/(1-x))-\log(y/(1-y))|$。对数优势及其逆都连续，故两者给出相同的开集。$1/n$（$n\ge2$）是没有极限的 $d$-Cauchy 列，而 $\rho$ 把该空间等距映到完备的实直线。
 
 ## 收敛、Cauchy 序列与完备性
 
@@ -102,9 +107,12 @@ $$
 
 [几乎处处收敛（Almost everywhere convergence）](Almost-everywhere-convergence.md)允许在一个零测集上没有逐点收敛；[几乎一致收敛（Almost uniform convergence）](Almost-uniform-convergence.md)则允许先去掉任意小测度的例外集，再在其补集上一致收敛。两者所允许的例外与量词次序不同。
 
+[分析学](../测度论导航.md) · [拓扑空间（Topological space）](Topological-space.md) · [赋范空间（Normed space）](Normed-space.md)
+
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第3页。
+
 [^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Proposition 1.5 的证明。
 
-[测度论导航](../测度论导航.md) · [拓扑空间（Topological space）](Topological-space.md) · [赋范空间（Normed space）](Normed-space.md)
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Definitions 1.6.1、1.6.6–1.6.7，第 76–78 页。

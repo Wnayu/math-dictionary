@@ -20,12 +20,13 @@ tags: [measure-theory]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-凸性把两点的线性插值与函数值联系起来。[Jensen 不等式（Jensen inequality）](Jensen-inequality.md)将有限凸组合推广到积分；[Minkowski 不等式（Minkowski inequality）](Minkowski-inequality.md)中也使用幂函数的凸性。[^1][^2]
+凸性把两点的线性插值与函数值联系起来。[Jensen 不等式（Jensen inequality）](Jensen-inequality.md)将有限凸组合推广到积分；[Minkowski 不等式（Minkowski inequality）](Minkowski-inequality.md)中也使用幂函数的凸性。[^3][^1][^2]
 
 ## 定义
 
@@ -39,6 +40,10 @@ $$
 \qquad(x,y\in C,\ 0\le t\le1).
 $$
 若对任意 $x\ne y$ 和 $0<t<1$ 上式都严格成立，则称严格凸（strictly convex）。凹（concave）与严格凹（strictly concave）分别指 $-\varphi$ 凸或严格凸。本卡采用实值函数；若允许 $+\infty$，须另外规定定义域和扩展实数运算。
+
+## 一个可计算的凸性差值
+
+取 $\varphi(t)=t^2$，连接 $(a,a^2)$ 与 $(b,b^2)$。在横坐标 $(1-t)a+tb$ 处，弦线比函数高出 $(1-t)a^2+tb^2-((1-t)a+tb)^2=t(1-t)(a-b)^2$。当 $a\ne b$ 且 $0<t<1$ 时严格为正。在两点分布下，右端恰是方差。
 
 ## 仿射函数与支撑直线
 
@@ -63,10 +68,12 @@ $x\mapsto |x|^p$ 在 $\mathbb R$ 上对 $p\ge1$ 凸，对 $p>1$ 严格凸。$p=1
 
 严格凸性是关于任意两点和所有中间权重的条件，不应仅以“图像弯曲”或某一点的二阶导数来定义。若函数在区间上二阶可微，处处 $\varphi''\ge0$ 是凸性的判据，处处 $\varphi''>0$ 足以推出严格凸，但后者并非严格凸的必要条件，如 $x^4$ 在 $0$ 的二阶导数为零。
 
+[分析学](../测度论导航.md) · [赋范空间（Normed space）](Normed-space.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，式 (2.5)、(2.7)；Exercise 2.6。
+[^1]: 个人笔记，*Notes on Real Analysis*，式 (2.5)、(2.7)；Exercise 2.6。
 
 [^2]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Exercise 8.8(1)、(4)。
 
-[测度论导航](../测度论导航.md) · [赋范空间（Normed space）](Normed-space.md)
+[^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。Theorem 1.5.1，第 25 页（实函数的凸性与支撑直线）。

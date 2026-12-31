@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -37,13 +38,17 @@ $$
 >
 > 再由 Kolmogorov 级数收敛判据，$\sum_n(Y_n-\mathbb EY_n)$ 几乎必然收敛。它与已知收敛的 $\sum_nY_n$ 作差，得到确定级数 $\sum_n\mathbb EY_n$ 收敛，即第二条件。此论证对应 Durrett §3.4.2 Example 3.4.12。
 
+## 偶尔出现的大项
+
+令独立变量 $X_n$ 以概率 $1/n^2$ 取 $n^2$，否则为零。截断水平取 $1$ 时，$n\ge2$ 的截断变量恒为零，大项概率之和有限，故 $\sum X_n$ 几乎必然收敛。但每个 $\mathbb EX_n=1$，所以和的期望无穷。几乎必然有限与可积有不同要求。
+
 ## 随机调和级数
 
 令 $\varepsilon_n$ 独立且各以概率 $1/2$ 取 $\pm1$。对 $X_n=\varepsilon_n/n^\alpha$、$\alpha>0$，均值级数为零，固定阈值的大跳跃最终消失，方差级数是 $\sum_n n^{-2\alpha}$。因此该随机级数几乎必然收敛当且仅当 $\alpha>1/2$；绝对收敛则当且仅当 $\alpha>1$。
 
 **注**：独立性保证尾部事件与方差论证成立。任意相关序列不能套用这个充要判据。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

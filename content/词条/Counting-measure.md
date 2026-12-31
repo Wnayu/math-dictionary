@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-计数测度（counting measure）用集合的元素个数计量集合；相对于它的积分就是求和。
+计数测度（counting measure）用集合的元素个数计量集合；相对于它的积分就是求和。[^3]
 
 ## 定义
 
@@ -34,6 +35,10 @@ $$
 
 在任意[离散可测空间（Discrete measurable space）](Measurable-space.md) $(X,2^X)$ 上，非负和 $\sum_{x\in X}f(x)$ 定义为所有有限部分和的上确界；这同样与计数测度积分一致。
 
+## 不可数下标与可求和性
+
+设 $f\ge0$，对计数测度有 $\int f\,d\#<\infty$。每个 $\{f\ge1/n\}$ 都只能含有限多个点，否则积分至少是无穷多个 $1/n$ 之和。所有这些集合之并就是 $\{f>0\}$，故即使底集不可数，正项也至多有可数多个。
+
 ## 有限性与完备性
 
 计数测度有限当且仅当 $X$ 有限。它 $\sigma$-有限当且仅当存在有限可测集的可数覆盖。在 $\mathcal A=2^X$ 时，这等价于 $X$ 至多可数。[^2]
@@ -46,10 +51,12 @@ $$
 
 [Dirac 测度（Dirac measure）](Dirac-measure.md) · [σ-有限测度（Sigma-finite measure）](Sigma-finite-measure.md) · [Lp 空间（Lp space）](Lp-space.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Example 3.2；Exercise 6.5。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Example 1.18。
+[^2]: 个人笔记，*Notes on Real Analysis*，Example 1.18。
+
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Example 1.1.14，第 6 页。

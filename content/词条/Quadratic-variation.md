@@ -11,6 +11,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
@@ -40,6 +41,10 @@ $$
 > $$
 > 因而 $Q_\pi\to t$ 在 $L^2$ 中成立。又 $B_t^2-t$ 是鞅，唯一性识别出 $[B]_t=t$。
 
+## 一次计算看出极限和误差
+
+将 $[0,1]$ 等分为 $n$ 段。标准布朗运动的平方增量和 $Q_n$ 与 $n^{-1}\sum_{k=1}^n Z_k^2$ 同分布，其中 $Z_k$ 为独立标准正态变量。由 $\mathbb E Z_k^4=3$ 得 $\mathbb E Q_n=1$、$\operatorname{Var}(Q_n)=2/n$。这给出了均方收敛，却不要求某一条路径的误差随网格加密而单调减小。
+
 ## 与有限变差的区别
 
 对连续有限变差路径 $a$，
@@ -48,7 +53,7 @@ $$
 $$
 所以连续有限变差部分不贡献二次变差。带跳跃时则不同：一般半鞅的二次变差包括 $\sum_{s\le t}(\Delta X_s)^2$；例如 [Poisson 过程（Poisson process）](Poisson-process.md) $N$ 满足 $[N]_t=N_t$。它与[可预测二次变差（Predictable quadratic variation）](Predictable-quadratic-variation.md)不应混用。[^2]
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

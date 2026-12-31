@@ -11,6 +11,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -28,6 +29,10 @@ $$
 这里 $m$、$dy$ 表示 $d$ 维 Lebesgue 测度，$B(x,r)$ 是欧氏开球，记号见[Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)。满足上述极限条件时，称 $x$ 为 $f$ 的 Lebesgue 点。所有这样的点组成 Lebesgue 集 $L_f$。[^1]
 
 每个连续点都是 Lebesgue 点，因为球上的平均绝对偏差不超过 $\sup_{y\in B(x,r)}|f(y)-f(x)|$，而连续性使此上确界在 $r\downarrow0$ 时趋零。更一般地，[Lebesgue 微分定理（Lebesgue differentiation theorem）](Lebesgue-differentiation-theorem.md)断言 $m(\mathbb R^d\setminus L_f)=0$。
+
+## 平均值正确仍可能失败
+
+设 $f(x)=\operatorname{sgn}x$，$f(0)=0$。在每个对称区间 $(-r,r)$ 上，$f$ 的平均都等于零，但 $|f(x)-f(0)|$ 的平均恒为一。定义中的绝对值排除了正负偏差互相抵消的情形。
 
 ## 与密度点的联系
 
@@ -49,7 +54,7 @@ $$
 
 [Lebesgue微分定理（Lebesgue differentiation theorem）](Lebesgue-differentiation-theorem.md) · [几乎处处（Almost everywhere）](Almost-everywhere.md) · [测度微分（Differentiation of measures）](Differentiation-of-measures.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 

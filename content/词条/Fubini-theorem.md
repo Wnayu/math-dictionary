@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-Fubini 定理将绝对可积的多变量函数化为迭代积分。绝对可积性排除不同积分顺序下正负贡献产生不同抵消的问题。
+Fubini 定理将绝对可积的多变量函数化为迭代积分。绝对可积性排除不同积分顺序下正负贡献产生不同抵消的问题。[^3]
 
 ## 定理
 
@@ -33,6 +34,10 @@ $$
 > [!proof]- 先处理绝对值
 > 对 $|f|$ 用 Tonelli 定理。其外积分有限，因此内层绝对积分几乎处处有限。对实部、虚部的正负部分分别应用 Tonelli，所有相减都在有限积分之间进行，遂得等式。
 
+## 同一区域中的两个积分
+
+令 $D=\{(x,y):0\le y\le x\le1\}$，取 $f(x,y)=x-y$。函数在 $D$ 上有界，区域面积有限。先固定 $x$ 得到 $\int_0^x(x-y)\,dy=x^2/2$，先固定 $y$ 得到 $\int_y^1(x-y)\,dx=(1-y)^2/2$。两次外层积分都给出 $1/6$。换序时，内层积分限随截面改变。
+
 ## 绝对可积性与积分换序
 
 在 $\mathbb N^2$ 的计数测度上，令
@@ -49,10 +54,12 @@ $$
 
 [可积函数（Integrable function）](Integrable-function.md) · [乘积测度（Product measure）](Product-measure.md) · [集合截面（section of a set）](Section-of-a-set.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，式 (11.4)（Theorem 11.3(b)）；Examples 11.4、11.6；Exercise 11.1。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Theorem 1.34(2)–(3)。
+[^2]: 个人笔记，*Notes on Real Analysis*，Theorem 1.34(2)–(3)。
+
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§2.5，Theorem 2.37(b)，第 67 页。

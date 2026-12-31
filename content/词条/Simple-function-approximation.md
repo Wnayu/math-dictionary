@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-简单函数逼近把一般可测函数的积分问题化为有限个可测集的测度问题。它也是[单调收敛定理（Monotone convergence theorem）](Monotone-convergence-theorem.md)最常用的入口。
+简单函数逼近把一般可测函数的积分问题化为有限个可测集的测度问题。它也是[单调收敛定理（Monotone convergence theorem）](Monotone-convergence-theorem.md)最常用的入口。[^3]
 
 ## 定理
 
@@ -33,6 +34,10 @@ $$
 > $$
 > 这里 $1_E$ 是集合 $E$ 的[指示函数（indicator function）](Measurable-function.md)。每个水平集可测，故 $s_n$ 是非负简单函数。截断高度增大、二进制网格加细，给出 $s_n\le s_{n+1}\le f$。在 $f(x)<\infty$ 处，最终 $n>f(x)$，误差小于 $2^{-n}$；在 $f(x)=\infty$ 处，$s_n(x)=n\to\infty$。若 $f\le M$，则当 $n>M$ 时误差界对所有 $x$ 同时成立。
 
+## 为什么既要取整又要截断
+
+对 $f(x)=1/x$，$0<x\le1$，仅向下取整到 $2^{-n}$ 的倍数仍有无限多个取值。先把高度限制为 $2^n$，再取整，得到 $s_n=2^{-n}\lfloor2^n(f\wedge2^n)\rfloor$。每一步只有有限级，在任意 $[\delta,1]$ 上最终误差小于 $2^{-n}$，但在整个区间上误差仍无界。
+
 ## 可积逼近
 
 使用 [Lp 空间（Lp space）](Lp-space.md)的记号，$L^1(\mu)$ 为可积函数按几乎处处相等形成的[等价类（Equivalence classes）](Equivalence-relation.md)，$\|u\|_1=\int|u|\,d\mu$。如果 $f\in L^1(\mu)$，可以找到可积简单函数 $s_n$ 满足
@@ -47,10 +52,12 @@ $$
 
 [简单函数（Simple function）](Simple-function.md) · [Lebesgue积分（Lebesgue integral）](Lebesgue-integral.md) · [L1收敛（Convergence in L1）](Convergence-in-L1.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Proposition 5.14。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Theorem 1.30(7)。
+[^2]: 个人笔记，*Notes on Real Analysis*，Theorem 1.30(7)。
+
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。Theorem 2.10 及 Figure 2.1，第 47 页。

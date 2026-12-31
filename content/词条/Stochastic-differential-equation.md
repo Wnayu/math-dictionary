@@ -18,12 +18,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-随机微分方程（SDE）用漂移与随机积分描述过程的演化。符号 $dX_t=b(t,X_t)dt+\sigma(t,X_t)dB_t$ 是积分方程的简写，不要求 Brownian 路径具有普通导数。
+随机微分方程（SDE）用漂移与随机积分描述过程的演化。符号 $dX_t=b(t,X_t)dt+\sigma(t,X_t)dB_t$ 是积分方程的简写，不要求 Brownian 路径具有普通导数。[^2]
 
 ## 定义
 
@@ -36,6 +37,10 @@ $$
 X_t=X_0+\int_0^t b(s,X_s)ds+\int_0^t\sigma(s,X_s)dB_s.
 $$
 $\|\sigma\|_{\mathrm{HS}}^2=\sum_{i,j}\sigma_{ij}^2$ 是矩阵元素平方和；第 $i$ 个随机积分分量为 $\sum_j\int\sigma_{ij}dB^j$。[^1]
+
+## 用条件矩读出两个系数
+
+对常系数模型 $X_t=x+bt+\sigma B_t$，条件于 $\mathcal F_t$ 后，未来长度为 $h$ 的增量均值为 $bh$、方差为 $\sigma^2h$。因此除以 $h$ 后恰好得到 $b$ 与 $\sigma^2$。扩散系数出现在标准差中，其平方进入二阶算子。
 
 ## 漂移、扩散与生成元
 
@@ -59,8 +64,10 @@ $$
 
 $dX_t=\mu dt+\sigma dB_t$ 的解为 $X_t=x+\mu t+\sigma B_t$。乘法噪声与均值回复的具体计算分别见[几何 Brownian 运动（Geometric Brownian motion）](Geometric-Brownian-motion.md)、[Ornstein–Uhlenbeck 过程（Ornstein–Uhlenbeck process）](Ornstein-Uhlenbeck-process.md)。带跳跃驱动的版本见 [Lévy 驱动的随机微分方程（Lévy-driven SDE）](Levy-driven-SDE.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Definitions 8.1、8.2、Theorem 8.7。
+
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§6.2，第 363–365 页，式 (6.12)–(6.14) 的积分解释，取跳跃项为零。

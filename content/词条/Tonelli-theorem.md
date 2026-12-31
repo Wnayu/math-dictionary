@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-Tonelli 定理允许非负函数自由交换积分次序，即使积分值无穷。它也是检查一般函数是否绝对可积的常用方法。
+Tonelli 定理允许非负函数自由交换积分次序，即使积分值无穷。它也是检查一般函数是否绝对可积的常用方法。[^3]
 
 ## 定理
 
@@ -28,6 +29,14 @@ $$
 
 > [!proof]- 从集合到函数
 > 指示函数的结论是乘积测度的截面公式。有限非负线性组合给出简单函数的结论；再取非负简单函数 $s_n\uparrow f$，对内外积分分别使用单调收敛，便得到一般情形。
+
+## 先求和还是先积分
+
+在 $0<x<1$ 上展开 $-\log(1-x)=\sum_{k\ge1}x^k/k$。每项非负，故可以先逐项积分，得到
+$$
+\int_0^1-\log(1-x)\,dx=\sum_{k\ge1}\frac{1}{k(k+1)}=1.
+$$
+可积性在算出右端后随之得到。
 
 ## 应用
 
@@ -48,10 +57,12 @@ $$
 
 [乘积测度（Product measure）](Product-measure.md) · [单调收敛定理（Monotone convergence theorem）](Monotone-convergence-theorem.md) · [层蛋糕公式（Layer-cake formula）](Layer-cake-formula.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，式 (11.4)（Theorem 11.3(a)）；Exercise 11.10。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Theorem 1.34(1)。
+[^2]: 个人笔记，*Notes on Real Analysis*，Theorem 1.34(1)。
+
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§2.5，Theorem 2.37(a)，第 67 页。

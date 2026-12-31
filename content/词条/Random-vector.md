@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -26,6 +27,14 @@ $$
 
 设 $(X,Y)$ 分别取值于 $\mathbb R^d,\mathbb R^k$，则 $P_{(X,Y)}(A\times B)=P(X\in A,Y\in B)$，边缘满足 $P_X(A)=P_{(X,Y)}(A\times\mathbb R^k)$、$P_Y(B)=P_{(X,Y)}(\mathbb R^d\times B)$。这是从联合分布沿坐标投影得到推前测度的具体公式。
 
+## 由三个投影恢复一个协方差
+
+若 $X,Y$ 都有有限二阶矩，知道投影 $X$、$Y$、$X+Y$ 的分布就能由
+$$
+2\operatorname{Cov}(X,Y)=\operatorname{Var}(X+Y)-\operatorname{Var}(X)-\operatorname{Var}(Y)
+$$
+求出协方差。这三个投影给出二阶信息，要一般地恢复联合分布，则可使用所有方向的投影。
+
 ## 联合密度与边缘密度
 
 若联合分布有 Lebesgue 密度 $f\ge0$，且 $\int f=1$，则第一个边缘密度为
@@ -44,7 +53,7 @@ $$
 
 两个 $\mathbb R^d$ 值随机向量同分布，当且仅当对每个 $u\in\mathbb R^d$，实随机变量 $u^TX$ 与 $u^TY$ 同分布。这里 $u^Tx=\sum_j u_jx_j$ 是欧氏内积。其理由是这些投影给出相同的[特征函数（Characteristic function）](Characteristic-function.md) $E e^{iu^TX}$，而特征函数唯一确定分布。关于投影收敛的相应判据见[中心极限定理（Central limit theorem）](Central-limit-theorem.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

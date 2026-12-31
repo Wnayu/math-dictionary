@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -18,6 +19,10 @@ verified: false
 实值变量 $X$ 的矩母函数为 $M_X(t)=\mathbb Ee^{tX}$，$t\in\mathbb R$，允许值 $+\infty$。其有效定义域为 $D_X=\{t:M_X(t)<\infty\}$。若 $0$ 位于 $D_X$ 内部，即存在 $\delta>0$ 使 $M_X(t)<\infty$ 对 $|t|<\delta$ 成立，通常称矩母函数在零附近存在。
 
 对非负 $X$，Laplace 变换（Laplace transform）常写成 $L_X(s)=\mathbb Ee^{-sX}$，$s\ge0$；它总有限，但不等于要求正向的 $M_X(s)$ 有限。
+
+## 只在单侧存在的例子
+
+取 $X=e^Z$，其中 $Z$ 是标准正态变量。对任意整数 $k\ge1$ 有 $\mathbb E X^k=e^{k^2/2}$。然而 $t>0$ 时，$\exp(te^z-z^2/2)$ 随 $z\to+\infty$ 趋向无穷，故 $\mathbb E e^{tX}=\infty$。所有矩存在仍不足以保证矩母函数在零点附近有限。
 
 ## 矩与唯一性
 
@@ -37,12 +42,10 @@ $$
 
 **注**：所有代数阶矩有限不保证矩母函数在零附近存在。若 $Z\sim N(0,1)$、$X=e^Z$，则 $\mathbb EX^k=e^{k^2/2}$ 对每个 $k$ 有限，但任意 $t>0$ 时 $\mathbb Ee^{tX}=\infty$。因此不能只凭矩逐项有限就把幂级数与期望交换。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，第 105–106 页；式 (2.7.2)；Lemma 2.7.2。
 
 [^2]: Bing-Yi Jing, *Advanced Probability Theory*, lecture notes, July 2012，第 219 页；Lemma 11.6.1。
-
-

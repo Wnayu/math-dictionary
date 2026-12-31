@@ -12,6 +12,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -31,6 +32,10 @@ $$
 |F(y)-F(x)|\leq T(y)-T(x)\qquad(a\leq x<y\leq b).
 $$
 上述一维分割是有序端点列 $a=x_0<\cdots<x_k=b$，不同于一般集合的[划分（Partition）](Set-algebra.md)。在 $\mathbb R$ 上，$BV(\mathbb R)$ 要求对所有有限分割的总和有统一有限上界；仅在每个紧区间上有界变差是局部性质，两者不同。[^1]
+
+## 净增量与总变差
+
+令 $F(x)=|x|$，$-1\le x\le1$。分割中加入 $0$ 只会使绝对增量和增加或不变。左右两段上 $F$ 分别单调，故加入 $0$ 后总和恒为 $1+1=2$，而净增量 $F(1)-F(-1)=0$。
 
 ## Jordan 型分解与基本性质
 
@@ -69,7 +74,7 @@ $\sin x$ 在每个有限区间上有界变差，但不属于 $BV(\mathbb R)$。
 
 [函数绝对连续（absolute continuity of functions）](Absolute-continuity-of-functions.md) · [单调函数微分（Almost-everywhere differentiability of monotone functions）](Monotone-function-differentiation.md) · [全变差测度（Total variation measure）](Total-variation-measure.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 

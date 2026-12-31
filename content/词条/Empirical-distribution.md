@@ -2,16 +2,17 @@
 title: "经验分布（Empirical distribution）"
 aliases: ["经验分布", "Empirical distribution", "经验分布函数", "Empirical distribution function", "经验测度", "Empirical measure", "经验过程", "Empirical process", "Glivenko–Cantelli定理", "Glivenko–Cantelli theorem", "Kolmogorov–Smirnov统计量"]
 type: concept
-tags: [probability]
+tags: [statistics, probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
 
 
-经验分布把每个观测值赋予相同的质量，用有限样本近似其公共分布。经验分布函数的一致收敛比逐点频率收敛更强，并且不要求真实分布连续。[^1]
+经验分布把每个观测值赋予相同的质量，用有限样本近似其公共分布。经验分布函数的一致收敛比逐点频率收敛更强，并且不要求真实分布连续。[^1][^2][^3]
 
 ## 定义
 
@@ -22,6 +23,12 @@ $$
 =\frac1n\sum_{k=1}^n1_{\{X_k\le x\}}.
 $$
 $\delta_a$ 是质量集中在 $a$ 的[Dirac 测度（Dirac measure）](Dirac-measure.md)。$\widehat\mu_n$ 是随样本变化的概率测度，$\widehat F_n$ 是右连续阶梯函数；重复观测会使某处跳跃大于 $1/n$。分布函数与分布的关系见[随机变量的分布（Law of a random variable）](Law-of-a-random-variable.md)。
+
+## 重复观测与分位数
+
+取样本 $1,2,2,4,7$。在 $x=2$ 处，$\widehat F_n(2-)=1/5$，而 $\widehat F_n(2)=3/5$，跳跃大小为 $2/5$。从左边找第一个满足 $\widehat F_n(x)\ge1/2$ 的位置，便得到[样本分位数（Sample quantile）](Sample-quantile.md)中的中位数 $2$。[^1][^2]
+
+把这些点质量作平滑得到[核密度估计（Kernel density estimator）](Kernel-density-estimator.md)，从它们有放回地抽取新样本则是[自助法（Bootstrap）](Bootstrap.md)的基本构造。
 
 ## Glivenko–Cantelli 定理
 
@@ -90,8 +97,12 @@ $$
 
 Glivenko–Cantelli 给出几乎每个样本上 $\widehat\mu_n\Rightarrow\mu$，即[概率测度的弱收敛（Weak convergence of probability measures）](Weak-convergence-of-measures.md)。它并不保证对所有 Borel 集的质量误差一致趋零：若 $\mu$ 无原子，有限观测集 $A_n=\{X_1,\ldots,X_n\}$ 满足 $\widehat\mu_n(A_n)=1$、$\mu(A_n)=0$，所以每个 $n$ 都有 $\sup_{A\in\mathcal B(\mathbb R)}|\widehat\mu_n(A)-\mu(A)|=1$。
 
-[概率论导航](../概率论导航.md)
+[统计学](../统计学导航.md) · [概率论](../概率论导航.md)
 
 ## 参考文献
 
-[^1]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，Example 2.4.8；Theorems 2.4.9、3.10.7、8.4.3。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订）。§5.1.1，式 (5.1)，Theorem 5.1(i)，第 320–322 页。
+
+[^2]: 个人笔记，*数理统计补充·参数估计部分*。PDF 第 1 页，经验分布函数。
+
+[^3]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，Example 2.4.8；Theorems 2.4.9、3.10.7、8.4.3。

@@ -11,12 +11,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-Brownian 运动在一、二维会反复进入任意非空开球，三维及以上则最终离开每个有界集合。二维的“常返”是邻域意义的，并不表示能击中任意指定点。
+Brownian 运动在一、二维会反复进入任意非空开球，三维及以上则最终离开每个有界集合。二维的“常返”是邻域意义的，并不表示能击中任意指定点。[^2]
 
 ## 陈述
 
@@ -40,8 +41,14 @@ $$
 
 **注**：Brownian 运动的二维邻域常返与二维格点随机游动能回到某一格点是不同的陈述；空间是否离散改变了“击中一个点”的问题。
 
-[概率论导航](../概率论导航.md)
+## 二维和三维的区别
+
+从距原点 $2$ 的位置出发，考察以后能否进入单位闭球。令外球半径 $R\to\infty$。在二维，$(\log R-\log2)/\log R\to1$。在三维，$(1/2-1/R)/(1-1/R)\to1/2$。同一起点、同一目标，最终到达的概率已经因维数而不同。
+
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，式 (7.4)；Theorem 7.17。
+
+[^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§7.2，第 364 页及 §9.1，Lemma 9.1.3 与 Theorem 9.1.4，第 422–423 页。

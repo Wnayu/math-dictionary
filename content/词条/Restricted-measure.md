@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-限制测度（restricted measure）只保留原测度在一个可测区域中的质量。它既可作为原空间上的新测度，也可作为该区域自身的测度。
+限制测度（restricted measure）只保留原测度在一个可测区域中的质量。它既可作为原空间上的新测度，也可作为该区域自身的测度。[^3]
 
 ## 定义
 
@@ -23,6 +24,10 @@ $$
 (\mu|_A)(E)=\mu(E\cap A),\qquad E\in\mathcal A.
 $$
 此处 $\mu|_A:\mathcal A\to[0,\infty]$ 仍定义在原空间 $(X,\mathcal A)$ 上。交运算保持不交可数并，因此它是测度。在子空间 $(A,\mathcal A|_A)$ 上，也可写 $\mu|_A(B)=\mu(B)$，其中 $B\in\mathcal A|_A=\{E\cap A:E\in\mathcal A\}$。$\mathcal A|_A$ 称为迹 σ-代数（trace sigma-algebra），见[可测空间（Measurable space）](Measurable-space.md)；在这一解释下，限制测度的定义域是 $\mathcal A|_A$。由于 $A$ 可测，每个这样的 $B$ 都在原测度定义域内。[^1][^2]
+
+## 限制与条件化
+
+在 $[0,1]$ 上取均匀概率 $P$，令 $A=[0,1/4]$。限制后全空间的质量是 $P(A)=1/4$，若再除以 $1/4$ 才得到条件概率。例如 $[0,1/8]$ 的限制测度为 $1/8$，条件概率却为 $1/2$。
 
 ## 积分关系
 
@@ -44,10 +49,12 @@ $$
 
 [可测空间（Measurable space）](Measurable-space.md) · [有限测度（Finite measure）](Finite-measure.md) · [概率测度（Probability measure）](Probability-measure.md) · [Lebesgue 积分（Lebesgue integral）](Lebesgue-integral.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，Example 1.12；式 (1.3)–(1.4)（Exercise 1.36）。
+[^1]: 个人笔记，*Notes on Real Analysis*，Example 1.12；式 (1.3)–(1.4)（Exercise 1.36）。
 
 [^2]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Exercises 3.6、11.2。
+
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§1.3，习题 10，第 27 页。

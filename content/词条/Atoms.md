@@ -6,6 +6,7 @@ type: concept
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
@@ -19,6 +20,10 @@ verified: false
 
 **注**：在 $0<\mu(A)<\infty$ 时，这等价于 $\mu(B)\in\{0,\mu(A)\}$。有限性很重要：无限测度时不能不加说明地用这个数值条件替代“其中一边为零”。
 
+## 无法分割的一整块质量
+
+令 $X$ 不可数，只测量可数集及其补集，给可数集质量零、余可数集质量一。可数个零质量集合的并仍然可数，两两不交的集合中至多有一个余可数集，故这确实是测度。全空间是原子，但每个单点都可测且质量为零。这个例子把原子与正点质量区分开来。[^2]
+
 ## 原子与点质量
 
 若单点可测且 $\mu(\{x\})>0$，则 $\{x\}$ 是原子。[Dirac 测度（Dirac measure）](Dirac-measure.md)集中在这样的点上。[Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)没有原子：正测度集合可以用坐标方向的切割分出正而非全部的质量。
@@ -31,8 +36,10 @@ $\mathbb R^d$ 上的 $\sigma$-有限非负 Borel 测度只有至多可数个正�
 
 **注**：一般可测空间中“每个单点质量为零”与“没有任何可测原子”需要区分；本词条不把前者当作任意空间上的充分条件。
 
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，Exercise 1.50。
+[^1]: 个人笔记，*Notes on Real Analysis*，Exercise 1.50。
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§1.3，第 25 页，可数或余可数集上的测度例子。

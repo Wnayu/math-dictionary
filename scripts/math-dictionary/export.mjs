@@ -8,7 +8,7 @@ import { unified } from 'unified'
 import remarkParse from 'remark-parse'
 
 export const SITE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
-export const ENTRY_PAGES = ['首页.md', '测度论导航.md', '概率论导航.md', '词条索引.md', '记号索引.md', '二级标题清单.md', '范围与来源.md', '概率论范围与来源.md']
+export const ENTRY_PAGES = ['首页.md', '测度论导航.md', '概率论导航.md', '统计学导航.md', '统计学参考文献.md', '图解索引.md', '词条索引.md', '记号索引.md', '二级标题清单.md', '范围与来源.md', '概率论范围与来源.md']
 const parser = unified().use(remarkParse)
 const require = createRequire(import.meta.url)
 const hash = (value) => crypto.createHash('sha256').update(value).digest('hex')
@@ -134,11 +134,41 @@ function transformBody(body, source, selected, destination, title) {
   }
   if (/\[\[[^\]]+\]\]/.test(body)) throw new Error(`${source} 含尚未纳入发布校验的 wiki 链接，请使用本库约定的相对 Markdown 链接。`)
   for (const edit of edits.sort((a, b) => b.start - a.start)) body = body.slice(0, edit.start) + edit.text + body.slice(edit.end)
-  return body
+  // For the owner's own study notes, keep the private attribution in Obsidian.
+  // Preserve the note type, title and exact locator in the published bibliography.
+  return body.replace(/^(\[\^\d+\]: )[^*，,\r\n]+[，,][ \t]*(\*[^*\r\n]+\*)[，,][ \t]*(个人(?:练习)?笔记)[，,][ \t]*/gm, '$1$3，$2，')
 }
 
 export function publicPath(relative) {
   return relative === 'index.md' || ENTRY_PAGES.filter(p => p !== '首页.md').includes(relative) || /^词条\/(?!\.)[^\\]+\.md$/i.test(relative) && !relative.split('/').some(p => p.startsWith('.') || p === '..')
+}
+
+// Count the Obsidian outline rows in the export copy. Never rewrite vault files.
+function updateCategoryCounts(selected) {
+  const home = selected.get('首页.md')
+  const sizes = new Map()
+  const listed = new Map()
+  for (const file of ['概率论导航.md', '测度论导航.md', '统计学导航.md']) {
+    const outline = selected.get(file)
+    if (!outline) continue
+    let topic
+    sizes.set(file, 0)
+    for (const line of outline.body.split(/\r?\n/)) {
+      if (line.startsWith('## ')) {
+        topic = file + '#' + line.slice(3).trim()
+        if (sizes.has(topic)) throw new Error('导航中有重复的主题标题 ' + topic)
+        sizes.set(topic, 0)
+      }
+      const note = line.match(/^- \[.*\]\((词条\/[^/\\]+\.md)\)\s*$/)?.[1]
+      if (!note || !topic) continue
+      if (listed.has(note)) throw new Error(note + ' 在分类导航中重复出现，请只保留一个所属主题。')
+      listed.set(note, topic)
+      sizes.set(topic, sizes.get(topic) + 1)
+      sizes.set(file, sizes.get(file) + 1)
+    }
+  }
+  home.body = home.body.replace(/^((?:##|-) \[.+?\]\(([^)\n]+)\)) \*\d+\*([ \t]*)$/gm,
+    (original, link, key, suffix) => sizes.has(key) ? link + ' *' + sizes.get(key) + '*' + suffix : original)
 }
 
 export async function exportVault(vaultPath, options = {}) {
@@ -167,11 +197,17 @@ export async function exportVault(vaultPath, options = {}) {
   }
   if (!selected.has('首页.md')) throw new Error('首页尚未允许发布，不能生成词典网站。')
   if (![...selected.keys()].some(p => p.startsWith('词条/'))) throw new Error('没有允许发布的词条，已停止导出。')
+  updateCategoryCounts(selected)
   const katex = options.katex ?? require('katex')
   let mathExpressions = 0
   const prepared = []
   for (const note of selected.values()) {
     validateFootnotes(note.body, note.source)
+    const ref = note.metadata.primaryReference
+    if (ref !== undefined && (!/^[1-9]\d*$/.test(String(ref)) ||
+      !note.body.split(/\r?\n/).some(line => line.startsWith('[^' + ref + ']: ')))) {
+      throw new Error(note.source + ' 的主参考文献缺少对应脚注，请核对 primaryReference。')
+    }
     mathExpressions += validateMath(note.body, note.source, katex)
     const body = transformBody(note.body, note.source, selected, note.destination, note.metadata.title)
     const text = note.header + body

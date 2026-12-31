@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -28,13 +29,17 @@ $$
 > $$
 > 误差不超过常数乘 $(\max_jp_{nj})\sum_jp_{nj}\to0$，故特征函数趋于 $\exp\{\lambda(e^{it}-1)\}$，这是 Poisson 分布的特征函数。由 Lévy 连续性定理得结论。
 
+## 一次也没有发生的概率
+
+独立试验的成功率记为 $p_{n,k}$。若 $\sum_k p_{n,k}\to\lambda<\infty$ 且 $\max_k p_{n,k}\to0$，则 $\sum_k p_{n,k}^2\le(\max_k p_{n,k})\sum_kp_{n,k}\to0$。因此 $\log\prod_k(1-p_{n,k})=-\sum_kp_{n,k}+o(1)$，没有成功的概率趋于 $e^{-\lambda}$。
+
 ## 二项分布近似
 
 若 $X_n\sim\operatorname{Binomial}(n,p_n)$，$np_n\to\lambda$，则上面的条件自动成立。极限概率为 $P(Z=k)=e^{-\lambda}\lambda^k/k!$，$k=0,1,\ldots$，相应分布定义见[常见概率分布（Common probability distributions）](Common-probability-distributions.md)。
 
 若总期望趋于无穷，通常应重新中心化和缩放，不能继续使用有限参数的 Poisson 极限。若稀少事件存在强依赖，也可能成簇出现，对应[复合 Poisson 过程（Compound Poisson process）](Compound-Poisson-process.md)的跳跃和。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

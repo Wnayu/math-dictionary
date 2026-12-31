@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -24,6 +25,10 @@ $$
 \int_{B(x,r)}|f(y)-f(x)|\,dy=0.
 $$
 这里 $m$、$dy$ 表示 $d$ 维 Lebesgue 测度，$B(x,r)$ 是欧氏开球，见[Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)。$A_rf(x)$ 是球平均，$Mf$ 是相应中心极大函数，两者定义见[Hardy–Littlewood 极大函数（Hardy–Littlewood maximal function）](Hardy-Littlewood-maximal-function.md)。因此 $A_rf(x)\to f(x)$ 几乎处处。前一结论比仅要求有符号平均误差趋零更强，它正是 [Lebesgue 点（Lebesgue point）](Lebesgue-point.md)条件。[^1]
+
+## 在跳跃点会得到什么
+
+在实线上取 $f=\mathbf1_{[0,\infty)}$。只要 $x\ne0$，所有足够小的中心区间上 $f$ 恒定。中心为零时，对称平均却一直等于 $1/2$，左平均为零，右平均为一。定理允许这一个点落在例外集中。
 
 ## 规则收缩集合版本
 
@@ -60,7 +65,7 @@ $$
 
 [Lebesgue点（Lebesgue point）](Lebesgue-point.md) · [极大不等式（Hardy–Littlewood maximal inequality）](Maximal-inequality.md) · [微积分基本定理（Fundamental theorem of calculus for Lebesgue integrals）](Fundamental-theorem-of-Lebesgue-calculus.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 

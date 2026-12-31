@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -16,6 +17,10 @@ verified: false
 ## 定义
 
 $\mathbb R^d$ 上概率测度 $\mu$ 称无限可分，若对每个整数 $n\ge1$ 存在概率测度 $\mu_n$，使 $\mu=\mu_n^{*n}$。这里 $*$ 为[测度卷积（Convolution of measures）](Convolution-of-measures.md)。等价地，对每个 $n$ 可找到独立同分布向量 $X_{n,1},\ldots,X_{n,n}$，使其和的分布为 $\mu$。不要求不同 $n$ 的整张数组定义在原来的概率空间上。[^1]
+
+## 为什么伯努利分布不行
+
+若 $Y$ 的分布非退化，其支撑含有两个不同点 $a<b$。对独立同分布的 $Y_1,Y_2$，和的支撑至少包含 $2a,a+b,2b$ 三点，因为各自任意小邻域都有正概率。非退化伯努利分布只有两个支撑点，连卷积平方根也不存在。
 
 ## 例
 
@@ -37,7 +42,7 @@ $$
 
 独立无限可分变量相加仍无限可分：取各自的 $n$ 次卷积根，再将这两个根卷积，所得的 $n$ 次卷积就是原来两分布的卷积。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

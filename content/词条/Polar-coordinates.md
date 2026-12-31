@@ -11,6 +11,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -29,6 +30,10 @@ $$
 r^{n-1}dr\otimes\sigma(d\omega).
 $$
 这里 $r^{n-1}dr$ 是 $(0,\infty)$ 上密度为 $r^{n-1}$ 的[加权测度（measure defined by a density）](Weighted-measure.md)，$\sigma(d\omega)$ 表示对球面测度积分；$\otimes$ 是[乘积测度（Product measure）](Product-measure.md)的记号，所述变换采用[推前测度（Pushforward measure）](Pushforward-measure.md)的定义。球面测度由这一性质唯一确定。[^1]
+
+## 二维高斯积分
+
+记 $I=\int_{\mathbb R}e^{-x^2}\,dx$。先用[Tonelli 定理（Tonelli theorem）](Tonelli-theorem.md)把平方写成平面积分，再作极坐标变换，得到 $I^2=2\pi\int_0^\infty re^{-r^2}\,dr=\pi$。由 $I>0$ 得 $I=\sqrt\pi$。半径因子 $r$ 恰是换元 $u=r^2$ 所需的部分。
 
 ## 极坐标积分公式
 
@@ -71,7 +76,7 @@ $$
 
 [换元公式（Change of variables formula）](Change-of-variables.md) · [推前测度（Pushforward measure）](Pushforward-measure.md) · [Tonelli定理（Tonelli theorem）](Tonelli-theorem.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 

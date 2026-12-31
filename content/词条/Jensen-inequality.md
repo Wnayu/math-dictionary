@@ -6,12 +6,13 @@ type: theorem
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-Jensen 不等式说明：对[凸函数（convex function）](Convex-function.md)，先求平均再作用函数，不超过先作用函数再求平均。它统一解释多种积分不等式。[^1]
+Jensen 不等式说明：对[凸函数（convex function）](Convex-function.md)，先求平均再作用函数，不超过先作用函数再求平均。它统一解释多种积分不等式。[^2][^1]
 
 ## 定理
 
@@ -27,6 +28,10 @@ $$
 > [!proof]- 证明
 > 记 $m=\mathbb EX$。凸函数在 $m$ 处存在[支撑直线（supporting line）](Convex-function.md)，某个实数 $a$ 满足 $\varphi(t)\ge\varphi(m)+a(t-m)$。代入 $t=X$ 并求期望，线性项的期望为零，即得结论。
 
+## 弦与抛物线之间的差
+
+令 $P(X=2)=p$，$P(X=-1)=1-p$。对凸函数 $\varphi(x)=x^2$，弦上对应的高度为 $\mathbb EX^2=1+3p$，而曲线高度为 $(\mathbb EX)^2=(3p-1)^2$。差等于 $9p(1-p)=\operatorname{Var}(X)$，在 $p=1/2$ 时最大。
+
 ## 测度归一化与积分不等式
 
 取 $\varphi(t)=|t|^p$（$p\ge1$），得到 $|\mathbb EX|^p\le\mathbb E|X|^p$。取[严格凸函数（strictly convex function）](Convex-function.md)时，在相关期望有限的条件下，等号迫使 $X$ 几乎必然为常数。
@@ -39,8 +44,10 @@ $$
 
 **注**：一般测度若不作归一化，公式可能失效。[条件期望（Conditional expectation）](Conditional-expectation.md)还有条件 Jensen 版本；[Minkowski 不等式（Minkowski inequality）](Minkowski-inequality.md)的凸性证明与这里同源。
 
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Lévy Processes and Stochastic Calculus*，个人笔记，第77页。
+[^1]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，第77页。
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§1.5，Theorem 1.5.1，第 25 页。

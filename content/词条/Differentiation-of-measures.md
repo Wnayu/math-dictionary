@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -28,6 +29,10 @@ $$
 $$
 同一个结论对每族规则收缩到 $x$ 的集合成立，其含义见 [Lebesgue 微分定理（Lebesgue differentiation theorem）](Lebesgue-differentiation-theorem.md)。这里的正则性采用 Folland §3.4 的欧氏 Borel 测度约定。[^1]
 
+## 绝对连续部分与原子
+
+在实线上取 $\nu=2m+3\delta_0$。对 $x\ne0$，当 $r<|x|$ 时，$\nu(B(x,r))/m(B(x,r))=2$。在 $x=0$ 处比值为 $2+3/(2r)$，趋向无穷。相对于 $m$ 的几乎处处导数恢复了常数密度，原子需另行记录。
+
 ## 测度微分与绝对连续部分
 
 将上述极限存在时的值记作 $D\nu(x)$；它是本词条相对于 Lebesgue 测度的几何微分记号。若 $\nu=\delta_0$，其中 $\delta_0$ 是原点的 [Dirac 测度（Dirac measure）](Dirac-measure.md)，则每个 $x\ne0$ 在足够小的球中没有 $\nu$ 质量，所以导数等于零；在 $x=0$，质量比趋于无穷。这与 $\nu\ne0$ 并不矛盾：结论是对 Lebesgue 测度几乎处处成立，而奇异质量正好可以集中在其零集上。
@@ -43,7 +48,7 @@ $$
 
 [RN导数（Radon–Nikodym derivative）](Radon-Nikodym-derivative.md) · [Lebesgue分解（Lebesgue decomposition）](Lebesgue-decomposition-theorem.md) · [Lebesgue微分定理（Lebesgue differentiation theorem）](Lebesgue-differentiation-theorem.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 

@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
@@ -28,6 +29,10 @@ verified: false
 
 一个集合同时是正集和负集，当且仅当它是 $\nu$-零集；又等价于 $|\nu|(E)=0$，其中 $|\nu|$ 是[全变差测度（Total variation measure）](Total-variation-measure.md)。[^1][^2]
 
+## 检查所有可测子集
+
+设 $\nu=2\delta_a-\delta_b$，其中 $a\ne b$。虽然 $\nu(\{a,b\})=1$，子集 $\{b\}$ 的测度为 $-1$，故 $\{a,b\}$ 不能作为正集。正性约束的是限制测度 $E\mapsto\nu(E\cap P)$ 在每个 $E$ 上的符号。
+
 ## 密度与正集
 
 若 $\nu=f\mu$ 是[由密度定义的测度（measure defined by a density）](Weighted-measure.md)，即 $\nu(A)=\int_Af\,d\mu$，且 $f\in L^1(\mu;\mathbb R)$（实值[可积函数空间（space of integrable functions）](Lp-space.md)），则 $E$ 为正集当且仅当 $f\geq0$ 在 $E$ 上 $\mu$-几乎处处成立。
@@ -41,6 +46,8 @@ verified: false
 正集的可测子集仍是正集，可数个正集的并仍是正集；负集同理。[^2]
 
 > [!proof]- 证明
+> 这是个人笔记 Hahn 分解证明中所用的不交化步骤。[^3]
+>
 > 设 $P_n$ 都为正集。令 $Q_1=P_1$，$Q_n=P_n\setminus\bigcup_{j<n}P_j$，则 $Q_n$ 两两不交且 $Q_n\subseteq P_n$。任取可测 $A\subseteq\bigcup_nP_n$，有
 > $$
 > \nu(A)=\sum_{n=1}^{\infty}\nu(A\cap Q_n)\geq0.
@@ -53,9 +60,12 @@ verified: false
 
 [Hahn分解（Hahn decomposition）](Hahn-decomposition-theorem.md) · [Jordan分解（Jordan decomposition）](Jordan-decomposition-theorem.md) · [全变差测度（Total variation measure）](Total-variation-measure.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Definition 12.2；Exercise 12.1。
+
 [^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Lemma 3.2；第3章 Exercise 2；第86页。
+
+[^3]: 个人笔记，*Notes on Real Analysis*，Theorem 1.41 的证明。

@@ -11,12 +11,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-Lebesgue 积分先按函数值的大小把定义域分成[可测集（measurable set）](Measurable-space.md)，再用测度累加各部分贡献。它适用于一般[测度空间（measure space）](Measure.md)，不局限于欧氏空间的长度或体积。
+Lebesgue 积分先按函数值的大小把定义域分成[可测集（measurable set）](Measurable-space.md)，再用测度累加各部分贡献。它适用于一般[测度空间（measure space）](Measure.md)，不局限于欧氏空间的长度或体积。[^3]
 
 ## 定义
 
@@ -35,6 +36,10 @@ $$
 \int f\,d\mu=\int f^+\,d\mu-\int f^-\,d\mu.
 $$
 若 $\int|f|\,d\mu<\infty$，称 $f$ 可积。复值可积函数的积分定义为实部积分加上 $i$ 倍虚部积分。对 $E\in\mathcal A$，记 $\int_E f\,d\mu=\int_X f1_E\,d\mu$；未写积分区域时默认为全空间 $X$。$d\mu(x)$ 或 $\mu(dx)$ 都表示按测度 $\mu$ 对变量 $x$ 积分；在实线或欧氏空间按 $dx$ 积分的约定见[Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)。
+
+## 按高度切分一个平方函数
+
+在 $[0,1]$ 上取 $f(x)=x^2$。高度超过 $t$ 的部分在 $0<t<1$ 时长 $1-\sqrt t$。因此同一块面积既可沿横轴累加，也可沿高度累加，$\int_0^1x^2\,dx=\int_0^1(1-\sqrt t)\,dt=1/3$。逐层累加的依据见[层蛋糕公式（Layer-cake formula）](Layer-cake-formula.md)。
 
 ## 基本性质
 
@@ -67,10 +72,12 @@ $$
 
 [可积函数（Integrable function）](Integrable-function.md) · [简单函数逼近（approximation by simple functions）](Simple-function-approximation.md) · [Riemann与Lebesgue积分（Riemann and Lebesgue integrals）](Riemann-Lebesgue-comparison.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，式 (6.1)–(6.4)（Definition 6.1）；Theorem 7.4；Proposition 7.7。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Definition 1.29；Theorem 1.30(1)–(5)。
+[^2]: 个人笔记，*Notes on Real Analysis*，Definition 1.29；Theorem 1.30(1)–(5)。
+
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Definition 1.1.19，Theorem 1.1.20，第 9–11 页。

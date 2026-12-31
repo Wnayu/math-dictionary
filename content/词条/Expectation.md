@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -18,6 +19,10 @@ verified: false
 在[概率空间（Probability space）](Probability-measure.md)上，对非负[随机变量（Random variable）](Random-variable.md)，定义 $\mathbb EX=\int_\Omega X\,dP\in[0,\infty]$。实值 $X$ 写成 $X=X^+-X^-$；当 $\mathbb EX^+$ 与 $\mathbb EX^-$ 不同时为无穷时，定义 $\mathbb EX=\mathbb EX^+-\mathbb EX^-$。如果 $\mathbb E|X|<\infty$，称 $X$ 可积，此时期望是有限实数，也称均值（mean）。复值变量的期望在本库要求绝对可积，再分别积分实部与虚部。[^1]
 
 $\mathbb E[X;A]$ 或 $\mathbb E[X1_A]$ 表示 $\int_A X\,dP$，不是[条件期望（Conditional expectation）](Conditional-expectation.md) $\mathbb E[X\mid A]$；后者在 $P(A)>0$ 时须再除以 $P(A)$。
+
+## 对称分布的均值是否存在
+
+设 $P(X=k)=P(X=-k)=1/[2k(k+1)]$，其中 $k=1,2,\ldots$。由望远镜求和可知总概率为一。对称截断后的期望恒为零，但正部和负部的期望都等于 $\sum_{k\ge1}1/[2(k+1)]=\infty$，所以通常意义下的期望不存在。
 
 ## 通过分布计算
 
@@ -45,7 +50,7 @@ $$
 
 **注**：对称分布并不保证均值为零。标准 Cauchy 分布的正负部期望都无穷，故其期望未定义；对称截断积分为零不能替代 Lebesgue 期望。密度及计算见[常用概率分布（Common probability distributions）](Common-probability-distributions.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

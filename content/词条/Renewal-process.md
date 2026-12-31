@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -31,6 +32,10 @@ $$
 
 若把首次更新时刻改为独立的非负变量 $S_0$，之后仍用相同等待时间，称延迟更新过程（delayed renewal process）。若等待时间服从参数 $\lambda$ 的指数分布，$N(t)$ 即为[Poisson 过程（Poisson process）](Poisson-process.md)；一般更新过程不具有独立增量。
 
+## 从一条时间线读出三个量
+
+若前三次等待时间是 $2,5,3$，更新时刻为 $2,7,10$。在时刻 $8$ 已经发生两次更新，距上一次过去 $1$ 个时间单位，到下一次还需 $2$ 个时间单位。这一刻所在周期的长度是 $1+2=3$。在时刻 $7$ 本身采用右连续的计数约定，年龄为零。
+
 ## 更新方程
 
 由 $S_n$ 的分布为 $F$ 的 $n$ 次卷积，更新测度满足 $U=\delta_0+F*U$，相应函数形式为
@@ -44,12 +49,10 @@ $$
 
 涉及随机项数的增量和时，可用[Wald 恒等式（Wald identity）](Wald-identity.md)，但必须核对停时性及平均停时有限等条件。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，第 91–93 页；Exercise 2.6.4。
 
-[^2]: Chen Wang, *Lecture Notes on Stochastic Processes*，个人笔记，Definitions 4.1、4.16；式 (4.9)。
-
-
+[^2]: 个人笔记，*Lecture Notes on Stochastic Processes*，Definitions 4.1、4.16；式 (4.9)。

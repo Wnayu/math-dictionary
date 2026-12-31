@@ -11,12 +11,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-控制收敛定理通过一个可积函数同时控制所有函数的大小，使逐点信息转化为积分收敛。
+控制收敛定理通过一个可积函数同时控制所有函数的大小，使逐点信息转化为积分收敛。[^3]
 
 ## 定理
 
@@ -36,6 +37,10 @@ $$
 > $$
 > 因 $\int g<\infty$，可移项得到 $\limsup_n\int|f_n-f|\le0$。最后由积分三角不等式推出积分值收敛。
 
+## 一个可以先算出误差的例子
+
+在 $[0,1]$ 上取 $f_n(x)=x^n$。除 $1$ 外它都趋于零，且 $0\le f_n\le1$，右侧可积。直接计算 $\int_0^1x^n\,dx=1/(n+1)$，与定理给出的极限一致。若把高度乘以 $n+1$，每项积分变成一，虽仍几乎处处趋零，却不可能再有共同可积上界。
+
 ## 有界收敛与级数
 
 若 $\mu(X)<\infty$ 且所有 $|f_n|\le M$，可用常数 $M$ 作控制函数，这称为有界收敛定理（bounded convergence theorem）。
@@ -50,10 +55,12 @@ $$
 
 [Fatou引理（Fatou lemma）](Fatou-lemma.md) · [L1收敛（Convergence in L1）](Convergence-in-L1.md) · [积分下求导（Differentiation under the integral sign）](Differentiation-under-integral.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Theorem 7.9；Exercises 7.1–7.2、7.4、7.8。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Theorem 1.31(3)–(4)；Remark 1.32。
+[^2]: 个人笔记，*Notes on Real Analysis*，Theorem 1.31(3)–(4)；Remark 1.32。
+
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Theorem 1.1.21，第 12 页。

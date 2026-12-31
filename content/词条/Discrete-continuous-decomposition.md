@@ -14,6 +14,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -36,9 +37,23 @@ $$
 这里下标 $\mathrm{pp}$ 表示纯点部分（pure point），$\mathrm c$ 表示连续部分（continuous）；$\delta_x$ 是点 $x$ 的 [Dirac 测度（Dirac measure）](Dirac-measure.md)。复测度情形级数满足 $\sum_{x\in D}|\nu(\{x\})|<\infty$。这里，纯点测度（pure point measure）指可以写成上述至多可数个点质量之和的测度；连续测度（continuous measure）指对每个 $x$ 都有 $\nu(\{x\})=0$ 的测度。纯点部分也常称离散部分。[^1]
 
 > [!proof]- 证明
-> 以 $|\nu|$ 表示[全变差测度（Total variation measure）](Total-variation-measure.md)。对每个 $k\geq1$，使 $|\nu|(\{x\})\geq1/k$ 的点只能有限，否则总变差无限。取所有 $k$ 的并得到 $D$ 至多可数。令 $\nu_{\mathrm{pp}}(E)=\nu(E\cap D)$，$\nu_{\mathrm c}(E)=\nu(E\setminus D)$，即得所需分解。任何纯点测度都由其单点质量决定，故分解唯一。
+> 沿用个人笔记中按单点质量提取纯点部分的构造。[^2] 以 $|\nu|$ 表示[全变差测度（Total variation measure）](Total-variation-measure.md)，有 $|\nu|(\{x\})=|\nu(\{x\})|$。令
+> $$
+> D_k=\{x:|\nu|(\{x\})\ge1/k\}.
+> $$
+> 对 $D_k$ 中任意有限个不同点 $x_1,\ldots,x_N$，$N/k\le\sum_{j=1}^N|\nu|(\{x_j\})\le|\nu|(\mathbb R^d)<\infty$，故 $D_k$ 有限。于是 $D=\bigcup_kD_k$ 至多可数，并且
+> $$
+> \sum_{x\in D}|\nu(\{x\})|=|\nu|(D)\le|\nu|(\mathbb R^d)<\infty.
+> $$
+> 令 $\nu_{\mathrm{pp}}=\nu|_D$、$\nu_{\mathrm c}=\nu|_{D^c}$，采用[限制测度（restricted measure）](Restricted-measure.md)的记号。可数可加性给出纯点部分的级数表示；对 $x\in D$，连续部分在 $\{x\}$ 上为零，对 $x\notin D$ 也由 $\nu(\{x\})=0$ 得到同一结论。
+>
+> 若另有分解 $\nu=\eta_{\mathrm{pp}}+\eta_{\mathrm c}$，其中 $\eta_{\mathrm c}$ 的每个单点质量为零，则 $\eta_{\mathrm{pp}}(\{x\})=\nu(\{x\})$ 对每个 $x$ 成立。纯点测度由这些系数及其绝对收敛级数唯一决定，故 $\eta_{\mathrm{pp}}=\nu_{\mathrm{pp}}$，再相减得到连续部分相同。
 
 **注**：对 $\sigma$-有限非负 Borel 测度，正点质量仍至多可数：先取可数个有限测度集覆盖全空间，在每个有限块上应用上述阈值计数，再取可数并。本条的分解陈述仍采用上面的有限非负或复测度版本。
+
+## 如何从分布函数读出离散部分
+
+若 $F(x)=\mu((-\infty,x])$，则 $\mu(\{x\})=F(x)-F(x-)$。从 $F$ 减去全部跳跃的累积和 $\sum_{a\le x}\mu(\{a\})$，所得函数连续且单调不减。它是否有普通密度，还要检验绝对连续性。
 
 ## 三部分分解
 
@@ -56,9 +71,10 @@ $$
 
 [Lebesgue分解（Lebesgue decomposition）](Lebesgue-decomposition-theorem.md) · [Cantor函数（Cantor function）](Cantor-function.md) · [Dirac测度（Dirac measure）](Dirac-measure.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 
 [^1]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，第106页。
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Exercise 1.50；Example 1.51。
+
+[^2]: 个人笔记，*Notes on Real Analysis*，Exercise 1.50；Example 1.51。

@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -29,6 +30,10 @@ $$
 当左侧有限时，右侧级数绝对收敛（absolutely convergent），即 $\sum_{j=1}^{\infty}|\nu(E_j)|<\infty$。这使可数可加性不依赖列举顺序。
 
 **注**：本文沿用 Folland 与个人笔记允许任意一侧无穷的约定；Bass 第12章采用不取 $-\infty$ 的约定，另一种情形可对 $-\nu$ 应用其结论。[^1][^2]
+
+## 相消与可加性
+
+在 $\{a,b,c\}$ 上给三个点分别赋权 $3,-5,2$，集合的值定义为其点权之和。全空间的值为 $0$，其中有些子集仍有正值或负值。若把权改为 $+\infty,-\infty,2$，集合 $\{a,b\}$ 就无法按可加性赋值。这解释了定义对无穷值的限制。
 
 ## 由密度和测度差构造
 
@@ -56,9 +61,10 @@ $$
 
 [正集与负集（Positive and negative sets）](Positive-and-negative-sets.md) · [全变差测度（Total variation measure）](Total-variation-measure.md) · [复测度（Complex measure）](Complex-measure.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 
 [^1]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Proposition 3.1；Theorems 3.3–3.4；第3章 Exercise 3；第85–86、88页。
+
 [^2]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Definition 12.1。

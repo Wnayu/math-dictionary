@@ -12,6 +12,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -32,6 +33,10 @@ $$
 \langle M,N\rangle=\tfrac14\bigl(\langle M+N\rangle-\langle M-N\rangle\bigr).
 $$
 
+## 下一步的条件方差
+
+设 $\varepsilon_k$ 为独立公平符号，$a_k$ 为有界且在第 $k-1$ 步已知的量。相对于自然滤过，$M_n=\sum_{k=1}^n a_k\varepsilon_k$ 满足 $\mathbb E[M_n^2-M_{n-1}^2\mid\mathcal F_{n-1}]=a_n^2$，故 $\langle M\rangle_n=\sum_{k=1}^n a_k^2$。在这一离散模型中，补偿量逐步可见。
+
 ## 连续情形与跳跃情形
 
 连续局部鞅 $M$ 的 $[M]$ 连续适应，因而可预测，所以 $\langle M\rangle=[M]$。这解释了 Le Gall 在连续理论中用 $\langle M,M\rangle$ 表示[二次变差（quadratic variation）](Quadratic-variation.md)的约定。[^2]
@@ -46,7 +51,7 @@ $$
 
 **注**：过程 $[M]-\langle M\rangle$ 可以是具有有限变差路径的非零局部鞅；“有限变差局部鞅必为常数”需要连续性，不能直接套用于这里。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

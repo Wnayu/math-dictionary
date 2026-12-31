@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -18,6 +19,10 @@ verified: false
 设 $(\Omega,\mathcal F,P)$ 是[概率空间（Probability space）](Probability-measure.md)。实值随机变量是可测映射 $X:(\Omega,\mathcal F)\to(\mathbb R,\mathcal B(\mathbb R))$，即对每个 Borel 集 $B$，事件 $\{X\in B\}=\{\omega:X(\omega)\in B\}$ 属于 $\mathcal F$。取值在任意可测空间 $(S,\mathcal S)$ 的可测映射称随机元素（random element）；取值在 $\mathbb R^d$ 的情形见[随机向量（Random vector）](Random-vector.md)。[^1]
 
 允许 $\pm\infty$ 时须明确称为扩展实值随机变量，并对 $[-\infty,\infty]$ 采用其 Borel 结构。$X^{-1}(B)$ 表示集合逆像，不要求 $X$ 可逆，详见[可测函数（Measurable function）](Measurable-function.md)。
+
+## 从事件到数值
+
+在 $\Omega=\{1,\ldots,6\}$ 上，只观察点数是否大于 $3$。此时 $X(\omega)=\mathbf1_{\{\omega>3\}}$ 可测，因为任一原像都是两个可见组的并。若试图记录精确点数 $Y(\omega)=\omega$，则 $\{Y=2\}=\{2\}$ 不在给定事件族内。
 
 ## 可测性的判据
 
@@ -38,7 +43,7 @@ $\sigma(X)=\{X^{-1}(B):B\in\mathcal S\}$ 是使 $X$ 可测的最小 σ-代数，
 
 **注**：随机变量“几乎必然相等”允许在零概率集上不同；它与“同分布”不可互换。前者的版本约定见[几乎处处（Almost everywhere）](Almost-everywhere.md)，后者见[随机变量的分布（Law of a random variable）](Law-of-a-random-variable.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

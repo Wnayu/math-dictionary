@@ -6,12 +6,13 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-Brownian 反射原理在首次达到一个水平后翻转后续增量，把最大值事件转化为终点事件。[^1][^2]
+Brownian 反射原理在首次达到一个水平后翻转后续增量，把最大值事件转化为终点事件。[^3][^1][^2]
 
 ## 定义
 
@@ -26,6 +27,10 @@ $$
 >
 > 在 $\{T_a\le t\}$ 上，$B_t\le b$ 恰好对应 $\widehat B_t\ge2a-b$；反过来，由连续性，终点高于 $2a-b\ge a$ 的路径必已达到 $a$。反射是自身的逆，因而给出第一式。取 $b=a$，再把 $\{M_t\ge a\}$ 按 $B_t<a$ 与 $B_t\ge a$ 分开；由于 $B_t$ 无原子，得到两倍的正态尾概率。
 
+## 曾经到达与终点越界
+
+对标准布朗运动，$P(B_1\ge1)=1-\Phi(1)\approx0.1587$。而 $P(\max_{0\le s\le1}B_s\ge1)=2[1-\Phi(1)]\approx0.3173$。二者之差来自在时刻 $1$ 以前已碰到水平 $1$、终点又低于该水平的路径。
+
 ## 首达分布
 
 $\{T_a\le t\}=\{M_t\ge a\}$，于是
@@ -36,10 +41,12 @@ $$
 
 **注**：反射依赖 Brownian 增量的对称性与强 Markov 性。带漂移过程不能不作调整地套用相同尾概率公式。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Theorem 2.21。
 
 [^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025年8月10日，Theorem 2.21。
+
+[^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§7.4，Example 7.4.2，式 (7.4.4)，第 372–373 页。

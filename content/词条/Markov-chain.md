@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -29,6 +30,10 @@ P(X_0=x_0,\ldots,X_n=x_n)
 $$
 用条件期望的塔性质逐次消去最后一个指标函数即得该式。$n$ 步转移为矩阵幂 $p^n$，见[Chapman–Kolmogorov 方程（Chapman–Kolmogorov equations）](Chapman-Kolmogorov-equations.md)。
 
+## 两步内回到起点
+
+取转移矩阵 $P=\left(\begin{smallmatrix}3/4&1/4\\1/2&1/2\end{smallmatrix}\right)$，从状态 $0$ 出发。两步后回到 $0$ 的概率为 $(3/4)^2+(1/4)(1/2)=11/16$，其中第一项对应两步都留在 $0$，第二项对应先去 $1$ 再返回。若问首次回返恰在第二步，只有第二项符合。
+
 ## 沟通类与周期
 
 若存在 $n\ge0$ 使 $p^n(x,y)>0$，记 $x\to y$。$x\leftrightarrow y$ 指相互可达，它给出沟通类。全体状态在同一个沟通类时称不可约（irreducible）。集合 $C$ 闭，指从 $C$ 中任何状态一步离开 $C$ 的概率为零。
@@ -41,12 +46,10 @@ $$
 
 常返分类、平稳性和收敛的详细结论分别见[常返与暂留（Recurrence and transience）](Recurrence-and-transience.md)、[平稳分布（Stationary distribution）](Stationary-distribution.md)、[Markov 链的收敛（Convergence of Markov chains）](Markov-chain-convergence.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，第 269、282、312 页；式 (5.2.1)；Lemma 5.6.4；Example 5.6.2。
 
-[^2]: Chen Wang, *Lecture Notes on Stochastic Processes*，个人笔记，式 (3.1)；Definitions 3.25、3.40–3.41、3.83；Theorem 3.87。
-
-
+[^2]: 个人笔记，*Lecture Notes on Stochastic Processes*，式 (3.1)；Definitions 3.25、3.40–3.41、3.83；Theorem 3.87。

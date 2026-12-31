@@ -15,12 +15,13 @@ type: concept
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-独立性（independence）表示不同可测信息的联合概率可以分解为概率之积。用 σ-代数表达后，它直接连接[乘积测度（Product measure）](Product-measure.md)与随机变量的联合分布。[^1]
+独立性（independence）表示不同可测信息的联合概率可以分解为概率之积。用 σ-代数表达后，它直接连接[乘积测度（Product measure）](Product-measure.md)与随机变量的联合分布。[^2][^1]
 
 ## 定义
 
@@ -49,8 +50,14 @@ $$
 
 无穷独立序列的尾事件满足[零一律（Zero-one laws）](Zero-one-laws.md)。该结论所用的尾 σ-代数及其与有限首段独立的证明由专门词条给出。
 
+## 从两两独立到相互独立
+
+令 $X,Y$ 为独立的公平硬币，另有独立于二者的翻转量 $B$，$P(B=1)=r$，$P(B=0)=1-r$。取 $Z=(X+Y+B)\bmod 2$。固定一枚硬币时，另一枚仍然公平，所以 $Z$ 与每一枚分别独立。固定两枚后，$P(Z=1\mid X=Y=0)=r$。在 $0\le r\le1/2$ 中，恰在 $r=1/2$ 时三个变量相互独立。
+
+[分析学](../测度论导航.md) · [概率论](../概率论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Lévy Processes and Stochastic Calculus*，个人笔记，Theorem A.2.7；第 80–81 页。
+[^1]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，Theorem A.2.7；第 80–81 页。
 
-[测度论导航](../测度论导航.md) · [概率论导航](../概率论导航.md) · [测度（Measure）](Measure.md)
+[^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§2.1，第 43–48 页，事件、随机变量及事件族的独立性。

@@ -1,0 +1,127 @@
+import { Graph, even, fmt, samples, seq, type Pt, type Plot } from "./graph"
+
+export function cantor(n:number) {
+  let spans: Pt[]=[[0,1]]
+  for (let i=0;i<n;i++) {
+    const next:Pt[]=[]
+    for(const [a,b] of spans) next.push([a,(2*a+b)/3],[(a+2*b)/3,b])
+    spans=next
+  }
+  return spans
+}
+function unit(w:number, label="x") {return new Graph(w,0,1,0,1).axes(even(0,1),even(0,1),label)}
+
+export const analysis: Record<string,Plot> = {
+  "cantor-set": {
+    controls:[["构造步数 n",0,5,1,3]],
+    draw:([n],w)=>{
+      const g=new Graph(w,0,1,0,5,218).axes([0,1/3,2/3,1],seq(6,i=>i),"区间位置 x",x=>x===0?"0":x===1?"1":x<.5?"1/3":"2/3",y=>"第 "+(5-y)+" 步")
+      for(let i=0;i<=n;i++)for(const [a,b] of cantor(i)) g.box(a,5-i-.065,b,5-i+.065,i===n?"b":"a",.98)
+      return g.finish("第 "+n+" 步留下 "+2**n+" 个区间。单段长 1/"+3**n+"，总长为 "+2**n+"/"+3**n+" ≈ "+fmt((2/3)**n,4)+"。","先前各步","当前一步")
+    }
+  },
+  "cantor-function": {
+    controls:[["构造步数 n",0,7,1,3]],
+    draw:([n],w)=>{
+      const g=unit(w)
+      const ls = cantor(n), ps:Pt[]=[]
+      ls.forEach(([a,b],i)=>ps.push([a,i/ls.length],[b,(i+1)/ls.length]))
+      g.line(ps)
+      if(n>0) {
+        g.line([[1/3,.5],[2/3,.5]],"b",3.1)
+        g.dot(1/3,.5,"b",2.8);g.dot(2/3,.5,"b",2.8)
+      }
+      return g.finish("第 "+n+" 步有 "+(ls.length-1)+" 段水平区间。其余区间上斜率为 "+fmt(1.5**n,3)+"，上升区间总长为 "+fmt((2/3)**n,4)+"。函数的总增量始终为 1。","分段线性近似",...(n>0?["最早出现的平台"]:[]))
+    }
+  },
+  "simple-function-approximation":{
+    controls:[["精度级数 n",0,6,1,3]],
+    draw:([n],w)=>{
+      const m=2**n
+      const g=unit(w)
+      let total=0
+      for (let i=0;i<m;i++){
+        const a=Math.sqrt(i/m), b=Math.sqrt((i+1)/m), y=i/m
+        total+=(b-a)*y
+        g.box(a,0,b,y,"a",.15)
+        g.line([[a,y],[b,y],[b,(i+1)/m]],"a",1.8)
+      }
+      g.line(samples(0,1,140,x=>x*x),"b",2,"5 3")
+      return g.finish("将 x² 向下取到 1/"+m+" 的整数倍。阶梯面积为 "+fmt(total,5)+"，离 1/3 还差 "+fmt(1/3-total,5)+"。","简单函数","x²")
+    }
+  },
+  "layer-cake-formula": {
+    controls:[["切片高度 t",0,1,.01,.36],["幂次 a",1,5,.5,2]],
+    draw:([t,a],w)=>{
+      const x=t**(1/a),g=unit(w)
+      const ps=samples(0,1,170,v=>v**a)
+      g.area([...ps,[1,0]],"a",.15)
+      g.line(ps); g.vertical(x,t)
+      g.line([[0,t],[x,t]],"ink",1.2,"3 3")
+      if (t<1) {
+        g.line([[x,t],[1,t]],"b",4)
+        g.dot(x,t,"b",3,true);g.dot(1,t,"b",3)
+      }
+      const slice=t===1 ? "t = 1 时超水平集为空，长度为 0" : "t = "+fmt(t)+"，超水平集为 ("+fmt(x)+", 1]，长度为 "+fmt(1-x)
+      return g.finish(slice+"。对高度累加得到面积 1/(a + 1) ≈ "+fmt(1/(a+1),4)+"。","曲线 y = xᵃ","超水平集的长度")
+    }
+  },
+  "fubini-theorem": {
+    controls:[["切片位置 t",0,1,.01,.35]],
+    draw:([t],w)=>{
+      const g=unit(w,"x")
+      g.area([[0,0],[1,0],[1,1]],"a",.1)
+      g.line([[0,0],[1,1]],"ink",1.5,"4 3")
+      g.line([[t,0],[t,t]],"a",3.7);g.line([[t,t],[1,t]],"b",3.7)
+      g.dot(t,t,"ink",2.8)
+      g.text(.21,.8,"0 ≤ y ≤ x")
+      return g.finish("在 0 ≤ y ≤ x ≤ 1 内，固定 x = t 得竖段长 "+fmt(t)+"，固定 y = t 得横段长 "+fmt(1-t)+"。分别对 t 从 0 到 1 积分，面积都为 1/2。","固定 x","固定 y")
+    }
+  },
+  "dominated-convergence-theorem":{
+    controls:[["幂次 n",1,40,1,6],["乘以 n + 1",0,1,1,1,t=>t?"是":"否"]],
+    draw:([n,v],w)=>{
+      const h=v?n+1:1
+      const g=new Graph(w,0,1,0,h).axes(even(0,1),even(0,h),"x")
+      const pts=samples(0,1,320,x=>h*x**n)
+      g.area([...pts,[1,0]],"a",.15);g.line(pts)
+      g.line([[0,1],[1,1]],"b",1.6,"4 4")
+      return g.finish(v?"高度为 "+h+"，面积始终是 1。每个固定的 x < 1 处函数值趋于 0，但质量集中到了右端。":"高度不超过 1，面积为 1/"+(n+1)+" ≈ "+fmt(1/(n+1),4)+"。常数 1 提供统一的可积上界。",v?"(n + 1)xⁿ":"xⁿ","高度 1")
+    }
+  },
+  "convergence-in-measure":{
+    controls:[["序号 n",1,63,1,11],["固定点 x",0,.99,.01,.42]],
+    draw:([n,x],w)=>{
+      const k=Math.floor(Math.log2(n)),m=2**k,j=n-m,a=j/m,b=(j+1)/m
+      const g=new Graph(w,0,1,0,1.15).axes(even(0,1),[0,1],"x")
+      const hit=a<=x&&x<b
+      g.box(a,0,b,1,"a",.15)
+      g.line([[0,0],[a,0],[a,1],[b,1],[b,0],[1,0]])
+      g.dot(a,1,"a",3);g.dot(b,1,"a",3,true)
+      g.vertical(x,1.12,"b");g.dot(x,hit?1:0,"b",4)
+      return g.finish("第 "+k+" 层的第 "+(j+1)+" 个区间，宽 1/"+m+"。在 x = "+fmt(x)+" 处，函数值为 "+(hit?1:0)+"。每层只有一个区间包含这个固定点。","活动区间","固定点处的值")
+    }
+  },
+  "lp-space":{
+    controls:[["峰高 n",1,30,1,5],["指数 p",1,6,.25,2]],
+    draw:([n,p],w)=>{
+      const g=new Graph(w,0,1,0,n).axes(even(0,1),even(0,n),"x")
+      g.box(0,0,1/n,n,"a",.15)
+      g.line([[0,n],[1/n,n],[1/n,0],[1,0]])
+      g.line([[0,1],[1,1]],"b",1.8,"4 4")
+      return g.finish("峰高 "+n+"，宽 1/"+n+"，面积为 1。Lᵖ 范数为 n 的 1 − 1/p 次方，当前为 "+fmt(n**(1-1/p),4)+"。本质上确界为 "+n+"。","固定面积的尖峰","常数 1")
+    }
+  },
+  "jensen-inequality":{
+    controls:[["取值 2 的概率 p",0,1,.01,.4]],
+    draw:([p],w)=>{
+      const g=new Graph(w,-1,2,-.1,4.2).axes([-1,0,1,2],[0,1,2,3,4],"随机变量的取值")
+      const m=3*p-1,h=1+3*p
+      g.line(samples(-1,2,180,t=>t*t))
+      g.line([[-1,1],[2,4]],"b",1.8,"5 3")
+      g.line([[m,m*m],[m,h]],"c",3.5)
+      g.dot(m,m*m);g.dot(m,h,"b")
+      return g.finish("X 取 −1 或 2。均值为 "+fmt(m)+"，均值的平方为 "+fmt(m*m,4)+"，平方的均值为 "+fmt(h)+"，两者相差 "+fmt(9*p*(1-p),4)+"，恰等于方差。","平方函数","端点连线","Jensen 差值")
+    }
+  },
+}

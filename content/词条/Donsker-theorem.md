@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -20,6 +21,10 @@ $$
 W_n(t)=\frac{S_{\lfloor nt\rfloor}+(nt-\lfloor nt\rfloor)X_{\lfloor nt\rfloor+1}}{\sigma\sqrt n},\qquad0\le t\le1,
 $$
 其中 $\lfloor x\rfloor$ 是不超过 $x$ 的最大整数；在 $t=1$ 处插值项系数为零。则 $W_n\Rightarrow B$，收敛在连续函数空间 $C([0,1])$ 上，使用一致距离 $d(f,g)=\sup_{0\le t\le1}|f(t)-g(t)|$ 及其 Borel $\sigma$-代数。该连续路径空间是[Polish 空间（Polish space）](Polish-space.md)；$B$ 是标准[Brownian 运动（Brownian motion）](Brownian-motion.md)。
+
+## 路径下面积的极限
+
+设 $S_k$ 为中心化部分和，$W_n$ 为按 $\sigma\sqrt n$ 归一化的线性插值路径。面积泛函满足 $|\int_0^1(f-g)|\le\|f-g\|_\infty$，因此 $\int_0^1W_n(t)\,dt\Rightarrow\int_0^1B_t\,dt$。后者为中心高斯变量，方差为 $\int_0^1\int_0^1\min(s,t)\,ds\,dt=1/3$。
 
 ## 从嵌入到路径收敛
 
@@ -47,7 +52,7 @@ $$
 $$
 这类路径泛函的收敛不能只凭有限维分布收敛推出。若改用阶梯路径，则它不属于 $C([0,1])$，需要在有右连续左极限路径的空间中说明所用拓扑；本卡陈述采用线性插值避免混淆。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

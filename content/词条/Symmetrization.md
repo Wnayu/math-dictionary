@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
@@ -20,6 +21,10 @@ $$
 \varphi_{X-X'}(t)=\varphi_X(t)\varphi_X(-t)=|\varphi_X(t)|^2.
 $$
 这在处理随机级数和稳定极限时可去掉部分中心化项。[^1]
+
+## 差分怎样消除偏斜
+
+取 $X,X'$ 独立同分布，均以概率 $p$ 取 $1$，否则取 $0$。则 $X-X'$ 取 $1$ 和 $-1$ 的概率同为 $p(1-p)$，其余质量都在零点。即便 $p$ 很小，差分仍关于零对称。独立性还给出 $\operatorname{Var}(X-X')=2\operatorname{Var}(X)$。
 
 ## 中心化和的矩估计
 
@@ -41,12 +46,10 @@ $$
 
 **注**：副本必须与原变量独立。若直接令 $X'=X$，差恒为零，既失去原分布信息，也不能得到上述中心化估计。矩不等式是本条根据条件 Jensen 补充的推导；Tao 所引练习采用独立副本对称化研究有限方差条件。[^2]
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Bing-Yi Jing, *Advanced Probability Theory*, lecture notes, July 2012，第 177 页。
 
 [^2]: Terence Tao, *275A, Notes 4: The central limit theorem*, 2015，Exercise 40(iii)。
-
-

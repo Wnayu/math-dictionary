@@ -6,12 +6,13 @@ type: theorem
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-Minkowski 不等式是 [Lp 范数（Lp norm）](Lp-space.md)的三角不等式，保证相加不会比两个函数分别的大小之和更大。[^1]
+Minkowski 不等式是 [Lp 范数（Lp norm）](Lp-space.md)的三角不等式，保证相加不会比两个函数分别的大小之和更大。[^2][^1]
 
 ## 定理
 
@@ -28,6 +29,10 @@ $$
 > $$
 > 积分得左端积分至多为 $1$，取 $p$ 次方根即得结论。
 
+## 平行方向与正交方向
+
+在 $\mathbb R^2$ 中用欧氏范数，取 $f=(3,0)$。令 $g=(4,0)$ 时 $\|f+g\|_2=7$。改用 $g=(0,4)$ 时两个向量的长度都没变，和的长度则变成 $5$。第二次计算中三角不等式严格成立。
+
 ## 范数与拟范数
 
 对 $0<p<1$，$\|\cdot\|_p$ 一般是[拟范数（quasi-norm）](Normed-space.md)，其放宽的三角估计具体为
@@ -43,8 +48,10 @@ $$
 
 此不等式还用于证明 [Lp 完备性（Completeness of Lp）](Lp-completeness.md)；另一证明可由 [Hölder 不等式（Hölder inequality）](Holder-inequality.md)获得。
 
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，Lemma 2.4(iii)；式 (2.4)–(2.5)；Exercise 2.5(i)、(iii)；第45页。
+[^1]: 个人笔记，*Notes on Real Analysis*，Lemma 2.4(iii)；式 (2.4)–(2.5)；Exercise 2.5(i)、(iii)；第45页。
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。§1.3，Lemma 1.3.3，第 33–35 页及第 40 页的另一证明。

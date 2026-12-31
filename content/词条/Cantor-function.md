@@ -11,12 +11,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-Cantor 函数（Cantor function，也称 Cantor–Lebesgue function）是[连续（Continuous）](Metric-space.md)、[单调不减（Nondecreasing）](Lebesgue-Stieltjes-measure.md)而几乎处处导数为零的非恒定函数。它揭示“连续增长”与“由可积密度产生增长”的区别。
+Cantor 函数（Cantor function，也称 Cantor–Lebesgue function）是[连续（Continuous）](Metric-space.md)、[单调不减（Nondecreasing）](Lebesgue-Stieltjes-measure.md)而几乎处处导数为零的非恒定函数。它揭示“连续增长”与“由可积密度产生增长”的区别。[^2]
 
 ## 构造
 
@@ -27,6 +28,10 @@ $$
 （每个 $\varepsilon_k\in\{0,1\}$）映为二进制数 $F(x)=\sum_{k\ge1}\varepsilon_k2^{-k}$。再在每个删去的开区间上作常数延拓。两个端点给出同一函数值，例如 $F(1/3)=F(2/3)=1/2$，所以延拓相容。[^1]
 
 所得 $F:[0,1]\to[0,1]$ 连续、单调不减，且 $F(0)=0,F(1)=1$。在 Cantor 集的补集上，$F$ 在每点附近恒定；因为 Cantor 集零测，所以 $F'=0$ 几乎处处。
+
+## 平坦区间两端的数值
+
+把 $1/3$ 写成三进制 $0.0222\ldots$，$2/3$ 写成 $0.2000\ldots$。将数字 $0,2$ 分别换成二进制数字 $0,1$，得到 $0.0111\ldots$ 和 $0.1000\ldots$，都等于 $1/2$。这说明了为什么中间被删去的整段可以连续地接成水平线。
 
 ## 奇异连续测度
 
@@ -46,8 +51,10 @@ Cantor 测度是[奇异连续部分（singular continuous part）](Discrete-cont
 
 [Cantor 集（Cantor set）](Cantor-set.md) · [Lebesgue–Stieltjes 测度（Lebesgue–Stieltjes measure）](Lebesgue-Stieltjes-measure.md) · [Lebesgue 分解定理（Lebesgue decomposition theorem）](Lebesgue-decomposition-theorem.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Examples 4.11、12.7。
+
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§1.5，Proposition 1.22 之后的构造，第 38–39 页。

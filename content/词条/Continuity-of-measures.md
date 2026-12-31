@@ -11,12 +11,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-测度的连续性把集合的单调极限转换为测度值的极限。它是可数可加性的直接推论，也是积分收敛定理的集合版本。
+测度的连续性把集合的单调极限转换为测度值的极限。它是可数可加性的直接推论，也是积分收敛定理的集合版本。[^3]
 
 以下设 $(X,\mathcal X,\mu)$ 为测度空间，所有集合均属于 $\mathcal X$。递增至并集、递减至交集分别简写为 $E_n\uparrow E$、$E_n\downarrow E$，见[集合极限（Limits of sets）](Set-limits.md)；证明中的 $\sqcup,\bigsqcup$ 表示两两不交的并，$\setminus$ 表示差集，见[集合代数（Set algebra）](Set-algebra.md)。
 
@@ -44,6 +45,10 @@ $$
 > \end{aligned}
 > $$
 > 最后一步使用 $E_N=E_1\sqcup\bigsqcup_{n=2}^{N}(E_n\setminus E_{n-1})$。所有等式均允许取值 $+\infty$。
+
+## 用一次跳跃区分左右极限
+
+若 $F(t)=\mu((-\infty,t])$ 且 $\mu$ 为概率测度，则 $t_n\downarrow t$ 时相应集合递减到 $(-\infty,t]$。若 $s_n<t$ 且 $s_n\uparrow t$，集合只递增到 $(-\infty,t)$。因此 $F$ 右连续，且 $F(t)-F(t-)=\mu(\{t\})$。
 
 ## 从上连续性（Continuity from above）
 
@@ -104,11 +109,12 @@ $$
 
 [测度（Measure）](Measure.md) · [有限测度（Finite measure）](Finite-measure.md) · [单调收敛定理（Monotone convergence theorem）](Monotone-convergence-theorem.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Proposition 3.5(3)–(4)；Example 3.6；Exercises 3.1–3.2。
 
+[^2]: 个人笔记，*Notes on Real Analysis*，Exercise 1.21(3)–(4)。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Exercise 1.21(3)–(4)。
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。Theorem 1.8(c)–(d)，第 26 页。

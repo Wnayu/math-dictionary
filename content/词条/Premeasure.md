@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
@@ -24,6 +25,10 @@ $$
 $$
 
 **注**：因为代数未必对可数并封闭，必须明确“并仍属于代数”这一条件。[^1]
+
+## 分割时端点放在哪边
+
+规定 $(a,b]$ 的质量为 $F(b)-F(a)$，其中 $F$ 递增且右连续。用 $c$ 从中切开时，$(a,c]$ 和 $(c,b]$ 的质量恰好相加。若两边都含 $c$，则在 $F$ 有跳跃的位置会把质量 $F(c)-F(c-)$ 算两次。
 
 ## 例
 
@@ -45,10 +50,10 @@ $$
 
 [集合代数（Algebra of sets）](Set-algebra.md) · [外测度（Outer measure）](Outer-measure.md) · [Carathéodory 扩张定理（Carathéodory extension theorem）](Caratheodory-extension-theorem.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第36页；Theorem 4.17。
 
-[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Proposition 1.15。
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Proposition 1.15。另见§1.4，式 (1.12) 及 Proposition 1.13，第 30–31 页。

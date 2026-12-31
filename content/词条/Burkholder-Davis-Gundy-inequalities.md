@@ -12,6 +12,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -27,6 +28,10 @@ c_pE([M]_\tau^{p/2})\le E\left[\left(\sup_{0\le s\le\tau}|M_s|\right)^p\right]
 \le C_pE([M]_\tau^{p/2}).
 $$
 允许两侧同时为无穷；若 $\tau=\infty$，用单调极限解释。$[M]$ 为[二次变差（quadratic variation）](Quadratic-variation.md)。[^1]
+
+## 布朗运动最大值的尺度
+
+令 $M=B$，停时为常数 $T>0$。由于 $[B]_T=T$，BDG 给出 $\mathbb E[\sup_{s\le T}|B_s|^p]$ 的上下界均为常数乘 $T^{p/2}$。布朗缩放还给出精确因子 $T^{p/2}\mathbb E[\sup_{s\le1}|B_s|^p]$。
 
 ## 二阶情形
 
@@ -50,7 +55,7 @@ $$
 
 **注**：一般 $p$ 的证明不是把二阶等距直接取 $p/2$ 次幂。Le Gall 的 Theorem 5.16 给出全陈述，并在正文证明所需的一部分估计；本卡完整证明二阶情形，一般 $p$ 的论证按该定理及其明确转引理解。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

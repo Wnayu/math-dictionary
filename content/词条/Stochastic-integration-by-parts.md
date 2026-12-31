@@ -12,6 +12,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
@@ -48,7 +49,11 @@ $$
 
 **注**：不能在跳跃积分中随意把 $X_{s-}$ 换成 $X_s$；两者差异会重新计入跳跃乘积。
 
-[概率论导航](../概率论导航.md)
+## 同一时刻的两个跳跃
+
+设 $X_t=2\mathbf1_{\{t\ge1\}}$，$Y_t=3\mathbf1_{\{t\ge1\}}$。在 $1$ 时刻，两条路径的左极限都为零，故两个以左极限为系数的积分都为零。乘积却从零跳到 $6$。所缺的正是 $\Delta X_1\Delta Y_1=6$，由协变差项给出。
+
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

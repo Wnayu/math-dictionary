@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -22,6 +23,10 @@ $$
 E\int_0^T\int_E |H(s,z)|^2\nu(dz)ds<\infty.
 $$
 则 $M_t=\int_{(0,t]\times E}H(s,z)\widetilde N(ds,dz)$ 定义为可预测简单函数积分的 $L^2$ 完备化。简单项 $\xi1_{(a,b]}(s)1_B(z)$ 中 $\xi$ 必须为有界 $\mathcal F_a$-可测，积分是 $\xi\widetilde N((a,b\wedge t],B)$（当 $t\le a$ 为零）。[^1]
+
+## 在一个标记集合上直接补偿
+
+令 $A$ 满足 $0<\nu(A)<\infty$，$H(s,z)=c\mathbf1_A(z)$。则积分等于 $c[N((0,t]\times A)-t\nu(A)]$，均值为零，方差为 $c^2t\nu(A)$。计算只需用到泊松变量的均值与方差相等，也能直接核对等距公式。
 
 ## 等距与鞅性质
 
@@ -47,7 +52,7 @@ $$
 $$
 因为每次单位跳跃贡献 $\Delta N_s=1$，而跳时集合的 Lebesgue 测度为零。第二个积分的被积函数可预测，第一种跳后取值会多出非零均值项；所以“适应”不能无条件替代[可预测性（Predictability）](Predictable-process.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

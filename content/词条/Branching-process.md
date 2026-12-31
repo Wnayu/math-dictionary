@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -47,7 +48,11 @@ $$
 
 后代分布所用的[概率生成函数（Probability generating function）](Probability-generating-function.md)集中说明幂级数、复合规则与阶乘矩，避免把导数有限性作为默认条件。
 
-[概率论导航](../概率论导航.md)
+## 生成函数有两个不动点时
+
+设每个个体以概率 $1/4$ 没有后代，以概率 $3/4$ 有两个后代，起始只有一个个体。生成函数为 $g(s)=1/4+3s^2/4$，方程 $s=g(s)$ 在 $[0,1]$ 中有根 $1/3$ 和 $1$。逐代灭绝概率从 $0$ 开始迭代，始终不超过 $1/3$，最终趋于较小根 $1/3$。
+
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

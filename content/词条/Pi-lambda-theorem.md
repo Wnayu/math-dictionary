@@ -12,6 +12,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -40,6 +41,10 @@ $$
 > 再固定 $B\in\mathcal D_0$，对 $A$ 使用同一个论证；上一段保证此时仍包含 $\mathcal P$。于是 $\mathcal D_0$ 对有限交封闭，进而对有限并、差集封闭。
 > 任意可数并可先写成不交并 $\bigcup_n A_n=\bigsqcup_n(A_n\setminus\bigcup_{j<n}A_j)$，故 $\mathcal D_0$ 是 $\sigma$-代数。由最小性，它等于 $\sigma(\mathcal P)$。
 
+## 为何半直线就够了
+
+若两概率测度在每个 $(-\infty,t]$ 上相等，则使两者取值相同的集合全体包含全空间，对补集及两两不交的可数并封闭。半直线族对交封闭并生成实直线的 Borel $\sigma$-代数。代入定理就得到两个分布相等。两边总质量相等是取补时用到的条件。
+
 ## 应用
 
 若两有限测度总质量相同，并在生成 $\sigma$-代数的 $\pi$-系上一致，则两测度处处一致。完整论证与 $\sigma$-有限推广见[测度唯一性（Uniqueness of measures）](Uniqueness-of-measures.md)。
@@ -50,7 +55,7 @@ $$
 
 [σ-代数（Sigma-algebra）](Sigma-algebra.md) · [单调类定理（Monotone class theorem）](Monotone-class-theorem.md) · [测度唯一性（Uniqueness of measures）](Uniqueness-of-measures.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 

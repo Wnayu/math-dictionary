@@ -11,12 +11,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-标准 Cantor 集是一个闭、无内点、不可数而 Lebesgue 测度为零的集合。这里的[基数（Cardinality）](Set-algebra.md)衡量集合在双射意义下的大小；“拓扑大小”在本条具体通过内部、紧性和无处稠密性讨论。它们与测度大小不能互相替代。
+标准 Cantor 集是一个闭、无内点、不可数而 Lebesgue 测度为零的集合。这里的[基数（Cardinality）](Set-algebra.md)衡量集合在双射意义下的大小；“拓扑大小”在本条具体通过内部、紧性和无处稠密性讨论。它们与测度大小不能互相替代。[^2]
 
 ## 构造
 
@@ -29,6 +30,10 @@ $$
 m(C_n)=(2/3)^n,\qquad m(C)=\lim_nm(C_n)=0,
 $$
 这里使用[从上连续性（continuity from above）](Continuity-of-measures.md)。[^1]
+
+## 何时总长不足百分之一
+
+要用构造中的区间覆盖 $C$，并使总长小于 $1/100$，只需解 $(2/3)^n<1/100$。第 $11$ 步仍有约 $0.01156$，第 $12$ 步降至约 $0.00771$。这时仍有 $4096$ 个互不相交的区间，每个都含有 $C$ 中的点。
 
 ## 拓扑与基数
 
@@ -56,8 +61,10 @@ $$
 
 [Cantor 函数（Cantor function）](Cantor-function.md) · [零集（Null set）](Null-set.md) · [Borel σ-代数（Borel sigma-algebra）](Borel-sigma-algebra.md) · [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Examples 4.11、4.13、5.12。
+
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。Proposition 1.22，第 38 页。

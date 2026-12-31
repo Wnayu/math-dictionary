@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
@@ -20,6 +21,10 @@ Brownian 运动是具有连续路径和独立平稳高斯增量的随机过程�
 等价地，它是均值零、协方差 $\mathbb E[B_sB_t]=\min(s,t)$ 的连续[高斯过程（Gaussian process）](Gaussian-process.md)。$d$ 维标准 Brownian 运动由 $d$ 个独立一维标准 Brownian 运动组成，其增量协方差为 $(t-s)I_d$，其中 $I_d$ 为 $d$ 阶单位矩阵。
 
 若指定滤过，还要求 $B$ 适应，且 $B_t-B_s$ 独立于 $\mathcal F_s$。自然滤过及其通常增广可使用；任意扩大滤过未必保持该性质。连续路径空间 $C([0,\infty),\mathbb R^d)$ 配备紧区间上一致收敛的拓扑及其 Borel $\sigma$-代数，Brownian 运动在这个空间上的分布称 Wiener 测度（Wiener measure）。
+
+## 嵌套网格上的一致性
+
+在同一条路径上，粗网格增量满足 $B_{t+2h}-B_t=(B_{t+h}-B_t)+(B_{t+2h}-B_{t+h})$。右侧两项独立且都服从 $N(0,h)$，所以合并后的方差是 $2h$。作图时把细网格增量两两相加，就能保证粗、细路径在公共时刻完全一致。
 
 ## 存在与缩放
 
@@ -44,7 +49,7 @@ $B_t$ 与 $B_t^2-t$ 是鞅；对 $\theta\in\mathbb R$，$\exp(\theta B_t-\theta^
 
 Brownian 路径加上一个确定性函数后，其概率律何时与原来的 Wiener 测度等价，见[Cameron–Martin 定理（Cameron–Martin theorem）](Cameron-Martin-theorem.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

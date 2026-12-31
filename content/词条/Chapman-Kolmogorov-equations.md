@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -20,6 +21,10 @@ $$
 P_{s+t}(x,A)=\int P_t(y,A)P_s(x,dy).
 $$
 相应算子写作 $P_tf(x)=\int f(y)P_t(x,dy)$，方程等价于 $P_{s+t}f=P_s(P_tf)$，对所有有界可测 $f$ 成立。在同一时间齐次半群内 $P_sP_t=P_tP_s$，但任意两个转移核不必交换。
+
+## 两段高斯噪声的合并
+
+设 $P_t(x,\cdot)=N(x,t)$，$t>0$。先作时间为 $s$ 的一步，再作时间为 $t$ 的一步，相当于在 $x$ 上加两个独立中心高斯增量，方差分别为 $s,t$。它们的和有方差 $s+t$，所以复合核就是 $P_{s+t}$。
 
 ## 从 Markov 性推出
 
@@ -43,7 +48,7 @@ p^{m+n}(x,z)=\sum_y p^m(x,y)p^n(y,z).
 $$
 **注**：若只给定某一个初始分布下的过程，条件分布的版本可能只在该时刻状态分布的几乎处处意义下确定。要断言方程对每个 $x$ 成立，须有一致选定的转移族或把半群关系纳入定义。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

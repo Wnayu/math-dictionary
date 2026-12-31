@@ -6,6 +6,7 @@ type: concept
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
@@ -20,6 +21,10 @@ $$
 \int f\,d\mu_n\longrightarrow\int f\,d\mu\qquad(f\in C_b(\mathbb R^d)).
 $$
 这里 $C_b(\mathbb R^d)$ 表示有界连续函数空间，见[可测函数（Measurable function）](Measurable-function.md)中的函数空间记号。随机变量 $X_n$ 依分布收敛于 $X$，指 $P_{X_n}\Rightarrow P_X$，其中 $P_X$ 是 $X$ 的[分布（Law of a random variable）](Law-of-a-random-variable.md)，$P_X(B)=P(X\in B)$；这些随机变量不必定义在同一个概率空间。有限测度也可采用同一定义，此时测试 $f=1$ 可知总质量收敛。
+
+## 格点测度怎样逼近连续分布
+
+让 $\mu_n$ 在 $1/n,2/n,\ldots,1$ 这 $n$ 个点上各放质量 $1/n$。对任一连续函数 $f:[0,1]\to\mathbb R$，$\int f\,d\mu_n=n^{-1}\sum_{k=1}^n f(k/n)$ 是 Riemann 和，极限为 $\int_0^1 f(x)\,dx$。而每个 $\mu_n$ 都给有理点集质量一，极限测度却给它质量零。
 
 ## 与逐集收敛的关系
 
@@ -44,13 +49,12 @@ $$
 
 **注**：对一般空间提出更强的表示或紧性结论时，还须检查底空间条件。[Polish 空间（Polish space）](Polish-space.md)指可由完备可分度量给出其拓扑的空间；这一条件不能由“具有某个可测结构”替代。
 
+[概率论](../概率论导航.md) · [分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
-[^1]: Chen Wang, *Notes on Lévy Processes and Stochastic Calculus*，个人笔记，第 82 页。
+[^1]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，第 82 页。
 
 [^2]: Richard F. Bass, *Real Analysis for Graduate Students*, Version 4.3, 2022，Exercise 7.29。
 
 [^3]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，Theorems 3.2.9–3.2.11、3.10.1–3.10.2；第 391 页。
-
-
-[概率论导航](../概率论导航.md) · [测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)

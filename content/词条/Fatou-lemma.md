@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-Fatou 引理说明非负函数的积分对于逐点收敛具有下半连续性（lower semicontinuity）：当非负可测函数 $f_n\to f$ 逐点成立时，$\int f\,d\mu\le\liminf_n\int f_n\,d\mu$。这正是本条在收敛情形下所说的下半连续性；一般函数的下半连续定义见[可测函数（Measurable function）](Measurable-function.md)。即使不能交换极限与积分，也常能保留一个方向的不等式。
+Fatou 引理说明非负函数的积分对于逐点收敛具有下半连续性（lower semicontinuity）：当非负可测函数 $f_n\to f$ 逐点成立时，$\int f\,d\mu\le\liminf_n\int f_n\,d\mu$。这正是本条在收敛情形下所说的下半连续性；一般函数的下半连续定义见[可测函数（Measurable function）](Measurable-function.md)。即使不能交换极限与积分，也常能保留一个方向的不等式。[^3]
 
 ## 定理
 
@@ -33,6 +34,10 @@ $$
 > =\liminf_n\int f_n.
 > $$
 
+## 严格不等式也能来自振荡
+
+令 $f_{2k}$ 与 $f_{2k-1}$ 分别是 $[0,1/2)$ 和 $[1/2,1]$ 的指示函数。每一点都反复取到零，所以 $\int\liminf f_n=0$，但每个积分都为 $1/2$。即使整列有同一个可积上界，仅有下极限仍然不能换成等式。
+
 ## 积分界与 Lp 收敛
 
 在配备 [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)的 $(0,1)$ 上取 $f_n=n1_{(0,1/n)}$，其中 $1_A$ 是[指示函数（Indicator function）](Measurable-function.md)。则 $f_n\to0$ 逐点，但 $\int f_n=1$，所以不等式可严格。
@@ -50,10 +55,12 @@ $$
 
 [单调收敛定理（Monotone convergence theorem）](Monotone-convergence-theorem.md) · [控制收敛定理（Dominated convergence theorem）](Dominated-convergence-theorem.md) · [Lp空间（Lp space）](Lp-space.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Theorem 7.8。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Theorem 1.31(2)。
+[^2]: 个人笔记，*Notes on Real Analysis*，Theorem 1.31(2)。
+
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Theorem 1.1.21，第 12 页。

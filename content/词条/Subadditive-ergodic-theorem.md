@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -31,6 +32,10 @@ $$
 $$
 若第2项中的所有块序列都遍历，极限为上述确定常数。平稳与遍历的定义见[平稳过程（Stationary process）](Stationary-process.md)。
 
+## 相乘的量如何成为次可加量
+
+取独立同分布的可逆矩阵 $A_j$，令 $X_{m,n}=\log\|A_n\cdots A_{m+1}\|$，采用算子范数。由矩阵范数的次乘性得 $X_{0,n}\le X_{0,m}+X_{m,n}$。若 $\log^+\|A_1\|$ 与 $\log^+\|A_1^{-1}\|$ 可积，前者给出上界，后者由 $\|B\|\ge1/\|B^{-1}\|$ 给出线性期望下界。
+
 ## 分块方法
 
 > [!proof]- 证明思路
@@ -44,7 +49,7 @@ $$
 
 **注**：次可加定理不是把所有 $O(n)$ 上界自动升级为极限的原则。平稳性、可积性和期望下界均是定理的一部分；只有上界无法排除振荡。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

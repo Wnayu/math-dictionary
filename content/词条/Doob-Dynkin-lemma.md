@@ -6,12 +6,13 @@ type: theorem
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-Doob–Dynkin 引理把“只依赖于随机变量 $X$ 提供的信息”表达为“是 $X$ 的某个可测函数”。它说明了[生成 σ-代数（Generated sigma-algebra）](Generated-sigma-algebra.md)的具体含义。[^1]
+Doob–Dynkin 引理把“只依赖于随机变量 $X$ 提供的信息”表达为“是 $X$ 的某个可测函数”。它说明了[生成 σ-代数（Generated sigma-algebra）](Generated-sigma-algebra.md)的具体含义。[^2][^1]
 
 ## 定理
 
@@ -21,8 +22,26 @@ Doob–Dynkin 引理把“只依赖于随机变量 $X$ 提供的信息”表达�
 
 **注**：这里是逐点等式，使用的是实际的 $\sigma(X)$。
 
-> [!proof]- 证明
-> 以下 $1_A$ 表示集合 $A$ 的[指示函数（Indicator function）](Measurable-function.md)。反向由可测映射的复合立即成立。正向对指示函数先证明：$\{X^{-1}(B):B\text{ Borel}\}$ 本身为 σ-代数，故若 $Y=1_A$，$A\in\sigma(X)$，就有 $A=X^{-1}(B)$，于是 $Y=1_B(X)$。对简单函数线性组合，再对非负函数取递增简单逼近 $Y_n=g_n(X)$。令 $g$ 在 $g_n$ 有有限极限的点取该极限，其余点取零；该集合为 Borel，且在 $X(\Omega)$ 上极限等于 $Y$。一般实函数分解正负部。向量值版本逐坐标进行。
+> [!proof]- 指示函数、简单函数与逐点极限
+> 若 $Y=g\circ X$ 且 $g$ Borel 可测，结论由[可测映射的复合（composition of measurable maps）](Measurable-function.md)直接得到。
+>
+> 反向，原像保持补集与可数并，所以 $\{X^{-1}(B):B\in\mathcal B(\mathbb R^d)\}$ 本身是 σ-代数，正好等于 $\sigma(X)$。若 $Y=1_A$、$A\in\sigma(X)$，可选 Borel 集 $B$ 使 $A=X^{-1}(B)$，于是 $Y=1_B\circ X$。这里 $1_A$ 是[指示函数（indicator function）](Measurable-function.md)。若 $Y=\sum_{j=1}^m a_j1_{A_j}$ 是简单函数，对每个 $A_j$ 选这样的 $B_j$，令 $g=\sum_ja_j1_{B_j}$，便有 $Y=g\circ X$；不要求各 $B_j$ 在 $X(\Omega)$ 外仍构成分割。
+>
+> 若 $Y\ge0$ 且有限，取非负简单函数 $Y_n\uparrow Y$，并按上一步写成 $Y_n=g_n\circ X$，其中每个 $g_n\ge0$ 为 Borel 函数。虽然 $g_n$ 在整个 $\mathbb R^d$ 上未必单调，但它在 $X(\Omega)$ 上逐点收敛于有限值。令
+> $$
+> D=\{z\in\mathbb R^d:(g_n(z))\text{ 收敛于有限实数}\}.
+> $$
+> 例如用实数列的 Cauchy 判据可写成
+> $$
+> D=\bigcap_{r=1}^{\infty}\bigcup_{N=1}^{\infty}
+> \bigcap_{m,n\ge N}\{|g_m-g_n|<1/r\},
+> $$
+> 故 $D$ 是 Borel 集。定义 $g(z)=\lim_ng_n(z)$ 于 $D$ 上成立，$D^c$ 上取零。于是 $g$ 是有限值 Borel 函数，而 $X(\Omega)\subseteq D$，故 $g(X(\omega))=Y(\omega)$ 对所有 $\omega$ 成立。
+> 一般实值 $Y$ 分解为 $Y^+-Y^-$，分别应用非负情形并取两个 Borel 函数之差。向量值版本对各个坐标进行同样的构造。
+
+## 同一观测值能否给出两个答案
+
+令 $X(\omega)=\omega^2$，$\omega\in\mathbb R$。对于 $Y(\omega)=|\omega|$ 可取 $g(x)=\sqrt{\max(x,0)}$。若 $Y(\omega)=\omega$，则 $X(-1)=X(1)$ 而 $Y(-1)\ne Y(1)$。这就排除了所有可能的 $g$，无需逐个检查可测性。
 
 ## 条件期望中的应用
 
@@ -32,8 +51,12 @@ Doob–Dynkin 引理把“只依赖于随机变量 $X$ 提供的信息”表达�
 
 例如 $X$ 只取两值，则任何 $\sigma(X)$-可测实函数在两个纤维上分别为常数；纤维（fiber）是单点的原像，具体为 $X^{-1}(\{a\})=\{\omega:X(\omega)=a\}$，其中 $a$ 遍历 $X$ 的两个取值。一般定义见[可测函数（Measurable function）](Measurable-function.md)。这与[简单函数（Simple function）](Simple-function.md)和分割条件期望的公式一致。
 
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
+
+[概率论](../概率论导航.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Lévy Processes and Stochastic Calculus*，个人笔记，第76页。
+[^1]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，第76页。
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§1.3，Exercises 1.3.8–1.3.9，第 18 页，实值情形。

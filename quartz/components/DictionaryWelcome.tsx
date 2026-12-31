@@ -1,25 +1,37 @@
 import { QuartzComponent, QuartzComponentConstructor } from "./types"
+import { joinSegments, pathToRoot } from "../util/path"
+import { catalog, subjects } from "./dictionaryCatalog"
 // @ts-expect-error Quartz bundles .inline.ts files as browser script strings.
 import script from "./scripts/dictionary-welcome.inline"
 
 export default (() => {
-  const Welcome: QuartzComponent = ({ fileData }) => {
-    if (fileData.slug !== "index") return null
+  const ArticleContext: QuartzComponent = ({ fileData }) => {
+    const current = fileData.slug!
+    const base = pathToRoot(current)
+    const item = catalog.get(current)
+    if (current === "index") return null
+    if (!item) {
+      if (!subjects.some((v) => v.slug === current)) return null
+      return <div class="dict-subject-marker" aria-hidden="true" />
+    }
+    const parent = joinSegments(base, item.slug)
     return (
-      <div class="dictionary-welcome">
-        <p class="dictionary-kicker">定义 · 命题 · 证明</p>
-        <button class="dictionary-search-launch" type="button" data-dictionary-search>
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-            <circle cx="10.5" cy="10.5" r="6.5" />
-            <path d="m16 16 5 5" />
-          </svg>
-          <span>搜索中文、英文术语</span>
-          <kbd>Ctrl K</kbd>
-        </button>
-        <p class="dictionary-search-hint">例如：条件期望、Borel measure、Itô 公式</p>
-      </div>
+      <>
+        <nav class="dict-breadcrumb" aria-label="词条位置">
+          <a class="internal" href={parent} data-no-popover="true">{item.name}</a>
+          <span aria-hidden="true">/</span>
+          <a class="internal" href={parent + "#" + item.topic} data-no-popover="true">{item.topic}</a>
+        </nav>
+        {item.source && (
+          <div class="dict-byline">
+            <a href={"#user-content-fn-" + item.ref} class="dict-source" data-no-popover="true">
+              <span>主参考</span> <cite>{item.source}</cite>
+            </a>
+          </div>
+        )}
+      </>
     )
   }
-  Welcome.afterDOMLoaded = script
-  return Welcome
+  ArticleContext.afterDOMLoaded = script
+  return ArticleContext
 }) satisfies QuartzComponentConstructor

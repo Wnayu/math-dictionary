@@ -6,12 +6,13 @@ type: theorem
 draft: false
 publish: true
 status: needs-review
+primaryReference: 4
 verified: false
 ---
 
 
 
-不同指数的 [Lp 空间（Lp space）](Lp-space.md)之间是否包含，取决于底层测度。有限总质量与离散计数的包含方向恰好不同。[^1]
+不同指数的 [Lp 空间（Lp space）](Lp-space.md)之间是否包含，取决于底层测度。有限总质量与离散计数的包含方向恰好不同。[^4][^1]
 
 ## 有限测度上的包含
 
@@ -19,7 +20,18 @@ verified: false
 $$
 L^q\subseteq L^p,\qquad\|f\|_p\le\mu(X)^{1/p-1/q}\|f\|_q.
 $$
-所有 $L^p$ 与 $\|\cdot\|_p$ 均按同一测度 $\mu$ 解释，并约定 $1/\infty=0$。这由[Hölder 不等式（Hölder inequality）](Holder-inequality.md)应用于 $|f|^p\cdot1$ 得到。若 $\mu(X)=0$，所有[等价类（Equivalence classes）](Equivalence-relation.md)都为零，另行理解即可。概率空间上常数为 $1$。
+所有 $L^p$ 与 $\|\cdot\|_p$ 均按同一测度 $\mu$ 解释，并约定 $1/\infty=0$。当 $q<\infty$ 时，按个人练习中的证明，取共轭指数 $r=q/p>1$、$r'=q/(q-p)$，对 $|f|^p\cdot1$ 使用 [Hölder 不等式（Hölder inequality）](Holder-inequality.md)：[^2]
+$$
+\int|f|^p\,d\mu
+\le\left(\int|f|^{pr}\,d\mu\right)^{1/r}
+\left(\int1^{r'}\,d\mu\right)^{1/r'}
+=\|f\|_q^p\mu(X)^{1-p/q}.
+$$
+取 $1/p$ 次幂便得到所述常数。$q=\infty$ 时，由 $|f|\le\|f\|_\infty$ 几乎处处，直接积分其 $p$ 次幂。若 $\mu(X)=0$，所有[等价类（Equivalence classes）](Equivalence-relation.md)都为零，另行理解即可。概率空间上常数为 $1$。
+
+## 有限测度的因子可以达到
+
+在长度为 $L>0$ 的区间上取常数函数 $f=1$。当 $1\le q<p\le\infty$，有 $\|f\|_q=L^{1/q}$ 和 $\|f\|_p=L^{1/p}$，比值恰好为 $L^{1/q-1/p}$。因此包含映射的范数随底层测度变化，概率空间上的常数一对应 $L=1$。
 
 ## 计数测度上的包含
 
@@ -37,12 +49,31 @@ $$
 $$
 \frac1p=\frac{1-\theta}{p_0}+\frac\theta{p_1},
 $$
-则 $\|f\|_p\le\|f\|_{p_0}^{1-\theta}\|f\|_{p_1}^{\theta}$，零范数情形直接处理。对有限 $p_1$，把 $|f|^p$ 分为 $|f|^{p(1-\theta)}|f|^{p\theta}$ 后应用 Hölder；$p_1=\infty$ 使用[本质上界（essential upper bound）](Essential-supremum.md)。
+则 $\|f\|_p\le\|f\|_{p_0}^{1-\theta}\|f\|_{p_1}^{\theta}$，零范数情形直接处理。对有限 $p_1$ 及 $0<\theta<1$，令
+$$
+r_0=\frac{p_0}{p(1-\theta)},\qquad r_1=\frac{p_1}{p\theta}.
+$$
+它们均大于 $1$，且 $1/r_0+1/r_1=1$。将 $|f|^p$ 分为两幂的乘积并使用 Hölder，得到[^3]
+$$
+\begin{aligned}
+\int|f|^p\,d\mu
+&=\int|f|^{p(1-\theta)}|f|^{p\theta}\,d\mu\\
+&\le\left(\int|f|^{p_0}\,d\mu\right)^{p(1-\theta)/p_0}
+\left(\int|f|^{p_1}\,d\mu\right)^{p\theta/p_1}.
+\end{aligned}
+$$
+取 $1/p$ 次幂即得结论。$p_1=\infty$ 使用[本质上界（essential upper bound）](Essential-supremum.md)。
 
 **注**：两个端点对应 $\theta=0,1$，不能只写严格不等式 $0<\theta<1$ 却声称包含端点。
 
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，Exercises 2.26–2.28；第46页。
+[^1]: 个人笔记，*Notes on Real Analysis*，Exercises 2.26–2.28；第46页。
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[^2]: 个人练习笔记，*Exercises in Tao’s Notes on Probability Theory*，Problem 28。
+
+[^3]: 个人笔记，*Notes on Harmonic Analysis*，Theorem 1.14。
+
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。§1.3，Exercises 1.3.11–1.3.13，第 41 页。

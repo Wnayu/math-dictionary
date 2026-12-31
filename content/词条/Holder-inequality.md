@@ -6,12 +6,13 @@ type: theorem
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-Hölder 不等式控制两个函数乘积的积分，是[乘积可积性（integrability of a product）](Integrable-function.md)、[Lp 空间（Lp space）](Lp-space.md)包含关系及对偶理论的基本估计。[^1]
+Hölder 不等式控制两个函数乘积的积分，是[乘积可积性（integrability of a product）](Integrable-function.md)、[Lp 空间（Lp space）](Lp-space.md)包含关系及对偶理论的基本估计。[^2][^1]
 
 ## 定理
 
@@ -26,16 +27,33 @@ $$
 
 **注**：无需假设全空间有限或 $\sigma$-有限。
 
-> [!proof]- 证明
-> 若 $1<p<\infty$ 且两范数非零，令 $F=|f|/\|f\|_p$、$G=|g|/\|g\|_{p'}$。Young 数值不等式给出
+> [!proof]- 归一化与凸性
+> 先设 $1<p<\infty$，两范数均非零，令 $F=|f|/\|f\|_p$、$G=|g|/\|g\|_{p'}$，则 $\int F^p=\int G^{p'}=1$。对正数 $a,b$，由指数函数的[凸性（convexity）](Convex-function.md)及 $1/p+1/p'=1$，
 > $$
-> FG\le F^p/p+G^{p'}/p'.
+> ab=\exp\Bigl(\frac1p\log a^p+\frac1{p'}\log b^{p'}\Bigr)
+> \le\frac{a^p}{p}+\frac{b^{p'}}{p'}.
 > $$
-> 积分后右端为 $1$。范数为零时函数几乎处处为零，结论直接成立；端点 $p=1$ 或 $\infty$ 用本质上界即可。一般乘积式在 $p,q<\infty$ 时对 $|f|^r,|g|^r$ 应用共轭指数 $p/r,q/r$ 的结论；含无穷端点时直接使用本质上界。
+> $a=0$ 或 $b=0$ 时不等式也直接成立。这就是此处使用的 Young 数值不等式。逐点取 $a=F,b=G$ 并积分，得到
+> $$
+> \int FG\,d\mu\le\frac1p\int F^p\,d\mu+\frac1{p'}\int G^{p'}\,d\mu=1.
+> $$
+> 乘回两范数便得共轭指数形式。范数为零时相应函数几乎处处为零；端点 $p=1$ 或 $\infty$ 直接使用本质上界。
+>
+> 对于一般乘积式，若 $p,q<\infty$，由 $1/r=1/p+1/q$ 得 $p/r>1,q/r>1$ 且 $r/p+r/q=1$。对 $|f|^r,|g|^r$ 应用已证结果：
+> $$
+> \int|fg|^r\,d\mu
+> \le\left(\int|f|^p\,d\mu\right)^{r/p}
+> \left(\int|g|^q\,d\mu\right)^{r/q}.
+> $$
+> 取 $1/r$ 次幂即得 $\|fg\|_r\le\|f\|_p\|g\|_q$；含无穷端点时直接使用本质上界。
 
 当 $1<p<\infty$，且 $f,g$ 的范数均非零，第一式等号成立当且仅当 $|f|^p=c|g|^{p'}$ 几乎处处，某个 $c>0$。
 
 **注**：这里是绝对值的幂；不能对一般复函数写成 $f^p=cg^{p'}$。
+
+## 一对达到等号的函数
+
+在 $(0,1)$ 上取 $p=3$、$q=3/2$、$f(x)=x$、$g(x)=x^2$。此时 $|f|^3=|g|^{3/2}=x^3$，所以 $\|f\|_3\|g\|_{3/2}=4^{-1/3}4^{-2/3}=1/4$，恰好等于 $\int_0^1 x^3\,dx$。
 
 ## 小集合上的积分估计
 
@@ -47,8 +65,10 @@ $$
 
 这一估计也可从[凸性（convexity）](Convex-function.md)角度理解，参见 [Jensen 不等式（Jensen inequality）](Jensen-inequality.md)。
 
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，Proposition 2.20；式 (2.6)–(2.7)；Exercise 2.25；第46页。
+[^1]: 个人笔记，*Notes on Real Analysis*，Proposition 2.20；式 (2.6)–(2.7)；Exercise 2.25；第46页。
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。§1.3，Proposition 1.3.11，第 39–40 页。

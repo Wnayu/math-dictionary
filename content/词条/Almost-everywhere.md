@@ -15,12 +15,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-几乎处处（almost everywhere，a.e.）允许一个性质在零测例外集上失败。在概率空间中，同一概念称为几乎必然（almost surely，a.s.）。
+几乎处处（almost everywhere，a.e.）允许一个性质在零测例外集上失败。在概率空间中，同一概念称为几乎必然（almost surely，a.s.）。[^3]
 
 ## 定义
 
@@ -29,6 +30,10 @@ verified: false
 若 $f=g$ 几乎处处，记作 $f=g\ \mu\text{-a.e.}$。对于可测实值函数，这等价于 $\mu(\{f\ne g\})=0$，其中 $\{f\ne g\}=\{x\in X:f(x)\ne g(x)\}$；这种由函数条件指定集合的简写见[可测函数（Measurable function）](Measurable-function.md)。零集的补集称为余零集（co-null set）或全测度集（set of full measure）。
 
 若可测函数 $f,g$ 几乎处处相等，称 $g$ 是 $f$ 的一个版本（version）；例如“Borel 版本”还要求 $g$ 是 [Borel 可测（Borel measurable）](Borel-measurable-function.md)的。在概率空间上，也称 $g$ 为 $f$ 的修改（modification）。本词条所说的版本针对单个函数，不额外断言逐点相等。
+
+## 在可数个时刻同时成立
+
+假设两个随机过程具有连续样本路径，且对每个固定 $t\in[0,1]$，$X_t=Y_t$ 几乎必然。先取可数个有理时刻，所有这些等式在同一个概率为一的事件上成立。再用路径连续性把等式延伸到所有实数时刻。这里跨过不可数个时刻靠的是连续性。
 
 ## 量词顺序与共同零集
 
@@ -48,10 +53,12 @@ verified: false
 
 [零集（Null set）](Null-set.md) · [完备测度（complete measure）](Complete-measure.md) · [Lebesgue 积分（Lebesgue integral）](Lebesgue-integral.md) · [Lp 空间（Lp space）](Lp-space.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，Definition 1.16；Exercise 1.22；Theorem 1.30(5)。
+[^1]: 个人笔记，*Notes on Real Analysis*，Definition 1.16；Exercise 1.22；Theorem 1.30(5)。
 
 [^2]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Definition 5.9。
+
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Definition 1.1.12 之后的约定，第 6 页。

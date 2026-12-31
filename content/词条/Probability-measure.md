@@ -18,12 +18,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-概率测度（probability measure）是总质量为 $1$ 的测度。它把测度论中的可测集解释为事件，使积分、几乎处处和收敛理论进入概率语言。
+概率测度（probability measure）是总质量为 $1$ 的测度。它把测度论中的可测集解释为事件，使积分、几乎处处和收敛理论进入概率语言。[^3]
 
 ## 定义
 
@@ -36,6 +37,10 @@ $$
 任意递增或递减事件序列都满足相应[测度连续性（Continuity of measures）](Continuity-of-measures.md)，无需再单列首项有限条件；证明见该专门词条。
 
 若非负测度 $\nu$ 满足 $\nu(\Omega)\le1$，称为次概率测度（subprobability measure）。对任意非零有限测度 $\mu$，令 $P(A)=\mu(A)/\mu(\Omega)$，就得到概率测度；这称为归一化（normalization）。分母必须严格正且有限。
+
+## 先说明哪些事件可见
+
+掷一枚骰子，只记录奇偶。可见的事件只有空集、奇数集、偶数集和全集。若奇偶各以概率 $1/2$ 出现，就已唯一指定这个事件族上的概率测度。要给“点数为 $1$”赋概率，必须扩充事件族并提供额外信息。
 
 ## 例
 
@@ -62,10 +67,12 @@ $$
 
 概率测度是[概率论（Probability theory）](Probability.md)的基础对象；随机过程和随机积分继续在同一可测与积分框架中组织。
 
-[测度论导航](../测度论导航.md) · [概率论导航](../概率论导航.md)
+[分析学](../测度论导航.md) · [概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第20页。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Definition 1.16；Examples 1.18、1.20；式 (1.3)–(1.4)。
+[^2]: 个人笔记，*Notes on Real Analysis*，Definition 1.16；Examples 1.18、1.20；式 (1.3)–(1.4)。
+
+[^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§1.1，第 1–2 页，概率空间与测度公理。

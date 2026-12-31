@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 4
 verified: false
 ---
 
 
 
-测度（measure）给[可测集（measurable set）](Measurable-space.md)赋予非负数值，并要求两两不交（pairwise disjoint）集合的可数并（countable union）的测度等于各项测度之和。[计数测度（Counting measure）](Counting-measure.md)按元素（element）的个数计量集合，[Dirac 测度（Dirac measure）](Dirac-measure.md)则把测度集中在指定的一点。[^1]
+测度（measure）给[可测集（measurable set）](Measurable-space.md)赋予非负数值，并要求两两不交（pairwise disjoint）集合的可数并（countable union）的测度等于各项测度之和。[计数测度（Counting measure）](Counting-measure.md)按元素（element）的个数计量集合，[Dirac 测度（Dirac measure）](Dirac-measure.md)则把测度集中在指定的一点。[^4][^1]
 
 ## 定义
 
@@ -36,6 +37,10 @@ $$
 第二个条件称为可数可加性（countable additivity）。三元组 $(X,\mathcal X,\mu)$ 称为测度空间（measure space）。下文的“测度”均指非负测度。[^1]
 
 **注**：测度的值域为扩展非负实数（nonnegative extended real numbers），允许取 $+\infty$；非负级数（nonnegative series）按有限部分和（finite partial sum）的极限（limit）理解。因此不能通过消去无穷量来推导等式，也不能仅由 $\mu(\varnothing)=\mu(\varnothing)+\mu(\varnothing)$ 推出空集（empty set）的测度为零。
+
+## 同一个区间的三种质量
+
+取 $E=(0,1/2]$，在同一 Borel $\sigma$-代数上分别用长度、集中在 $0$ 的点质量、计数测度去量它，结果是 $1/2,0,+\infty$。给 $E$ 加上端点 $0$，只有第二个值会改变，从 $0$ 变成 $1$。可测结构负责规定能问哪些问题，测度给出各自的数值。
 
 ## 例
 
@@ -143,12 +148,14 @@ $$
 
 [可测空间（Measurable space）](Measurable-space.md) · [Borel 测度（Borel measure）](Borel-measure.md) · [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md) · [Lebesgue 积分（Lebesgue integral）](Lebesgue-integral.md) · [乘积测度（Product measure）](Product-measure.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，Definitions 1.1、1.16；Examples 1.17–1.19；Exercise 1.21；式 (1.6)–(1.8)。
+[^1]: 个人笔记，*Notes on Real Analysis*，Definitions 1.1、1.16；Examples 1.17–1.19；Exercise 1.21；式 (1.6)–(1.8)。
 
 [^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Proposition 1.15；Theorem 1.16。
 
 [^3]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Examples 4.3–4.4、4.10–4.11；Theorems 4.6、4.16–4.17。
+
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Definition 1.1.12，Examples 1.1.13–1.1.15，Exercise 1.1.6，第 6–7 页。

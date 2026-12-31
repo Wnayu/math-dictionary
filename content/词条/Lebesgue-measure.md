@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
@@ -38,6 +39,10 @@ $$
 
 记 $E+a=\{x+a:x\in E\}$、$cE=\{cx:x\in E\}$。平移不改变测度：$m_n(E+a)=m_n(E)$；对非零实数 $c$，$m_n(cE)=|c|^n m_n(E)$。这些等式先在矩形上成立，再由覆盖构造或测度唯一性推广。单点测度为零，因此所有可数集测度为零。
 
+## 平移与伸缩
+
+若 $E=[0,1]\cup[2,3]$，则 $m(E)=2$。变换 $x\mapsto 5-3x$ 把它送到 $[-4,-1]\cup[2,5]$，总长度变为 $6$。符号决定方向，伸缩倍数的绝对值决定长度的变化，平移量不改变长度。
+
 ## 测度、基数与拓扑性质
 
 零测不等于可数。[Cantor 集（Cantor set）](Cantor-set.md)不可数，却满足 $m(C)=0$。反过来，有闭的、无内点的集合具有正测度，例如[胖 Cantor 集（fat Cantor set）](Cantor-set.md)。集合是否[稠密（dense）](Topological-space.md)也不决定测度：$\mathbb Q$ 稠密而测度为零；这里的闭集、内点同样采用[拓扑空间（topological space）](Topological-space.md)中的定义。
@@ -54,12 +59,12 @@ $\mathcal B(\mathbb R^n)$ 是[Borel σ-代数（Borel sigma-algebra）](Borel-si
 
 [Borel 测度（Borel measure）](Borel-measure.md) · [外测度（Outer measure）](Outer-measure.md) · [完备测度（complete measure）](Complete-measure.md) · [测度的正则性（Regularity of measures）](Regularity-of-measures.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，式 (4.1)；Example 4.3；Theorems 4.6、4.16；Examples 4.10–4.13；Exercise 4.5。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Exercise 1.22；Theorems 1.27、1.34(3)。
+[^2]: 个人笔记，*Notes on Real Analysis*，Exercise 1.22；Theorems 1.27、1.34(3)。
 
-[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Theorem 1.16；第35页。
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Theorem 1.16；第35页。另见§1.5，Theorem 1.21，第 37 页。

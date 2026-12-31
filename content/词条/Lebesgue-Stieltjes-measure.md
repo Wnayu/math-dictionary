@@ -18,6 +18,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -45,6 +46,10 @@ $$
 $$
 跳跃大小就是该点的质量。因此 $F$ 连续当且仅当每个单点质量为零；这不意味着 $\mu_F$ 对 Lebesgue 测度绝对连续。
 
+## 一个跳跃和一段斜率
+
+令 $F(t)=t+2\mathbf1_{\{t\ge0\}}$。区间 $(-1,0]$ 和 $(0,1]$ 一样长，但质量分别为 $3$ 和 $1$。差别来自零点的跳跃。因此 $dF=dt+2\delta_0$，只取几乎处处导数 $F'=1$ 会漏掉质量 $2$。
+
 ## 例
 
 以下 $m$、$dt$ 指[Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)，$\mathbf1_E$ 为[指示函数（indicator function）](Measurable-function.md)，$\delta_a$ 为[Dirac 测度（Dirac measure）](Dirac-measure.md)。$F(x)=x$ 给出 Lebesgue 测度；$F(x)=\mathbf1_{[a,\infty)}(x)$ 给出 $\delta_a$；若 $F(x)=\int_0^x f(t)\,dt$、$f\ge0$ [局部可积（locally integrable）](Lp-space.md)，则 $d\mu_F=f\,dm$，即 $\mu_F=fm$，按[密度定义的测度（Measure defined by a density）](Weighted-measure.md)解释。把[Cantor 函数（Cantor function）](Cantor-function.md)在 $[0,1]$ 外延拓为常数，则得到无点原子、却集中在零测 Cantor 集上的奇异概率测度。
@@ -61,7 +66,7 @@ $$
 
 [Borel 测度（Borel measure）](Borel-measure.md) · [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md) · [Cantor 函数（Cantor function）](Cantor-function.md) · [绝对连续测度（absolutely continuous measure）](Absolute-continuity-of-measures.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 

@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 2
 verified: false
 ---
 
@@ -28,6 +29,10 @@ $$
 > [!proof]- 计数分布与独立增量
 > $P(E_1>u+v\mid E_1>u)=e^{-\lambda v}$ 给出无记忆性。给定时刻 $s$ 之前的到达历史，下一次到达的剩余等待时间仍为指数分布，且与之后的独立等待时间共同生成与过去独立的新计数过程。因而增量独立且平稳。又 $T_n$ 的密度为 $\lambda^n t^{n-1}e^{-\lambda t}/(n-1)!$，由卷积归纳得到。于是 $P(N_t=n)=P(T_n\le t<T_{n+1})=e^{-\lambda t}(\lambda t)^n/n!$；$n=0$ 直接用指数尾概率。强大数定律给 $T_n/n\to1/\lambda$，故有限时间内到达数有限。
 
+## 同一组等待时间改变速率
+
+取独立的速率一指数变量 $E_k$。速率 $\lambda>0$ 时第 $n$ 次到达时刻可以取为 $(E_1+\cdots+E_n)/\lambda$。例如把速率从 $2$ 增加到 $4$，所有到达时刻都减半。到固定时刻的累计次数均值就会加倍，一条模拟路径上的实际计数则未必恰好加倍。
+
 ## 补偿与二阶性质
 
 $\mathbb EN_t=\operatorname{Var}(N_t)=\lambda t$。相对于自然滤过，$M_t=N_t-\lambda t$ 是平方可积[鞅（Martingale）](Martingale.md)，因为 $\mathbb E[N_t-N_s\mid\mathcal F_s]=\lambda(t-s)$。其二次变差为 $[M]_t=N_t$，可预测二次变差为 $\langle M\rangle_t=\lambda t$，两者含义见[可预测二次变差（Predictable quadratic variation）](Predictable-quadratic-variation.md)。[^2]
@@ -41,7 +46,7 @@ $\mathbb EN_t=\operatorname{Var}(N_t)=\lambda t$。相对于自然滤过，$M_t=
 
 **注**：确定性变速率的非齐次 Poisson 过程一般不具有平稳增量。只知道每个时刻的计数边缘分布，并不足以给出本定义中的过程独立性。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

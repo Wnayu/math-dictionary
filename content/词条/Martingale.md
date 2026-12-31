@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -38,6 +39,10 @@ $$
 > $$
 > 第三项将 $e^{\theta S_n}$ 提出条件期望，再用独立性求出剩下的因子 $m(\theta)$。各项在所列假设下均可积。
 
+## 公平随机游动的平方需要补偿
+
+设 $S_0=0$，增量 $\xi_{n+1}$ 为独立的公平随机符号，信息取自然滤过。展开平方可得 $\mathbb E[S_{n+1}^2\mid\mathcal F_n]=S_n^2+1$。故 $S_n^2-n$ 是鞅。减去的 $n$ 正是每一步条件均值增加量的累积。
+
 ## 凸变换与离散鞅变换
 
 若 $M$ 是鞅，$\varphi$ 是凸函数且 $\varphi(M_t)$ 可积，则条件 Jensen 不等式给出 $\varphi(M)$ 是下鞅。对原本为下鞅的 $X$，还需要 $\varphi$ 单调不减。不能仅因 $p\ge1$ 就忽略 $\mathbb E|M_t|^p<\infty$。
@@ -52,12 +57,10 @@ $$
 
 收敛、最大值和停止性质分别见[鞅收敛定理（Martingale convergence theorem）](Martingale-convergence-theorem.md)、[Doob 最大不等式（Doob maximal inequality）](Doob-maximal-inequality.md)与[可选停止定理（Optional stopping theorem）](Optional-stopping-theorem.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，第 217 页；Examples 4.2.1–4.2.3；Theorems 4.2.5–4.2.8。
 
-[^2]: Chen Wang, *Lecture Notes on Stochastic Processes*，个人笔记，Definition 2.1；Examples 2.6–2.7；Theorem 2.9；式 (2.3)。
-
-
+[^2]: 个人笔记，*Lecture Notes on Stochastic Processes*，Definition 2.1；Examples 2.6–2.7；Theorem 2.9；式 (2.3)。

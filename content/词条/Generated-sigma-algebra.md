@@ -12,12 +12,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-生成的 $\sigma$-代数（generated sigma-algebra）把一组指定集合或观测函数扩充到全部可测事件，是[可测空间（Measurable space）](Measurable-space.md)、Borel 集与随机变量的共同构造。
+生成的 $\sigma$-代数（generated sigma-algebra）把一组指定集合或观测函数扩充到全部可测事件，是[可测空间（Measurable space）](Measurable-space.md)、Borel 集与随机变量的共同构造。[^3]
 
 ## 定义
 
@@ -28,6 +29,10 @@ $$
 交中的集合族非空，因为 $2^X$ 总满足条件。交运算保持 $\sigma$-代数公理，因此这确实是包含 $\mathcal C$ 的最小 $\sigma$-代数。[^1]
 
 若存在一个至多可数的集合族 $\mathcal C$ 使 $\mathcal A=\sigma(\mathcal C)$，称 $\mathcal A$ 可数生成（countably generated）。这是生成集合族的可数性，不是说 $\mathcal A$ 本身只有可数个集合。
+
+## 一个事件只需可数多个生成元
+
+即使 $\mathcal G$ 不可数，每个 $E\in\sigma(\mathcal G)$ 也属于某个 $\sigma(\mathcal H)$，其中 $\mathcal H\subseteq\mathcal G$ 至多可数。把所有这样的 $\sigma(\mathcal H)$ 取并，它含 $\mathcal G$ 且对补集封闭。取可数并时把对应的 $\mathcal H$ 也取并，仍然至多可数。这就证明该并集本身是 $\sigma$-代数。
 
 ## 基本性质
 
@@ -47,10 +52,12 @@ $$
 
 [σ-代数（Sigma-algebra）](Sigma-algebra.md) · [Borel σ-代数（Borel sigma-algebra）](Borel-sigma-algebra.md) · [乘积 σ-代数（Product sigma-algebra）](Product-sigma-algebra.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Lemma 2.7；第12–13页。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Example 1.4；Definition 1.8；Remark 1.9。
+[^2]: 个人笔记，*Notes on Real Analysis*，Example 1.4；Definition 1.8；Remark 1.9。
+
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§1.2，Lemma 1.1 与第 1 章习题 5，第 22、24 页。

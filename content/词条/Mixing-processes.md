@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -43,6 +44,10 @@ $$
 这里第二个信息集合仅由一个随机变量生成，不能把它与整个未来的信息集合混同。
 
 **注**：Durrett 第 408–409 页把本条的 $\alpha_1(n)$ 记作 $\alpha(n)$，把本条的强混合系数记作 $\bar\alpha(n)$。引用该节的定理时，要先核对这项记号差异。[平稳序列的中心极限定理（Central limit theorem for stationary sequences）](Stationary-central-limit-theorem.md)按这里的记号区分两者。
+
+## 一个共享变量如何产生依赖
+
+令 $\xi_j$ 为双边独立公平随机符号，$X_k=\xi_k+\xi_{k-1}$。$P(X_0=2,X_1=2)=1/8$，大于两个边缘概率的乘积 $1/16$。但 $X_j$ 在 $j\le0$ 时只用到 $\xi_i$ 的 $i\le0$ 部分，而 $j\ge2$ 时只用到 $i\ge1$ 的部分。因此相隔至少两步的过去与未来独立。
 
 ## 强混合与遍历性
 
@@ -108,7 +113,7 @@ $$
 
 例如，若 $(\xi_k)_{k\in\mathbb Z}$ 独立同分布，$f$ 可测，则 $X_k=f(\xi_k,\ldots,\xi_{k+m})$ 严格平稳且 $m$-依赖。独立同分布序列是 $m=0$ 的情形。有限二阶矩下的相应极限定理见[平稳序列的中心极限定理（Central limit theorem for stationary sequences）](Stationary-central-limit-theorem.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

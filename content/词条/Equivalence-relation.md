@@ -20,6 +20,7 @@ tags: [measure-theory]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
@@ -36,6 +37,10 @@ $$
 [x]=\{y\in X:y\sim x\}.
 $$
 同一等价类中的任意元素称为该类的代表元（representative）；类是一个集合，代表元是该集合的一个成员。全部等价类组成商集（quotient set）$X/{\sim}=\{[x]:x\in X\}$。不同等价类互不相交，它们的并为 $X$，因而构成 $X$ 的[划分（Partition）](Set-algebra.md)。[^1]
+
+## 相差一个零集
+
+在 $[0,1]$ 上，令 $A=[0,1/2]$、$B=(0,1/2)$。两者对称差只含两个端点。若按 $\mu(A\triangle B)=0$ 识别集合，Lebesgue 测度下它们属于同一类。换为 $\delta_0$ 后，两者距离为 $1$，因而分属不同的类。这里连“相同”的含义也由所选测度决定。[^3]
 
 ## 代表元与定义良好
 
@@ -55,10 +60,12 @@ $$
 
 在 $\mathbb R$ 上定义 $x\sim y$ 当且仅当 $x-y\in\mathbb Q$，这是一个等价关系。对 $[0,1]$ 中的限制关系逐类选取代表元可构造[Vitali 集（Vitali set）](Vitali-set.md)；不可测性的证明及选择的作用集中在该词条。
 
+[分析学](../测度论导航.md) · [Lp 空间（Lp space）](Lp-space.md)
+
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第4–5页；Theorem 4.16 的证明。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，第35页。
+[^2]: 个人笔记，*Notes on Real Analysis*，第35页。
 
-[测度论导航](../测度论导航.md) · [Lp 空间（Lp space）](Lp-space.md)
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§1.3，习题 12，第 27 页（模零集的等价关系）。

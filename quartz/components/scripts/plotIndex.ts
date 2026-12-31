@@ -1,0 +1,119 @@
+// Anchors point to ordinary Obsidian headings. The notes are readable without JavaScript.
+export const illustrations: Record<string, { heading: string; title: string }> = {
+  "conditional-expectation": {
+    "heading": "可数分割下的条件期望",
+    "title": "信息变细时，条件期望怎样变化"
+  },
+  "independence": {
+    "heading": "两两独立与相互独立",
+    "title": "两两独立为什么还不够"
+  },
+  "characteristic-function": {
+    "heading": "定义",
+    "title": "在复平面上看特征函数的模"
+  },
+  "central-limit-theorem": {
+    "heading": "独立同分布有限方差版本",
+    "title": "二项分布的标准化"
+  },
+  "random-walk": {
+    "heading": "赌徒破产问题",
+    "title": "先到上边界的概率"
+  },
+  "markov-chain-convergence": {
+    "heading": "周期性与时间平均",
+    "title": "平稳分布与周期振荡"
+  },
+  "poisson-process": {
+    "heading": "等待时间构造",
+    "title": "速率怎样改变到达时刻"
+  },
+  "levy-ito-decomposition": {
+    "heading": "小跳极限的准确含义",
+    "title": "改变跳跃截断阈值"
+  },
+  "brownian-motion": {
+    "heading": "定义",
+    "title": "同一条路径的逐级细分"
+  },
+  "quadratic-variation": {
+    "heading": "Brownian 运动的二次变差",
+    "title": "细分下的平方增量和"
+  },
+  "stochastic-integral": {
+    "heading": "左端点与右端点",
+    "title": "左端点和与右端点和"
+  },
+  "ito-formula": {
+    "heading": "Brownian 运动的例子",
+    "title": "平方函数的二阶修正"
+  },
+  "cantor-set": {
+    "heading": "构造",
+    "title": "区间个数、长度与总长"
+  },
+  "cantor-function": {
+    "heading": "构造",
+    "title": "从平坦区间到奇异函数"
+  },
+  "simple-function-approximation": {
+    "heading": "定理",
+    "title": "二进制阶梯怎样逼近曲线"
+  },
+  "layer-cake-formula": {
+    "heading": "水平切片",
+    "title": "用水平切片计算面积"
+  },
+  "fubini-theorem": {
+    "heading": "定理",
+    "title": "三角形内的两种积分顺序"
+  },
+  "dominated-convergence-theorem": {
+    "heading": "一个可以先算出误差的例子",
+    "title": "逐点收敛时积分为何可能不收敛"
+  },
+  "convergence-in-measure": {
+    "heading": "与逐点收敛的关系",
+    "title": "打字机序列经过一个固定点"
+  },
+  "lp-space": {
+    "heading": "定义",
+    "title": "窄峰在不同范数中的大小"
+  },
+  "jensen-inequality": {
+    "heading": "定理",
+    "title": "弦线与函数之间的距离"
+  },
+  "maximum-likelihood-estimator": {
+    "heading": "最大值与上确界",
+    "title": "全成功、全失败和内点最大值"
+  },
+  "mean-squared-error": {
+    "heading": "收缩估计的代价",
+    "title": "收缩引入的偏差值得吗"
+  },
+  "power-function": {
+    "heading": "五次试验的三个拒绝规则",
+    "title": "三条检验规则的势函数"
+  },
+  "confidence-set": {
+    "heading": "已知方差的正态均值",
+    "title": "重复抽样的区间覆盖率"
+  },
+  "empirical-distribution": {
+    "heading": "重复观测与分位数",
+    "title": "相同的观测怎样形成跳跃"
+  },
+  "sample-quantile": {
+    "heading": "左端点约定",
+    "title": "沿阶梯寻找分位数"
+  },
+  "kernel-density-estimator": {
+    "heading": "带宽怎样改变曲线",
+    "title": "如何选择平滑带宽"
+  },
+  "bootstrap": {
+    "heading": "样本最大值会出什么问题",
+    "title": "最大值的自助分布为什么失效"
+  }
+}

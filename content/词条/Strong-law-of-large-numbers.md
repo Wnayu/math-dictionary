@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -42,6 +43,10 @@ $$
 > $$
 > 控制收敛给出 $\mathbb EY_k\to\mathbb EX_1$，其 Cesàro 平均亦趋于同一极限；加回有限次截断误差即得结论。
 
+## 把长期平均变成频率
+
+对独立同分布的 $X_i$ 和固定的 Borel 集 $A$，令 $Y_i=\mathbf1_{\{X_i\in A\}}$。由于 $Y_i$ 总是可积，命中 $A$ 的相对频率几乎必然趋于 $P(X_1\in A)$。哪怕 $X_i$ 本身没有有限均值，这个频率结论仍然成立。
+
 ## 两两独立版本
 
 Etemadi 的版本把“相互独立”放宽为“两两独立”，仍要求同分布与绝对可积。上面使用独立级数的证明不能直接用于这个更弱的假设。Durrett Theorem 2.4.1 的证明改用非负变量、几何子列上的方差估计和单调夹逼；该版本的完整论证见所引教材。
@@ -57,7 +62,7 @@ $$
 
 大数定律不单独给出中心化和的精确波动尺度。独立同分布、零均值且有限正方差情形的几乎必然上下极限见[重对数律（Law of the iterated logarithm）](Law-of-the-iterated-logarithm.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

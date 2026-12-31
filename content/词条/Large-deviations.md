@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -57,12 +58,14 @@ I(x)=x\log\frac xp+(1-x)\log\frac{1-x}{1-p}.
 $$
 在 $x=p$ 取最小值零；在 $x>p$，它给出样本平均越过 $x$ 的指数衰减率。[Hoeffding 不等式（Hoeffding inequality）](Hoeffding-inequality.md)则给出更易用的非渐近上界，二者并非同一结论。
 
-[概率论导航](../概率论导航.md)
+## 所有投掷都成功
+
+对成功率 $0<p<1$ 的独立伯努利试验，$\bar X_n=1$ 意味着连续 $n$ 次全部成功，概率为 $p^n$。因此 $-n^{-1}\log P(\bar X_n=1)=\log(1/p)$。这与伯努利速率函数在端点 $1$ 的连续延拓完全一致。
+
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，式 (2.7.2)；Theorem 2.7.7。
 
 [^2]: Bing-Yi Jing, *Advanced Probability Theory*, lecture notes, July 2012，Definition 11.6.1；Theorem 11.6.1。
-
-

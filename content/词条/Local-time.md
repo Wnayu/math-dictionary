@@ -14,6 +14,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -39,6 +40,12 @@ L_t^a(X)=\lim_{\varepsilon\downarrow0}\frac1\varepsilon\int_0^t\mathbf1_{[a,a+\v
 $$
 在所选版本下几乎必然成立。[^1]
 
+## 停留时间与二次变差
+
+恒定过程 $X_s=a$ 在 $[0,t]$ 内始终停在 $a$，但 $[X]_t=0$。代入定义也得到 $L_t^a(X)=0$。这说明对一般连续半鞅，计算局部时要保留二次变差这一时间尺度。
+
+对标准布朗运动有 $[B]_t=t$，两种积分器一致。Applebaum 讨论的按通常时间计算的占用密度，在此情形下与布朗局部时相符。[^2]
+
 ## 右局部时与对称局部时
 
 对称局部时定义为 $\widetilde L_t^a=(L_t^a+L_t^{a-})/2$，对应对称窗口 $[a-\varepsilon,a+\varepsilon]$ 的 $1/(2\varepsilon)$ 归一化。一般连续半鞅的两种局部时可能不同；改变约定时必须同时改变 Tanaka 公式中的符号函数在零点的取值。
@@ -51,8 +58,10 @@ Brownian 运动的局部时可以选为 $(t,a)$ 联合连续，因此两种约�
 
 **注**：$\int_0^t\mathbf1_{\{B_s=a\}}ds=0$ 几乎必然，并不意味着 $L_t^a(B)=0$。单点停留时间为零与邻域占用密度为正是不同的陈述。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，式 (9.5)；Propositions 9.3、9.9、Theorems 9.4、9.12。
+
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§1.5.3，第 70–71 页，按通常时间计的占用密度，布朗运动是两种约定重合的情形。

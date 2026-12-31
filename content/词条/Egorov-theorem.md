@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-Egorov 定理把有限测度空间上的几乎处处收敛提升为[几乎一致收敛（Almost uniform convergence）](Almost-uniform-convergence.md)。这里“小”指删去集合的测度，而不是其拓扑大小。
+Egorov 定理把有限测度空间上的几乎处处收敛提升为[几乎一致收敛（Almost uniform convergence）](Almost-uniform-convergence.md)。这里“小”指删去集合的测度，而不是其拓扑大小。[^3]
 
 ## 定理
 
@@ -26,6 +27,14 @@ Egorov 定理把有限测度空间上的几乎处处收敛提升为[几乎一致
 > A_{k,N}=\bigcup_{n\ge N}\{|f_n-f|>1/k\}.
 > $$
 > 固定 $k$ 后，$A_{k,N}$ 随 $N$ 递减，其交集包含在收敛例外零集中。由有限测度下的从上连续性，可取 $N_k$ 使 $\mu(A_{k,N_k})<\eta2^{-k}$。令 $E=\bigcup_kA_{k,N_k}$，则 $\mu(E)<\eta$。在 $E^c$ 上，对每个 $k$ 与所有 $n\ge N_k$，同时有 $|f_n-f|\le1/k$，这正是一致收敛。
+
+## 依测度收敛为何不够
+
+在 $[0,1)$ 上，按 $m=0,1,\ldots$ 依次列出第 $m$ 层的 $2^m$ 个函数
+$$
+f_{2^m+j}=\mathbf1_{[j2^{-m},(j+1)2^{-m})},\qquad 0\le j<2^m.
+$$
+每层中单个函数的支集在忽略端点后长度为 $2^{-m}$，所以这列函数依测度趋于零。但每个点在每一层恰好被扫到一次，函数值无穷多次等于 $1$。即使删去测度小于 $1$ 的集合，余下的点也没有一个收敛到零。
 
 ## 与一致收敛的关系
 
@@ -53,10 +62,12 @@ $$
 
 [测度连续性（Continuity of measures）](Continuity-of-measures.md) · [几乎处处收敛（Almost everywhere convergence）](Almost-everywhere-convergence.md) · [Lusin定理（Lusin theorem）](Lusin-theorem.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Theorem 10.8。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Theorem 1.31(5)。
+[^2]: 个人笔记，*Notes on Real Analysis*，Theorem 1.31(5)。
+
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§2.4，Theorem 2.33，第 62 页。

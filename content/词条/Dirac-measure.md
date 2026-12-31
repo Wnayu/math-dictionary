@@ -11,12 +11,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-Dirac 测度（Dirac measure，也称点质量 point mass）把全部质量放在指定点，是最简单的概率测度和离散测度的基本组成部分。
+Dirac 测度（Dirac measure，也称点质量 point mass）把全部质量放在指定点，是最简单的概率测度和离散测度的基本组成部分。[^3]
 
 ## 定义
 
@@ -42,6 +43,10 @@ $$
 
 称能写成下述可数点质量之和的非负测度为离散测度（discrete measure）。若 $w_n\ge0$，则 $\mu=\sum_nw_n\delta_{a_n}$ 是测度，且非负可测函数满足 $\int f\,d\mu=\sum_nw_nf(a_n)$，其中采用非负积分的 $0\cdot\infty=0$ 约定。若 $\sum_nw_n=1$，它是[离散概率分布（Discrete probability distribution）](Law-of-a-random-variable.md)。
 
+## 点值依赖代表元
+
+在 $[0,1]$ 上，$f=0$ 与 $g=\mathbf1_{\{1/2\}}$ 代表同一个 Lebesgue $L^1$ 元素。对 $\delta_{1/2}$ 积分却分别得到 $0$ 与 $1$。因此点取值不能直接当作 Lebesgue $L^1$ 上定义良好的泛函。
+
 ## 点质量与可测结构
 
 在 $\{a,b,c\}$ 的幂集上，$\delta_a(\{a,c\})=1$、$\delta_a(\{b,c\})=0$。
@@ -56,10 +61,12 @@ $$
 
 [概率测度（Probability measure）](Probability-measure.md) · [计数测度（Counting measure）](Counting-measure.md) · [Lebesgue 积分（Lebesgue integral）](Lebesgue-integral.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Examples 3.3–3.4；Exercise 6.4。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Examples 1.17、1.19。
+[^2]: 个人笔记，*Notes on Real Analysis*，Examples 1.17、1.19。
+
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Example 1.1.13，第 6 页。

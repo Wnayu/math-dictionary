@@ -10,12 +10,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-$\sigma$-代数规定一个集合上哪些子集可以作为可测事件。它对可数操作封闭，使[测度（Measure）](Measure.md)的可数可加性和极限运算有共同的定义域。
+$\sigma$-代数规定一个集合上哪些子集可以作为可测事件。它对可数操作封闭，使[测度（Measure）](Measure.md)的可数可加性和极限运算有共同的定义域。[^2]
 
 ## 定义
 
@@ -24,6 +25,10 @@ $$
 A_n\in\mathcal A\ (n\ge1)\quad\Longrightarrow\quad\bigcup_{n=1}^{\infty}A_n\in\mathcal A.
 $$
 这里 $2^X$ 是所有子集组成的幂集，$X\setminus A$ 是 $A$ 在 $X$ 中的补集；集合运算记号见[集合代数（Algebra of sets）](Set-algebra.md)。由[De Morgan 公式（De Morgan's laws）](Set-algebra.md)，它也包含空集，并对可数交、有限并、有限交和差集封闭。$\sigma$-域（sigma-field）是同义词。[^1]
+
+## 有限空间为什么出现二的幂
+
+将不能被任何可测集区分的点归在一起。在有限空间中，每一块都是有限多个可测集的交，因而可测。反过来，每个可测集必是若干整块的并。若有 $m$ 块，可测集就恰有 $2^m$ 个。例如只知道两枚硬币的正面总数，会形成三块，共八个可测事件。
 
 ## 例
 
@@ -45,8 +50,10 @@ $$
 
 [集合代数（Algebra of sets）](Set-algebra.md) · [可测空间（Measurable space）](Measurable-space.md) · [Borel σ-代数（Borel sigma-algebra）](Borel-sigma-algebra.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Definition 2.1；Examples 2.2–2.6；Lemma 2.7。
+
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Definition 1.1.1，Example 1.1.10，Exercise 1.1.3，第 2、5 页。

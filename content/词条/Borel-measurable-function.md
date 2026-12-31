@@ -10,12 +10,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-Borel 可测性由拓扑通过[Borel σ-代数（Borel sigma-algebra）](Borel-sigma-algebra.md)产生；Lebesgue 可测性则允许定义域中更多的零集子集。这一区分在函数复合和完备化时尤其重要。
+Borel 可测性由拓扑通过[Borel σ-代数（Borel sigma-algebra）](Borel-sigma-algebra.md)产生；Lebesgue 可测性则允许定义域中更多的零集子集。这一区分在函数复合和完备化时尤其重要。[^3]
 
 ## 定义
 
@@ -26,6 +27,10 @@ Borel 可测性由拓扑通过[Borel σ-代数（Borel sigma-algebra）](Borel-s
 **注**：后一个定义的目标仍配备 Borel σ-代数。[^1][^2]
 
 每个[连续函数（Continuous function）](Topological-space.md)均 Borel 可测，每个实直线上的单调函数也 Borel 可测。每个 Borel 可测实值函数都 Lebesgue 可测；反向不成立。
+
+## 处处不连续仍能可测
+
+令 $f=\mathbf1_{\mathbb Q}$。任何开集的原像只能是 $\varnothing,\mathbb Q,\mathbb R\setminus\mathbb Q,\mathbb R$ 之一。这四个集合都是 Borel 集，故 $f$ 是 Borel 可测的。每个开区间却同时包含有理数和无理数，因此找不到一个连续点。
 
 ## 与 Lebesgue 可测性的关系
 
@@ -46,10 +51,12 @@ Borel 可测性由拓扑通过[Borel σ-代数（Borel sigma-algebra）](Borel-s
 
 [可测函数（Measurable function）](Measurable-function.md) · [Cantor集（Cantor set）](Cantor-set.md) · [零集（Null set）](Null-set.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Propositions 5.6、5.10；Example 5.12。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Exercise 1.6；Remark 1.7；Exercise 1.22。
+[^2]: 个人笔记，*Notes on Real Analysis*，Exercise 1.6；Remark 1.7；Exercise 1.22。
+
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§2.1，Corollary 2.2 与 Proposition 2.12，第 44、48 页。

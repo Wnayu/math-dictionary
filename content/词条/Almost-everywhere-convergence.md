@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-几乎处处收敛只允许在一个固定[零集（Null set）](Null-set.md)上忽略[逐点收敛（Pointwise convergence）](Metric-space.md)失败。在概率空间中，同一概念称为[几乎必然收敛（Almost sure convergence）](Almost-everywhere.md)。
+几乎处处收敛只允许在一个固定[零集（Null set）](Null-set.md)上忽略[逐点收敛（Pointwise convergence）](Metric-space.md)失败。在概率空间中，同一概念称为[几乎必然收敛（Almost sure convergence）](Almost-everywhere.md)。[^2]
 
 ## 定义
 
@@ -23,6 +24,10 @@ $$
 \lim_{n\to\infty}f_n(x)=f(x)\qquad(x\notin N).
 $$
 记为 $f_n\to f$ a.e.；概率论中记为 a.s.，分别沿用[几乎处处（Almost everywhere）](Almost-everywhere.md)与几乎必然的缩写。零集可以包含所有不收敛点，但不能随 $n$ 改变收敛命题的含义。[^1]
+
+## 怎样选同一个例外集
+
+在 $[0,1]$ 上把有理点排成 $q_1,q_2,\ldots$，设 $f_n=\mathbf1_{\{q_1,\ldots,q_n\}}$。每个 $f_n$ 都几乎处处等于零。将各项的例外集取并仍是零集，于是在其补集上整列恒为零。逐点极限则是 $\mathbf1_{\mathbb Q\cap[0,1]}$。这里可数性至关重要，所有单点集的不可数并可以是整个区间。
 
 ## 与其他收敛的关系
 
@@ -36,8 +41,10 @@ $$
 
 [几乎处处（Almost everywhere）](Almost-everywhere.md) · [控制收敛定理（Dominated convergence theorem）](Dominated-convergence-theorem.md) · [L1收敛（Convergence in L1）](Convergence-in-L1.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Definition 10.1；Proposition 10.2；Examples 10.3、10.6。
+
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§2.4，第 60–61 页。

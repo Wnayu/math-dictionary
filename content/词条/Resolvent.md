@@ -6,12 +6,13 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 4
 verified: false
 ---
 
 
 
-预解算子是转移半群关于时间的 Laplace 变换；在 Feller 理论中，它把所有 $C_0$ 函数映到生成元定义域。[^1][^2][^3]
+预解算子是转移半群关于时间的 Laplace 变换；在 Feller 理论中，它把所有 $C_0$ 函数映到生成元定义域。[^4][^1][^2][^3]
 
 ## 定义
 
@@ -20,6 +21,10 @@ $$
 R_\lambda f(x)=\int_0^\infty e^{-\lambda t}P_tf(x)\,dt.
 $$
 有 $\|R_\lambda f\|_\infty\le\|f\|_\infty/\lambda$。若为 Feller 半群，则 $R_\lambda$ 把 $C_0(E)$ 映到自身。概率上，$R_\lambda f(x)=\mathbb E_x\int_0^\infty e^{-\lambda t}f(X_t)dt$，即折现的占用积分。
+
+## 指数时钟下的观察
+
+取 $\lambda>0$，令 $T$ 为与过程独立的速率 $\lambda$ 的指数时间。对有界可测函数 $f$，只需对 $T$ 条件化，就得 $\mathbb E_x f(X_T)=\int_0^\infty \lambda e^{-\lambda t}P_tf(x)\,dt=\lambda R_\lambda f(x)$。概率密度里多出的 $\lambda$ 解释了归一化因子。
 
 ## 预解恒等式
 
@@ -65,7 +70,7 @@ R_\lambda f(x)=\int_{\mathbb R}\frac{e^{-\sqrt{2\lambda}|y-x|}}{\sqrt{2\lambda}}
 $$
 空间积分必须遍及整个 $\mathbb R$。这是 $(\lambda I-\frac12\frac{d^2}{dx^2})^{-1}$ 在 $C_0(\mathbb R)$ 上的积分表示；不能把时间积分 $[0,\infty)$ 的范围误抄为空间积分范围。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
@@ -73,4 +78,6 @@ $$
 
 [^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025年8月10日，Definition 6.5；第86–87页。
 
-[^3]: Chen Wang，*Notes on GTM 274*，个人笔记，式 (1.5)、(1.6)、(2.2)、(2.3)；Example 2.5。
+[^3]: 个人笔记，*Notes on GTM 274*，式 (1.5)、(1.6)、(2.2)、(2.3)；Example 2.5。
+
+[^4]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§3.2，Theorem 3.2.9，第 158–159 页。

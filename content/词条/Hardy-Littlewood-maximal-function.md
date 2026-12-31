@@ -11,6 +11,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -29,6 +30,10 @@ $$
 Mf(x)=\sup_{r>0}A_r|f|(x).
 $$
 其值可以是 $+\infty$。Folland 使用符号 $Hf$；这里使用常见的 $Mf$。[^1]
+
+## 远处的平均仍有贡献
+
+在实线上取 $f=\mathbf1_{[0,1]}$。当 $x>1$ 时，中心在 $x$、半径为 $x$ 的区间包含几乎整个 $[0,1]$，给出平均 $1/(2x)$。半径 $r\in(x-1,x)$ 时平均为 $(1-x+r)/(2r)$，随 $r$ 递增。再增大半径只会降低平均，所以中心极大函数恰为 $1/(2x)$。
 
 ## 可测性与基本性质
 
@@ -54,7 +59,7 @@ $$
 
 [极大不等式（Hardy–Littlewood maximal inequality）](Maximal-inequality.md) · [Lebesgue点（Lebesgue point）](Lebesgue-point.md) · [Lebesgue微分定理（Lebesgue differentiation theorem）](Lebesgue-differentiation-theorem.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 

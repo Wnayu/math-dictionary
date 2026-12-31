@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -16,6 +17,10 @@ verified: false
 ## 定义
 
 $\mathbb R^d$ 上概率测度族 $(\mu_t)_{t\ge0}$ 称弱连续卷积半群，若 $\mu_0=\delta_0$，$\mu_{s+t}=\mu_s*\mu_t$，且 $\mu_t\Rightarrow\delta_0$ 当 $t\downarrow0$。其中 $*$ 是[测度卷积（Convolution of measures）](Convolution-of-measures.md)，$\Rightarrow$ 是[弱收敛（Weak convergence）](Weak-convergence-of-measures.md)。[^1]
+
+## 把漂移写成点质量
+
+对固定向量 $b$ 令 $\mu_t=\delta_{tb}$。由 $\delta_{sb}*\delta_{tb}=\delta_{(s+t)b}$ 得半群性质，且 $t\downarrow0$ 时 $\mu_t\Rightarrow\delta_0$。它在函数上的作用为 $P_tf(x)=f(x+tb)$。这里概率测度的卷积对应确定性的平移。
 
 ## 对应的转移半群
 
@@ -38,7 +43,7 @@ Lévy 过程的时刻分布形成这样的半群。反过来，用这些增量�
 
 高斯半群 $\mu_t=N(bt,tA)$ 与 Poisson 分布族 $\mu_t=\operatorname{Poisson}(\lambda t)$ 分别对应连续噪声和计数噪声。独立两个 Lévy 过程相加对应逐时刻卷积两个半群；其特征指数相加。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

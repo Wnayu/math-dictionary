@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -37,6 +38,10 @@ $$
 其中 $B$ 是标准[Brownian 运动（Brownian motion）](Brownian-motion.md)，$\Rightarrow$ 表示[依分布收敛（Convergence in distribution）](Weak-convergence-of-measures.md)。协方差级数绝对收敛，并且 $\sigma^2=\lim_n\operatorname{Var}(S_n)/n$，称长期方差（long-run variance）。特别地，$S_n/\sqrt n\Rightarrow N(0,\sigma^2)$；允许 $\sigma=0$，此时极限退化为零。
 
 本条使用 Theorem 8.3.2 的自然过去滤过版本，并明确列出证明所需的平方可积性。这里的可和性是充分条件，不是必要条件。若要换成包含额外信息的滤过，还须核对其与平稳移位的相容性，不能任意扩大信息集合。
+
+## 相邻重叠如何改变极限方差
+
+取独立同分布、均值零、方差一的双边序列 $\xi_j$，令 $X_k=\xi_k+\xi_{k-1}$。单项方差为 $2$，滞后一阶协方差为 $1$，更高阶协方差为零。长期方差因此是 $2+2\cdot1=4$。从 $S_n=2\sum_{k=1}^n\xi_k+\xi_0-\xi_n$ 也能直接读出相同的极限方差。
 
 ## 鞅与余边界分解
 
@@ -145,7 +150,7 @@ $$
 $$
 由于 $S_n/\sqrt n$ 本身是中心高斯变量，其落在任意固定有界区间的概率趋于零，因而不[紧（Tight）](Tightness.md)，不可能收敛到有限方差正态分布。这里利用的是高斯分布与方差发散的结合；一般随机变量仅有方差发散不能推出不紧。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

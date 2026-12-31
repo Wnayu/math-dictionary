@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -20,6 +21,10 @@ $$
 \int_G K(\omega,A)P(d\omega)=P(G\cap\{X\in A\}),\qquad G\in\mathcal G.
 $$
 这等价于 $K(\cdot,A)$ 为 $\mathbb E[1_{\{X\in A\}}\mid\mathcal G]$ 的版本。概率核的两种可测性要求也见[转移核（Transition kernel）](Transition-kernel.md)。有的定义只要求几乎每个 $\omega$ 对应概率测度；在有可测共同例外集时可在其上指定一个固定概率测度。[^1]
+
+## 在一个零概率点更换整个分布
+
+若 $X$ 在 $[0,1]$ 上均匀且 $Y=X^2$，可以取 $K(x,\cdot)=\delta_{x^2}$。只在 $x=1/2$ 处改成 $\delta_0$，所得核仍然可测，且积分恒等式不变。关键在于修改后的每个 $K(x,\cdot)$ 仍是一整个概率测度。
 
 ## 存在性与版本
 
@@ -44,7 +49,7 @@ $$
 
 **注**：对任意可测空间，正则条件分布不保证存在；单个事件的条件期望总存在，不能据此直接断言可以对所有事件同时选出概率测度版本。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

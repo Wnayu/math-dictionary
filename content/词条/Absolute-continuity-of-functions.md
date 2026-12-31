@@ -13,6 +13,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -31,6 +32,10 @@ $$
 则称 $F$ 绝对连续；$AC([a,b])$ 表示该区间上全部绝对连续函数组成的类，$AC$ 是 absolutely continuous 的缩写。[^1]
 
 只取一个区间便知绝对连续推出[一致连续（Uniform continuity）](Metric-space.md)。它还推出[有界变差（Bounded variation）](Bounded-variation.md)；但“一致连续且有界变差”仍不足以推出绝对连续。
+
+## 有限区间族怎样一起控制
+
+若 $F(x)=\int_a^x g(t)\,dt$ 且 $g\in L^1([a,b])$，令 $E$ 为有限个互不相交区间 $(u_j,v_j)$ 的并。则 $\sum_j|F(v_j)-F(u_j)|\le\int_E|g|$。先选 $M$ 使 $\int_{\{|g|>M\}}|g|<\varepsilon/2$，再令 $m(E)<\varepsilon/(2M)$ 即可，取 $M>0$。
 
 ## 积分表示
 
@@ -56,7 +61,7 @@ $$
 
 [微积分基本定理（Fundamental theorem of calculus for Lebesgue integrals）](Fundamental-theorem-of-Lebesgue-calculus.md) · [有界变差（bounded variation）](Bounded-variation.md) · [测度绝对连续（absolute continuity of measures）](Absolute-continuity-of-measures.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 

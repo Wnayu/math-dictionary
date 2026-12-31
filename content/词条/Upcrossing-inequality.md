@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -34,11 +35,15 @@ $$
 > $$
 > 得 $\mathbb EG_n\le\mathbb E(Y_n-Y_0)$，完成证明。
 
+## 怎样数完整的上穿
+
+对数列 $0,2,1,3,0,1,2$，取 $a=0,b=2$。第一次从首项走到第二项，第二次从第五项走到末项。第三项虽然已低于 $2$，仍高于 $0$，所以随后到达 $3$ 不开启新的完整上穿。计数时要先回到下端一侧。
+
 ## 与极限存在的关系
 
 若 $\sup_n\mathbb EX_n^+<\infty$，每个固定有理数对 $a<b$ 的上穿总次数有有限期望，从而几乎必然有限。对可数个有理数对取交，排除 $\liminf X_n<\limsup X_n$ 的可能；再检查极限的有限性，就得到鞅收敛结论。证明与有限性条件集中在[鞅收敛定理（Martingale convergence theorem）](Martingale-convergence-theorem.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

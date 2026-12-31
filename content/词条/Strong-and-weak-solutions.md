@@ -18,6 +18,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -36,6 +37,12 @@ SDE 的强弱解描述解与给定噪声之间的关系；这里的“强”“�
 
 强解当然给出弱解；反向及两种唯一性的关系需要定理，见 [Yamada–Watanabe 定理（Yamada–Watanabe theorem）](Yamada-Watanabe-theorem.md)。
 
+## 同一个解能否由指定噪声造出
+
+对于 $dX_t=b\,dt+\sigma\,dB_t$、$X_0=x$，给定任意标准布朗运动就可以写出 $X_t=x+bt+\sigma B_t$。将同一噪声下两解相减，差恒为零。这个模型同时具有强存在和路径唯一性。
+
+Applebaum 在 Lévy 驱动的情形将驱动过程与解一起纳入弱解的构造。把跳跃项设为零，可以对照布朗噪声下“给定噪声”和“连同噪声构造”的差异。[^2]
+
 ## 弱唯一而路径不唯一的例子
 
 取 $\operatorname{sgn}_{-}(z)=1$ 当 $z>0$，否则为 $-1$，考虑
@@ -48,8 +55,10 @@ $$
 
 **注**：本例的解不是由给定 $B$ 的自然滤过适应得到的强解；证明这一更强的结论需要比较 $B$ 与 $|\beta|$ 生成的滤过，Le Gall 在此例中给出说明并指向局部时公式。它不能仅从“路径唯一性失败”这一事实一般性推出。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Definition 8.2；第211–212页。
+
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§6.2，第 365 页及 §6.7.3，第 409–410 页，Lévy 驱动方程的强解和弱解。

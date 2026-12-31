@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-积分忽略零集，因此通常只能由积分信息确定一个函数的[几乎处处等价类（almost-everywhere equivalence class）](Almost-everywhere.md)。判别的关键是非负性，或对足够多的集合逐一积分。
+积分忽略零集，因此通常只能由积分信息确定一个函数的[几乎处处等价类（almost-everywhere equivalence class）](Almost-everywhere.md)。判别的关键是非负性，或对足够多的集合逐一积分。[^3]
 
 ## 非负函数的判别
 
@@ -26,6 +27,10 @@ $$
 
 > [!proof]- 水平集证明
 > 对 $E_n=\{f>1/n\}$，有 $\mu(E_n)/n\le\int f=0$，故各 $E_n$ 为零集。由 $\{f>0\}=\bigcup_nE_n$，得到结论。反过来，零集上的非负积分为零。
+
+## 只检查可数个阈值
+
+若 $f\ge0$ 且 $\int f=0$，每个集合 $\{f\ge2^{-k}\}$ 都只能是零集。可数个这样的集合就覆盖了所有 $f>0$ 的点。反过来，试图逐一排除每个正值的水平集并不足够。例如 $f(x)=x$ 在 $[0,1]$ 上的每个水平集都是零集，但积分为 $1/2$。
 
 ## 对所有集合积分
 
@@ -45,10 +50,12 @@ $$
 
 [几乎处处（Almost everywhere）](Almost-everywhere.md) · [可积函数（Integrable function）](Integrable-function.md) · [测度唯一性（Uniqueness of measures）](Uniqueness-of-measures.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Propositions 8.1–8.2；Corollary 8.3。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Theorem 1.30(4)。
+[^2]: 个人笔记，*Notes on Real Analysis*，Theorem 1.30(4)。
+
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。Proposition 2.16，第 51 页。

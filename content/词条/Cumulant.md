@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -20,6 +21,10 @@ $$
 K_X(t)=\log\mathbb Ee^{tX},\qquad \kappa_r(X)=K_X^{(r)}(0).
 $$
 若只有 $r$ 阶绝对矩有限，也可在 $0$ 附近选取满足 $\log\varphi_X(0)=0$ 的连续对数，并以 $\kappa_j=i^{-j}(\log\varphi_X)^{(j)}(0)$ 定义 $j\le r$ 的累积量。因特征函数在零附近非零，该局部分支存在；这里不要求它在整个实轴都有对数。
+
+## 泊松分布的各阶累积量
+
+若 $X$ 服从参数 $\lambda$ 的泊松分布，则 $K_X(t)=\lambda(e^t-1)$，所以每个正整数阶的累积量都为 $\lambda$。改看 $X-\lambda$ 时，只需从 $K_X$ 减去 $\lambda t$。一阶累积量变为零，其余各阶保持不变。
 
 ## 低阶公式
 
@@ -46,7 +51,7 @@ $$
 
 对 $N(\mu,\sigma^2)$，$K(t)=\mu t+\sigma^2t^2/2$，故三阶及以上累积量为零。对标准化独立同分布和，$r$ 阶累积量按 $n^{1-r/2}$ 缩放；这解释了 [Edgeworth 展开（Edgeworth expansion）](Edgeworth-expansion.md)中三阶修正的来源，但要得到有误差控制的分布展开，还需额外平滑或非格点条件。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

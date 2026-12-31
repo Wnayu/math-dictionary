@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-几乎一致收敛允许先删去一个任意小测度的集合，再在剩余部分上要求[一致收敛（Uniform convergence）](Metric-space.md)，即对每个误差容限存在一个对剩余全部点都适用的序号。删去的集合可依赖容许的测度误差，但选定后须对整个尾序列有效。
+几乎一致收敛允许先删去一个任意小测度的集合，再在剩余部分上要求[一致收敛（Uniform convergence）](Metric-space.md)，即对每个误差容限存在一个对剩余全部点都适用的序号。删去的集合可依赖容许的测度误差，但选定后须对整个尾序列有效。[^2]
 
 ## 定义
 
@@ -23,6 +24,10 @@ $$
 \sup_{x\in X\setminus E}|f_n(x)-f(x)|\longrightarrow0,
 $$
 则称 $f_n\to f$ 几乎一致（almost uniformly）。这里 $X\setminus E=E^c$ 是 $E$ 在 $X$ 中的补集；补集与差集记号见[集合代数（Set algebra）](Set-algebra.md)。[^1]
+
+## 先固定删去的集合
+
+在 $[0,1]$ 上取 $f_n(x)=x^n$。给定 $\eta>0$，选定 $0<\delta<\min(\eta,1)$ 并删去 $(1-\delta,1]$。在余集上有 $\sup_x x^n=(1-\delta)^n$。同一个 $\delta$ 适用于所有 $n$ 和所有精度要求，只有达到精度所需的起始项随精度改变。
 
 ## 与其他收敛的关系
 
@@ -38,8 +43,10 @@ $$
 
 [几乎处处收敛（Almost everywhere convergence）](Almost-everywhere-convergence.md) · [依测度收敛（Convergence in measure）](Convergence-in-measure.md) · [有限测度（Finite measure）](Finite-measure.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Theorem 10.8；第86页。
+
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§2.4，Theorem 2.33 与 Exercise 39，第 62–63 页。

@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -33,6 +34,10 @@ $$
 > $$
 > 两边相对于 $|\nu|$ 的密度分别为 $1$ 和 $|h|$，由密度唯一性，$|h|=1$ 几乎处处。
 
+## 从密度中分出相位
+
+在 $[0,1]$ 上取 $d\nu=x e^{2\pi i x}\,dx$。此时 $d|\nu|=x\,dx$，相位可取 $h(x)=e^{2\pi i x}$。由于 $|\nu|(\{0\})=0$，在零点改变 $h$ 的值不会改变 $\int_E h\,d|\nu|$。
+
 ## 相位函数的表示
 
 在 $|\nu|$-几乎每个 $x$，$h(x)$ 位于复平面的单位圆上，可以写为 $h(x)=e^{i\theta(x)}$。$\theta(x)$ 表示方向角，$h(x)$ 是对应的单位复数；例如 $h=1,-1,i$ 分别对应正实轴、负实轴、正虚轴方向，可取角度 $0,\pi,\pi/2$。所以相位函数是实数正负符号在复数情形的推广。
@@ -51,7 +56,7 @@ $$
 
 [复测度（Complex measure）](Complex-measure.md) · [全变差测度（Total variation measure）](Total-variation-measure.md) · [RN导数（Radon–Nikodym derivative）](Radon-Nikodym-derivative.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 

@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-Carathéodory 扩张定理将代数上的[前测度（Premeasure）](Premeasure.md)延拓到所生成的 $\sigma$-代数。Lebesgue 测度、Stieltjes 测度和乘积测度的构造都依赖这种思路。
+Carathéodory 扩张定理将代数上的[前测度（Premeasure）](Premeasure.md)延拓到所生成的 $\sigma$-代数。Lebesgue 测度、Stieltjes 测度和乘积测度的构造都依赖这种思路。[^2]
 
 ## 定理
 
@@ -41,12 +42,18 @@ $$
 
 例如长度定义在半开区间代数上是 $\sigma$-有限的，因而唯一决定 Borel 集上的长度测度；再作完备化得到 Lebesgue 测度。
 
+## 两个延拓为何能不同
+
+在 $X=\mathbb Q$ 上用有理端点的半开区间与 $X$ 的交生成区间代数，允许无界端点。每个非空代数集合都是无限集，故计数测度与它的两倍在代数上相同。生成的 $\sigma$-代数却含每个单点，单点的两个测度分别为 $1,2$。原有代数找不到覆盖全空间的有限质量集合列。
+
 ## 相关词条
 
 [前测度（Premeasure）](Premeasure.md) · [外测度（Outer measure）](Outer-measure.md) · [测度唯一性（Uniqueness of measures）](Uniqueness-of-measures.md) · [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Theorem 4.17。
+
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。Theorem 1.14，习题 23，第 31–32 页。

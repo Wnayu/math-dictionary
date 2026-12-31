@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -25,6 +26,10 @@ $$
 $$
 本条的序列极限定理主要在 $\mathbb R$ 上使用；不同底空间中的紧性结论需核对空间条件。
 
+## 远处的质量必须一起算
+
+令 $\mu_n=(1-1/n)\delta_0+n^{-1}\delta_{n^2}$。对 $R\ge1$，只有 $n>\sqrt R$ 时紧区间 $[-R,R]$ 外才有质量，且至多为 $1/\sqrt R$，故这一族紧。它的一阶绝对矩却为 $n$，说明一致矩界是方便的充分条件。
+
 ## 矩判据
 
 若 $p>0$ 且 $\sup_n\mathbb E|X_n|^p=C<\infty$，则 $P(|X_n|>M)\le C/M^p$，从而紧。更一般地，若非负可测函数 $g$ 满足 $g(x)\to\infty$ 当 $|x|\to\infty$，且 $\sup_n\mathbb Eg(X_n)<\infty$，同样可用 [Markov 不等式（Markov inequality）](Markov-inequality.md)证明。
@@ -35,7 +40,7 @@ $X_n\Rightarrow X$ 的实值序列必紧。先选 $[-M,M]$ 使极限分布的大
 
 例如 $\delta_n$ 不紧，质量逃向无穷；$\delta_{(-1)^n}$ 紧但全列不弱收敛，因其偶数与奇数子列极限不同。故“紧”与“全列收敛”不能混同。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

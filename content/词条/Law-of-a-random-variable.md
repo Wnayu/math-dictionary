@@ -17,12 +17,13 @@ type: concept
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-随机变量的分布（law）是在取值空间上的概率测度，记录随机变量落入各个可测集合的概率。它是[推前测度（Pushforward measure）](Pushforward-measure.md)的概率论实例。[^1]
+随机变量的分布（law）是在取值空间上的概率测度，记录随机变量落入各个可测集合的概率。它是[推前测度（Pushforward measure）](Pushforward-measure.md)的概率论实例。[^2][^1]
 
 ## 定义
 
@@ -38,6 +39,10 @@ $$
 左侧 $\mathbb E[g(X)]$ 为关于 $P$ 的[期望（expectation）](Expectation.md)；右侧 $P_X(dx)$ 是 $dP_X(x)$ 的另一种写法，采用[Lebesgue 积分（Lebesgue integral）](Lebesgue-integral.md)的测度积分记号，并不预设分布有 Lebesgue 密度。
 
 **注**：积分域是 $X$ 的取值空间；即使 $g$ 取值于另一个维数的空间，也不改变右侧积分变量的维数。
+
+## 同分布的两个变量可以处处不同
+
+在 $[0,1)$ 上取均匀概率测度，令 $X(u)=u$，$Y(u)=(u+1/2)\bmod 1$。把区间平移半圈保持长度，所以两者都服从均匀分布。但每个 $u$ 都满足 $|X(u)-Y(u)|=1/2$。单独给出两个分布无法确定这一差值。
 
 ## 分布函数与密度
 
@@ -61,8 +66,10 @@ Bernoulli、Poisson、均匀及其他常用分布的参数、质量函数、密�
 
 从独立样本构造的[经验分布（Empirical distribution）](Empirical-distribution.md)是离散随机测度，其分布函数与真实分布函数的关系由一致强收敛定理说明。
 
+[分析学](../测度论导航.md) · [概率论](../概率论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Lévy Processes and Stochastic Calculus*，个人笔记，Theorem A.2.5；第 75–76、78、81 页。
+[^1]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，Theorem A.2.5；第 75–76、78、81 页。
 
-[测度论导航](../测度论导航.md) · [概率论导航](../概率论导航.md) · [测度（Measure）](Measure.md)
+[^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§1.2，第 10 页，随机变量诱导的分布。

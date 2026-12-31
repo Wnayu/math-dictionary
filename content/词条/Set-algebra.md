@@ -32,6 +32,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
@@ -50,6 +51,10 @@ verified: false
 De Morgan 公式（De Morgan's laws）是 $(\bigcup_i A_i)^c=\bigcap_i A_i^c$ 与 $(\bigcap_i A_i)^c=\bigcup_i A_i^c$，对任意指标集成立。集合族对某运算封闭（closed under an operation），指其成员作该运算后的结果仍属于这个集合族。
 
 $\mathcal A_0\subseteq2^X$ 称为代数，若 $X\in\mathcal A_0$，且对补集与有限并封闭。于是空集、有限交与差集也在 $\mathcal A_0$ 中。若进一步对可数并封闭，就是[σ-代数（Sigma-algebra）](Sigma-algebra.md)。[^1]
+
+## 为什么只需检查不交并
+
+已知一个代数对可数个两两不交的集合取并封闭。对任意一列 $E_n$，逐项剔除已出现的点，写 $F_n=E_n\setminus\bigcup_{j<n}E_j$。剔除时只用有限次运算，所以每个 $F_n$ 仍在代数里，而 $\bigcup_n E_n=\bigsqcup_n F_n$。这就补上了任意可数并。
 
 ## 与 σ-代数的关系
 
@@ -73,10 +78,10 @@ $\mathbb N$ 上所有有限集及其补集构成有限—余有限代数。它�
 
 [前测度（Premeasure）](Premeasure.md) · [单调类定理（Monotone class theorem）](Monotone-class-theorem.md) · [生成的 σ-代数（Generated sigma-algebra）](Generated-sigma-algebra.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Definition 2.1；第36页。
 
-[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Proposition 1.7；第1章 Exercise 1；第23页。
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Proposition 1.7；第1章 Exercise 1；第23页。另见§1.2，第 21 页，互不相交化。

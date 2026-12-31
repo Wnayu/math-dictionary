@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -21,6 +22,10 @@ X_1+\cdots+X_n\stackrel d=a_nX+b_n,
 \qquad a_n>0,\quad b_n\in\mathbb R.
 $$
 若可取所有 $b_n=0$，称为严格稳定（strictly stable）。一般稳定分布的缩放常数为 $a_n=n^{1/\alpha}$，其中 $0<\alpha\le2$ 称为稳定指数（stability index）；这是分类定理的结论，不是从两个有限矩的比较得出的普遍公式。
+
+## 为什么 Cauchy 平均不集中
+
+标准 Cauchy 变量的特征函数为 $e^{-|t|}$。取独立副本 $X_1,\ldots,X_n$，样本平均的特征函数是 $(e^{-|t|/n})^n=e^{-|t|}$，仍是原分布。缩放因子为 $n$，这里只用到了稳定性，均值并不存在。
 
 ## 对称稳定分布
 
@@ -41,7 +46,7 @@ $$
 
 稳定分布是[无限可分分布（Infinitely divisible distribution）](Infinitely-divisible-distribution.md)的一类；相应过程见[Lévy 过程（Lévy process）](Levy-process.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

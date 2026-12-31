@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -36,6 +37,10 @@ $$
 > $$
 > 连续性保证 $G(x-)=G(x)$，故边界原子不带来额外项。令两者相等并整理即可。
 
+## 一个连续因子和一次跳跃
+
+令 $F(x)=\max(0,\min(x,1))$，$G(x)=\mathbf1_{[c,\infty)}(x)$，其中 $0<c<1$。在 $(0,1]$ 上，$\int F\,dG=F(c)=c$，$\int G\,dF=\int_c^1 dx=1-c$。相加恰得端点乘积的增量 $1$。
+
 ## 跳跃与端点
 
 若 $F,G$ 在同一点有[跳跃（jump）](Lebesgue-Stieltjes-measure.md)，即这里右连续函数的左、右值之差 $F(x)-F(x-)$、$G(x)-G(x-)$ 均非零，上述公式可能失败。例如取 $F=G=1_{[0,\infty)}$ 为半直线的[指示函数（indicator function）](Measurable-function.md)，并取 $a<0<b$，两个积分各等于 $1$，而右侧等于 $1$。缺少连续性时须加入跳跃修正，或采用左右值的对称版本。
@@ -61,7 +66,7 @@ $$
 
 [有界变差（bounded variation）](Bounded-variation.md) · [Stieltjes测度（Lebesgue–Stieltjes measure）](Lebesgue-Stieltjes-measure.md) · [微积分基本定理（Fundamental theorem of calculus for Lebesgue integrals）](Fundamental-theorem-of-Lebesgue-calculus.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 

@@ -16,6 +16,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
@@ -33,6 +34,10 @@ $$
 
 一般实值右连续有左极限的适应过程 $X$ 称为半鞅，若可写成 $X=X_0+M+A$，其中 $M$ 是从零出发的右连续有左极限局部鞅，$A$ 是从零出发的右连续有左极限适应过程，且在每个紧时间区间上有界变差。此时允许 $M,A$ 跳跃。[^2]若还可要求 $A$ 可预测，就称为特殊半鞅（special semimartingale），这个可预测分解唯一；一般分解不能照搬连续情形的唯一性结论。
 
+## 同一路径的漂移与噪声
+
+取 $X_t=B_t+\int_0^t B_s\,ds$。后一项在 $[0,T]$ 上的总变差是 $\int_0^T|B_s|\,ds$，由样本路径的连续性知其有限。前一项为连续鞅，所以 $X$ 是连续半鞅。它的二次变差仍为 $t$。
+
 ## 连续分解的唯一性
 
 > [!proof]- 证明
@@ -48,7 +53,7 @@ Brownian 运动、连续有限变差过程、$X_t=X_0+\int_0^t b_sds+\int_0^t\si
 
 连续半鞅的线性组合、乘积、$C^2$ 函数像及适当的[随机积分（stochastic integrals）](Stochastic-integral.md)仍是半鞅，具体分解由 [Itô 公式（Itô formula）](Ito-formula.md)给出。连续且适应本身并不足以保证是半鞅，定义中的分解条件不能省略。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

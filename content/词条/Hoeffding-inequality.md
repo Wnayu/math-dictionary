@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -44,7 +45,11 @@ $$
 
 独立随机和的另一种处理方法是引入独立副本及随机符号，见[对称化（Symmetrization）](Symmetrization.md)；它改变估计对象的结构，具体常数和适用函数类须按该条的命题使用。
 
-[概率论导航](../概率论导航.md)
+## 从误差要求反推样本量
+
+独立的伯努利试验具有共同成功率 $p$。希望样本频率与 $p$ 相差至少 $0.05$ 的概率不超过 $0.01$，只要 $2\exp(-2n\cdot0.05^2)\le0.01$。解得 $n\ge\lceil200\log200\rceil=1060$。这是一个对全部 $p$ 同时有效的充分条件。
+
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

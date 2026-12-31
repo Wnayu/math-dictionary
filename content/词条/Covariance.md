@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -22,6 +23,10 @@ $$
 此时协方差有限，且 $\operatorname{Cov}(X,Y)=\mathbb E[XY]-\mathbb EX\mathbb EY$，$\operatorname{Var}(X)=\mathbb EX^2-(\mathbb EX)^2$。这里的[期望（Expectation）](Expectation.md)和[Lp 可积性（Lp integrability）](Lp-space.md)按相应词条解释。[^1]
 
 复值变量约定 $\operatorname{Cov}(X,Y)=\mathbb E[(X-\mathbb EX)\overline{(Y-\mathbb EY)}]$，因此 $\operatorname{Var}(X)=\mathbb E|X-\mathbb EX|^2$；共轭位置与本库[内积（Inner product）](Inner-product-space.md)第一变量线性约定相容。
+
+## 不放回抽样的负相关
+
+袋中有两个红球和一个蓝球。依次不放回抽两次，以 $X,Y$ 为抽到红球的指示变量。两次的边缘概率都为 $2/3$，同时抽红的概率为 $(2/3)(1/2)=1/3$。所以 $\operatorname{Cov}(X,Y)=1/3-4/9=-1/9$。
 
 ## 协方差矩阵与相关系数
 
@@ -45,7 +50,7 @@ $$
 
 对平方可积 $X_1,\ldots,X_n$，同样展开可得 $\operatorname{Var}(\sum_jX_j)=\sum_j\operatorname{Var}(X_j)+2\sum_{i<j}\operatorname{Cov}(X_i,X_j)$。只有交叉项为零时才可简化为方差之和。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

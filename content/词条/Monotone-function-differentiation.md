@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -25,6 +26,10 @@ verified: false
 3. 若 $G(x)=F(x+)$，则 $G$ 也几乎处处可微，并有 $G'=F'$ 几乎处处。
 
 相同结论局部适用于区间上的单调实函数。[^1]
+
+## 一次跳跃留下的差额
+
+在 $[0,1]$ 上设 $F(x)=x+2\mathbf1_{[1/2,1]}(x)$。除跳跃点外 $F'=1$，故 $\int_0^1 F'=1$，而 $F(1)-F(0)=3$。差额 $2$ 正好是对应 Stieltjes 测度在 $\{1/2\}$ 上的原子质量。
 
 ## 与 Stieltjes 测度的联系
 
@@ -52,7 +57,7 @@ $$
 
 [有界变差（bounded variation）](Bounded-variation.md) · [Stieltjes测度（Lebesgue–Stieltjes measure）](Lebesgue-Stieltjes-measure.md) · [函数绝对连续（absolute continuity of functions）](Absolute-continuity-of-functions.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 

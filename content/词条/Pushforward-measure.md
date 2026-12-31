@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-推前测度沿可测映射把原空间的质量转移到目标空间。概率分布就是概率测度沿随机变量的推前。
+推前测度沿可测映射把原空间的质量转移到目标空间。概率分布就是概率测度沿随机变量的推前。[^2]
 
 ## 定义
 
@@ -23,6 +24,10 @@ $$
 T_*\mu(B)=\mu(T^{-1}(B)),\qquad B\in\mathcal B.
 $$
 这里 $T^{-1}(B)=\{x\in X:T(x)\in B\}$ 是集合的原像，不要求 $T$ 存在逆映射。所得 $T_*\mu:\mathcal B\to[0,\infty]$ 是目标可测空间 $(Y,\mathcal B)$ 上的测度，也记为 $T_\#\mu$ 或 $\mu\circ T^{-1}$；这些记号表示同一个对象。原像保持空集及不交可数并，因此定义给出测度。[^1]
+
+## 多点映到同一点
+
+把实线上的测度 $\mu=\tfrac14\delta_{-2}+\tfrac12\delta_0+\tfrac14\delta_2$ 沿 $T(x)=x^2$ 推前。因为 $T^{-1}(\{4\})=\{-2,2\}$，两点的质量相加，得到 $T_*\mu=\tfrac12\delta_0+\tfrac12\delta_4$。定义只用原像，所以无需假设 $T$ 单射。
 
 ## 积分变换公式
 
@@ -55,8 +60,10 @@ $$
 
 [可测函数（Measurable function）](Measurable-function.md) · [概率测度（Probability measure）](Probability-measure.md) · [Dirac测度（Dirac measure）](Dirac-measure.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，Example 1.20；Theorem 1.30(8)。
+[^1]: 个人笔记，*Notes on Real Analysis*，Example 1.20；Theorem 1.30(8)。
+
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。§1.1，Example 1.1.16，第 7 页。

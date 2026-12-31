@@ -10,12 +10,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-依测度收敛衡量误差超过任意固定阈值的集合是否越来越小，不要求在每个点上始终跟踪同一个误差序列。在概率空间中它就是依概率收敛（convergence in probability）。
+依测度收敛衡量误差超过任意固定阈值的集合是否越来越小，不要求在每个点上始终跟踪同一个误差序列。在概率空间中它就是依概率收敛（convergence in probability）。[^2]
 
 ## 定义
 
@@ -27,6 +28,10 @@ $$
 下文 $\{|f_n-f|>\varepsilon\}$ 是 $\{x\in X:|f_n(x)-f(x)|>\varepsilon\}$ 的简写；水平集记号见[可测函数（Measurable function）](Measurable-function.md)。
 
 **注**：这里采用整个空间上的收敛。无穷测度空间上，“在每个有限测度集上依测度收敛”是较弱的局部版本，二者不能混用。[^1]
+
+## 高度与宽度
+
+在 $(0,1)$ 上取 $f_n=n^2\mathbf1_{(0,1/n)}$。给定 $\varepsilon>0$，只要 $n^2>\varepsilon$，超出误差阈值的集合就有长度 $1/n$。依测度收敛因此成立，而 $\int_0^1 f_n(x)\,dx=n$。阈值固定以后，继续增加峰高不会改变超标集合。
 
 ## 基本性质
 
@@ -85,8 +90,10 @@ $$
 
 [几乎处处收敛（Almost everywhere convergence）](Almost-everywhere-convergence.md) · [Markov不等式（Markov inequality）](Markov-inequality.md) · [Lp空间（Lp space）](Lp-space.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Definition 10.1；Propositions 10.2、10.5；Examples 10.3、10.7。
+
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§2.4，第 60–62 页，尤其是 Theorem 2.30。

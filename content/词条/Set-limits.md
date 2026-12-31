@@ -6,6 +6,7 @@ type: concept
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
@@ -24,6 +25,10 @@ $$
 \liminf_nE_n=\bigcup_{N\ge1}\bigcap_{n\ge N}E_n.
 $$
 恒有 $\liminf E_n\subseteq\limsup E_n$。若每个 $E_n$ 可测，两者均可测，因为 [σ-代数（Sigma-algebra）](Sigma-algebra.md)对可数并交封闭。两者相等时记作 $\lim E_n$。
+
+## 有限性出现在哪一边
+
+在 $\mathbb N$ 上取计数测度，$E_n=\{n\}$。每一点只出现一次，故 $\limsup E_n=\varnothing$，但 $\limsup_n\mu(E_n)=1$。要由尾并的测度推得 $\mu(\limsup E_n)\ge\limsup_n\mu(E_n)$，可以要求某个尾并具有有限测度，以便使用从上连续性。
 
 ## 尾事件
 
@@ -45,10 +50,10 @@ $$
 
 例如交替取 $E_{2n}=[0,1]$、$E_{2n-1}=[1,2]$，下极限是 $\{1\}$，上极限是 $[0,2]$。更强的“总测度可求和”结论见 [Borel–Cantelli 引理（Borel–Cantelli lemma）](Borel-Cantelli-lemma.md)。
 
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Exercise 2.9。
 
-[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，第1章 Exercise 8。
-
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，第1章 Exercise 8。另见§1.3，习题 8，第 27 页。

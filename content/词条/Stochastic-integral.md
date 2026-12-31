@@ -14,12 +14,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-随机积分 $\int H\,dM$ 从“在区间起点确定系数、乘随后增量”的和开始构造。对于 Brownian 运动，路径总变差无限，普通 Lebesgue–Stieltjes 积分不能承担这一构造。
+随机积分 $\int H\,dM$ 从“在区间起点确定系数、乘随后增量”的和开始构造。对于 Brownian 运动，路径总变差无限，普通 Lebesgue–Stieltjes 积分不能承担这一构造。[^2]
 
 ## 定义
 
@@ -36,6 +37,10 @@ $$
 对连续[局部鞅（local martingale）](Local-martingale.md)，只需每个 $T<\infty$ 有 $\int_0^T H_s^2d[M]_s<\infty$ 几乎必然；通过停止使二次变差与积分能量有界，再把停止后的积分拼合。记这类被积过程为 $L^2_{\mathrm{loc}}(M)$，所得积分为从零出发的连续局部鞅。
 
 **注**：Le Gall 使用渐进可测过程构造连续鞅积分；它与可预测版本在 $dP\,d[M]$ 等价类中一致。定义与不同可测类别的区别见[可预测过程（Predictable process）](Predictable-process.md)。
+
+## 由已知路径选择系数
+
+取 $0<t_1<T$ 且 $H_s=B_{t_1}\mathbf1_{(t_1,T]}(s)$。左端点系数在该区间开始时已经确定，故 $\int_0^T H_s\,dB_s=B_{t_1}(B_T-B_{t_1})$。由独立增量，积分均值为零，二阶矩为 $t_1(T-t_1)$。
 
 ## 连续半鞅积分
 
@@ -67,8 +72,10 @@ $$
 
 随机积分的平方估计可扩展到更一般的极大矩比较，见[Burkholder–Davis–Gundy 不等式（Burkholder–Davis–Gundy inequalities）](Burkholder-Davis-Gundy-inequalities.md)。至于哪些鞅可反过来表示为 Brownian 积分，见[鞅表示定理（Martingale representation theorem）](Martingale-representation-theorem.md)，其中滤过条件不可省略。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，式 (5.11)、(5.12)；Theorems 5.4、5.6、5.10、Propositions 5.8、5.9；第110、116页。
+
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§4.2.1，第 221–224 页及 §4.3.1，第 229–230 页，阶梯过程与布朗随机积分。

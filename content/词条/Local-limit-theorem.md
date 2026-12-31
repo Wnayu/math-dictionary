@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -21,7 +22,7 @@ $$
 \frac{\sigma\sqrt n}{h}P(S_n=x)
 -\phi\left(\frac{x-n\mu}{\sigma\sqrt n}\right)\right|\to0.
 $$
-特别地，单点概率的主阶为 $h/(\sigma\sqrt n)$。
+特别地，若格点 $x_n\in na+h\mathbb Z$ 满足 $x_n-n\mu=o(\sqrt n)$，则 $P(S_n=x_n)\sim h/(\sigma\sqrt{2\pi n})$。远离中心时应保留公式中的正态密度因子，一致的绝对误差界并不保证尾部的相对误差趋于零。
 
 > [!proof]- 证明思路
 > 先平移缩放成整数格点、最大格距 $1$。傅里叶反演写为
@@ -36,7 +37,11 @@ $$
 
 **注**：一般的非格点分布不一定有密度，因此不能直接把这个公式改写成逐点密度收敛。非格点的区间版本需另外陈述条件。
 
-[概率论导航](../概率论导航.md)
+## 用中心二项系数核对格距
+
+对称随机游动只在偶数时刻可能回到零。由 Stirling 公式，$P(S_{2m}=0)=4^{-m}\binom{2m}{m}\sim1/\sqrt{\pi m}$。代入局部公式，恰好得到 $2\phi(0)/\sqrt{2m}=1/\sqrt{\pi m}$。
+
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

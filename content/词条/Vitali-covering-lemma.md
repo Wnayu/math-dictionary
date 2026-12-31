@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -31,6 +32,10 @@ $$
 > $$
 > 故 $A\subseteq3B$。
 
+## 放大因子从何而来
+
+若两个球 $B(x,r)$ 和 $B(y,R)$ 相交且 $r\le R$，则每个 $z\in B(x,r)$ 都满足 $|z-y|<2r+R\le3R$。因此有限球族每次选出半径最大的球后，可以删去同它相交的球。被删去的那些球都落在选中球的三倍放大中。
+
 ## 任意球族的体积选择版本
 
 设 $\mathcal C$ 是任意一族开球，$U=\bigcup_{B\in\mathcal C}B$。若 $0<c<m(U)$，则存在两两不交的 $B_1,\ldots,B_k\in\mathcal C$ 使
@@ -51,7 +56,7 @@ $$
 
 [极大不等式（Hardy–Littlewood maximal inequality）](Maximal-inequality.md) · [正则性（Regularity of measures）](Regularity-of-measures.md) · [Lebesgue微分定理（Lebesgue differentiation theorem）](Lebesgue-differentiation-theorem.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 

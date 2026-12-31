@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -16,6 +17,10 @@ verified: false
 ## 定义
 
 若 $N$ 取值于 $\{0,1,\ldots\}$，定义 $G_N(z)=Ez^N=\sum_{k=0}^\infty P(N=k)z^k$，至少在复数 $|z|\le1$ 绝对收敛；在 $z=0,N=0$ 的项按常数项 $1$ 解释。系数确定分布：$P(N=k)=G_N^{(k)}(0)/k!$。[^1]
+
+## 一次独立筛选
+
+若 $N$ 为非负整数计数，给定 $N$ 后独立地以概率 $p$ 保留每一项，保留数为 $M$。先对 $N$ 条件化得 $\mathbb E[s^M\mid N]=(1-p+ps)^N$，于是 $G_M(s)=G_N(1-p+ps)$。若 $N$ 服从参数 $\lambda$ 的泊松分布，则 $G_M(s)=e^{\lambda p(s-1)}$。
 
 ## 独立和与随机和
 
@@ -32,7 +37,7 @@ verified: false
 
 Bernoulli 分布有 $G(z)=1-p+pz$，二项分布有 $G(z)=(1-p+pz)^n$，Poisson 分布有 $G(z)=e^{\lambda(z-1)}$；参数和质量函数见[常用概率分布（Common probability distributions）](Common-probability-distributions.md)。[分枝过程（Branching process）](Branching-process.md)的灭绝概率满足后代生成函数的不动点方程，其最小解而非任意解才对应从一个祖先出发的灭绝概率。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

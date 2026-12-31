@@ -6,12 +6,13 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-Brownian 桥是固定两个端点的高斯路径模型。它与把 Brownian 运动直接条件于一个概率为零的事件有关，但必须通过条件分布的版本严格解释。[^1][^2]
+Brownian 桥是固定两个端点的高斯路径模型。它与把 Brownian 运动直接条件于一个概率为零的事件有关，但必须通过条件分布的版本严格解释。[^3][^1][^2]
 
 ## 定义
 
@@ -28,6 +29,10 @@ $$
 > =\min(s,t)-st-st+st=\min(s,t)-st.
 > $$
 > 又 $\operatorname{Cov}(\beta_t,B_1)=t-t=0$；联合高斯的零交叉协方差给出任意有限桥坐标与 $B_1$ 独立，再由柱集生成可测结构推出整个连续桥与 $B_1$ 独立。
+
+## 中点处的方差
+
+给定终点以后，单位时间布朗桥的方差为 $t(1-t)$。它在 $t=1/2$ 处达到 $1/4$，低于普通布朗运动中点处的方差 $1/2$。若从 $a$ 桥接到 $b$，中点均值是 $(a+b)/2$，方差仍为 $1/4$。
 
 ## 条件路径与一般端点
 
@@ -47,10 +52,12 @@ $$
 $$
 桥终点被固定，导致早期偏移与后续修正相联系。它是经验分布过程极限中的基本对象，见[Donsker 定理（Donsker theorem）](Donsker-theorem.md)所述路径收敛框架。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Exercise 2.27。
 
 [^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025年8月10日，第103页，未编号 Exercise “Brownian bridges”。
+
+[^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§8.4，第 412–413 页，$B_t-tB_1$ 与条件路径。

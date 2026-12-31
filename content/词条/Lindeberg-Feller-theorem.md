@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -36,6 +37,50 @@ $$
 > $$
 > 最后用 [Lévy 连续性定理（Lévy continuity theorem）](Levy-continuity-theorem.md)。
 
+> [!proof]- 截断与逐项正态替换的证明
+> 这个证明依次控制截断误差、正态替换误差及方差极限。[^2] 仍令 $U_{nj}=X_{nj}/s_n$，则 $\sum_jEU_{nj}^2=1$。固定 $a>0$，定义
+> $$
+> m_{nj}=E[U_{nj}1_{\{|U_{nj}|\le a\}}],\quad
+> A_{nj}=U_{nj}1_{\{|U_{nj}|\le a\}}-m_{nj},\quad R_{nj}=U_{nj}-A_{nj}.
+> $$
+> 第一步：控制截断误差及总方差。 由 $EU_{nj}=0$，
+> $$m_{nj}=-E[U_{nj}1_{\{|U_{nj}|>a\}}],\qquad \sum_jm_{nj}^2\le L_n(a).$$
+> 每行的 $R_{nj}$ 独立且中心化，故
+> $$
+> E\left|\sum_jR_{nj}\right|\le\left(\sum_j\operatorname{Var}(R_{nj})\right)^{1/2}\le L_n(a)^{1/2}\longrightarrow0.
+> $$
+> 记 $v_n=\sum_jEA_{nj}^2$。直接计算得到
+> $$v_n=1-L_n(a)-\sum_jm_{nj}^2\longrightarrow1.$$
+>
+> 第二步：逐项替换。 在扩大后的概率空间上，取相互独立且与原阵列独立的 $G_{nj}\sim N(0,EA_{nj}^2)$。固定光滑紧支撑实函数 $f$：这里光滑（smooth）指任意阶导数均存在且连续，紧支撑（compact support）指某个有界闭区间外函数恒为零；因而本证明所用的前三阶导数均有界。对每个 $j$ 令
+> $$Z_{nj}=\sum_{i<j}A_{ni}+\sum_{i>j}G_{ni}.$$
+> 它同时独立于 $A_{nj}$ 和 $G_{nj}$。Taylor 公式写为
+> $$f(z+h)=f(z)+f'(z)h+\tfrac12f''(z)h^2+r(z,h),\qquad |r(z,h)|\le\tfrac16\|f^{(3)}\|_\infty|h|^3.$$
+> 因两项均值为零、方差相同，前面三项在取期望后相消，所以
+> $$
+> |Ef(Z_{nj}+A_{nj})-Ef(Z_{nj}+G_{nj})|
+> \le\tfrac16\|f^{(3)}\|_\infty(E|A_{nj}|^3+E|G_{nj}|^3).
+> $$
+> 这里直接估计余项的绝对值；Taylor 中间点依赖增量，不能把其导数与增量的乘积期望拆开。
+>
+> 由 $|x-y|^3\le4(|x|^3+|y|^3)$ 及 Jensen，
+> $$E|A_{nj}|^3\le8E[|U_{nj}|^3 1_{\{|U_{nj}|\le a\}}]\le8aEU_{nj}^2.$$
+> 若 $c_3=E|N(0,1)|^3$，则
+> $$E|G_{nj}|^3=c_3(EA_{nj}^2)^{3/2}\le c_3E|A_{nj}|^3.$$
+> 对逐项替换的差作伸缩求和，得到
+> $$\left|Ef\left(\sum_jA_{nj}\right)-Ef\left(\sum_jG_{nj}\right)\right|\le C_f a,$$
+> 其中 $C_f$ 只依赖 $\|f^{(3)}\|_\infty$，与 $n,a$ 无关。
+>
+> 第三步：恢复原变量并取极限。 $\sum_jG_{nj}$ 的分布是 $N(0,v_n)$。因 $v_n\to1$，可用同一个标准正态变量 $G$ 表示为 $\sqrt{v_n}G$，由有界控制收敛得到 $Ef(\sum_jG_{nj})\to Ef(G)$。又 $f$ 的导数有界，第一步给出
+> $$\left|Ef\left(\sum_jU_{nj}\right)-Ef\left(\sum_jA_{nj}\right)\right|\le\|f'\|_\infty L_n(a)^{1/2}.$$
+> 因此先令 $n\to\infty$，再令 $a\downarrow0$，可知 $Ef(\sum_jU_{nj})\to Ef(G)$。
+>
+> 最后 $E(\sum_jU_{nj})^2=1$，故这些分布由 Chebyshev 不等式一致紧。对任意有界连续函数，先截去大紧区间外的尾部，再在该紧区间上一致逼近为光滑紧支撑函数，就把已证的测试函数收敛推广到全部有界连续函数。这正是所需弱收敛。
+
+## 总方差相同的两种阵列
+
+令 $\varepsilon_k$ 为相互独立的公平随机符号。第 $n$ 行若取 $n$ 个 $\varepsilon_k/\sqrt n$，每项都最终小于任意固定正阈值。若只取第一项 $\varepsilon_1$，其余为零，总方差仍为一，但对 $0<\delta<1$，超出 $\delta$ 的二阶矩之和恒为一。后一阵列的行和始终为两点分布。
+
 ## Lyapunov 条件
 
 若存在 $\delta>0$，使
@@ -46,8 +91,10 @@ $$
 
 **注**：总方差归一化是陈述的一部分。仅有各项趋于零或方差总和有限，并不足以替代 Lindeberg 条件。一个方差始终占全部方差的非高斯项就能破坏高斯极限。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，Theorem 3.4.10；Exercise 3.4.12。
+
+[^2]: 个人练习笔记，*Exercises in Tao’s Notes on Probability Theory*，Problem 73(i)–(ii) 及其解答。

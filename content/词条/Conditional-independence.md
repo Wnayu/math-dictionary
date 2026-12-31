@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -20,6 +21,10 @@ $$
 \mathbb E[1_A1_B\mid\mathcal G]=\mathbb E[1_A\mid\mathcal G]\mathbb E[1_B\mid\mathcal G]\quad\text{a.s.}
 $$
 随机变量 $X,Y$ 条件独立指 $\sigma(X),\sigma(Y)$ 满足此条件。这里每个固定 $(A,B)$ 的等式都是几乎必然等式，不先假定存在对所有集合共同适用的逐点版本。
+
+## 共同原因造成的相关
+
+先等概率选取 $\Theta=1/4$ 或 $3/4$，再按该成功率独立试验两次，记结果为 $X,Y$。给定 $\Theta$ 后两次独立，但无条件下 $P(X=Y=1)=\mathbb E[\Theta^2]=5/16$，大于边缘概率之积 $1/4$。相关来自两次试验共享的随机参数。
 
 ## 等价积分判据
 
@@ -45,7 +50,7 @@ $$
 
 [Markov 性（Markov property）](Markov-process.md)把“给定现在以后，未来不再需要过去的信息”写成条件期望恒等式。条件独立给这种陈述一个精确的可测结构解释；应用时仍要明确过去、现在和未来各自生成的 σ-代数。[^1]
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

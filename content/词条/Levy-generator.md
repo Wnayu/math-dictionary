@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -22,6 +23,10 @@ $$
 $$
 $C_c^\infty$ 表示无限次连续可微且支集紧的函数；$\nabla f$ 是梯度，$\partial_i\partial_jf$ 是二阶偏导。[^1]
 
+## 生成元怎样感知远处的值
+
+考虑 $L_t=2N_t$，其中 $N$ 速率为 $\lambda$。小时间 $h$ 内，零跳和一跳的概率分别为 $1-\lambda h+o(h)$ 和 $\lambda h+o(h)$。故对光滑紧支集函数有 $\mathcal Af(x)=\lambda[f(x+2)-f(x)]$。即使 $f$ 在 $x$ 的某个邻域恒为零，$f(x+2)\ne0$ 仍会使生成元在 $x$ 非零。
+
 ## 积分为何有意义
 
 在小跳区，Taylor 公式使括号内绝对值不超过 $\tfrac12\sup_y\|D^2f(y)\|\,|z|^2$；大跳区由 $2\|f\|_\infty$ 控制。两项分别由 Lévy 测度的小跳二阶条件和大跳质量有限保证可积。缺少线性补偿时，$\int_{|z|<1}|z|\nu(dz)$ 可能无穷，原来的积分会失去意义。
@@ -37,7 +42,7 @@ $C_c^\infty$ 表示无限次连续可微且支集紧的函数；$\nabla f$ 是�
 
 直接计算 $P_t(e^{iu^T\cdot})(x)=e^{iu^Tx}e^{t\psi(u)}$，形式上对应乘子 $\psi(u)$。但 $e^{iu^Tx}$ 一般不属于 $C_0$，所以不能把这句话误读成它必属于 $C_0$ 生成元的定义域；其严格作用应通过 Fourier 表示或扩展生成元说明。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-$L^1$ 收敛要求绝对误差的总积分趋于零，因此能直接控制积分值的误差。它比单独的[依测度收敛（Convergence in measure）](Convergence-in-measure.md)更强；函数在小集合上取得很大值、而绝对值积分不变的集中现象，见[一致可积性（Uniform integrability）](Uniform-integrability.md)中的尾积分条件。
+$L^1$ 收敛要求绝对误差的总积分趋于零，因此能直接控制积分值的误差。它比单独的[依测度收敛（Convergence in measure）](Convergence-in-measure.md)更强；函数在小集合上取得很大值、而绝对值积分不变的集中现象，见[一致可积性（Uniform integrability）](Uniform-integrability.md)中的尾积分条件。[^2]
 
 ## 定义
 
@@ -23,6 +24,10 @@ $$
 \|f_n-f\|_1=\int|f_n-f|\,d\mu\longrightarrow0.
 $$
 可积函数按几乎处处相等识别后，这就是 $L^1$ 空间的[范数收敛（Norm convergence）](Normed-space.md)。[^1]
+
+## 为何要先取绝对值
+
+在 $[0,1]$ 上令 $f_n(x)=\sin(2\pi nx)$，其中 $n$ 为正整数。每个周期的正负面积抵消，故 $\int_0^1 f_n=0$。将各周期的绝对面积相加却得到 $\int_0^1 |f_n|=2/\pi$，所以积分值相同并不能推出 $f_n$ 在 $L^1$ 中趋于零。
 
 ## 直接后果
 
@@ -44,8 +49,10 @@ $$
 
 [依测度收敛（Convergence in measure）](Convergence-in-measure.md) · [控制收敛定理（Dominated convergence theorem）](Dominated-convergence-theorem.md) · [Vitali收敛定理（Vitali convergence theorem）](Vitali-convergence-theorem.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Definition 10.1；Proposition 10.5；Exercises 7.9–7.10。
+
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§2.4，Proposition 2.29 与 Corollary 2.32，第 61–62 页。

@@ -10,12 +10,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-Markov 不等式把函数的积分大小转化为超水平集的测度界。它不需要概率归一化，因此也是一般测度论的基本工具。
+Markov 不等式把函数的积分大小转化为超水平集的测度界。它不需要概率归一化，因此也是一般测度论的基本工具。[^2]
 
 ## 陈述
 
@@ -33,6 +34,10 @@ $$
 > [!proof]- 一行证明
 > 记 $1_{\{f\ge a\}}$ 为该集合的[指示函数（indicator function）](Measurable-function.md)。点态不等式 $a1_{\{f\ge a\}}\le f$ 两端积分即可；对 $|g|^p$ 使用阈值 $a^p$。
 
+## 什么时候上界可以达到
+
+设 $a>0$，$P(X=a)=p$、$P(X=0)=1-p$。则 $P(X\ge a)=p=\mathbb EX/a$，因为 $X$ 恰好等于 $a\mathbf1_{\{X\ge a\}}$。将事件改为 $\{X>a\}$ 会使本例的左端变为零。
+
 ## 概率形式与应用
 
 在[概率测度（Probability measure）](Probability-measure.md)下，若随机变量 $Z$ 有有限方差，则
@@ -49,8 +54,12 @@ $$
 
 [Lebesgue积分（Lebesgue integral）](Lebesgue-integral.md) · [Lp空间（Lp space）](Lp-space.md) · [积分零判别（Zero integral criterion）](Integral-zero-criterion.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
+
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Lemma 10.4；Proposition 10.5。
+
+[^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§1.6，Theorem 1.6.4 与第 30 页的说明，第 29–30 页，概率形式。

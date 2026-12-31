@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
@@ -21,6 +22,10 @@ Borel 测度（Borel measure）是在[拓扑空间（Topological space）](Topol
 若 $X$ 是拓扑空间，$\mu:\mathcal B(X)\to[0,\infty]$ 满足测度公理，就称 $\mu$ 为 Borel 测度；这里 $\mathcal B(X)$ 是由 $X$ 的开集生成的 [Borel σ-代数（Borel sigma-algebra）](Borel-sigma-algebra.md)。
 
 **注**：本文不把[局部有限性（Local finiteness）](Regularity-of-measures.md)、[正则性（Regularity）](Regularity-of-measures.md)或[完备性（Completeness of a measure）](Complete-measure.md)包含在这个名称中；使用这些性质时另列假设。[^1]
+
+## 拓扑决定能否区分点
+
+令 $X=\{a,b\}$。若开集只有空集和全集，则 $\delta_a,\delta_b$ 作为 Borel 测度相同。改为离散拓扑，$\{a\}$ 就能区分这两者。说一个测度定义在 Borel 集上时，已经指定了它所依赖的拓扑。
 
 ## 例
 
@@ -48,12 +53,12 @@ Borel 长度测度 $m_B$ 不完备，其完备化是[Lebesgue 测度（Lebesgue 
 
 [测度（Measure）](Measure.md) · [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md) · [Lebesgue–Stieltjes 测度（Lebesgue–Stieltjes measure）](Lebesgue-Stieltjes-measure.md) · [完备测度（complete measure）](Complete-measure.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Example 4.4；Propositions 4.8–4.9；Exercise 4.1。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Exercise 1.22。
+[^2]: 个人笔记，*Notes on Real Analysis*，Exercise 1.22。
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Theorem 1.16；第33、35页。

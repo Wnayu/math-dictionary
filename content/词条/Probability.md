@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -16,6 +17,10 @@ verified: false
 ## 概率空间与随机变量
 
 [概率空间（Probability space）](Probability-measure.md)把事件组织为 σ-代数并赋予总质量为 $1$ 的测度；[随机变量（Random variable）](Random-variable.md)是从这个空间出发的可测映射。[^1][分布（Law of a random variable）](Law-of-a-random-variable.md)记录取值的概率，[期望与矩（Expectation and moments）](Expectation.md)通过积分刻画数量特征。联合信息由[随机向量（Random vector）](Random-vector.md)、[独立性（Independence）](Independence.md)及[条件期望（Conditional expectation）](Conditional-expectation.md)描述。
+
+## 从两次投掷到极限定理
+
+令 $X_k$ 记录第 $k$ 次独立投掷公平硬币是否为正面，$S_n=X_1+\cdots+X_n$。当 $n=2$ 时，$S_2=0,1,2$ 的概率分别为 $1/4,1/2,1/4$。一般地，$S_n/n$ 的方差为 $1/(4n)$。[弱大数定律（Weak law of large numbers）](Weak-law-of-large-numbers.md)解释平均数为何集中在 $1/2$ 附近，[中心极限定理（Central limit theorem）](Central-limit-theorem.md)描述放大后的偏差 $(2S_n-n)/\sqrt n$。
 
 ## 极限与收敛
 
@@ -31,12 +36,12 @@ verified: false
 
 ## 阅读入口
 
-按主题逐层阅读可使用[概率论导航](../概率论导航.md)。测度、积分及函数空间的共同基础沿用[测度论导航](../测度论导航.md)，不因进入概率论而重新定义同一个对象。详细来源与章节对应见[概率论范围与来源](../概率论范围与来源.md)。
+按主题逐层阅读可使用[概率论](../概率论导航.md)。测度、积分及函数空间的共同基础沿用[分析学](../测度论导航.md)，不因进入概率论而重新定义同一个对象。详细来源与章节对应见[概率论范围与来源](../概率论范围与来源.md)。
 
 
 对正概率事件的条件化与 Bayes 公式见[条件概率（Conditional probability）](Conditional-probability.md)；对零概率取值的条件化则使用正则条件分布。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

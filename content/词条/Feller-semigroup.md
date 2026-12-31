@@ -6,12 +6,13 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 4
 verified: false
 ---
 
 
 
-Feller 半群把 Markov 转移与连续函数空间的分析结构连接起来，为路径正则性、强 Markov 性和生成元理论提供条件。[^1][^2][^3]
+Feller 半群把 Markov 转移与连续函数空间的分析结构连接起来，为路径正则性、强 Markov 性和生成元理论提供条件。[^4][^1][^2][^3]
 
 ## 定义
 
@@ -23,6 +24,10 @@ P_tC_0(E)\subseteq C_0(E),\qquad
 \|P_tf-f\|_\infty\to0\quad(t\downarrow0, f\in C_0(E)).
 $$
 第二条称强连续性（strong continuity），指每个固定函数在范数中连续，不是算子范数 $\|P_t-I\|$ 必须趋零。概率核还给出正性和收缩性 $\|P_tf\|_\infty\le\|f\|_\infty$。
+
+## 平移半群
+
+在实线上令 $P_tf(x)=f(x+t)$。平移保持连续性和无穷远处消失的性质。每个 $f\in C_0(\mathbb R)$ 都一致连续，因此 $\sup_x|f(x+t)-f(x)|\to0$。若改用全部有界连续函数，这一步会失败，例如 $f(x)=\sin(x^2)$ 在远处振荡得越来越快。
 
 ## 任意时刻的强连续性
 
@@ -45,7 +50,7 @@ $$
 
 Feller 过程的正则版本及强 Markov 性见[强 Markov 性（Strong Markov property）](Strong-Markov-property.md)；无穷小演化与 Laplace 平滑分别由[无穷小生成元（Infinitesimal generator）](Infinitesimal-generator.md)和[预解算子（Resolvent）](Resolvent.md)描述。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
@@ -53,4 +58,6 @@ Feller 过程的正则版本及强 Markov 性见[强 Markov 性（Strong Markov 
 
 [^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025年8月10日，Definition 6.7。
 
-[^3]: Chen Wang，*Notes on GTM 274*，个人笔记，Definition 1.21、Example 1.24。
+[^3]: 个人笔记，*Notes on GTM 274*，Definition 1.21、Example 1.24。
+
+[^4]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§3.1.1，第 149–151 页，$C_0$ 上的 Feller 性质。

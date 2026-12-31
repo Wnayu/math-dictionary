@@ -12,6 +12,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -40,13 +41,17 @@ $$
 > $$
 > 比较，消去相同的一阶项，得到第一式。广义公式可由 [Tanaka 公式（Tanaka formula）](Tanaka-formula.md)对水平 $a$ 积分并局部化得到。对固定路径和有理 $t$，两边给出在连续紧支撑测试函数上相等的局部有限测度，故在所有 Borel 集上相等；用单调类与时间连续性扩展到全部非负 $g$ 和全部 $t$。时间依赖形式先取 $F(s,a)=\mathbf1_{(u,v]}(s)g(a)$，对第一式作时间差；再由非负简单函数逼近得到。
 
+## 用总量检验归一化
+
+令 $g\equiv1$，得到 $\int_{\mathbb R} L_t^a(X)\,da=[X]_t$。例如 $X_t=2B_t$ 时右端为 $4t$。作空间换元 $a=2u$，由局部时定义 $L_t^{2u}(2B)=2L_t^u(B)$，局部时的高度和横轴尺度各贡献一个因子 $2$。
+
 ## 单点与邻域
 
 取 $g=\mathbf1_{\{a\}}$ 得 $\int_0^t\mathbf1_{\{X_s=a\}}d[X]_s=0$。取 $g=\mathbf1_{[a,a+\varepsilon]}$，除以 $\varepsilon$ 并用局部时关于 $a$ 的右连续性，得到局部时的单侧邻域近似。
 
 **注**：对一般 $X$，积分器是 $d[X]$。只有 Brownian 运动等满足 $[X]_t=t$ 的情形，才可直接写成 $ds$；若 $dX_t=b_tdt+\sigma_t dB_t$，左边应为 $\int_0^t g(X_s)\sigma_s^2ds$。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

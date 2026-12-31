@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
@@ -27,6 +28,10 @@ $$
 
 **注**：这里只讨论测度之间的关系，与[函数的绝对连续性（absolute continuity of functions）](Absolute-continuity-of-functions.md)须区别。[^2]
 
+## 不用有界密度也能给出误差界
+
+在 $(0,1)$ 上令 $d\nu=x^{-1/2}\,dx$。对 $0<a\le1$，将 $E$ 按 $x<a$ 与 $x\ge a$ 分开，得到 $\nu(E)\le2\sqrt a+m(E)/\sqrt a$。当 $m(E)>0$ 时取 $a=m(E)$，便有 $\nu(E)\le3\sqrt{m(E)}$。密度在零点附近无界，仍能定量控制小集合的质量。
+
 ## 有限测度的定量刻画
 
 若 $\nu$ 是有限有符号或复测度，则 $\nu\ll\mu$ 等价于：对任意 $\varepsilon>0$，存在 $\delta>0$，使
@@ -36,6 +41,8 @@ $$
 也等价于把结论加强成 $|\nu|(E)<\varepsilon$。此刻画不要求参考测度 $\mu$ 为 $\sigma$-有限。[^1][^2]
 
 > [!proof]- 非负有限情形的证明
+> 采用个人笔记中有限测度的尾并集论证。[^3]
+>
 > 定量条件显然推出零集条件。反之若定量条件失败，可选 $E_k$ 使 $\mu(E_k)<2^{-k}$ 而 $\nu(E_k)\geq\varepsilon_0$。令 $A_n=\bigcup_{k\geq n}E_k$，$A=\bigcap_n A_n$。由次可加性，$\mu(A)=0$；由 $\nu$ 的有限性和从上连续性，$\nu(A)=\lim_n\nu(A_n)\geq\varepsilon_0$，矛盾。对有符号或复测度可先应用于 $|\nu|$。
 
 ## 密度与绝对连续性
@@ -52,9 +59,12 @@ $$
 
 [RN导数（Radon–Nikodym derivative）](Radon-Nikodym-derivative.md) · [互相奇异（mutually singular）](Mutually-singular-measures.md) · [函数绝对连续（absolute continuity of functions）](Absolute-continuity-of-functions.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Definition 13.1；Proposition 13.2。
+
 [^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Theorem 3.5；第3章 Exercises 8、10、19。
+
+[^3]: 个人笔记，*Notes on Real Analysis*，Corollary 1.48 后第25页的有限非负测度证明。

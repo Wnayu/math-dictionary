@@ -25,12 +25,13 @@ tags: [measure-theory]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-赋范空间同时具有线性运算和大小的度量。[Lp 空间（Lp space）](Lp-space.md)是这里的主要例子；范数、半范数和拟范数的差别决定了是否需要先取几乎处处相等的等价类，以及三角不等式采用什么形式。[^1]
+赋范空间同时具有线性运算和大小的度量。[Lp 空间（Lp space）](Lp-space.md)是这里的主要例子；范数、半范数和拟范数的差别决定了是否需要先取几乎处处相等的等价类，以及三角不等式采用什么形式。[^3][^1]
 
 ## 定义
 
@@ -46,6 +47,10 @@ $$
 \|u+v\|\le\|u\|+\|v\|.
 $$
 $(V,\|\cdot\|)$ 称为赋范空间（normed space）。范数诱导[度量（Metric）](Metric-space.md) $d(u,v)=\|u-v\|$。[^2]
+
+## 从半范数到范数
+
+在 $\mathbb R^2$ 上取 $p(x,y)=|x-y|$。所有形如 $(t,t)$ 的向量都被赋值为零。将相差这种向量的点识别，映射 $[(x,y)]\mapsto x-y$ 就把商空间等距地映到 $\mathbb R$。对函数按几乎处处相等取商时，用的是同一原理。
 
 ## 半范数、拟范数与商空间
 
@@ -86,9 +91,12 @@ $$
 $$
 范数收敛推出弱收敛，因为 $|\ell(v_n-v)|\le\|\ell\|\|v_n-v\|$。本定义的测试对象是全部连续线性泛函；[测度的弱收敛（Weak convergence of measures）](Weak-convergence-of-measures.md)另行指定有界连续测试函数，不能仅凭同名便混同这两个定义。
 
+[分析学](../测度论导航.md) · [内积空间（Inner product space）](Inner-product-space.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，Lemma 2.4；Exercises 2.5、2.10；Proposition 2.14；Lemma 2.31；第35、37、39页。
+[^1]: 个人笔记，*Notes on Real Analysis*，Lemma 2.4；Exercises 2.5、2.10；Proposition 2.14；Lemma 2.31；第35、37、39页。
+
 [^2]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第4页。
 
-[测度论导航](../测度论导航.md) · [内积空间（Inner product space）](Inner-product-space.md)
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。§1.3，第 27–28、33–35 页，Lemma 1.3.3。

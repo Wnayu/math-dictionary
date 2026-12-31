@@ -10,12 +10,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-Girsanov 定理说明，在用适当密度改变概率测度后，连续局部鞅会获得可计算的漂移修正；Brownian 运动的扩散结构保持不变。
+Girsanov 定理说明，在用适当密度改变概率测度后，连续局部鞅会获得可计算的漂移修正；Brownian 运动的扩散结构保持不变。[^3]
 
 ## 陈述
 
@@ -47,16 +48,22 @@ $$
 > $$
 > 停止后的 $\widetilde M$ 为 $Q$-鞅；解除局部化给出一般局部鞅结论。对 $M=B^i$ 和 $L=\int\theta\cdot dB$，修正量为 $\int\theta^i ds$。有限变差修正不改变二次协变差，因此 $[W^i,W^j]_t=\delta_{ij}t$，再用 [Lévy 刻画（Lévy characterization）](Levy-characterization.md)得到 Brownian 性。
 
+## 用正态密度核对符号
+
+取常数 $\theta$，以 $Z_T=\exp(\theta B_T-\theta^2T/2)$ 为换测度密度。原来的 $N(0,T)$ 密度乘上 $e^{\theta x-\theta^2T/2}$ 后，指数为 $-(x-\theta T)^2/(2T)$。故新测度下 $B_T$ 的均值为 $\theta T$，中心化应当减去 $\theta T$。
+
 ## 漂移的符号与适用时间
 
 若 $P$ 下 $dX_t=b_tdt+\sigma_t dB_t$，则 $Q$ 下 $dX_t=(b_t+\sigma_t\theta_t)dt+\sigma_t dW_t$。要消除漂移，应选择满足 $\sigma_t\theta_t=-b_t$ 的过程，并核查密度条件。
 
 **注**：本条结论限定在 $\mathcal F_T$。每个有限时域可换测度，并不自动给出无限时域上的等价性。[Novikov 条件（Novikov condition）](Novikov-condition.md)可保证有限时域密度是真鞅；只有局部鞅性不足以定义总质量为 $1$ 的 $Q$。Lyons 讲义的相关附录也使用先检查密度、再改写漂移的顺序。[^2]
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Theorem 5.22；第138页。
 
 [^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025年8月10日，Theorem 5.22；第80–81页。
+
+[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§5.2，Theorem 5.2.12，第 294–295 页，布朗积分的换测度公式。

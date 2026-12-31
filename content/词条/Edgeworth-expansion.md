@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -22,6 +23,10 @@ F_n(x)-\Phi(x)-\frac{\kappa_3}{6\sigma^3\sqrt n}(1-x^2)\phi(x)
 \right|=o(n^{-1/2}),
 $$
 其中 $\phi(x)=(2\pi)^{-1/2}e^{-x^2/2}$、$\Phi(x)=\int_{-\infty}^x\phi(u)\,du$，$o(n^{-1/2})$ 指该上确界乘 $\sqrt n$ 后趋零。
+
+## 指数分布在均值处的修正
+
+令 $Y$ 服从速率为一的指数分布，$X=Y-1$。由 $\mathbb EY^k=k!$ 得 $\sigma^2=1$、$\kappa_3=6-6+3-1=2$。在 $x=0$ 处一阶展开给出 $F_n(0)=1/2+\varphi(0)/(3\sqrt n)+o(n^{-1/2})$，可以直接看出这个修正项的符号。
 
 ## 累积量与 Hermite 多项式
 
@@ -47,7 +52,7 @@ $$
 
 若第三累积量为零，本版本的一阶修正消失；这并不自动给出 $O(n^{-1})$ 的误差。与仅控制误差大小的 [Berry–Esseen 定理（Berry–Esseen theorem）](Berry-Esseen-theorem.md)相比，本条进一步确定了第一个修正项。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

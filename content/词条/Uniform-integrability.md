@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-一致可积排除了函数的积分质量集中在越来越高、越来越窄的尖峰上。它比存在一个共同可积控制函数更灵活，是[Vitali 收敛定理（Vitali convergence theorem）](Vitali-convergence-theorem.md)的核心条件。
+一致可积排除了函数的积分质量集中在越来越高、越来越窄的尖峰上。它比存在一个共同可积控制函数更灵活，是[Vitali 收敛定理（Vitali convergence theorem）](Vitali-convergence-theorem.md)的核心条件。[^3]
 
 ## 定义
 
@@ -38,6 +39,10 @@ $$
 
 > [!proof]- 两种条件的转换
 > 尾部判据给出 $\int_E|f|\le M\mu(E)+\int_{\{|f|>M\}}|f|$，从而先选 $M$ 再选 $\delta$ 得到小集控制；取 $E=X$ 并使用 $\mu(X)<\infty$ 得到 $L^1$ 一致有界。反向设范数上界为 $C$，则 Markov 不等式给出 $\mu\{|f|>M\}\le C/M$。把此集合代入小集条件即可。
+
+## 没有共同控制函数的情形
+
+在 $(0,1]$ 上令 $E_n=(2^{-n},2^{1-n}]$，取 $f_n=(2^n/n)\mathbf1_{E_n}$。因为 $\|f_n\|_1=1/n$，先控制去掉前若干项后的全部积分，再把截断高度取得比前若干项的峰高更大，就得到一致可积。另一方面，这些区间两两不交，任何共同可积上界 $g\ge |f_n|$ 都将满足 $\int g\ge\sum_{n\ge1}1/n=\infty$，矛盾。
 
 ## 与控制函数和 Lp 有界性的关系
 
@@ -64,10 +69,12 @@ $$
 
 [可积函数（Integrable function）](Integrable-function.md) · [控制收敛定理（Dominated convergence theorem）](Dominated-convergence-theorem.md) · [Markov不等式（Markov inequality）](Markov-inequality.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Exercises 7.21、7.24。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Exercise 1.33。
+[^2]: 个人笔记，*Notes on Real Analysis*，Exercise 1.33。
+
+[^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§4.6，第 244–245 页，概率空间上的定义及 Theorems 4.6.1–4.6.2。

@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -36,18 +37,20 @@ Durrett 所给版本可取 $C=3$；这里不声称该常数最优。
 >
 > 这里展示证明结构；特征函数乘积估计及平滑不等式的证明见 Durrett Theorem 3.4.17 或 Jing Lemma 10.7.2、Corollary 11.2.2，不据此声称已经在本卡推导出数值常数 $3$。
 
+## 标准化三阶绝对矩的影响
+
+令 $B$ 服从成功率 $0<p<1$ 的伯努利分布。它的三阶中心绝对矩为 $p(1-p)[p^2+(1-p)^2]$，除以标准差的三次方得到 $[p^2+(1-p)^2]/\sqrt{p(1-p)}$。公平硬币时该因子为一，稀有事件下它变大，因此同一样本量的界会变宽。
+
 ## 与普通中心极限定理的区别
 
 [中心极限定理（Central limit theorem）](Central-limit-theorem.md)只要求二阶矩有限；该一致误差界增加了三阶绝对矩条件。即使三阶矩无穷，中心极限定理仍可能成立，但不能套用这个界。
 
 对对称 $\pm1$ 变量，偶数项和在零点有约 $n^{-1/2}$ 大小的原子，而正态分布函数连续。因此一般分布类别下的误差阶不能统一优于 $n^{-1/2}$。区间单点概率的更细近似属于[局部极限定理（Local limit theorem）](Local-limit-theorem.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，Theorem 3.4.17。
 
 [^2]: Bing-Yi Jing, *Advanced Probability Theory*, lecture notes, July 2012，Lemma 10.7.2；Corollaries 11.2.2、11.2.4。
-
-

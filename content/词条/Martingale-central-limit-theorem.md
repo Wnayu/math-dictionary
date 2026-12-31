@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -32,6 +33,10 @@ L_n(\varepsilon)=\sum_{k=1}^nE[X_{n,k}^2 1_{\{|X_{n,k}|>\varepsilon\}}\mid\mathc
 \xrightarrow P0
 $$
 成立，则 $S_{n,n}\Rightarrow N(0,1)$。符号 $\xrightarrow P$、$\Rightarrow$ 分别是[依概率收敛与依分布收敛（Convergence in probability and in distribution）](Convergence-of-random-variables.md)。这是下述鞅嵌入及截断论证的单时刻形式；只需在终点控制时钟，不需要假设中间时刻的方差曲线。
+
+## 随机系数的平方和
+
+令 $\varepsilon_k$ 为独立公平随机符号，$a_{n,k}$ 在第 $k-1$ 步已经可测，取 $D_{n,k}=a_{n,k}\varepsilon_k$，信息取符号的自然滤过。假设系数有界。条件方差之和为 $\sum_k a_{n,k}^2$。若该和依概率趋于 $1$，且 $\max_k|a_{n,k}|\xrightarrow P0$，则给定阈值 $\delta>0$，在 $\max_k|a_{n,k}|\le\delta$ 上条件 Lindeberg 和为零。这里两项条件均可直接从系数检查。
 
 ## 函数型定理
 
@@ -94,7 +99,7 @@ V_{n,n}=Z^2,\qquad \sum_kEX_{n,k}^2=EZ^2=5/2.
 $$
 条件于 $Z$ 使用独立中心极限定理，极限分布是 $\tfrac12N(0,1)+\tfrac12N(0,4)$，并非 $N(0,5/2)$。固定的无条件总方差没有排除随机环境导致的混合极限。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

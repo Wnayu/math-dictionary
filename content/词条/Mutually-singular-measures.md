@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -25,6 +26,10 @@ $$
 对有符号或复测度，定义 $\mu\perp\nu$ 为 $|\mu|\perp|\nu|$；这里 $|\mu|,|\nu|$ 是[全变差测度（Total variation measure）](Total-variation-measure.md)，不是对测度的每个集合值取绝对值。
 
 **注**：因此不能把有符号测度的“在集合上取值零”误当作在该集合上没有质量。[^1][^2]
+
+## 找出分离两测度的集合
+
+若 $d\mu=(1-x)\,dx$、$d\nu=x\,dx$ 定义在 $[0,1]$ 上，端点处各有一个密度为零。两密度在 $(0,1)$ 上都严格为正，故两个测度有同样的零集。若一个满 $\mu$ 测度集同时是 $\nu$ 零集，就会推出 $\mu([0,1])=0$，矛盾。
 
 ## 例
 
@@ -46,10 +51,12 @@ $$
 
 [绝对连续（absolute continuity）](Absolute-continuity-of-measures.md) · [Lebesgue分解（Lebesgue decomposition）](Lebesgue-decomposition-theorem.md) · [Cantor函数（Cantor function）](Cantor-function.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 
 [^1]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，第87、89页；第3章 Exercise 19。
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，第22页。
+
+[^2]: 个人笔记，*Notes on Real Analysis*，第22页。
+
 [^3]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Examples 12.6–12.7。

@@ -14,6 +14,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -32,6 +33,10 @@ $$
 
 可选 $\sigma$-代数 $\mathcal O$ 是使所有适应的右连续有左极限过程可测的最小 $\sigma$-代数。$H$ 渐进可测，是指对每个 $T\ge0$，其限制 $\Omega\times[0,T]\to\mathbb R$ 关于 $\mathcal F_T\otimes\mathcal B([0,T])$ 可测；这里 $\mathcal B([0,T])$ 是区间的 [Borel σ-代数（Borel sigma-algebra）](Borel-sigma-algebra.md)。[^2]
 
+## 左端点所知道的信息
+
+固定 $0<s<t$，令 $H_u=\mathbf1_A\mathbf1_{(s,t]}(u)$，$A\in\mathcal F_s$。在 $s$ 时刻就能决定随后区间上采用的系数。对鞅 $M$，这段积分为 $\mathbf1_A(M_t-M_s)$，其给定 $\mathcal F_s$ 的条件均值为零。这一步依赖于 $A$ 已在 $\mathcal F_s$ 中。
+
 ## 与适应性的关系
 
 可预测过程是渐进可测的；可选过程也是渐进可测的；渐进可测蕴含适应和联合可测。左连续适应过程可预测，右连续适应过程渐进可测。连续适应过程同时属于这几类。
@@ -45,10 +50,10 @@ $$
 
 **注**：适应性仅逐个时刻要求 $H_t$ 为 $\mathcal F_t$ 可测，不能单独替代上述联合可测性。连续局部鞅的积分可使用渐进可测被积过程；在相应的 $dP\,d[M]$ 等价类中它有可预测代表。带跳跃积分则应按具体构造检查可预测性，见[随机积分（Stochastic integral）](Stochastic-integral.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第2版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第93、216、218页。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第2版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第93、216、218页。另见§4.1，第 216 页，可预测 σ-代数，取标记空间为单点。
 
 [^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Definition 3.3、Proposition 3.4、Definition 5.2、Proposition 5.3；第99页。

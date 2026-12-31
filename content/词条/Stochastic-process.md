@@ -6,18 +6,23 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-随机过程把一族随机变量按时间或其他参数组织起来；有限维分布描述有限次观察，样本路径描述整个参数上的行为。[^1][^2]
+随机过程把一族随机变量按时间或其他参数组织起来；有限维分布描述有限次观察，样本路径描述整个参数上的行为。[^3][^1][^2]
 
 ## 定义
 
 给定[概率空间（Probability space）](Probability-measure.md)、参数集 $T$ 与可测空间 $(E,\mathcal E)$，随机过程是同一概率空间上的 $E$ 值[随机变量（Random variable）](Random-variable.md)族 $X=(X_t)_{t\in T}$。固定 $\omega$ 得到函数 $t\mapsto X_t(\omega)$，称为样本路径（sample path）。任意有限参数组对应的联合分布 $\mathcal L(X_{t_1},\ldots,X_{t_n})$ 称有限维分布（finite-dimensional distribution）。
 
 当 $T=[0,\infty)$，称 $X$ 联合可测，如果 $(t,\omega)\mapsto X_t(\omega)$ 对 $\mathcal B([0,\infty))\otimes\mathcal F$ 可测。逐个 $t$ 的随机变量可测性本身不保证联合可测。适应性还涉及[滤过（Filtration）](Filtration.md)，是另一项条件。
+
+## 同样的一维分布，不同的路径
+
+令 $U,V_0,V_1,\ldots$ 为相互独立的公平硬币。过程 $X_n=U$ 与 $Y_n=V_n$ 在每个时刻都有相同的边缘分布。比较相邻两个时刻就能区分它们，$P(X_0=X_1)=1$，而 $P(Y_0=Y_1)=1/2$。
 
 ## 路径正则性
 
@@ -36,10 +41,12 @@ verified: false
 
 **注**：有限维分布相同只比较分布，互为修改还要求在同一概率空间上逐时几乎必然相等。这两种说法不能互换。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Definitions 1.5、2.6–2.8、3.2；第54页。
 
 [^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025年8月10日，Definitions 1.5、2.6–2.8、3.2。
+
+[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§1.1.7，第 19–20 页，随机过程与有限维分布。

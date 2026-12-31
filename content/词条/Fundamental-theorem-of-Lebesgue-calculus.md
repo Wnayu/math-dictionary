@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -44,6 +45,10 @@ Lebesgue 版本的微积分基本定理精确说明何时积分与微分互为�
 
 反方向可把绝对连续函数延伸为区间外常数，减去 $F(a)$ 后得到规范化的[有界变差函数（Function of bounded variation）](Bounded-variation.md)（BV）；其 Stieltjes 测度绝对连续，再用 RN 密度与测度微分识别导数。[^1]
 
+## 原函数可以有折点
+
+取 $g=\mathbf1_{(1/3,1]}$，$F(x)=\int_0^x g(t)\,dt$。在 $[0,1]$ 上 $F(x)=\max(x-1/3,0)$。折点处没有普通导数，但 $F$ 绝对连续，$F'=g$ 几乎处处。改变 $g(1/3)$ 对原函数没有影响。
+
 ## 绝对连续性与导数的积分表示
 
 Cantor 函数满足 $F'=0$ 几乎处处且 $F'\in L^1$，但 $F(1)-F(0)=1$。其缺失的增量由[奇异连续测度（singular continuous measure）](Discrete-continuous-decomposition.md)携带。相反，如果 $F$ 绝对连续且 $F'=0$ 几乎处处，定理立即推出 $F$ 为常数。
@@ -54,7 +59,7 @@ Cantor 函数满足 $F'=0$ 几乎处处且 $F'\in L^1$，但 $F(1)-F(0)=1$。其
 
 [绝对连续函数（Absolutely continuous functions）](Absolute-continuity-of-functions.md) · [Lebesgue微分定理（Lebesgue differentiation theorem）](Lebesgue-differentiation-theorem.md) · [分部积分（Lebesgue–Stieltjes integration by parts）](Integration-by-parts.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 

@@ -10,12 +10,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-Tanaka 公式把 Itô 公式扩展到绝对值和正负部等不可二次微分的凸函数，非光滑点对应的修正由局部时承担。
+Tanaka 公式把 Itô 公式扩展到绝对值和正负部等不可二次微分的凸函数，非光滑点对应的修正由局部时承担。[^2]
 
 ## 陈述
 
@@ -49,8 +50,14 @@ $$
 
 **注**：一般半鞅可能在某水平具有有限变差贡献，所以不能在不调整局部时约定的情况下，把 $\mathbf1_{\{X_s>a\}}$ 任意改成 $\mathbf1_{\{X_s\ge a\}}$。
 
-[概率论导航](../概率论导航.md)
+## 布朗局部时的均值
+
+对从零出发的标准布朗运动，符号过程有界，所以随机积分的期望为零。由绝对值公式，$\mathbb E L_t^0(B)=\mathbb E|B_t|=\sqrt{2t/\pi}$。局部时可以有严格正的均值，同时布朗运动恰好停在零点的时间长度几乎必然为零。
+
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，式 (9.5)–(9.7)；Propositions 9.1、9.2。
+
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§4.4.7，第 278 页，Proposition 4.4.31 后的布朗运动公式，右局部时的一般表述见 Le Gall。

@@ -10,6 +10,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -41,13 +42,21 @@ $E_{t,x}$ 表示从时刻 $t$、状态 $x$ 出发的解的期望。该形式是�
 > $$
 > 是局部鞅。$u,c,f$ 有界且时域有限，使整个过程有确定上界，因此是真鞅。先在 $s<T$ 取期望，再令 $s\uparrow T$，连续性与支配收敛给出公式。它还证明在此有界经典解类别中唯一性。
 
+## 一个可以代回方程的解
+
+取一维布朗运动，令 $c\ge0$ 为常数、$f=0$、$g(x)=\cos x$。利用 $\mathbb E e^{iB_h}=e^{-h/2}$ 得
+$$
+u(t,x)=e^{-c(T-t)}\mathbb E[\cos(x+B_{T-t})]=e^{-(c+1/2)(T-t)}\cos x.
+$$
+代回有 $\partial_tu=(c+1/2)u$、$\partial_{xx}u=-u$，恰好满足 $\partial_tu+\tfrac12\partial_{xx}u-cu=0$ 和终值条件。
+
 ## 热方程
 
 取 $b=0,\sigma=I,c=f=0$，得到 $u(t,x)=E[g(x+B_{T-t})]$，即终值与 Gaussian 热核的卷积。该例可直接微分热核验证 $\partial_tu+\tfrac12\Delta u=0$。
 
 **注**：上面的验证定理先假定经典解存在。对仅可测系数或退化扩散，期望表示未必自动具有 $C^{1,2}$ 正则性；不能仅写出期望就宣称已经证明经典解存在。退出时刻对应的椭圆型问题见 [Dirichlet 问题（Dirichlet problem）](Dirichlet-problem.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

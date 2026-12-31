@@ -11,12 +11,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-子列原理把依测度收敛转化为能够逐点使用的几乎处处收敛。它常用于把对逐点极限成立的结论转回依测度极限。
+子列原理把依测度收敛转化为能够逐点使用的几乎处处收敛。它常用于把对逐点极限成立的结论转回依测度极限。[^2]
 
 ## 抽取定理
 
@@ -32,6 +33,10 @@ verified: false
 > \mu(A)\le\sum_{k\ge m}2^{-k}\longrightarrow0.
 > $$
 > 若 $x\notin A$，则 $x$ 最终不属于任何 $A_k$，从而 $|f_{n_k}(x)-f(x)|\le1/k$ 最终成立。
+
+## 如何定量选取下标
+
+若已知 $\mu\{|f_n-f|>\varepsilon\}\le 1/(n\varepsilon)$，取 $n_k=4^k$，令 $\varepsilon_k=2^{-k}$，得到的上界恰为 $2^{-k}$。第 $m$ 项以后至少有一次超标的点集，测度至多为 $2^{1-m}$。令 $m\to\infty$，便知几乎每个点只有有限多次超标。
 
 ## 有限测度空间上的等价刻画
 
@@ -56,8 +61,10 @@ $$
 
 [依测度收敛（Convergence in measure）](Convergence-in-measure.md) · [几乎处处收敛（Almost everywhere convergence）](Almost-everywhere-convergence.md) · [L1收敛（Convergence in L1）](Convergence-in-L1.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Proposition 10.2；Example 10.3。
+
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§2.4，Theorem 2.30 与 Corollary 2.32，第 61–62 页。

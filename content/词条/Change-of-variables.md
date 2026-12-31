@@ -19,6 +19,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -58,6 +59,10 @@ $$
 
 **注**：这里 Jacobian 必须取绝对值。[^1]
 
+## 行列式的符号
+
+映射 $G(u,v)=(u+v,u-v)$ 把单位正方形送到一个平行四边形。两条边为 $(1,1)$ 和 $(1,-1)$，互相垂直、长度均为 $\sqrt2$。有向行列式为 $-2$，故面积因子取其绝对值 $2$。
+
 ## 线性映射与平移
 
 若 $G(x)=Ax+b$，其中 $A$ 可逆（存在矩阵 $A^{-1}$ 使 $AA^{-1}=A^{-1}A=I$，$I$ 为单位矩阵），则 $m_n(G(E))=|\det A|m_n(E)$。平移和正交变换（orthogonal transformation）保持 Lebesgue 测度；后者指 $x\mapsto Ax$ 且 $A^{\mathsf T}A=I$，其中 $A^{\mathsf T}$ 为转置矩阵。这样的变换保持欧氏内积，见[内积空间（Inner product space）](Inner-product-space.md)。各方向等比例放大 $r$ 倍使体积乘 $|r|^n$。[^1]
@@ -82,7 +87,7 @@ $$
 
 [推前测度（Pushforward measure）](Pushforward-measure.md) · [Lebesgue测度（Lebesgue measure）](Lebesgue-measure.md) · [极坐标积分（polar integration）](Polar-coordinates.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 

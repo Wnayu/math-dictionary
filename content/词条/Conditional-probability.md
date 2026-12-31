@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -18,6 +19,10 @@ verified: false
 对事件 $A,B\in\mathcal F$ 且 $P(B)>0$，定义 $P(A\mid B)=P(A\cap B)/P(B)$。固定 $B$ 后，映射 $A\mapsto P(A\mid B)$ 是原可测空间上的概率测度，且给 $B$ 概率 $1$。[^1]
 
 更一般地，对子 σ-代数 $\mathcal G$，记 $P(A\mid\mathcal G)=\mathbb E[1_A\mid\mathcal G]$。它是一个 $\mathcal G$-可测随机变量，取值于 $[0,1]$，只在几乎必然意义下确定。其存在性与版本问题见[条件期望（Conditional expectation）](Conditional-expectation.md)。
+
+## 抽样顺序改变了条件
+
+在 $1,\ldots,6$ 中等概率抽一个数。令 $A$ 为偶数，$B$ 为大于 $4$。已知 $B$ 后候选只剩 $5,6$，故 $P(A\mid B)=1/2$。已知 $A$ 后候选为 $2,4,6$，故 $P(B\mid A)=1/3$。分子都是 $P(\{6\})$，分母由已知事件决定。
 
 ## 全概率与 Bayes 公式
 
@@ -47,7 +52,7 @@ $$
 
 **注**：独立事件满足 $P(A\mid B)=P(A)$（当 $P(B)>0$）；条件化以后是否仍独立是另一问题，见[条件独立（Conditional independence）](Conditional-independence.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

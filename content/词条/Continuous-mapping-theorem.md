@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -19,6 +20,10 @@ verified: false
 
 > [!proof]- 证明
 > 由 [Skorohod 表示定理（Skorohod representation theorem）](Skorohod-representation-theorem.md)，可选同分布副本 $Y_n\to Y$ 几乎必然。除去概率零的集合后，$g$ 在 $Y$ 处连续，故 $g(Y_n)\to g(Y)$ 几乎必然。于是对任意有界连续 $h$，控制收敛给出 $\mathbb Eh(g(Y_n))\to\mathbb Eh(g(Y))$，由同分布得到所需弱收敛。若 $g$ 有界，直接对 $g(Y_n)$ 用控制收敛即可。
+
+## 取整函数的断点
+
+设 $X_n\Rightarrow X$，$X$ 具有概率密度。函数 $g(x)=\lfloor x\rfloor$ 在所有整数处不连续，但 $P(X\in\mathbb Z)=0$，于是 $\lfloor X_n\rfloor\Rightarrow\lfloor X\rfloor$。核查的是极限变量落在断点集的概率。
 
 ## 其他收敛方式
 
@@ -42,7 +47,7 @@ verified: false
 
 加法、乘法和除法的常见应用见[Slutsky 定理（Slutsky theorem）](Slutsky-theorem.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

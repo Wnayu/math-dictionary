@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -29,6 +30,10 @@ $$
 > $$
 > 极限是标准正态的特征函数并在零点连续，由 Lévy 连续性定理得到结论。
 
+## 为什么直方图要除以格距
+
+令 $S_n\sim\operatorname{Bin}(n,1/2)$，$Z_n=(2S_n-n)/\sqrt n$。相邻可达值之间的距离是 $h_n=2/\sqrt n$。在 $Z_n=z$ 处画宽为 $h_n$ 的柱时，柱高应为 $P(Z_n=z)/h_n$，这样每根柱的面积才等于对应概率，所有柱的总面积才与标准正态密度的积分一致。
+
 ## 多维版本及其他版本
 
 若 $X_k\in\mathbb R^d$ 独立同分布，均值向量为 $\mu$、协方差矩阵为有限的 $\Sigma$，则 $n^{-1/2}\sum_{k\le n}(X_k-\mu)\Rightarrow N_d(0,\Sigma)$。$\Sigma$ 可以奇异，此时极限集中于一个低维仿射子空间。每个线性组合 $\langle t,X_k-\mu\rangle$ 的一维中心极限定理给出联合特征函数极限。
@@ -41,7 +46,7 @@ Cramér–Wold 判据（Cramér–Wold device）适用于任意 $\mathbb R^d$ �
 
 **注**：大数定律使用 $n$ 尺度描述均值，中心极限定理使用 $\sqrt n$ 尺度描述中心化波动。无限方差不能直接代入这里的 $\sigma$；某些重尾分布对应[稳定分布（Stable distribution）](Stable-distribution.md)及不同归一化。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

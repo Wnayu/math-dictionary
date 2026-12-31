@@ -6,6 +6,7 @@ type: theorem
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
@@ -25,6 +26,10 @@ Portmanteau 定理把[弱收敛（Weak convergence of measures）](Weak-converge
 $C([0,1])$ 是该区间上的[连续函数空间（space of continuous functions）](Measurable-function.md)。$\partial A=\overline A\setminus A^\circ$ 表示边界，其中 $\overline A$ 为闭包、$A^\circ$ 为内部；这些[Borel 与拓扑记号（Borel and topological notation）](Borel-sigma-algebra.md)均在 $[0,1]$ 的[相对拓扑（subspace topology）](Topological-space.md)中计算。相对开集具体为 $[0,1]\cap U$，其中 $U$ 在 $\mathbb R$ 中开；相对闭集为相对开集在 $[0,1]$ 中的补集。满足 $\mu(\partial A)=0$ 的 Borel 集称为 $\mu$-连续集（$\mu$-continuity set）。
 
 **注**：这里开集与闭集不要求质量直接收敛，正确方向是不等式。
+
+## 边界质量解释了不等号
+
+取 $\mu_n=\delta_{1/n}$，$\mu=\delta_0$。对闭集 $F=\{0\}$，左侧上极限为 $0$，右侧为 $1$。对开集 $G=(0,2)$，左侧下极限为 $1$，右侧为 $0$。两处严格不等式都源于边界点 $0$ 承载了全部极限质量。
 
 ## 度量空间概率版本
 
@@ -64,11 +69,10 @@ $C([0,1])$ 是该区间上的[连续函数空间（space of continuous functions
 
 相关工具：[测度正则性（Regularity of measures）](Regularity-of-measures.md)、[层蛋糕公式（Layer-cake formula）](Layer-cake-formula.md)、[Fatou 引理（Fatou lemma）](Fatou-lemma.md)。
 
+[概率论](../概率论导航.md) · [分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
 [^1]: Richard F. Bass, *Real Analysis for Graduate Students*, Version 4.3, 2022，Exercise 7.29。
 
 [^2]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，Theorems 3.2.11、3.10.1。
-
-
-[概率论导航](../概率论导航.md) · [测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)

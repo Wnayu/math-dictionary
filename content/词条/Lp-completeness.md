@@ -6,12 +6,13 @@ type: theorem
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-Lp 完备性意味着：只要一列函数在积分范数下彼此足够接近，就存在同一空间中的极限。这里的“完备”是函数空间的[度量完备性（metric completeness）](Metric-space.md)，与[测度空间完备性（completeness of a measure space）](Complete-measure.md)含义不同。[^1]
+Lp 完备性意味着：只要一列函数在积分范数下彼此足够接近，就存在同一空间中的极限。这里的“完备”是函数空间的[度量完备性（metric completeness）](Metric-space.md)，与[测度空间完备性（completeness of a measure space）](Complete-measure.md)含义不同。[^2][^1]
 
 ## 定理
 
@@ -19,17 +20,32 @@ Lp 完备性意味着：只要一列函数在积分范数下彼此足够接近�
 
 **注**：底层测度无需 $\sigma$-有限，也无需完备。
 
-> [!proof]- 证明
-> 对 $1\le p<\infty$，从[Cauchy 列（Cauchy sequence）](Metric-space.md) $(f_n)$ 中选子列使 $\|f_{n_{k+1}}-f_{n_k}\|_p\le2^{-k}$。令
+> [!proof]- 可求和差分与单调收敛
+> 先设 $1\le p<\infty$。从 [Cauchy 列（Cauchy sequence）](Metric-space.md) $(f_n)$ 中递归选出子列，使 $\|f_{n_{k+1}}-f_{n_k}\|_p\le2^{-k}$。取各项的可测代表，记 $u_k=f_{n_{k+1}}-f_{n_k}$、$G_N=\sum_{k=1}^N|u_k|$。由 [Minkowski 不等式（Minkowski inequality）](Minkowski-inequality.md)，
 > $$
-> G_N=\sum_{k=1}^N|f_{n_{k+1}}-f_{n_k}|.
+> \|G_N\|_p\le\sum_{k=1}^N\|u_k\|_p\le\sum_{k=1}^N2^{-k}\le1.
 > $$
-> Minkowski 给出 $\|G_N\|_p\le1$；单调收敛得 $G=\lim G_N\in L^p$，故差分级数几乎处处绝对收敛。于是 $f=f_{n_1}+\sum_{k\ge1}(f_{n_{k+1}}-f_{n_k})$ 几乎处处有定义，并且
+> $G_N\uparrow G=\sum_k|u_k|$，故 $G_N^p\uparrow G^p$。由单调收敛，$\int G^p=\lim_N\int G_N^p\le1$，所以 $G\in L^p$ 且 $G<\infty$ 几乎处处。于是差分级数几乎处处绝对收敛，令
 > $$
-> \|f-f_{n_K}\|_p\le\sum_{k\ge K}2^{-k}\longrightarrow0.
+> f=f_{n_1}+\sum_{k=1}^{\infty}u_k
 > $$
-> 零集上赋值为零即可选出可测代表；原列由 Cauchy 性也收敛到 $f$。
+> 于该可测满测度集上成立，并在其可测零集补集上取零，得到可测函数。由 $|f|\le|f_{n_1}|+G$ 几乎处处，$f\in L^p$。
+> 对 $K\ge1$，有 $|f-f_{n_K}|\le H_K:=\sum_{k=K}^{\infty}|u_k|$ 几乎处处。先对 $H_K$ 的有限部分和用 Minkowski，再用单调收敛，得到
+> $$
+> \|f-f_{n_K}\|_p\le\|H_K\|_p
+> \le\sum_{k=K}^{\infty}\|u_k\|_p
+> \le\sum_{k=K}^{\infty}2^{-k}\longrightarrow0.
+> $$
+> 也可由 $H_K^p\to0$ 且 $H_K^p\le G^p\in L^1$ 直接使用控制收敛。最后给定 $\varepsilon>0$，先取 $K$ 大使 $\|f-f_{n_K}\|_p<\varepsilon/2$ 且 $n_K$ 位于 Cauchy 尾部，再对足够大的 $n$ 用
+> $$
+> \|f_n-f\|_p\le\|f_n-f_{n_K}\|_p+\|f_{n_K}-f\|_p<\varepsilon.
+> $$
+>
 > 对 $p=\infty$，同样选子列，并在可数个异常零集的并以外逐点满足差分上界 $2^{-k}$，故[一致收敛（uniformly convergent）](Metric-space.md)到本质有界可测函数；再用 Cauchy 性恢复全列。
+
+## 从 Cauchy 列到可求和的误差
+
+设 $1\le p<\infty$。选子列满足 $\|f_{n_{k+1}}-f_{n_k}\|_p\le2^{-k}$。由三角不等式与单调收敛，$G=\sum_{k\ge1}|f_{n_{k+1}}-f_{n_k}|$ 满足 $\|G\|_p\le1$。因此几乎处处差分级数绝对收敛，且从第 $m$ 项起的尾和范数至多为 $2^{1-m}$。原列的 Cauchy 性再把子列极限传回整列。
 
 ## 范数收敛与逐点极限
 
@@ -39,8 +55,10 @@ Lp 完备性意味着：只要一列函数在积分范数下彼此足够接近�
 
 $0<p<1$ 时，用 $d(f,g)=\int_X|f-g|^p\,d\mu$ 的度量仍有完备性，证明将差分的 $p$ 次积分取可求和子列即可。
 
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，Proposition 2.14；Exercise 2.5(i)。
+[^1]: 个人笔记，*Notes on Real Analysis*，Proposition 2.14；Exercise 2.5(i)。
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。§1.3，Proposition 1.3.7，第 38 页。

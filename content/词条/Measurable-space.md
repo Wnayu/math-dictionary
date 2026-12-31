@@ -11,18 +11,23 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-可测空间（measurable space）是带有一套可测集合的集合。它提供测量与积分的定义域，但本身尚未指定每个集合的大小。
+可测空间（measurable space）是带有一套可测集合的集合。它提供测量与积分的定义域，但本身尚未指定每个集合的大小。[^3]
 
 ## 定义
 
 二元组 $(X,\mathcal A)$ 中，$\mathcal A$ 是 $X$ 上的[σ-代数（Sigma-algebra）](Sigma-algebra.md)，称 $(X,\mathcal A)$ 为可测空间，$A\in\mathcal A$ 为可测集（measurable set）。再指定[测度（Measure）](Measure.md) $\mu$，才得到测度空间 $(X,\mathcal A,\mu)$。[^1]
 
 离散可测空间（discrete measurable space）指 $(X,2^X)$，即把 $X$ 的全部子集都作为可测集；它不要求 $X$ 可数。“离散”在此指定可测结构，不能仅由这一称呼推断某个测度是[离散测度（discrete measure）](Discrete-continuous-decomposition.md)。
+
+## 只观察奇偶性
+
+掷一次骰子，只记录点数是奇是偶。能区分的事件只有空集、全集、奇数集和偶数集。事件“点数为三”在这个空间上不可测，即使它在完整的骰子模型中有明确概率。先指定观测所保留的信息，再谈概率，能避免把这两种模型混在一起。
 
 ## 可测结构的比较
 
@@ -45,10 +50,12 @@ $$
 
 [可测函数（Measurable function）](Measurable-function.md) · [生成的 σ-代数（Generated sigma-algebra）](Generated-sigma-algebra.md) · [完备测度（complete measure）](Complete-measure.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第11页。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Definition 1.1；Example 1.12。
+[^2]: 个人笔记，*Notes on Real Analysis*，Definition 1.1；Example 1.12。
+
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Definition 1.1.1，Examples 1.1.4、1.1.9–1.1.10，第 2–5 页。

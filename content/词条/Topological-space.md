@@ -38,12 +38,13 @@ tags: [measure-theory]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 4
 verified: false
 ---
 
 
 
-拓扑指定哪些集合是开集，从而定义连续性、紧致性和邻近关系。[Borel σ-代数（Borel sigma-algebra）](Borel-sigma-algebra.md)由这些开集生成；[测度的正则性（Regularity of measures）](Regularity-of-measures.md)则用开集和紧集逼近可测集。本卡补齐这些词条实际使用的拓扑术语。[^1]
+拓扑指定哪些集合是开集，从而定义连续性、紧致性和邻近关系。[Borel σ-代数（Borel sigma-algebra）](Borel-sigma-algebra.md)由这些开集生成；[测度的正则性（Regularity of measures）](Regularity-of-measures.md)则用开集和紧集逼近可测集。本卡补齐这些词条实际使用的拓扑术语。[^4][^1]
 
 ## 定义
 
@@ -60,6 +61,10 @@ A^\circ=\bigcup\{U\in\mathcal T:U\subseteq A\},\qquad
 \partial A=\overline A\setminus A^\circ.
 $$
 等价地，$x\in\overline A$ 当且仅当 $x$ 的每个开邻域都与 $A$ 相交。内部、闭包和边界均相对于指定的环境空间 $X$ 而言。
+
+## 闭包与可区分性
+
+令 $X=\{a,b\}$，开集只有 $\varnothing,\{a\},X$。因为 $b$ 的每个开邻域都包含 $a$，故 $\overline{\{a\}}=X$，但 $\overline{\{b\}}=\{b\}$。这个拓扑不来自任何度量。若存在这样的度量，半径 $d(a,b)/2$ 的开球就能把两个点分开。
 
 ## 拓扑基与第二可数性
 
@@ -95,11 +100,14 @@ $X$ 连通（connected），指不能写成两个互不相交的非空开集的�
 
 [度量空间（Metric space）](Metric-space.md) · [Borel σ-代数（Borel sigma-algebra）](Borel-sigma-algebra.md) · [测度的正则性（Regularity of measures）](Regularity-of-measures.md) · [测度的支撑（Support of a measure）](Support-of-a-measure.md)
 
+[分析学](../测度论导航.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，Example 1.10；Exercise 1.11；第33页。
+[^1]: 个人笔记，*Notes on Real Analysis*，Example 1.10；Exercise 1.11；第33页。
 
-[^2]: Chen Wang，*Notes on Lévy Processes and Stochastic Calculus*，个人笔记，Theorem A.1.3；第65–66页。
+[^2]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，Theorem A.1.3；第65–66页。
+
 [^3]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第3页；Remark 1.3；Proposition 1.4。
 
-[测度论导航](../测度论导航.md)
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Definition 1.6.10，第 82 页。

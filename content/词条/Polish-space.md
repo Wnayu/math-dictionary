@@ -6,16 +6,21 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 2
 verified: false
 ---
 
 
 
-Polish 空间是概率论中常用的取值空间条件。这里说的是拓扑存在某个可分完备的相容度量，而不要求当前写出的每个相容度量都完备。
+Polish 空间是概率论中常用的取值空间条件。这里说的是拓扑存在某个可分完备的相容度量，而不要求当前写出的每个相容度量都完备。[^2]
 
 ## 定义
 
 拓扑空间 $S$ 称为 Polish 空间，若存在诱导其拓扑的度量 $d$，使 $(S,d)$ 完备且可分。完备指每个 Cauchy 序列都有空间内的极限；可分指存在可数稠密子集。这些度量概念见[度量空间（Metric space）](Metric-space.md)。[^1]
+
+## 为什么要区分可分性和完备性
+
+在不可数集合上赋离散度量。每个 Cauchy 列最终恒定，故度量完备。另一方面，每个单点都是开集，稠密子集必须包含全部点。可分性失败，而且换用任何相容度量都无法改变这一拓扑事实。
 
 ## 例
 
@@ -34,8 +39,10 @@ Polish 空间上的单个 Borel 概率测度具有紧性，即对每个 $\vareps
 
 对条件分布，更直接的条件是该空间的 Borel 可测结构属于[标准 Borel 空间（Standard Borel space）](Standard-Borel-space.md)。弱收敛依赖拓扑；标准 Borel 结构只保留可测集合，二者用途不同。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Jean-François Le Gall, *Brownian Motion, Martingales, and Stochastic Calculus*, Graduate Texts in Mathematics 274, Springer, 2016，第 154 页。
+
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§3.1.1，第 144 页，式 (3.1) 后的说明 (2)。

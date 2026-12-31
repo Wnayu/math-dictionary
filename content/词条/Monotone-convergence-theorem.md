@@ -10,12 +10,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-单调收敛定理（亦称 Beppo Levi 定理）允许非负函数在单调增加的极限中与积分交换，不要求统一的有限积分上界。
+单调收敛定理（亦称 Beppo Levi 定理）允许非负函数在单调增加的极限中与积分交换，不要求统一的有限积分上界。[^3]
 
 ## 定理
 
@@ -31,6 +32,10 @@ $$
 > L\ge\lim_n\int f_n1_{E_n}\ge c\lim_n\int s1_{E_n}=c\int s.
 > $$
 > 先令 $c\uparrow1$，再对所有 $s\le f$ 取上确界，得到 $L\ge\int f$。
+
+## 积分也可以趋于无穷
+
+在 $(0,1]$ 上令 $f_n(x)=\min(n,1/x)$。在 $x=1/n$ 处分段，得到 $\int_0^1 f_n=1+\log n$。函数逐点递增到 $1/x$，各项积分有限，极限积分为无穷。单调收敛在扩展实数意义下仍然成立。
 
 ## 非负级数
 
@@ -50,10 +55,12 @@ $$
 
 [简单函数逼近（approximation by simple functions）](Simple-function-approximation.md) · [Fatou引理（Fatou lemma）](Fatou-lemma.md) · [测度连续性（Continuity of measures）](Continuity-of-measures.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Theorem 7.1；Proposition 7.6。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Theorem 1.31(1)。
+[^2]: 个人笔记，*Notes on Real Analysis*，Theorem 1.31(1)。
+
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Theorem 1.1.21，第 11 页。

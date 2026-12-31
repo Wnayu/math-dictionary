@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -22,6 +23,10 @@ A_nf=\frac1n\sum_{k=0}^{n-1}f\circ\theta^k
 \quad\text{几乎必然且在 }L^1\text{ 中}.
 $$
 若系统遍历，右侧等于常数 $\mathbb Ef$。无需假定独立，也不要求 $\theta$ 可逆。
+
+## 两条交替路径
+
+在两点空间 $\{0,1\}$ 上取均匀概率，令 $T$ 交换两点。只有空集与全集不变，所以 $T$ 遍历。对 $f(x)=x$，从任一点出发，观察序列逐项交替，前 $n$ 项的平均却都趋于 $1/2=\int f\,dP$。这说明遍历性允许周期行为。
 
 ## 最大遍历估计与证明
 
@@ -55,7 +60,7 @@ $$
 
 若累加结构变为满足次可加关系的过程，结论与假设应改用[次可加遍历定理（Subadditive ergodic theorem）](Subadditive-ergodic-theorem.md)，不能只把普通遍历平均的公式换一个名称。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

@@ -18,6 +18,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
@@ -56,6 +57,25 @@ $$
 >
 > 反向用振幅：对每个 $\eta>0$，振幅至少为 $\eta$ 的点形成闭集。若不连续点集为零集，这些闭集可以用总长度任意小的有限区间覆盖；其余紧集上用局部小振幅选取有限分割，使上、下和之差任意小。
 
+
+> [!proof]- Riemann 可积时的可测性与积分相等
+> 按个人练习 Problem 19 的上下阶梯函数方法，补出先证明可测性的步骤。[^2] 先设 $f$ 为实值，$|f|\le M$。由 Riemann 可积性，取逐次细分的分割 $P_n$，使 $U(f,P_n)-L(f,P_n)<2^{-n}$。令 $s_n,t_n$ 为对应上下阶梯函数，在分割点都取 $f$ 的值；每个分割只有有限个端点，因此这些函数仍可测，且
+> $$
+> -M\le s_n\le s_{n+1}\le f\le t_{n+1}\le t_n\le M.
+> $$
+> 于是 $s=\lim_ns_n$、$t=\lim_nt_n$ 可测，且由[控制收敛定理（dominated convergence theorem）](Dominated-convergence-theorem.md)，
+> $$
+> \int_a^b(t-s)\,dm=\lim_n\int_a^b(t_n-s_n)\,dm
+> =\lim_n[U(f,P_n)-L(f,P_n)]=0.
+> $$
+> 因 $t-s\ge0$，有 $s=t$ 几乎处处；而 $s\le f\le t$，故 $f=s$ 几乎处处。Lebesgue 测度的[完备性（completeness）](Complete-measure.md)保证 $f$ 可测，再由有界性得到 $\int|f|\,dm\le M(b-a)<\infty$。
+>
+> 最后，$\int f\,dm$ 和 Riemann 积分都夹在 $L(f,P_n)$ 与 $U(f,P_n)$ 之间，二者之差的绝对值至多为 $2^{-n}$，因此相等。复值函数分别对实部和虚部使用该论证；不能直接对复数取用于序比较的上下确界。
+
+## 稠密的不连续点也可以允许
+
+在 $[0,1]$ 上令 $f(p/q)=1/q$，其中分数已经约分且 $q>0$，在无理点令 $f=0$。给定 $\varepsilon>0$，函数值大于 $\varepsilon$ 的点只有有限个，因此在每个无理点连续。它在有理点都不连续，仍由判别准则 Riemann 可积，积分为零。
+
 ## Riemann 可积与 Lebesgue 可积的关系
 
 用 $1_E$ 表示[指示函数（indicator function）](Measurable-function.md)，则 $1_{\mathbb Q\cap[a,b]}$ 的 Lebesgue 积分为零，但处处不连续，所以不 Riemann 可积。单调有界函数的不连续点至多可数，故 Riemann 可积，两种积分一致。
@@ -69,16 +89,18 @@ $$
 收敛，是指右侧存在有限实数极限；有限端点处的奇性则以相应单侧极限定义。若 $\int_a^\infty |f(x)|\,dx<\infty$，称为绝对收敛；若原积分收敛而绝对值积分发散，称为条件收敛（conditional convergence）。两端均无界时须分别考察两侧反常积分，不用对称截断极限替代。
 
 
-**注**：以下 $dx$ 表示对一维 [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)积分。函数 $\sin x/x$ 在 $(1,\infty)$ 的反常 Riemann 积分收敛，但 $\int_1^\infty|\sin x|/x\,dx=\infty$，所以它不 Lebesgue 可积。不能把反常积分的条件收敛自动视为有限 Lebesgue 积分。绝对可积时，借助控制收敛，截断区间上的积分才可安全趋于整个区域的积分。[^2]
+**注**：以下 $dx$ 表示对一维 [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)积分。函数 $\sin x/x$ 在 $(1,\infty)$ 的反常 Riemann 积分收敛，但 $\int_1^\infty|\sin x|/x\,dx=\infty$，所以它不 Lebesgue 可积。不能把反常积分的条件收敛自动视为有限 Lebesgue 积分。绝对可积时，借助控制收敛，截断区间上的积分才可安全趋于整个区域的积分。[^3]
 
 ## 相关词条
 
 [Lebesgue积分（Lebesgue integral）](Lebesgue-integral.md) · [零集（Null set）](Null-set.md) · [Lusin定理（Lusin theorem）](Lusin-theorem.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Theorem 9.1；第77–78页。
 
-[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，第2章 Exercise 59。
+[^2]: 个人练习笔记，*Exercises in Tao's Notes on Probability Theory*，Problem 19 及其解答。
+
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，第2章 Exercise 59。

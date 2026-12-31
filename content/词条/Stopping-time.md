@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -27,6 +28,10 @@ $$
 $$
 它表示在 $T$ 时刻可以判断的事件。若 $S\le T$ 是停时，则 $\mathcal F_S\subseteq\mathcal F_T$。对取实值且右连续、适应的过程 $X$，$X_T1_{\{T<\infty\}}$ 是 $\mathcal F_T$-可测；$X_T$ 在 $T=\infty$ 上的值须另作定义。
 
+## 不能在当前确认的最后一次成功
+
+独立投掷公平硬币五次，令 $L$ 为最后一次正面的序号，无正面时取零。已知前三次结果仍无法决定 $\{L\le3\}$，因为这要求第四、五次都为反面。该事件与前三次独立且概率为 $1/4$，故不属于前三次生成的 $\sigma$ 代数。
+
 ## 停止过程与运算
 
 停止过程记为 $X^T_t=X_{t\wedge T}$，其中 $t\wedge T=\min(t,T)$。$S\wedge T$、$S\vee T$ 是停时。可数下确界在右连续滤过下是停时，因为
@@ -44,7 +49,7 @@ $$
 
 **注**：固定期限前“最后一次到达”的时刻一般不是停时，因为判断某次到达是否最后一次需要未来信息。停时并不意味着有界或有有限期望；这些是[可选停止定理（Optional stopping theorem）](Optional-stopping-theorem.md)中的额外条件。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

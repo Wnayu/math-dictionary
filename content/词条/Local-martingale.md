@@ -16,6 +16,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -28,6 +29,10 @@ verified: false
 在满足通常条件的[滤过（filtration）](Filtration.md)下，先设 $M_0=0$。适应的右连续有左极限过程 $M$ 称为局部鞅，若存在递增[停时（stopping times）](Stopping-time.md) $\tau_n\uparrow\infty$ 几乎必然，使每个停止过程 $M^{\tau_n}_t:=M_{t\wedge\tau_n}$ 是[鞅（martingale）](Martingale.md)。$\tau_n$ 称为局部化序列（localizing sequence）。[^1]在连续情形，可以选取使每个停止过程一致可积的序列。[^2]
 
 一般初值时，采用 $M-M_0$ 是上述局部鞅的约定，并明确另行指出是否假定 $M_0\in L^1$。这与 Le Gall 的连续局部鞅约定一致；有些文献直接要求被停止的 $M$ 本身是鞅，从而也要求初值可积。本专题的积分产生的局部鞅均从零出发。
+
+## 如何选择局部化停时
+
+对从零出发的连续局部鞅 $M$，令 $\tau_n=\inf\{t:|M_t|\ge n\}$。连续路径在每个紧时间区间上有界，因而 $\tau_n\uparrow\infty$ 几乎必然，且 $|M_{t\wedge\tau_n}|\le n$。对原局部化列应用有界收敛，就得到 $M^{\tau_n}$ 是真鞅。有跳跃时需另查越过阈值的幅度。
 
 ## 从局部鞅得到真鞅
 
@@ -44,10 +49,10 @@ verified: false
 
 **注**：每个确定时刻的矩有界，不等于对全部停止时刻具有足够的一致可积性。进行[换测度（change of measure）](Girsanov-theorem.md)时，密度的局部鞅性尤其不能替代期望恒等于 $1$。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第2版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第92–93页。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第2版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第92–93页。另见§2.2，第 92–93 页，局部化与局部鞅的定义。
 
 [^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Definition 4.6、Proposition 4.7、Exercise 5.33。

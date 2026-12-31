@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -22,7 +23,21 @@ $$
 对不有界 $Z$，只要 $X$ 和 $ZX$ 均可积，等式仍成立，且右侧可积。[^1][^2]
 
 > [!proof]- 证明
-> 线性由对任意 $G\in\mathcal G$ 的积分恒等式及唯一性得到。保序先对 $Y-X\ge0$：若其条件期望为负的集合有正概率，则可在某个 $\{E[Y-X\mid\mathcal G]\le-1/n\}$ 上得到负积分，与非负原变量矛盾。因子提出先对 $Z=1_A$、$A\in\mathcal G$ 核对积分，再线性推广至简单函数、有界逼近推广至有界 $Z$。对一般 $Z$，截断 $Z_n=Z1_{\{|Z|\le n\}}$，先由非负变量的版本得到 $E[|ZX|\mid\mathcal G]=|Z|E[|X|\mid\mathcal G]$，再以此作为可积控制取极限。
+> 第一步：线性。 记 $U=E[X\mid\mathcal G]$、$V=E[Y\mid\mathcal G]$。$aU+bV$ 可积且 $\mathcal G$-可测；对每个 $G\in\mathcal G$，
+> $$\int_G(aU+bV)\,dP=a\int_GX\,dP+b\int_GY\,dP=\int_G(aX+bY)\,dP.$$
+> 条件期望的唯一性给出线性。
+>
+> 第二步：保序。 设 $W=Y-X\ge0$，$H=E[W\mid\mathcal G]$。若 $P(H<0)>0$，则某个 $G_m=\{H\le-1/m\}\in\mathcal G$ 有正概率，但
+> $$0\le\int_{G_m}W\,dP=\int_{G_m}H\,dP\le-P(G_m)/m<0,$$
+> 矛盾。因此 $H\ge0$；结合线性即得结论。
+>
+> 第三步：提出因子。 若 $Z=1_A$、$A\in\mathcal G$，对 $G\in\mathcal G$ 有
+> $$\int_G1_AU\,dP=\int_{G\cap A}U\,dP=\int_{G\cap A}X\,dP=\int_G1_AX\,dP.$$
+> 再由线性处理简单函数。对有界 $Z$，取一致有界的简单函数 $Z_m\to Z$；$Z_mX$、$Z_mU$ 分别由常数倍的 $|X|,|U|$ 控制，可在积分恒等式中取极限。
+>
+> 对一般 $Z$，先对非负变量 $|X|$ 和有界因子 $|Z|\wedge m$ 使用已证结论，再用条件单调收敛得到
+> $$E[|ZX|\mid\mathcal G]=|Z|E[|X|\mid\mathcal G].$$
+> 右侧期望为 $E|ZX|<\infty$，且 $|ZU|\le |Z|E[|X|\mid\mathcal G]$，所以 $ZU$ 可积。最后对 $Z_m=Z1_{\{|Z|\le m\}}$ 使用有界版本：$Z_mX\to ZX$ 及 $Z_mU\to ZU$ 均在 $L^1$ 中成立，故对每个 $G\in\mathcal G$ 的积分恒等式可取极限，得到所需条件期望。
 
 ## 塔式性质
 
@@ -33,7 +48,13 @@ E[E[X\mid\mathcal H]\mid\mathcal G]=E[X\mid\mathcal H].
 $$
 
 > [!proof]- 证明
-> 第一式左侧 $\mathcal H$-可测；对 $H\in\mathcal H\subseteq\mathcal G$，两次条件期望的积分等于 $\int_HX\,dP$，故由唯一性得到。第二式因为 $E[X\mid\mathcal H]$ 已是 $\mathcal G$-可测。若两个 σ-代数不包含，不能无条件交换两次条件化的顺序。
+> 令 $U=E[X\mid\mathcal G]$、$V=E[U\mid\mathcal H]$。$V$ 可积且 $\mathcal H$-可测；对 $H\in\mathcal H\subseteq\mathcal G$，
+> $$\int_HV\,dP=\int_HU\,dP=\int_HX\,dP,$$
+> 故唯一性给出 $V=E[X\mid\mathcal H]$。第二式因为 $E[X\mid\mathcal H]$ 已是 $\mathcal G$-可测。若两个 σ-代数不包含，不能无条件交换两次条件化的顺序。
+
+## 塔式性质中的包含关系
+
+令 $X,Y$ 分别为两次独立抛掷公平硬币所得的正面指示变量，分别生成 $\mathcal G,\mathcal H$。则 $\mathbb E[\mathbb E(X\mid\mathcal G)\mid\mathcal H]=1/2$，而 $\mathbb E(X\mid\mathcal G)=X$。两个信息族互不包含，不能随意删掉外层条件。若外层改成包含 $\mathcal G$ 的信息族，内层结果已可测，就会原样保留。
 
 ## 条件 Jensen 与收缩
 
@@ -57,10 +78,10 @@ E|X-Z|^2=E|X-Y|^2+E|Y-Z|^2.
 $$
 这给出均方意义下的最佳预测及其唯一性，参见[内积空间（Inner product space）](Inner-product-space.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，式 (4.1.1)–(4.1.4)；Theorems 4.1.11、4.1.13–4.1.15。
 
-[^2]: Chen Wang, *Lecture Notes on Stochastic Processes*，个人笔记，式 (1.9)–(1.11)、(1.15)、(1.19)、(1.24)–(1.25)、(1.27)；Theorem 1.16。
+[^2]: 个人笔记，*Lecture Notes on Stochastic Processes*，式 (1.9)–(1.11)、(1.15)、(1.19)、(1.24)–(1.25)、(1.27)；Theorem 1.16。

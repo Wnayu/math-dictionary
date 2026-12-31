@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -35,6 +36,10 @@ $$
 > $$
 > 对任意 $t_k\to t_0$，差商逐点几乎处处趋于 $\partial_t f(x,t_0)$。差商是可测函数，因此其极限可选为可测[版本（Version）](Almost-everywhere.md)。控制收敛定理允许积分与此极限交换，得到所需导数公式。
 
+## 缺少控制时导数会漏掉什么
+
+在 $0<x<1$、$-1<t<1$ 上定义 $f(t,x)=\operatorname{sgn}(t)\mathbf1_{\{x<|t|\}}$。对每个固定的 $x>0$，它在 $t=0$ 附近恒为零，故该点的偏导为零。积分却恰等于 $t$，导数为一。在 $0$ 的差商为 $|t|^{-1}\mathbf1_{\{x<|t|\}}$，其质量集中到越来越窄的区间。
+
 ## 连续性版本
 
 如果 $f(x,t)\to f(x,t_0)$ 几乎处处，且 $t_0$ 附近有 $|f(x,t)|\le g(x)\in L^1$，则 $F(t)\to F(t_0)$。连续性控制的是函数，求导控制的是导数或差商，二者条件不同。[^1]
@@ -47,7 +52,7 @@ $$
 
 [控制收敛定理（Dominated convergence theorem）](Dominated-convergence-theorem.md) · [可积函数（Integrable function）](Integrable-function.md) · [Lebesgue积分（Lebesgue integral）](Lebesgue-integral.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 

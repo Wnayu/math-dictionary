@@ -11,12 +11,13 @@ type: concept
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-Lévy 测度（Lévy measure）是描述跳跃大小强度的一类 Borel 测度。它通常具有无限总质量，却在远离原点的区域上有限，因此是[σ-有限测度（Sigma-finite measure）](Sigma-finite-measure.md)的一个重要实例。[^1]
+Lévy 测度（Lévy measure）是描述跳跃大小强度的一类 Borel 测度。它通常具有无限总质量，却在远离原点的区域上有限，因此是[σ-有限测度（Sigma-finite measure）](Sigma-finite-measure.md)的一个重要实例。[^2][^1]
 
 ## 定义
 
@@ -28,6 +29,10 @@ $$
 这里 $1\wedge|x|^2=\min(1,|x|^2)$，$\wedge$ 采用[最小值记号（minimum notation）](Measurable-function.md)；$|x|$ 是欧氏范数，见[Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)。$\nu(dx)$ 与 $d\nu(x)$ 都表示按 $\nu$ 积分，见[Lebesgue 积分（Lebesgue integral）](Lebesgue-integral.md)。
 
 **注**：也常在整个 $\mathbb R^d$ 上定义并要求 $\nu(\{0\})=0$。可用 $|x|^2/(1+|x|^2)$ 替换权函数，因为两者相差至多常数因子 $2$。
+
+## 在一串离散跳幅上检查定义
+
+取 $\nu=\sum_{j\ge1}2^j\delta_{2^{-j}}$。其总质量无穷，而 $\int(1\wedge z^2)\,\nu(dz)=\sum_{j\ge1}2^{-j}=1$。另一方面，$\int_{(0,1)}z\,\nu(dz)=\sum_{j\ge1}1=\infty$。这个例子在[Lévy–Itô 分解（Lévy–Itô decomposition）](Levy-Ito-decomposition.md)中可以逐层补偿。
 
 ## 跳跃强度的含义
 
@@ -60,8 +65,10 @@ $$
 
 **注**：它与[概率分布（probability distribution）](Law-of-a-random-variable.md)的密度不是同一对象；测度总质量不要求为 $1$。过程构造由[Lévy–Itô 分解（Lévy–Itô decomposition）](Levy-Ito-decomposition.md)承接，特征指数由[Lévy–Khintchine 公式（Lévy–Khintchine formula）](Levy-Khintchine-formula.md)说明。
 
+[分析学](../测度论导航.md) · [概率论](../概率论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Lévy Processes and Stochastic Calculus*，个人笔记，式 (1.7)–(1.8)，Lemma 1.1.18；第 10–12 页。
+[^1]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，式 (1.7)–(1.8)，Lemma 1.1.18；第 10–12 页。
 
-[测度论导航](../测度论导航.md) · [概率论导航](../概率论导航.md) · [测度（Measure）](Measure.md)
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§1.2.4，式 (1.10) 和 Exercise 1.2.13，第 29 页。

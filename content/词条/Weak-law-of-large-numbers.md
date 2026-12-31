@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -34,6 +35,10 @@ $$
 > $$
 > 而 $|\mu-\mathbb EY_1|$ 也不超过同一尾部期望。可积性使其随 $K\to\infty$ 趋零。先选 $K$ 控制尾项，再令 $n\to\infty$，由三角不等式得到结论。
 
+## 样本量怎样进入误差界
+
+若 $X_i$ 是相互独立的伯努利变量，成功概率均为 $p$，则 $\operatorname{Var}(\bar X_n)=p(1-p)/n\le1/(4n)$。因此 $P(|\bar X_n-p|\ge0.05)\le100/n$。当 $n=10000$ 时右端是 $0.01$，这是一个无需知道 $p$ 的上界。
+
 ## 方差判据
 
 若 $X_k$ 两两不相关、二阶可积，且 $n^{-2}\sum_{k\le n}\operatorname{Var}(X_k)\to0$，则
@@ -46,7 +51,7 @@ $$
 
 [强大数定律（Strong law of large numbers）](Strong-law-of-large-numbers.md)给出更强的几乎必然收敛。上述独立同分布可积假设事实上也保证强大数定律，但弱大数定律还存在不可积的其他版本；因此不能把“均值有限”说成所有弱大数定律的必要条件。若 $X_k$ 是标准 Cauchy 独立变量，则其平均仍有标准 Cauchy 分布，不集中于任何常数；这一例子说明可积性不能直接从上述陈述中删去。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

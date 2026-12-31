@@ -6,12 +6,13 @@ type: concept
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-Lebesgue 空间（Lebesgue space）用函数的幂次积分衡量大小，并把[几乎处处（Almost everywhere）](Almost-everywhere.md)相等的函数视为同一个元素。参数 $p$ 改变了对函数高度的敏感程度。[^1]
+Lebesgue 空间（Lebesgue space）用函数的幂次积分衡量大小，并把[几乎处处（Almost everywhere）](Almost-everywhere.md)相等的函数视为同一个元素。参数 $p$ 改变了对函数高度的敏感程度。[^2][^1]
 
 ## 定义
 
@@ -35,6 +36,10 @@ $$
 仍是[完备度量（complete metric）](Metric-space.md)。在全部 $0<p\le\infty$ 情形，写 $f_n\to f$ 于 $L^p$ 都表示 $\|f_n-f\|_p\to0$；$0<p<1$ 时这等价于上述 $d(f_n,f)\to0$，不把拟范数误称为范数。
 
 **注**：不要把此时的 $\|f\|_p$ 当作一般满足三角不等式的范数。
+
+## 同一列函数在不同指数下的大小
+
+在 $(0,1)$ 上令 $f_n=n\mathbf1_{(0,1/n)}$。对 $0<p<\infty$，有 $\int |f_n|^p=n^{p-1}$，故 $\|f_n\|_p=n^{1-1/p}$，另外 $\|f_n\|_\infty=n$。当 $p=1$ 时峰高与宽度恰好抵消，当 $p>1$ 时峰高对积分的影响更大。
 
 ## 例
 
@@ -65,8 +70,10 @@ $$
 
 不同指数间的包含方向及范数比较见 [Lp 包含关系与插值（Lp inclusions and interpolation）](Lp-inclusions.md)；有限测度和计数测度的结论不能混用。
 
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，式 (2.2)；Exercises 2.2、2.5(i)；Proposition 2.14；第35、38页。
+[^1]: 个人笔记，*Notes on Real Analysis*，式 (2.2)；Exercises 2.2、2.5(i)；Proposition 2.14；第35、38页。
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。§1.3，第 31–36 页，等价类、范数与本质有界性。

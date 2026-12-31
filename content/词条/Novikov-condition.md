@@ -11,12 +11,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-Novikov 条件是一种可检查的指数可积条件，用于确保随机指数是真鞅，从而可用作换测度密度。
+Novikov 条件是一种可检查的指数可积条件，用于确保随机指数是真鞅，从而可用作换测度密度。[^2]
 
 ## 陈述
 
@@ -54,8 +55,14 @@ $$
 
 **注**：Novikov 是充分条件，不是必要条件。条件不成立时，结论需要其他判据或直接验证；不能由“未满足 Novikov”直接判定随机指数为严格局部鞅。其用途见 [Girsanov 定理（Girsanov theorem）](Girsanov-theorem.md)。
 
-[概率论导航](../概率论导航.md)
+## 条件不满足时仍可能是真鞅
+
+令标准正态变量 $Z$ 独立于布朗运动 $B$，并从时刻零起把 $Z$ 加入滤过。取 $M_t=ZB_t$，则 $[M]_t=Z^2t$。当 $T\ge1$ 时 $\mathbb E e^{TZ^2/2}=\infty$。然而给定 $Z$，$\exp(ZB_t-Z^2t/2)$ 是常系数的指数鞅，条件均值恒为一。用独立增量再对过去条件化，即知它在扩大的滤过下仍是真鞅。
+
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Theorem 5.23。
+
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§5.2，第 290 页，Example 5.2.6 后的 Novikov 判据，布朗积分版本。

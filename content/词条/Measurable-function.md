@@ -19,12 +19,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-可测函数把目标空间中可辨认的事件拉回为原空间中的可测集。它是将[测度（Measure）](Measure.md)与函数联系起来的基本条件，也是定义积分和随机变量的起点。
+可测函数把目标空间中可辨认的事件拉回为原空间中的可测集。它是将[测度（Measure）](Measure.md)与函数联系起来的基本条件，也是定义积分和随机变量的起点。[^3]
 
 ## 定义
 
@@ -39,6 +40,10 @@ $$
 目标为 $\mathbb R$、$\overline{\mathbb R}=[-\infty,+\infty]$ 或 $\mathbb C$ 时，未另说明便使用相应的[Borel σ-代数（Borel sigma-algebra）](Borel-sigma-algebra.md)。[^1][^2]
 
 对实值函数，$\{f>a\}$ 是超水平集 $\{x\in X:f(x)>a\}$ 的简写；其他不等式的水平集记号同理。只须检验 $\{f>a\}\in\mathcal A$ 对所有 $a\in\mathbb Q$ 成立；换成 $\{f\ge a\}$、$\{f<a\}$ 或 $\{f\le a\}$ 也可。对复值函数写 $f=u+iv$，其中实值函数 $u=\operatorname{Re}f$、$v=\operatorname{Im}f$（也写 $\Re f$、$\Im f$）分别为实部、虚部，$\overline f=u-iv$ 为复共轭，$|f|=(u^2+v^2)^{1/2}$ 为模。复值函数可测当且仅当实部、虚部都可测。
+
+## 粗略观测下的可测函数
+
+若骰子只记录奇偶性，函数 $f(i)=(-1)^i$ 可测。函数 $g(i)=i$ 却不可测，因为 $g^{-1}(\{1\})$ 无法用奇偶性表示。有限划分生成的 $\sigma$-代数上，一个实值函数可测恰好意味着它在每一块上常数。
 
 ## 基本可测函数
 
@@ -84,10 +89,12 @@ $$
 
 [简单函数（Simple function）](Simple-function.md) · [Borel可测函数（Borel measurable function）](Borel-measurable-function.md) · [Lebesgue积分（Lebesgue integral）](Lebesgue-integral.md)
 
-[返回测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Definition 5.1；Propositions 5.5–5.8、5.10–5.11。
 
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，Definition 1.1；Exercise 1.6；Definition 1.8。
+[^2]: 个人笔记，*Notes on Real Analysis*，Definition 1.1；Exercise 1.6；Definition 1.8。
+
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。Propositions 2.1、2.3，第 43–44 页。

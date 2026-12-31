@@ -22,12 +22,13 @@ tags: [measure-theory]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-内积给向量提供长度与正交关系。测度论中最常见的实例是 $L^2(\mu)$ 上的积分配对。[^1] [条件期望（Conditional expectation）](Conditional-expectation.md)在平方可积情形下可解释为正交投影。[^2]
+内积给向量提供长度与正交关系。测度论中最常见的实例是 $L^2(\mu)$ 上的积分配对。[^1] [条件期望（Conditional expectation）](Conditional-expectation.md)在平方可积情形下可解释为正交投影。[^3][^2]
 
 ## 定义
 
@@ -50,6 +51,10 @@ $$
 \|u+v\|^2+\|u-v\|^2=2\|u\|^2+2\|v\|^2.
 $$
 下文用它证明正交投影的存在。
+
+## 最好的常数近似
+
+在概率空间的 $L^2$ 中，常数函数 $1$ 的范数为一，$\langle X,1\rangle=EX$。因此 $X-EX$ 与常数正交。对任意常数 $a$，$\|X-a\|_2^2=\|X-EX\|_2^2+|EX-a|^2$。最小值恰为方差，最佳常数就是均值。
 
 ## L2 中的内积
 
@@ -86,10 +91,12 @@ $$
 > 由完备性和 $M$ 的闭性，$m_n\to p\in M$，且 $\|x-p\|=d$。对 $m\in M$ 与 $t\in\mathbb R$，比较 $\|x-p-tm\|^2\ge\|x-p\|^2$，令 $t$ 从正负两侧趋于零，得到 $\operatorname{Re}\langle x-p,m\rangle=0$；复数情形再对 $im$ 使用同一论证，得到虚部也为零。
 > 若另有 $q\in M$ 满足正交条件，则 $p-q\in M\cap M^\perp$，故 $p=q$。反之，正交性给出 $\|x-m\|^2=\|x-p\|^2+\|p-m\|^2$，证明最小化性质。
 
+[分析学](../测度论导航.md) · [条件期望（Conditional expectation）](Conditional-expectation.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，第 33 页；Proposition 2.14；式 (2.10)。
+[^1]: 个人笔记，*Notes on Real Analysis*，第 33 页；Proposition 2.14；式 (2.10)。
 
-[^2]: Chen Wang，*Notes on Lévy Processes and Stochastic Calculus*，个人笔记，第 78–79 页。
+[^2]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，第 78–79 页。
 
-[测度论导航](../测度论导航.md) · [条件期望（Conditional expectation）](Conditional-expectation.md)
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。Definition 1.4.1，Lemma 1.4.7，Exercise 1.4.12，第 48–49、54 页。

@@ -6,12 +6,13 @@ type: concept
 draft: false
 publish: true
 status: needs-review
+primaryReference: 2
 verified: false
 ---
 
 
 
-共轭指数（conjugate exponents）是[Hölder 不等式（Hölder inequality）](Holder-inequality.md)中使乘积可积的指数配对，也是 [Lp 对偶（Duality of Lp）](Lp-duality.md)的参数。[^1]
+共轭指数（conjugate exponents）是[Hölder 不等式（Hölder inequality）](Holder-inequality.md)中使乘积可积的指数配对，也是 [Lp 对偶（Duality of Lp）](Lp-duality.md)的参数。[^2][^1]
 
 ## 定义
 
@@ -25,8 +26,14 @@ $$
 
 **注**：当 $0<p<1$ 时，方程给出的 $p/(p-1)$ 为负数，不是通常 $L^p$ 理论的共轭指数。一般乘积估计使用 $1/r=1/p+1/q$；只有 $r=1$ 才是此处的共轭配对。端点 $p=\infty$ 可以用于 Hölder 不等式，却不能据此断言 $(L^\infty)^*=L^1$；上标 $*$ 表示全部[有界线性泛函（Bounded linear functionals）](Bounded-linear-functional.md)组成的连续对偶空间。
 
+## 为什么倒数之和为一
+
+取有限正测度的集合 $E$。在 $1\le p,q\le\infty$ 时，两个 $\mathbf1_E$ 的范数乘积是 $\mu(E)^{1/p+1/q}$，它们乘积的积分是 $\mu(E)$。要使两者随集合大小作相同的幂次变化，就得到 $1/p+1/q=1$。
+
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
+
 ## 参考文献
 
-[^1]: Chen Wang，*Notes on Real Analysis*，个人笔记，Proposition 2.20；Remark 2.32；第42页。
+[^1]: 个人笔记，*Notes on Real Analysis*，Proposition 2.20；Remark 2.32；第42页。
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿。§1.3.2，第 41 页，式 (1.26) 前的定义。

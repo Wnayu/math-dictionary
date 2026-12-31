@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -53,12 +54,14 @@ $$
 
 对右连续过程，先在有限有理时间网格使用估计，再令网格加密，得到 $[0,T]$ 上的上确界版本。$p=1$ 时不能把常数直接代入；此处只保留弱型最大概率估计。若要求 $L^1$ 型最大值控制，需要额外的对数矩等条件。
 
-[概率论导航](../概率论导航.md)
+## 用终点二阶矩控制全部时刻
+
+设 $B$ 为标准布朗运动。先在 $[0,T]$ 的二进制网格上应用 $p=2$ 的不等式，得到网格最大绝对值的二阶矩至多为 $4\mathbb E B_T^2=4T$。再用路径连续性与单调收敛，就有 $\mathbb E[\sup_{0\le s\le T}|B_s|^2]\le4T$。
+
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Rick Durrett, *Probability: Theory and Examples*, Version 5, January 11, 2019，Theorems 4.4.2、4.4.4；Example 4.4.5。
 
-[^2]: Chen Wang, *Lecture Notes on Stochastic Processes*，个人笔记，式 (2.23)、(2.26)。
-
-
+[^2]: 个人笔记，*Lecture Notes on Stochastic Processes*，式 (2.23)、(2.26)。

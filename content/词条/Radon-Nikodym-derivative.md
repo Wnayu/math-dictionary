@@ -9,6 +9,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -25,6 +26,10 @@ $$
 且这些积分合法，则记 $f=d\nu/d\mu$，或 $d\nu=f\,d\mu$；后一写法也就是[密度定义的测度（Measure defined by a density）](Weighted-measure.md) $\nu=f\mu$。非负 $\nu$ 可取 $f\geq0$；有限有符号或复测度的密度属于[可积函数空间（space of integrable functions）](Lp-space.md) $L^1(\mu)$。在 $\mu$ 为 $\sigma$-有限时，密度若存在便 $\mu$-几乎处处唯一。[^1][^2]
 
 **注**：[Radon–Nikodym 定理（Radon–Nikodym theorem）](Radon-Nikodym-theorem.md)给出存在条件。[测度微分（Differentiation of measures）](Differentiation-of-measures.md)则研究能否用小球质量比逐点求出该密度，是另一个层次的问题。
+
+## 改换参考测度
+
+在 $(0,1)$ 上令 $d\nu=2x\,dx$ 和 $d\lambda=3x^2\,dx$。若以 $\nu$ 为参考测度，就有 $d\lambda/d\nu=3x/2$。直接代回可得 $\int_E(3x/2)\,d\nu=\int_E3x^2\,dx$。密度取决于参考测度，两端所表示的质量保持不变。
 
 ## 换测度积分与链式法则
 
@@ -61,9 +66,10 @@ $$
 
 [RN定理（Radon–Nikodym theorem）](Radon-Nikodym-theorem.md) · [测度微分（Differentiation of measures）](Differentiation-of-measures.md) · [绝对连续（absolute continuity）](Absolute-continuity-of-measures.md)
 
-[测度论导航](../测度论导航.md) · [测度（Measure）](Measure.md)
+[分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
 ## 参考文献
 
 [^1]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Proposition 3.9；Corollary 3.10；第91页。
-[^2]: Chen Wang，*Notes on Real Analysis*，个人笔记，式 (1.3)–(1.5)；Exercises 1.37、1.39。
+
+[^2]: 个人笔记，*Notes on Real Analysis*，式 (1.3)–(1.5)；Exercises 1.37、1.39。

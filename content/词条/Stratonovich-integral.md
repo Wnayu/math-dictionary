@@ -11,6 +11,7 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -35,6 +36,14 @@ $$
 > [!proof]- 证明
 > 把每项拆成 $H_{t_i}\Delta X_i+\tfrac12\Delta H_i\Delta X_i$。第一和趋向 Itô 积分，第二和趋向 $[H,X]_t/2$，即得定义中的右端。
 
+## 一条有限网格上的恒等式
+
+对任意分割 $0=t_0<\cdots<t_n=T$，取相邻端点的算术平均作系数。恒有
+$$
+\sum_{j=0}^{n-1}\frac{B_{t_j}+B_{t_{j+1}}}{2}(B_{t_{j+1}}-B_{t_j})=\frac{B_T^2-B_0^2}{2}.
+$$
+每一项都是平方差的一半。换成左端点系数，恰好少了平方增量和的一半。
+
 ## 链式法则与漂移换算
 
 对 $f\in C^3(\mathbb R)$，$f'(X)$ 是连续半鞅，且
@@ -47,7 +56,7 @@ $$
 
 **注**：上述链式法则针对连续积分器。跳跃存在时，单加一半协变差一般不能恢复普通链式法则；应使用[含跳跃的 Itô 公式（Itô formula with jumps）](Jump-Ito-formula.md)或另行定义适合跳跃的积分。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

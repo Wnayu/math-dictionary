@@ -6,6 +6,7 @@ tags: [probability]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -23,6 +24,10 @@ $$
 \quad\text{几乎必然}.
 $$
 这里 $n$ 足够大，使分母中的重对数为正。定理只要求有限二阶矩，不额外要求三阶矩。
+
+## 固定阈值与反复越界
+
+令 $a_n=\sqrt{2\sigma^2n\log\log n}$，取 $0<\varepsilon<1$。沿几乎每条路径，$S_n>(1+\varepsilon)a_n$ 只发生有限多次，而 $S_n>(1-\varepsilon)a_n$ 发生无穷多次。后一事件在单个时刻的概率仍趋于零，这一点也可由 $\operatorname{Var}(S_n)=n\sigma^2$ 直接估计。
 
 ## Brownian 运动版本
 
@@ -46,7 +51,7 @@ $$
 
 **注**：公式中的 $\sigma^2$ 是有限方差。无限方差序列的类似定理需另行选择归一化，不能沿用本卡分母。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

@@ -9,12 +9,13 @@ tags:
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-测度唯一性定理说明，在合适的有限性条件下，只需知道一个生成集合族上的测度值，就能确定全部可测集的测度。
+测度唯一性定理说明，在合适的有限性条件下，只需知道一个生成集合族上的测度值，就能确定全部可测集的测度。[^3]
 
 ## 有限测度版本
 
@@ -32,6 +33,10 @@ verified: false
 
 **注**：这里需要生成族中的共同有限测度覆盖。不能把“两测度各自 $\sigma$-有限”单独当成这个条件的替代。
 
+## 有限覆盖必须来自哪里
+
+在 $\mathbb Q$ 上，计数测度和两倍计数测度自身都 $\sigma$-有限，也在全部有理端点半开区间上相同，却在单点上不同。缺少的是生成族内部的共同有限覆盖。具体构造见[Carathéodory 扩张定理（Carathéodory extension theorem）](Caratheodory-extension-theorem.md)。
+
 ## 区间测度与分布函数
 
 实直线上的两个[局部有限 Borel 测度（locally finite Borel measures）](Regularity-of-measures.md)，如果对每个有界半开区间 $(a,b]$ 取值相同，则它们相同。尤其 $\mu((a,b])=b-a$ 唯一确定 Borel 长度测度。对于概率测度，[累积分布函数（cumulative distribution function）](Law-of-a-random-variable.md) $F(x)=\mu(( -\infty,x])$ 唯一决定该测度。[^2]
@@ -44,10 +49,12 @@ verified: false
 
 [π–λ 定理（Pi-lambda theorem）](Pi-lambda-theorem.md) · [σ-有限测度（Sigma-finite measure）](Sigma-finite-measure.md) · [Carathéodory 扩张定理（Carathéodory extension theorem）](Caratheodory-extension-theorem.md)
 
-[测度论导航](../测度论导航.md)
+[分析学](../测度论导航.md)
 
 ## 参考文献
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，January 11, 2019，Theorems A.1.4–A.1.5。
 
 [^2]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Theorem 4.17(4)；Exercise 3.9。
+
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。Theorem 1.14 与习题 23，第 31–32 页（代数上的扩张唯一性）。

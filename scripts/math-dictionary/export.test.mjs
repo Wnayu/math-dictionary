@@ -117,3 +117,37 @@ test('refuses a poisoned previous manifest with an outside deletion path', async
   await assert.rejects(f.run(), /越界/)
   assert.equal(await fs.readFile(path.join(f.site, 'outside.md'), 'utf8'), 'keep outside')
 })
+
+test('retains private bibliography attribution in the vault and publishes only study-note titles and locators', async t => {
+  const f = await fixture(t)
+  const file = path.join(f.vault, '词条/A.md')
+  const source = note('甲（A）','两份资料。[^1][^2][^3]\n\n[^1]: Note Author，*Examples*，个人笔记，第 4 页。\n\n[^2]: Published Writer，*Reference Work*，第 52 页。\n\n[^3]: Note Author，*Exercises*，个人练习笔记，Problem 17。')
+  await fs.writeFile(file, source)
+  await f.run()
+  const published = await fs.readFile(path.join(f.site, 'content/词条/A.md'), 'utf8')
+  assert.ok(published.includes('[^1]: 个人笔记，*Examples*，第 4 页。'))
+  assert.ok(published.includes('[^2]: Published Writer，*Reference Work*，第 52 页。'))
+  assert.ok(published.includes('[^3]: 个人练习笔记，*Exercises*，Problem 17。'))
+  assert.ok(!published.includes('Note Author'))
+  assert.equal(await fs.readFile(file, 'utf8'), source)
+})
+
+test('calculates subject and topic counts in the export without changing the Obsidian home page', async t => {
+  const { vault, site, run } = await fixture(t)
+  const home = note('分类', '## [分析学](测度论导航.md) *80*\n\n- [集合](测度论导航.md#集合) *0*')
+  await fs.writeFile(path.join(vault, '首页.md'), home)
+  await fs.writeFile(path.join(vault, '测度论导航.md'), note('分析学', '## 集合\n\n- [甲](词条/A.md)'))
+  await run()
+  const output = await fs.readFile(path.join(site, 'content/index.md'), 'utf8')
+  assert.equal(output.match(/\*1\*/g)?.length, 2)
+  assert.equal(await fs.readFile(path.join(vault, '首页.md'), 'utf8'), home)
+  await fs.writeFile(path.join(vault, '统计学导航.md'), note('统计学', '## 其他\n\n- [甲](词条/A.md)'))
+  await assert.rejects(run, /重复出现/)
+})
+
+test('rejects a missing primary footnote even if all other footnotes resolve', async t => {
+  const { vault, run } = await fixture(t)
+  const text = note('甲', '正文。[^1]\n\n[^1]: 文献。').replace('verified: false', 'primaryReference: 2\nverified: false')
+  await fs.writeFile(path.join(vault, '词条/A.md'), text)
+  await assert.rejects(run, /primaryReference/)
+})

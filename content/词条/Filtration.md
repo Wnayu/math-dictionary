@@ -6,12 +6,13 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 3
 verified: false
 ---
 
 
 
-滤过用递增的事件信息描述观察如何随时间积累，是鞅、停时和随机积分的共同基础。[^1][^2]
+滤过用递增的事件信息描述观察如何随时间积累，是鞅、停时和随机积分的共同基础。[^3][^1][^2]
 
 ## 定义
 
@@ -22,6 +23,10 @@ $$
 \mathcal F_t^X=\sigma(X_s:0\le s\le t).
 $$
 它是使 $X$ 适应的最小滤过。这里 $\sigma(\cdot)$ 表示[生成的 σ-代数（Generated sigma-algebra）](Generated-sigma-algebra.md)。
+
+## 同一过程放进不同的滤过
+
+令 $\xi_i$ 为独立公平随机符号，$S_n=\sum_{j=1}^n\xi_j$。若 $\mathcal F_n=\sigma(\xi_1,\ldots,\xi_n)$，则 $\mathbb E[S_{n+1}\mid\mathcal F_n]=S_n$。若改成 $\mathcal G_n=\mathcal F_{n+1}$，同一条件均值变成 $S_{n+1}$。过程在两组信息下都适应，只有前一组保留其鞅性。
 
 ## 通常条件
 
@@ -39,10 +44,12 @@ $$
 
 离散时间的可预测序列要求 $H_n$ 对 $\mathcal F_{n-1}$ 可测，严格早于“适应”要求的 $\mathcal F_n$。连续时间还需使用[可预测过程与渐进可测过程（Predictable and progressively measurable processes）](Predictable-process.md)的乘积可测结构；仅适应不足以直接定义所有随机积分。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
 [^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Definitions 3.1、3.3；第42页。
 
-[^2]: Chen Wang，*Lecture Notes on Stochastic Processes*，个人笔记，Definition 2.1、Remark 2.4。
+[^2]: 个人笔记，*Lecture Notes on Stochastic Processes*，Definition 2.1、Remark 2.4。
+
+[^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§4.2，第 217 页，离散时间的滤过与适应性。

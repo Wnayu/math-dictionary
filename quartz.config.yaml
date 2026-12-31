@@ -3,7 +3,7 @@ configuration:
   pageTitle: 数学词典
   pageTitleSuffix: " · 数学词典"
   enableSPA: true
-  enablePopovers: true
+  enablePopovers: false
   analytics: null
   locale: zh-CN
   baseUrl: wnayu.github.io/math-dictionary
@@ -22,13 +22,13 @@ configuration:
       code: Consolas
     colors:
       lightMode:
-        light: "#faf9f5"
+        light: "#fcfbf7"
         lightgray: "#deded5"
         gray: "#7c8583"
         darkgray: "#303b3d"
         dark: "#172f36"
-        secondary: "#24536a"
-        tertiary: "#287763"
+        secondary: "#175b61"
+        tertiary: "#177569"
         highlight: "rgba(36, 83, 106, 0.055)"
         textHighlight: "#e6d99566"
       darkMode:
@@ -117,7 +117,7 @@ plugins:
       position: left
       priority: 10
   - source: "@quartz-community/search"
-    enabled: true
+    enabled: false
     options:
       enablePreview: true
     layout:
@@ -136,7 +136,7 @@ plugins:
       priority: 35
       group: reading-tools
   - source: "@quartz-community/explorer"
-    enabled: true
+    enabled: false
     options:
       title: 全部词条
       folderDefaultState: collapsed

@@ -1,3 +1,5 @@
+import TermSearch from "./quartz/components/TermSearch"
+import { catalog } from "./quartz/components/dictionaryCatalog"
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import { PageTypeDispatcher } from "./quartz/plugins/pageTypes/dispatcher"
 import DictionaryNavigation from "./quartz/components/DictionaryNavigation"
@@ -14,20 +16,28 @@ export const layout = await loadQuartzLayout()
 const navigation = DictionaryNavigation()
 const welcome = DictionaryWelcome()
 const left = layout.defaults.left ?? []
-left.splice(Math.max(0, left.length - 1), 0, navigation)
+left.splice(1,0,TermSearch())
+left.push(navigation)
 layout.defaults.left = left
 layout.defaults.beforeBody = [...(layout.defaults.beforeBody ?? []), welcome]
 
-// Index declared synonyms without inserting extra text into the displayed article.
-config.plugins.transformers.push({
-  name: "DictionarySearchAliases",
-  htmlPlugins() {
-    return [() => (_tree, file) => {
-      const aliases = file.data.frontmatter?.aliases
-      if (Array.isArray(aliases)) {
-        file.data.text = [file.data.text ?? "", ...aliases.map(String)].join(" ")
-      }
-    }]
+// Keep bilingual names and aliases separate from the article body for exact matches.
+config.plugins.emitters.push({
+  name: "DictionaryTerms",
+  async *emit(ctx, content) {
+    const terms = []
+    for (const [,file] of content) {
+      const slug = file.data.slug!
+      const item = catalog.get(slug)
+      if (!slug?.startsWith("词条/") || slug.endsWith("/index") || !file.data.frontmatter) continue
+      const aliases = file.data.frontmatter.aliases
+      terms.push({slug, title: file.data.frontmatter.title,
+        aliases: Array.isArray(aliases) ? aliases.map(String) : [],
+        subject: item?.name ?? "词条", topic: item?.topic ?? ""})
+    }
+    terms.sort((a,b) => a.slug.localeCompare(b.slug))
+    yield await write({ctx, slug: "static/dictionary-terms" as FullSlug,
+      ext: ".json", content: JSON.stringify(terms)})
   },
 })
 

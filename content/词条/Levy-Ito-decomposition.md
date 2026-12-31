@@ -6,6 +6,7 @@ tags: ["probability"]
 draft: false
 publish: true
 status: "needs-review"
+primaryReference: 1
 verified: false
 ---
 
@@ -32,13 +33,21 @@ $$
 > $$
 > 右侧随 $\varepsilon\downarrow0$ 趋零，因 $\nu$ 满足 Lévy 二阶小跳条件。故得到平方可积鞅极限及其 càdlàg 版本。大跳区域的强度有限，不需对跳幅加矩条件就能逐路径求有限和。给定三元组时将上述各项独立组合，计算其特征函数即得所需过程。对于一个已给定 Lévy 过程，证明其扣去跳跃项后的连续独立增量部分必为高斯，是分解定理的另一关键步骤；完整论证见 Applebaum 的 Theorem 2.4.16，本块不把这一识别步骤当作已证明。
 
+## 逐层补偿后怎样估计截断误差
+
+取[Lévy 测度（Lévy measure）](Levy-measure.md)中的离散例子 $\nu=\sum_{j\ge1}2^j\delta_{2^{-j}}$。用相互独立、速率为 $2^j$ 的泊松过程 $N_j$ 表示各层，保留跳幅至少为 $2^{-m}$ 的部分就得到
+$$
+M_t^{(m)}=\sum_{j=1}^m2^{-j}\bigl(N_j(t)-2^jt\bigr).
+$$
+每层扣去的均值都是 $t$，补偿后该层方差为 $t\,2^{-j}$。舍去各层的方差之和为 $t\sum_{j>m}2^{-j}=t\,2^{-m}$，所以阈值每减半一次，均方误差也减半。图中的有限层近似仍保留截断误差。
+
 ## 漂移不等于均值
 
 小跳补偿项均值为零，但大跳项可能没有一阶矩。因此 $b$ 总是三元组参数，却不总能写成 $EL_1$。若大跳一阶可积，则 $EL_t=t(b+\int_{|z|\ge1}z\nu(dz))$。
 
 **注**：只要求 $\int_{|z|<1}|z|^2\nu(dz)<\infty$，并不保证无补偿小跳和绝对收敛。是否可以去掉小跳补偿，见[Lévy 过程的路径变差（Path variation of Lévy processes）](Levy-path-variation.md)。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 

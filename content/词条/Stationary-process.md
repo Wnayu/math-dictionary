@@ -6,6 +6,7 @@ tags: [probability, stochastic-processes]
 draft: false
 publish: true
 status: needs-review
+primaryReference: 1
 verified: false
 ---
 
@@ -22,6 +23,10 @@ $$
 $$
 若每个变量有有限二阶矩，仅要求均值不随时间改变、协方差依赖时间差，则称弱平稳或二阶平稳（weakly stationary / second-order stationary）。严格平稳不保证矩存在；具有二阶矩的严格平稳过程必然弱平稳。高斯过程因均值与协方差决定有限维分布，弱平稳即推出严格平稳。
 
+## 二阶平稳不推出严格平稳
+
+让各 $X_n$ 相互独立，偶数位服从标准正态分布，奇数位取公平随机符号。各项均值为零、方差为一，不同位置协方差为零，所以二阶结构只依赖时差。但平移一步就改变了单点分布，严格平稳性失败。
+
 ## 移位表示与遍历性
 
 在序列路径空间上定义移位 $\theta(x_0,x_1,\ldots)=(x_1,x_2,\ldots)$。严格平稳的路径分布 $P$ 满足 $P\circ\theta^{-1}=P$，称 $\theta$ 保持测度（measure preserving）。不变 $\sigma$-代数为
@@ -36,7 +41,7 @@ $$
 
 平稳独立同分布序列是遍历的，因为不变事件可与任意有限初始段渐近分离，并用独立性及逼近得到其与自身独立。一般平稳过程的时间平均由[遍历定理（Ergodic theorem）](Ergodic-theorem.md)给出条件期望 $\mathbb E[X_0\mid\mathcal I]$。
 
-[概率论导航](../概率论导航.md)
+[概率论](../概率论导航.md)
 
 ## 参考文献
 
