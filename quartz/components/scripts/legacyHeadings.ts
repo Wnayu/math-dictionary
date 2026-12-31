@@ -544,5 +544,140 @@ export const previousHeadings: Record<string, Record<string, number>> = {
     "积分为何有意义": 2,
     "例": 3,
     "特征指数与生成元": 4
+  },
+  "词条/quadratic-variation": {
+    "一次计算看出极限和误差": 2,
+    "与有限变差的区别": 3
+  },
+  "词条/quadratic-covariation": {
+    "系数可以使协变差先增后减": 1,
+    "例": 2,
+    "与随机积分的关系": 3
+  },
+  "词条/predictable-quadratic-variation": {
+    "下一步的条件方差": 1,
+    "连续情形与跳跃情形": 2
+  },
+  "词条/semimartingale": {
+    "同一路径的漂移与噪声": 1,
+    "连续分解的唯一性": 2,
+    "典型过程与封闭性": 3
+  },
+  "词条/stochastic-integral": {
+    "由已知路径选择系数": 1,
+    "左端点与右端点": 3,
+    "停止与结合律": 4
+  },
+  "词条/ito-isometry": {
+    "陈述": 0,
+    "从时间权重得到方差": 1,
+    "交叉等距与条件": 2,
+    "例": 3
+  },
+  "词条/compensated-poisson-integral": {
+    "在一个标记集合上直接补偿": 1,
+    "等距与鞅性质": 2,
+    "局部积分与有限截断": 3,
+    "为什么必须取跳前值": 4
+  },
+  "词条/ito-formula": {
+    "陈述": 0,
+    "从指数函数读出漂移": 1,
+    "brownian-运动的例子": 2
+  },
+  "词条/jump-ito-formula": {
+    "lévy-型过程的公式": 0,
+    "指数函数在一次跳跃上的余项": 1,
+    "补偿项的展开": 2,
+    "poisson-平方的例": 3
+  },
+  "词条/stochastic-integration-by-parts": {
+    "陈述": 0,
+    "与普通分部积分的关系": 1,
+    "带跳跃的版本": 2,
+    "同一时刻的两个跳跃": 3
+  },
+  "词条/stratonovich-integral": {
+    "一条有限网格上的恒等式": 1,
+    "链式法则与漂移换算": 2
+  },
+  "词条/stochastic-exponential": {
+    "为何要减去一半的二次变差": 1,
+    "真鞅条件": 2
+  },
+  "词条/novikov-condition": {
+    "陈述": 0,
+    "例": 1,
+    "条件不满足时仍可能是真鞅": 2
+  },
+  "词条/girsanov-theorem": {
+    "陈述": 0,
+    "用正态密度核对符号": 1,
+    "漂移的符号与适用时间": 2
+  },
+  "词条/burkholder-davis-gundy-inequalities": {
+    "陈述": 0,
+    "布朗运动最大值的尺度": 1,
+    "随机积分估计": 4
+  },
+  "词条/local-time": {
+    "停留时间与二次变差": 1,
+    "增长的位置": 3
+  },
+  "词条/tanaka-formula": {
+    "陈述": 0,
+    "布朗局部时的均值": 2
+  },
+  "词条/occupation-density-formula": {
+    "陈述": 0,
+    "用总量检验归一化": 1,
+    "单点与邻域": 2
+  },
+  "词条/gronwall-inequality": {
+    "等号给出的增长率": 1,
+    "sde-唯一性中的用法": 2,
+    "picard-迭代中的阶乘界": 3
+  },
+  "词条/stochastic-differential-equation": {
+    "用条件矩读出两个系数": 1,
+    "解的不同含义": 3,
+    "例": 4
+  },
+  "词条/strong-and-weak-solutions": {
+    "同一个解能否由指定噪声造出": 1,
+    "弱唯一而路径不唯一的例子": 2
+  },
+  "词条/existence-and-uniqueness-of-sdes": {
+    "陈述": 0,
+    "非-lipschitz-系数引起的等待": 1,
+    "局部-lipschitz-与爆炸": 2
+  },
+  "词条/yamada-watanabe-theorem": {
+    "一个可以逐项检查的模型": 1,
+    "证明的组织": 2,
+    "两个假设各自的作用": 3
+  },
+  "词条/levy-driven-sde": {
+    "定义": 0,
+    "跳跃前值决定每次放大的倍数": 1,
+    "全局-lipschitz-的存在唯一性": 2,
+    "大跳的交错构造": 3
+  },
+  "词条/ornstein-uhlenbeck-process": {
+    "记忆衰减需要多久": 1,
+    "分布与平稳初值": 2
+  },
+  "词条/geometric-brownian-motion": {
+    "均值与中位数": 1,
+    "矩与独立比值": 2
+  },
+  "词条/feynman-kac-formula": {
+    "陈述": 0,
+    "一个可以代回方程的解": 2
+  },
+  "词条/dirichlet-problem": {
+    "定义": 0,
+    "区间上的退出概率": 1,
+    "边界正则性与存在性": 2
   }
 }

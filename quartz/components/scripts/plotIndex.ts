@@ -38,15 +38,15 @@ export const illustrations: Record<string, { heading: string; title: string }> =
   },
   "quadratic-variation": {
     "heading": "Brownian 运动的二次变差",
-    "title": "细分下的平方增量和"
+    "title": "Brownian 运动的平方增量和"
   },
   "stochastic-integral": {
-    "heading": "左端点与右端点",
+    "heading": "左端点和与右端点和",
     "title": "左端点和与右端点和"
   },
   "ito-formula": {
-    "heading": "Brownian 运动的例子",
-    "title": "平方函数的二阶修正"
+    "heading": "Brownian 运动的平方与指数鞅",
+    "title": "Itô 公式中的二次变差项"
   },
   "cantor-set": {
     "heading": "构造",

@@ -18,30 +18,39 @@ verified: false
 
 
 
-可预测二次变差描述鞅平方的可预测补偿。在连续鞅情形，它等于路径二次变差；带跳跃时必须区分这两个对象。
+可预测二次变差（predictable quadratic variation）是局部平方可积鞅的平方的可预测补偿过程。连续局部鞅的可预测二次变差与其二次变差相同。对有跳跃的鞅，这两个过程可以不同。[^3]
 
 ## 定义
 
-设 $M_0=0$，$M$ 是满足通常条件的滤过下的右连续有左极限、局部平方可积[局部鞅（local martingale）](Local-martingale.md)。局部平方可积是指存在局部化停时，使停止过程在每个有限时刻平方可积。$\langle M\rangle$ 是唯一的从零出发、可预测、右连续递增过程，使
+设滤过满足通常条件，$M$ 是从 $0$ 出发、右连续有左极限的实值[局部鞅（Local martingale）](Local-martingale.md)。假设 $M$ 局部平方可积，即存在停时序列 $\tau_n\uparrow\infty$ 几乎必然，使每个 $M^{\tau_n}=(M_{t\wedge\tau_n})_{t\ge0}$ 都是平方可积鞅。则存在唯一的从零出发、可预测、右连续的递增过程 $\langle M\rangle$，使
 $$
 M_t^2-\langle M\rangle_t
 $$
-成为局部鞅；称为可预测二次变差或尖括号过程（angle-bracket process）。存在性来自鞅平方的 [Doob–Meyer 分解（Doob–Meyer decomposition）](Doob-Meyer-decomposition.md)，即把满足 D 类条件的下鞅分成鞅与可预测递增部分，再作局部化。[^1]
+是局部鞅。称 $\langle M\rangle$ 为 $M$ 的**可预测二次变差**。Applebaum 用记号 $\langle M,M\rangle$，称其为 Meyer’s angle-bracket process（Meyer 尖括号过程）。[^1][^3]
 
-这里[可预测（predictable）](Predictable-process.md)是定义的一部分。仅要求适应和递增不能在带跳跃情形替代它。交叉尖括号由极化定义：
+这里的[可预测性（predictability）](Predictable-process.md)不可省去。对两个这样的鞅 $M,N$，**可预测协变差**（predictable covariation）是使 $MN-\langle M,N\rangle$ 为局部鞅的、从零出发的可预测局部可积变差过程，由极化给出[^3]
 $$
 \langle M,N\rangle=\tfrac14\bigl(\langle M+N\rangle-\langle M-N\rangle\bigr).
 $$
 
-## 下一步的条件方差
+> [!proof]- 存在性与唯一性
+> 取 $\sigma_n=n\wedge\tau_n$。停止鞅 $M^{\sigma_n}$ 满足 $M_{t\wedge\sigma_n}=E[M_{\sigma_n}\mid\mathcal F_t]$，其中 $M_{\sigma_n}$ 平方可积。由条件 Jensen 不等式，其平方在各停时的取值由 $E[M_{\sigma_n}^2\mid\mathcal F_{\tau\wedge\sigma_n}]$ 控制，因而属于 D 类。应用 [Doob–Meyer 分解（Doob–Meyer decomposition）](Doob-Meyer-decomposition.md)得到从零出发的可预测递增过程 $A^{(n)}$。由分解的唯一性，$m\ge n$ 时 $(A^{(m)})^{\sigma_n}=A^{(n)}$。令 $n\to\infty$ 得到 $\langle M\rangle$。若有两个这样的过程，它们的差是从零出发的可预测有限变差局部鞅。可预测局部鞅连续，故由连续有限变差局部鞅为常数可知差为零。[^2][^3]
 
-设 $\varepsilon_k$ 为独立公平符号，$a_k$ 为有界且在第 $k-1$ 步已知的量。相对于自然滤过，$M_n=\sum_{k=1}^n a_k\varepsilon_k$ 满足 $\mathbb E[M_n^2-M_{n-1}^2\mid\mathcal F_{n-1}]=a_n^2$，故 $\langle M\rangle_n=\sum_{k=1}^n a_k^2$。在这一离散模型中，补偿量逐步可见。
+## 离散时间的条件方差公式
 
-## 连续情形与跳跃情形
+对从零出发的离散时间平方可积鞅，设 $\Delta M_k=M_k-M_{k-1}$。展开 $M_k^2$ 并取条件期望，可得[^3]
+$$
+\langle M\rangle_n
+=\sum_{k=1}^n E[(\Delta M_k)^2\mid\mathcal F_{k-1}]
+=\sum_{k=1}^n\operatorname{Var}(\Delta M_k\mid\mathcal F_{k-1}).
+$$
+例如，令 $\varepsilon_k$ 相互独立，分别以概率 $1/2$ 取 $\pm1$，$\mathcal F_k=\sigma(\varepsilon_1,\dots,\varepsilon_k)$，$\mathcal F_0$ 为平凡 $\sigma$-代数。若 $a_k$ 有界且 $\mathcal F_{k-1}$ 可测，取 $M_n=\sum_{k=1}^n a_k\varepsilon_k$，则 $\langle M\rangle_n=\sum_{k=1}^n a_k^2$。
+
+## 连续局部鞅与补偿 Poisson 过程
 
 连续局部鞅 $M$ 的 $[M]$ 连续适应，因而可预测，所以 $\langle M\rangle=[M]$。这解释了 Le Gall 在连续理论中用 $\langle M,M\rangle$ 表示[二次变差（quadratic variation）](Quadratic-variation.md)的约定。[^2]
 
-若 $N$ 是强度 $\lambda$ 的 [Poisson 过程（Poisson process）](Poisson-process.md)，$M_t=N_t-\lambda t$，则
+若 $N$ 是强度 $\lambda$ 的 [Poisson 过程（Poisson process）](Poisson-process.md)，相对于其增广自然滤过取 $M_t=N_t-\lambda t$，则
 $$
 [M]_t=N_t,\qquad \langle M\rangle_t=\lambda t.
 $$
@@ -49,12 +58,14 @@ $$
 > [!proof]- 证明：补偿 Poisson 过程
 > $M$ 只在 $N$ 的跳点跳跃，每次跳幅为 $1$，连续漂移没有二次变差，故 $[M]_t=N_t$。对 $s<t$，独立增量给出 $E[M_t-M_s\mid\mathcal F_s]=0$ 和 $E[(M_t-M_s)^2\mid\mathcal F_s]=\lambda(t-s)$。展开平方后得到 $E[M_t^2-\lambda t\mid\mathcal F_s]=M_s^2-\lambda s$。由于 $\lambda t$ 可预测，定义与唯一性给出尖括号公式。
 
-**注**：过程 $[M]-\langle M\rangle$ 可以是具有有限变差路径的非零局部鞅；“有限变差局部鞅必为常数”需要连续性，不能直接套用于这里。
+因此 $[M]-\langle M\rangle=N_t-\lambda t$ 是局部鞅。当 $\lambda>0$ 时，它并非恒定过程，且在每个紧区间上有有限变差。这说明“连续有限变差局部鞅是常数”中的连续性不能直接删除。
 
 [概率论](../概率论导航.md)
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第2版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，Theorem 2.2.3；第94页；Exercise 2.1.4。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，第 85 页，Exercise 2.1.4。第 93–94 页，Theorem 2.2.3（Doob–Meyer 1）及随后的 Meyer’s angle-bracket process。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Theorem 4.9。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 78–79 页，Theorems 4.8–4.9（连续情形）。
+
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 230 页（离散公式）。第 418 页，Proposition 22.16。第 434 页，Proposition 23.1 及其前的定义。第 438 页，Theorem 23.6(vii)。

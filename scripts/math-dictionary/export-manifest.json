@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "pages": 298,
   "articles": 287,
-  "mathExpressions": 14247,
+  "mathExpressions": 14787,
   "files": [
     {
       "destination": "二级标题清单.md",
-      "sha256": "a6cbc32acfbbf496e719bbcb9ef35af9419fcc7cc6c10842a688f988a67a4fa1",
+      "sha256": "82632c2fbe01d24d9dab27a295d4f288a4fb735b52ba275e9e31e3b880d0b8e0",
       "source": "二级标题清单.md",
-      "sourceSha256": "d645991b62d499363b8be5915eeaca952286c1fa57fd60a5634eb626c2685373"
+      "sourceSha256": "0682b00dae5896b9dd650a626107cabe5944efeb81f93549b4a792805cc800e8"
     },
     {
       "destination": "图解索引.md",
-      "sha256": "7b12d2d2933a5212593c667f8c75f3a55aacde674810af2fe4685e04bfc1063b",
+      "sha256": "b07f14c3acf8b0ac776ebd2164e2e6d97891948767b85f979933dbb312397179",
       "source": "图解索引.md",
-      "sourceSha256": "77c73c1cc939a7fcb8123247c48c1859ebe154d56b0fa6bece9f3a475d0c21a4"
+      "sourceSha256": "42fbbf68f9c9ce3216aa1c3a897faaf74cb0ba565545456c51fa318a9ffbca6f"
     },
     {
       "destination": "概率论导航.md",
@@ -186,9 +186,9 @@
     },
     {
       "destination": "词条/Burkholder-Davis-Gundy-inequalities.md",
-      "sha256": "300f0352e072f9fdacda83063f2f08752665d32ab86abe9a82cf337771fc3bf1",
+      "sha256": "1fa94614e15ce2d68cc9cacf84d2d44b8088d18e1b3d4619026bc760875db6e4",
       "source": "词条/Burkholder-Davis-Gundy-inequalities.md",
-      "sourceSha256": "ee358c94451d9440b42e1a78e687fe88594b1640fd93901246d0dc4b90f7c128"
+      "sourceSha256": "d29035888a16d8baf984bf727a3336745ffd1c4dd849620086047cc2fef706df"
     },
     {
       "destination": "词条/Cameron-Martin-theorem.md",
@@ -264,9 +264,9 @@
     },
     {
       "destination": "词条/Compensated-Poisson-integral.md",
-      "sha256": "d4e8ccbf5b658ec8e06b772b2fb453b0904f233ebba81a095091ad735f26e89e",
+      "sha256": "b8ec15df7428570d8d82d9cf00efce3f6106f9b5042605bae81c9f441ee26584",
       "source": "词条/Compensated-Poisson-integral.md",
-      "sourceSha256": "54eb1debe7715f63e789d8666825b0c7b2bfce6b9064e197146a395468f530f2"
+      "sourceSha256": "c230d0f8e3262c98ef786a99a688e145c133491eefaf564f0ac7d2c8df74dd53"
     },
     {
       "destination": "词条/Complete-measure.md",
@@ -444,9 +444,9 @@
     },
     {
       "destination": "词条/Dirichlet-problem.md",
-      "sha256": "541c04959518c605464db0bd6647a7f4e094333701072a1160e5a4d5a974085c",
+      "sha256": "a21f55ae51a05ba98fb951b33994e312c0d8e664bca9e4bb23725994017b23ea",
       "source": "词条/Dirichlet-problem.md",
-      "sourceSha256": "3ac8c31a2c55d910d3a78c91f16e0e53e570749fb8ea6bd9cb21707ae332be45"
+      "sourceSha256": "242fbdd6391ba2b1afe180f4a58b681a2fc2933ebfd73c07d3fe5f28d8a2e6ac"
     },
     {
       "destination": "词条/Discrete-continuous-decomposition.md",
@@ -534,9 +534,9 @@
     },
     {
       "destination": "词条/Existence-and-uniqueness-of-SDEs.md",
-      "sha256": "1d58da3458ff4b01d22c56611dee632f84c8f32c4247fef6c38ef76e1a6c1878",
+      "sha256": "69adf0ff5e45e73fdcde0c62334e08da9b613778b93aaa4da7be4e141068e1f8",
       "source": "词条/Existence-and-uniqueness-of-SDEs.md",
-      "sourceSha256": "0f2dd138f380f3958a9e4a50ab52a9724b83cd32ebc83012ab76c04599623559"
+      "sourceSha256": "65cb841d84264a73be4e7587c4b5c70657362ef2c6274e2671fd54542f19a1ce"
     },
     {
       "destination": "词条/Expectation.md",
@@ -570,9 +570,9 @@
     },
     {
       "destination": "词条/Feynman-Kac-formula.md",
-      "sha256": "98c0960633193464a9fff9c7cecdfedf1839546387842eb4e51e409ed9042312",
+      "sha256": "ee2d1f64eab909598640cf115c7c7732bf58b446e81247fa718770201ff6950c",
       "source": "词条/Feynman-Kac-formula.md",
-      "sourceSha256": "d462786bf21f7a577c347b482a4ab604d6f5904384dd6318d8bb256799521d39"
+      "sourceSha256": "060b6a2040ef558e8dfcd2473c9821de715021ff8dab0d71748675967d123fe2"
     },
     {
       "destination": "词条/Filtration.md",
@@ -624,21 +624,21 @@
     },
     {
       "destination": "词条/Geometric-Brownian-motion.md",
-      "sha256": "b76a3129570bbc6ca0cd5d9b6bbdbac76697b93b7f8aa711d53e623ba41e6a96",
+      "sha256": "451dee5fd53d230819892dc4c5f8026a48396684323e16206e5bdc96f7912feb",
       "source": "词条/Geometric-Brownian-motion.md",
-      "sourceSha256": "0f237d4965285c6da9c7a43750cfafe5fdc0ab3500820d791782c71dfc5e043b"
+      "sourceSha256": "6b8f80de8c97d1476d1f06a6ee6f1681fe0f8054ee4dfa0df3e09f777bc21cb2"
     },
     {
       "destination": "词条/Girsanov-theorem.md",
-      "sha256": "a966f41c1de548628253cdee7635b5d5107b9f15aab95edda9017bbb0b11e94a",
+      "sha256": "ef8aa3661612c121e4f7bf69cfcfd74b94cdc85309e1fd1a5fb5703de7759b24",
       "source": "词条/Girsanov-theorem.md",
-      "sourceSha256": "1db6f1c13e347ca07a44a4708ab2bbfc3e6ad6c33c3cdb305ebab801e823356c"
+      "sourceSha256": "091fe4fd386993c54605e12e3b116910240f3ac6910543ba83e9b737ea4bec85"
     },
     {
       "destination": "词条/Gronwall-inequality.md",
-      "sha256": "b0945051df8fa472d42295113f735fd343c497fd355c29327b2784bb8cd3bee0",
+      "sha256": "7a75c36a2b096679d58552ed77cfec2387bc778e2402da6b611ef6ab325704df",
       "source": "词条/Gronwall-inequality.md",
-      "sourceSha256": "c5fbb1bb35f736b8ac68c2d895840e8caf69acbd71e8cdd453bc55509112d0df"
+      "sourceSha256": "3df9eeed3ee155d0baf1d7ada0db4363f28dfc51d76942fe1bc00feb912c3730"
     },
     {
       "destination": "词条/Hahn-decomposition-theorem.md",
@@ -714,15 +714,15 @@
     },
     {
       "destination": "词条/Ito-formula.md",
-      "sha256": "76f86b127f0112fd91546a20b14a000e2bf0c3db0317c73613e47c10300fc0fb",
+      "sha256": "c86a63f95cafe85590db9adfa87c31bb640f4941ab6057eaafbd4d4eca4b3461",
       "source": "词条/Ito-formula.md",
-      "sourceSha256": "ea302e49ea52e3d3e186c659871c1752f19da88ee04ef3819277ac9dfa626b3a"
+      "sourceSha256": "adfbf1ccf19a9b11c1dabd6055dc3f6d1198c685d762b6c3ee84fd487729389c"
     },
     {
       "destination": "词条/Ito-isometry.md",
-      "sha256": "3b4b1188fd87249a4e4506de6223d6717356f83c48ac8e593c9081f28f5b022f",
+      "sha256": "bcafd1e256d31d01346a2fa8d5508bf685a1340b1c910ce5bad15aefdd7e4cd7",
       "source": "词条/Ito-isometry.md",
-      "sourceSha256": "12161fb885c680f73a0079c26860367f643980bf3379c82584369e51620fdac8"
+      "sourceSha256": "d873d48bf1a504fccd5de36cb879978fe489865b97c5e026cb97e8c27261e9f8"
     },
     {
       "destination": "词条/Jensen-inequality.md",
@@ -738,9 +738,9 @@
     },
     {
       "destination": "词条/Jump-Ito-formula.md",
-      "sha256": "63bb2bf0541bac2c1f7aae052e226c540419c9026e57798bfb757c289d877eed",
+      "sha256": "68d85a2e428b182783dd1755099072e78a31546716d9e5e04b47a561e1399f9b",
       "source": "词条/Jump-Ito-formula.md",
-      "sourceSha256": "5db36b99e5c0bdec47443206d6576d7726d0ebd3f57bc1970ec40f537e5e59b7"
+      "sourceSha256": "ad230cec5a659b34df8f0f301e13fbc4899c7fbfb1a17cf04996cc37156faba2"
     },
     {
       "destination": "词条/Kernel-density-estimator.md",
@@ -870,9 +870,9 @@
     },
     {
       "destination": "词条/Levy-driven-SDE.md",
-      "sha256": "e0bf1378c9e7c73afcd57e114fd1ac6da91d8c844358e263656f4a26db34c1a5",
+      "sha256": "969a817a8c1fe0023954d5314b9c6eb9e170bbbb445d672f05d63d8332db0dc1",
       "source": "词条/Levy-driven-SDE.md",
-      "sourceSha256": "02fc48ff8ed3ff213573dca37a693fdc36de869bcbcaf91a986b5702a0bf4963"
+      "sourceSha256": "17e7fe9e6fab28764305cd01bedeafcae2ea8ac5a2d415beaa630692fe2ad36f"
     },
     {
       "destination": "词条/Levy-generator.md",
@@ -930,9 +930,9 @@
     },
     {
       "destination": "词条/Local-time.md",
-      "sha256": "13b9191cbdb521974c1b68a094e841580e204a91696b27a42e2edb408234542f",
+      "sha256": "30441c56cf495746c717001621d3b5ca98d7dce79c94308b451822751d2bdf0d",
       "source": "词条/Local-time.md",
-      "sourceSha256": "afb040bad6f86d44e945f36827323c099bd4e2d36ced211add811f9707541f22"
+      "sourceSha256": "7a8e08314d762084d3690a58d66872d5c0f29ebd20e9ff7112f6679d02b22dbe"
     },
     {
       "destination": "词条/Lp-completeness.md",
@@ -1134,9 +1134,9 @@
     },
     {
       "destination": "词条/Novikov-condition.md",
-      "sha256": "0fbb14673350af5a26b71a07bebec2b40b5e38b27176121e060f9a5bea08e170",
+      "sha256": "c4501ece336e11660cbe5566149154d1b1b0b67dcb281b6a410e7a331a65bb4c",
       "source": "词条/Novikov-condition.md",
-      "sourceSha256": "f644d651cd0178453b48d739db14cd961536b2ee7cc9e4ba603c3cbc4e883147"
+      "sourceSha256": "de66dd223b2a41236a653201c596b4b5e87d9137883e2e9be3810a897fb5e3d0"
     },
     {
       "destination": "词条/Null-set.md",
@@ -1146,9 +1146,9 @@
     },
     {
       "destination": "词条/Occupation-density-formula.md",
-      "sha256": "bb550322baac6cc79a4d9d79e57fa03dcc3bb63c131aca130aaf16421ce7a515",
+      "sha256": "6095ea1494e6440693cae3e4f1ffbc985fa01b7d29e91655bf362a35989a1b8f",
       "source": "词条/Occupation-density-formula.md",
-      "sourceSha256": "7dcfb3e1f98976272de3783310742a6f137c673c15395e3c7c87a41acba3005e"
+      "sourceSha256": "1af88e37efd0a0aa8a25f2d20b3e50361b8aaa2f98570c0847387fd5b5c8f4c3"
     },
     {
       "destination": "词条/Optional-stopping-theorem.md",
@@ -1164,9 +1164,9 @@
     },
     {
       "destination": "词条/Ornstein-Uhlenbeck-process.md",
-      "sha256": "fb2c8d3369db764451757cb138b5fcc424c227151c4ec6f799dda01cd6ac82e1",
+      "sha256": "a8a013af3a0c1efe4a632e65c14c37668d303dd6bcf62bb19aad2ef4c047911c",
       "source": "词条/Ornstein-Uhlenbeck-process.md",
-      "sourceSha256": "af41817adb5b79d9f3883576792f046179def899611e70110a22691deb14b923"
+      "sourceSha256": "ff280f358d76a3ac86d40a75ff4ad50c507eb977a26507fd7daae80fa31389bf"
     },
     {
       "destination": "词条/Outer-measure.md",
@@ -1260,9 +1260,9 @@
     },
     {
       "destination": "词条/Predictable-quadratic-variation.md",
-      "sha256": "9f0589fc1f3b08d7529b28011042544447c074e4baeac4cdb1aa578d7e0e0e73",
+      "sha256": "0355e83659e0d06dead53081e31f98e3fade054b8d74345878a24ac6b6f672bd",
       "source": "词条/Predictable-quadratic-variation.md",
-      "sourceSha256": "ac2c5650369c0ff45f4f5711cdd04333640967e15dc4622e8c5b249632a05a54"
+      "sourceSha256": "3736506c5fd52c63668162bc3a9be9e10d5d064ba29ffda38e39422d4fa4da37"
     },
     {
       "destination": "词条/Premeasure.md",
@@ -1320,15 +1320,15 @@
     },
     {
       "destination": "词条/Quadratic-covariation.md",
-      "sha256": "37280d3302cfb5837e7a221dd6c0b99f55146925b27059ea22a99aabd929f2fa",
+      "sha256": "4971a4ae37316c9850b0ef42152108eb849eb5ed53cac39fb6d8cf6d690caaee",
       "source": "词条/Quadratic-covariation.md",
-      "sourceSha256": "cc1147caaa2667ab6d30b4091f16141d109bb526a300bb79a31e5459bd1285a7"
+      "sourceSha256": "cd0b26eb4b0631d7a83e6e9207ad992f9ca5cb97903577b7cde27961365808ed"
     },
     {
       "destination": "词条/Quadratic-variation.md",
-      "sha256": "3c6159f30948928795864293f92ca1c4e292c6e74f1c7c1dc4f3faf5cab82640",
+      "sha256": "5947c4c9c33ab2ae394ee30dca5372204f276faee5e0904f4c66e015e13b0fe2",
       "source": "词条/Quadratic-variation.md",
-      "sourceSha256": "53c105f9009e5adae3b9b7cdb6a9c0f7f39df305f9b22fca49df99dd4a9b0724"
+      "sourceSha256": "4699106726499af1c0bcdae80bdbcfccc2ed2a5eebd8295990ebafe387b92d98"
     },
     {
       "destination": "词条/Radon-Nikodym-derivative.md",
@@ -1452,9 +1452,9 @@
     },
     {
       "destination": "词条/Semimartingale.md",
-      "sha256": "4009d870c7064a4f19905dfa79ae9a648200e659f85adf9c0dec2953b3fd3857",
+      "sha256": "155e57a5c10b8ab9667c9019f1ce3296633625a297bced803d05f0bea65bfc4b",
       "source": "词条/Semimartingale.md",
-      "sourceSha256": "fc49be3f67920d4ddd69b1be83c9ce850f666456c92190771582c116a400b8e3"
+      "sourceSha256": "928453c732eddae8c4e2d3745ce4082f18751e5ef1474e8af9a1e889a12a2274"
     },
     {
       "destination": "词条/Set-algebra.md",
@@ -1572,27 +1572,27 @@
     },
     {
       "destination": "词条/Stochastic-differential-equation.md",
-      "sha256": "3a05972d4edcdba0d137be09f26f176e1086f044b5a51f6c53cfc83727b723de",
+      "sha256": "ac007718426ec7f0adb35bfad73dbd09f2fc275b3e395d6295298e444921632a",
       "source": "词条/Stochastic-differential-equation.md",
-      "sourceSha256": "100a83cb96c31ff5b44d1cb46d79354fe2e8a622cdc3831366800d6daa3e88a5"
+      "sourceSha256": "e9307266f7b660650ec76c2208e19414b4462fd20124adc41c81277c1453798a"
     },
     {
       "destination": "词条/Stochastic-exponential.md",
-      "sha256": "50cc2d0ff3d2d4de6deb2c6da4706623c9e83edd408ebe74caa0ac7fa62963d9",
+      "sha256": "fcd35856845acdf68b3651f24125f9daa5619ad7aaf0853e82bddacbd5222a73",
       "source": "词条/Stochastic-exponential.md",
-      "sourceSha256": "f95589f697ec8dbb679f95ae0fededeb7f973a7bdbc5c0dacd61aa7d84596593"
+      "sourceSha256": "001b3814d0dfd07407e939e9705586ece72e29f2dbaab0fc07a1e016e27bd291"
     },
     {
       "destination": "词条/Stochastic-integral.md",
-      "sha256": "9ed6c4a707102c4e34d9815bd887991578ff3c646206c887efc00b5503d7e039",
+      "sha256": "4209f6fe9cde030291192f39c53dcb190218c4808d89c35da61573d105811b78",
       "source": "词条/Stochastic-integral.md",
-      "sourceSha256": "12bb755451af5f726ec6306526e4177f103ffc687cf2d3c3c6be0ba14ed17178"
+      "sourceSha256": "759ea83d9db7026aa50da9b04293aaa51fa80e1b25a982389884c5951f942bce"
     },
     {
       "destination": "词条/Stochastic-integration-by-parts.md",
-      "sha256": "c21e6a35170ed4ae01e9a2e5bcbb5c4b2f6defbe0add40a7dd29463aaad5ab0e",
+      "sha256": "fd201ad0b80870fd89903f7a574fe8e7f36b7488a0f4a8df5798628e1e7ca719",
       "source": "词条/Stochastic-integration-by-parts.md",
-      "sourceSha256": "2041ee185a7452a186418bd03f6ef67cb6464caa75b1dc3c800cd0e92724d15e"
+      "sourceSha256": "bd7fad9809833725f5e5baa4ed0975121d7a486828efa71f930b343b6d424125"
     },
     {
       "destination": "词条/Stochastic-process.md",
@@ -1608,9 +1608,9 @@
     },
     {
       "destination": "词条/Stratonovich-integral.md",
-      "sha256": "b06b6ddf9859899e0ca343ff34f88abe7eab9213cc16fd4fe60f9bb489c8e192",
+      "sha256": "f9b6c726f1d8e8e9dea2254a8442fac852abe57c9c3b92868edff4eacd0a2dfe",
       "source": "词条/Stratonovich-integral.md",
-      "sourceSha256": "5f091d6986fee7faf398164daaae5ccbf3dc2a351cf7175d3b9e93aa7ac84c79"
+      "sourceSha256": "5f5bca7a01db06e044c3fd7b41dc8a2c94fe26dffca4e25b58dc17c72569f0fe"
     },
     {
       "destination": "词条/Strong-Markov-property.md",
@@ -1620,9 +1620,9 @@
     },
     {
       "destination": "词条/Strong-and-weak-solutions.md",
-      "sha256": "6d8d5114b4103b3d3ec59e218579c5c9f78973de29b50261a45bbf92b78afd12",
+      "sha256": "8545c1f0824a0474952420a576d0459e2dd931eb3fbad391d2ecfe69ae3e1874",
       "source": "词条/Strong-and-weak-solutions.md",
-      "sourceSha256": "3767fe29df91c597271c532afa77e64850ab365ea7a80c54dcf204630b078412"
+      "sourceSha256": "56bc1888c10ab75a2bdd89997ac147db6094ff2ee6087f617dab12cf8d627301"
     },
     {
       "destination": "词条/Strong-law-of-large-numbers.md",
@@ -1668,9 +1668,9 @@
     },
     {
       "destination": "词条/Tanaka-formula.md",
-      "sha256": "bfa0d1907ffbb556e0628e92bf8d52f8f29e0d04e656959f458ea33ddb7fa522",
+      "sha256": "6aec0f53008154f6573e693b5f6c2b81880b0965d7e0e3b6baa716ea2d8a327c",
       "source": "词条/Tanaka-formula.md",
-      "sourceSha256": "470a575a6eb13587f48764a39db2d0498a0bfedc9cdea3c72a4fd40641c96a7d"
+      "sourceSha256": "21212b2fda54ab95e780e06ea14f9ae3f8cff7cdfcf81c8d41c5861660f7e4ff"
     },
     {
       "destination": "词条/Tightness.md",
@@ -1770,9 +1770,9 @@
     },
     {
       "destination": "词条/Yamada-Watanabe-theorem.md",
-      "sha256": "a756636f536f8db194fa7b8be65eb5e0ee140348292732ca0244bfb28d5bd856",
+      "sha256": "4c71efa3e5018b67660fc877cf838609beb61cce053b5b6f65964a5d5826636e",
       "source": "词条/Yamada-Watanabe-theorem.md",
-      "sourceSha256": "11f13a36549a1dfeccba61ec0eeb47334ec7760a9acd8f89e5fd0356a4ee2c76"
+      "sourceSha256": "ffd678415b6d666e8f642f0704bd5ae1d687a05fa3844aa45e3a44c9ef91510b"
     },
     {
       "destination": "词条/Zero-one-laws.md",
@@ -1782,9 +1782,9 @@
     },
     {
       "destination": "词条索引.md",
-      "sha256": "443d68c6465dc6969e2ad801e590d44d89082cf9af64d31ac9bb6ee8c028930a",
+      "sha256": "61592625316dd8626a089eefdabbe6a1c0ffbf4f41fc4a06632e71985e2fe72d",
       "source": "词条索引.md",
-      "sourceSha256": "99f9131e29382797eb0a47ee72c9385f050fcc010a738fccb52bd744606b71fc"
+      "sourceSha256": "4e86465d76318c4e38dc88e9cb5effabea51780b06ff59429c3c772d71458f44"
     },
     {
       "destination": "index.md",

@@ -16,29 +16,37 @@ verified: false
 
 
 
-Yamada–Watanabe 定理把弱解的存在与路径唯一性结合起来，从而得到强解和依分布唯一性。它允许把“先构造某个概率空间上的解”与“在同一噪声下比较解”分开处理。
+**Yamada–Watanabe 定理**由弱解的存在性和路径唯一性推出强解的存在性与依分布唯一性。[^1][^2]
 
 ## 陈述
 
-对有限维 Brownian 驱动的 [Itô SDE（Itô stochastic differential equation）](Stochastic-differential-equation.md)，在通常的 Borel 可测系数框架下，固定初值 $x$。若弱解存在，并且路径唯一性成立，则依分布唯一性成立；对任意给定的 Brownian 运动，存在适应其完备自然滤过的强解。解的含义与可积要求按[强解与弱解（Strong and weak solutions）](Strong-and-weak-solutions.md)及 SDE 定义理解。[^1]
+考虑由有限维 [Brownian 运动（Brownian motion）](Brownian-motion.md)驱动的[随机微分方程（Stochastic differential equation）](Stochastic-differential-equation.md)，系数局部有界且 Borel 可测。若对每个确定初值 $x$ 都有弱解，并且路径唯一性成立，则对每个 $x$ 依分布唯一。在任意给定的带完备滤过的概率空间上，给定相对于此滤过的 Brownian 运动 $B$，存在唯一的强解。[^1] 解与唯一性的含义见[强解与弱解（Strong and weak solutions）](Strong-and-weak-solutions.md)。
 
-## 一个可以逐项检查的模型
+固定初始分布 $\mu$ 时，仅需对该 $\mu$ 假设弱存在与路径唯一性。此时存在可测函数 $F_\mu$，使任一相应解满足 $X=F_\mu(X_0,B)$ 几乎必然。确定初值对应 $\mu=\delta_x$。[^2]
 
-考虑 $dX_t=-X_t\,dt+dB_t$、$X_0=0$。在任一携带标准布朗运动的空间上，$X_t=e^{-t}\int_0^t e^s\,dB_s$ 提供弱存在。若 $X,Y$ 由同一布朗运动驱动，则 $X_t-Y_t=-\int_0^t(X_s-Y_s)\,ds$，由[Gronwall 不等式（Gronwall inequality）](Gronwall-inequality.md)得路径唯一。本例还可从显式公式直接看出强解。
+## 例：Langevin 方程
 
-## 证明的组织
+考虑 [Ornstein–Uhlenbeck 过程（Ornstein–Uhlenbeck process）](Ornstein-Uhlenbeck-process.md)的一个特例 $dX_t=-X_t\,dt+dB_t$、$X_0=0$。在任一携带标准布朗运动的空间上，$X_t=e^{-t}\int_0^t e^s\,dB_s$ 提供弱存在。若 $X,Y$ 由同一布朗运动驱动，则 $X_t-Y_t=-\int_0^t(X_s-Y_s)\,ds$，由 [Gronwall 不等式（Gronwall inequality）](Gronwall-inequality.md)得路径唯一。本例还可从显式公式直接看出强解。[^2]
 
-> [!proof]- 证明思路
-> 把弱解的联合分布放到初值、Brownian 路径、解路径组成的标准路径空间。对给定 Brownian 路径取解的正则条件分布，并用这个条件分布构造两个条件独立的解副本。构造必须保留“过去不依赖未来 Brownian 增量”的适应性，才能让两个副本在同一合法噪声下成为解。路径唯一性随后迫使两个副本相等，因而条件分布集中在一个路径上。这个路径作为噪声的可测、非预知函数给出强解；比较任意弱解得到依分布唯一性。此处仅说明条件分布与耦合的关键机制，未展开保持适应性和可测选择的完整论证。
+## 证明
 
-Le Gall 在第212页陈述本定理并明确省略证明；本条依据该陈述，不把其转引的原论文说成已核读。Lipschitz 情形可直接用 [Picard 存在唯一性证明（Existence and uniqueness of SDEs）](Existence-and-uniqueness-of-SDEs.md)，不必依赖本定理的完整一般证明。
+> [!proof]- 证明（固定初始分布）
+> 取弱解 $(X,B)$，令 $\xi=X_0$。由 Kallenberg 的 Lemma 18.16，在扩充的空间上可以构造 $Y$，使 $(Y,B)$ 与 $(X,B)$ 同分布、$Y_0=\xi$，且给定 $(\xi,B)$ 后 $X$ 与 $Y$ [条件独立（Conditional independence）](Conditional-independence.md)。该引理还保证在加入 $Y$ 的历史后，$B$ 仍是相对于新滤过的 Brownian 运动，两个过程都满足原方程。[^2]
+>
+> 路径唯一性给出 $X=Y$ 几乎必然。对固定 $t$ 和 Borel 集 $A$，令 $p=P(X_t\in A\mid \xi,B)$。由条件独立性，$p=p^2$，从而 $\mathbf1_{\{X_t\in A\}}=p$ 几乎必然。由于 $t$ 之后的 Brownian 增量独立于 $(\xi,B|_{[0,t]},X_t)$，有 $p=P(X_t\in A\mid \xi,B|_{[0,t]})$。因此 $X$ 适应于 $\xi$ 和 $B$ 生成的完备化滤过。
+>
+> 由 Lemma 18.15，可将 $X$ 写为 $F_\mu(\xi,B)$ 并将此表示移到任何给定的、具有相同初始分布的空间，所得过程仍适应且满足方程。对任一弱解，在它的空间上作此构造，路径唯一性迫使两者相等。由于 $(\xi,B)$ 的分布是 $\mu$ 与 Wiener 测度的乘积，$X$ 的分布也唯一。
 
-## 两个假设各自的作用
+Le Gall 在第 212 页陈述定理。上面的证明采用 Kallenberg 的 Lemmas 18.15–18.17。若系数关于空间变量一致 Lipschitz，也可直接使用[随机微分方程的存在唯一性（Existence and uniqueness of SDEs）](Existence-and-uniqueness-of-SDEs.md)中的 Picard 迭代。
 
-仅有路径唯一性不提供任何解；仅有弱存在与依分布唯一，也不提供同一噪声下的唯一性。Tanaka 方程 $dX=\operatorname{sgn}_{-}(X)dB$ 的弱唯一而路径不唯一现象见[强解与弱解（Strong and weak solutions）](Strong-and-weak-solutions.md)。因此这几个结论不能互相替代。
+## 弱解与路径唯一性
+
+路径唯一性只比较已经存在的解。反过来，弱解存在且依分布唯一也不能推出路径唯一性。例子是 $dX_t=\operatorname{sgn}_{-}(X_t)\,dB_t$，$X_0=0$，其中 $\operatorname{sgn}_{-}(z)=2\mathbf1_{\{z>0\}}-1$。见[强解与弱解（Strong and weak solutions）](Strong-and-weak-solutions.md)。
 
 [概率论](../概率论导航.md)
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第212页，未编号 Theorem “Yamada–Watanabe”。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§8.1，第 210–212 页，Definitions 8.1、8.2 及 Theorem（Yamada–Watanabe）。
+
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 337 页，式 (5)–(6)（Langevin equation）。第 347–348 页，Theorem 18.14、Lemmas 18.15–18.17。
