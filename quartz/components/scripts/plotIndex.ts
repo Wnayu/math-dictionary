@@ -89,8 +89,8 @@ export const illustrations: Record<string, { heading: string; title: string }> =
     "title": "全成功、全失败和内点最大值"
   },
   "mean-squared-error": {
-    "heading": "收缩估计的代价",
-    "title": "收缩引入的偏差值得吗"
+    "heading": "例：样本均值的常数倍",
+    "title": "样本均值乘以常数后的均方误差"
   },
   "power-function": {
     "heading": "五次试验的三个拒绝规则",

@@ -1181,5 +1181,50 @@ export const previousHeadings: Record<string, Record<string, number>> = {
   },
   "词条/jensen-inequality": {
     "弦与抛物线之间的差": 1
+  },
+  "词条/statistical-model": {
+    "从总体到样本": 2
+  },
+  "词条/exponential-family": {
+    "伯努利模型": 1,
+    "充分性与完备性": 2
+  },
+  "词条/sufficient-statistic": {
+    "给定成功总数": 1,
+    "充分性与压缩": 2
+  },
+  "词条/factorization-theorem": {
+    "参数决定支撑集": 1
+  },
+  "词条/minimal-sufficient-statistic": {
+    "端点已知大于-1": 1
+  },
+  "词条/complete-statistic": {
+    "二项分布的多项式论证": 1
+  },
+  "词条/statistical-risk": {
+    "两条风险曲线": 2
+  },
+  "词条/point-estimator": {
+    "同一数据不同目标": 1,
+    "怎样比较估计量": 2
+  },
+  "词条/mean-squared-error": {
+    "收缩估计的代价": 1,
+    "均方相合": 2
+  },
+  "词条/rao-blackwell-theorem": {
+    "从一次试验到样本比例": 2
+  },
+  "词条/lehmann-scheffe-theorem": {
+    "估计-poisson-分布的单点概率": 2
+  },
+  "词条/u-statistic": {
+    "样本方差的另一种写法": 1,
+    "一阶投影": 2
+  },
+  "词条/bayes-estimator": {
+    "两种损失": 1,
+    "poisson-均值的收缩": 2
   }
 }

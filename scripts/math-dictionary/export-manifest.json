@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "pages": 298,
   "articles": 287,
-  "mathExpressions": 18213,
+  "mathExpressions": 18606,
   "files": [
     {
       "destination": "二级标题清单.md",
-      "sha256": "c0c8511454ff312bd21d0c14f6deb8adedbb8200b5c99e41bc866c54e316a4d1",
+      "sha256": "2d4becc13a615e039ab4f17ea0e506c677353ae8ddddc6b80a5d126c8f6c9a47",
       "source": "二级标题清单.md",
-      "sourceSha256": "c506be9234cd257c4d3ee841c3c009973873d0cac398c77fe5b81f1d6b151ef9"
+      "sourceSha256": "cd8685510efbed4b531c863bc7b29ea41f06252346711d7a4b53cb019b670002"
     },
     {
       "destination": "图解索引.md",
-      "sha256": "88e39b76a1aeb507c87b3cd0af527d59bd23386f54aaa85c28772871fd164c5f",
+      "sha256": "42feeffb2587d67d613636bc923685cacfa763b7d631a34bf45e23ee52391fad",
       "source": "图解索引.md",
-      "sourceSha256": "3f112c54a11e5864e6b84d728e47121cda3be481bc856992b7802cb42c23be19"
+      "sourceSha256": "f06b5cbff85cdc2ee82c43271295150475e6b79208110ebb5e7c40681cb6b1f2"
     },
     {
       "destination": "概率论导航.md",
@@ -36,15 +36,15 @@
     },
     {
       "destination": "统计学参考文献.md",
-      "sha256": "700ef95edc6490aff9262f81d95004dd4b2f69fd5a8278ae466954a63ff83a0f",
+      "sha256": "af4c0082b7317a3dabcb85e13d7aa63a6e5c4faab2c062cd64a62f75ce351cbe",
       "source": "统计学参考文献.md",
-      "sourceSha256": "8a2ce9bd01cc3edc19ffc311c6796770a67e7dab804fcc4676e11f460dd34271"
+      "sourceSha256": "21f47404b7520f4a9a92a4008c6e144178cdd65647c1b551239a2b88c0effe3e"
     },
     {
       "destination": "统计学导航.md",
-      "sha256": "dbe4f511b34edb660c6660c50dd2704dbdc859f6f187bed04984b782f7925e79",
+      "sha256": "91cd4f63afa7b64d35be057b971db8c5007a0b102cc4712e3c0f06b62fef9e6e",
       "source": "统计学导航.md",
-      "sourceSha256": "5e163d3140e7a6c386e41b0427f22c652dca1035cf0344392d1f8a76d22e3180"
+      "sourceSha256": "2fc49ff1c2fb1b627abc8e1739021790da58d376d3487c567af3bf03307eb5eb"
     },
     {
       "destination": "范围与来源.md",
@@ -54,9 +54,9 @@
     },
     {
       "destination": "记号索引.md",
-      "sha256": "2b805a62d1772489bdc53b1eb6b20fd839bbb59cefe93bee743526291a891b41",
+      "sha256": "032a4f55241304edfabdf4a14f6e3971ae8953264498213ad2dedebe47f46597",
       "source": "记号索引.md",
-      "sourceSha256": "cdfd3bae7fd4e6f919ff7710e535bdfc45d98f28a8173d9fbe71f44eae0059b1"
+      "sourceSha256": "ec784d7e87580bb74840f2f05c09df9ca962419e82b05c97096b82c651fd4d7a"
     },
     {
       "destination": "词条/Absolute-continuity-of-functions.md",
@@ -96,15 +96,15 @@
     },
     {
       "destination": "词条/Basu-theorem.md",
-      "sha256": "bf9373d6bc7ca90f5e06d63f255732c3743be5f164079ef122c021acf4b0e9cb",
+      "sha256": "1d3a21b5a096675769b8873212a4496e7ed845bf01b1c516336de81e93dd6356",
       "source": "词条/Basu-theorem.md",
-      "sourceSha256": "1f5f079cf9936af49b7f162273b0d1059c96fbc811795085fa0e35538bb6c0ea"
+      "sourceSha256": "41e508588d7fbd732cf844d2edc1533f24b28be3410603a564a882c035b9e02c"
     },
     {
       "destination": "词条/Bayes-estimator.md",
-      "sha256": "7d1511307803c3d0a6d2a6c44b81924007e67f1519145fe5839ee76da27be5dc",
+      "sha256": "ba58e26dc277bc3110676ccaccbd6f4550620c6f92518ec5900605c0f5d2f7ed",
       "source": "词条/Bayes-estimator.md",
-      "sourceSha256": "e163daf537df1a5ecc64dc64780d2a312b7dbc61c1b7bf6e868e4ba5865ff9d5"
+      "sourceSha256": "6696b515b5db0a37a90decc53e717687eb3bba8a1be99ec0fc8a7b2edb27a6b9"
     },
     {
       "destination": "词条/Berry-Esseen-theorem.md",
@@ -276,9 +276,9 @@
     },
     {
       "destination": "词条/Complete-statistic.md",
-      "sha256": "46554d747134d9940a1b832a9f276e45cdfdde781ba82a7a4edb634bef98eacc",
+      "sha256": "0cfc0130a3585cd4c50cffdafff31161352df11c7ecce2edec52271252bf1335",
       "source": "词条/Complete-statistic.md",
-      "sourceSha256": "56f8d66c8aef505872f1e4fbe39dd07beb51566d006fa69ed0165a24d55c74ad"
+      "sourceSha256": "c22d1bc1262f2712d16c26433889868687d99e3499bf639d69c3556cc17e974b"
     },
     {
       "destination": "词条/Completed-product-measure.md",
@@ -546,15 +546,15 @@
     },
     {
       "destination": "词条/Exponential-family.md",
-      "sha256": "26b87142c299d77b0c4c3fd6c6fa186a78885d250ca4c7f46baef5ecb4e23f91",
+      "sha256": "42e41895ddbeb7e21387d4dec66d54ec5688544cddb742ebec1e228871580894",
       "source": "词条/Exponential-family.md",
-      "sourceSha256": "5db9cea7c8fa61df2ed748a0f7bf937c5ba407063bb59db3a416a088d113e1ff"
+      "sourceSha256": "ce45a9c46b301f98a6ee7acc529db4ed127508959340e1a4d23b797d35897265"
     },
     {
       "destination": "词条/Factorization-theorem.md",
-      "sha256": "88f4af821613508a1368dbffa7a654c5646aa7cbd428f827d709cbe3f27e357d",
+      "sha256": "c0b94d0510773f45fc01300dc74035a2561fea6b5d6a4cc321ad5f3ae023b927",
       "source": "词条/Factorization-theorem.md",
-      "sourceSha256": "6c3fce05b0d767103ca6e16985726854ee3868a306aa9821c34691bef5b33206"
+      "sourceSha256": "2cb50d88b19a4126588fc426b8d7da045b9fa23f3e2e44bdc8eeaf1154ff1d60"
     },
     {
       "destination": "词条/Fatou-lemma.md",
@@ -840,9 +840,9 @@
     },
     {
       "destination": "词条/Lehmann-Scheffe-theorem.md",
-      "sha256": "fba5052444fed6e01dcb4643d9c0405c21fdbaab370792d8f9970c1c4ba2b595",
+      "sha256": "434b9b17ae964ce39ca33a38d41c13fc2ae67286946605defee77da2b864fef9",
       "source": "词条/Lehmann-Scheffe-theorem.md",
-      "sourceSha256": "ec9adeabf72254ab1a9a12e3b5113e97796447cadbafe9a3cf59fd5dc2c2e1cb"
+      "sourceSha256": "a49278dad4aed5939fcfe0e3c1b63c97bea7360a5bfc80baf51e4e796e79bce8"
     },
     {
       "destination": "词条/Levy-Ito-decomposition.md",
@@ -1032,9 +1032,9 @@
     },
     {
       "destination": "词条/Mean-squared-error.md",
-      "sha256": "a629452f4bf1585c9f7d567709563469d432f2e7dffec3ed33d80489f000605b",
+      "sha256": "6f3dd9d748a39c1b7f5fe5b4cbd32abe740d6a2cafc05ffd6f36d4fe3c3e1234",
       "source": "词条/Mean-squared-error.md",
-      "sourceSha256": "113a1052b81f6222e794a781951f4fc43d5e0b1084c8dda624ab52db87283b8f"
+      "sourceSha256": "ea63f509e412c379f539accf869c182b9fa2c4ec10024ee13a7206a55bf77bf3"
     },
     {
       "destination": "词条/Measurable-function.md",
@@ -1068,9 +1068,9 @@
     },
     {
       "destination": "词条/Minimal-sufficient-statistic.md",
-      "sha256": "95bab5f0d8c69ff839186587958d5732c538e4f52055bc08e5bbfe98d474a353",
+      "sha256": "37c46410d2298c8c0f300e8e2c5a912ec8f86141c8c46ad8152bb8038dee231a",
       "source": "词条/Minimal-sufficient-statistic.md",
-      "sourceSha256": "89af2270de43cd342be67166e12ea5b0e9ab2fd2ddcd965c7df9583438e34df5"
+      "sourceSha256": "7083866c8957339de9f7d50ea040efff53fd1dac1de176a951baa2e2435e80ac"
     },
     {
       "destination": "词条/Minkowski-inequality.md",
@@ -1194,9 +1194,9 @@
     },
     {
       "destination": "词条/Point-estimator.md",
-      "sha256": "d19f35d74d58514a2a47a3f9ad9186bb6bfa15ea3aed886732dd96456f695fdd",
+      "sha256": "1f7fb5cc19d25b09a9893c1afbc7d2c7bd8064a7ff5e7f19edd03ccf2b2c417a",
       "source": "词条/Point-estimator.md",
-      "sourceSha256": "1eeef3e23b694b057c14a5190e263ebcff517becfd39302352693c668d9cb350"
+      "sourceSha256": "1251f7c2824a325a4b137f1f94592801c8149eb7e71c44dbb7d323096e705a71"
     },
     {
       "destination": "词条/Poisson-limit-theorem.md",
@@ -1362,9 +1362,9 @@
     },
     {
       "destination": "词条/Rao-Blackwell-theorem.md",
-      "sha256": "7e683174b75464abee9ce1082b4b80c0cd67310a2fca9ddbbdcb7eb14b7bc848",
+      "sha256": "5a05450d9774edea76fcc319a2e7c7c94edabcbe45bf2f8b4c69474bcbd8be10",
       "source": "词条/Rao-Blackwell-theorem.md",
-      "sourceSha256": "307d39a97e88dcd7e94728fb70f7bab2151fa3699d0d5776e11b312cce4aae45"
+      "sourceSha256": "b8047fa2224ace667a51fa8818d2d64fe3fcf81f3d4cf9908de4fff891345ca8"
     },
     {
       "destination": "词条/Recurrence-and-transience.md",
@@ -1548,21 +1548,21 @@
     },
     {
       "destination": "词条/Statistic.md",
-      "sha256": "f08873e66d074382be56b1f5ff6102d56a995b0a7cf84f0b81a04bff3dca54d5",
+      "sha256": "68f9e04dd99538d12fc54ee1720ee126a556342e11e630e60be9ad0d5d561844",
       "source": "词条/Statistic.md",
-      "sourceSha256": "35a7ec001121fe316e963dfdb0cd440fbd2edd8cb6e0ba84e6a837b345976be7"
+      "sourceSha256": "740611891eebbbd2deece052392be0ffe4668080eaae917cedf408866067aafd"
     },
     {
       "destination": "词条/Statistical-model.md",
-      "sha256": "9dd8ce8983e1bad0d2ef1370cc9953457229d08e489d7a68a53fadd585c2f0d0",
+      "sha256": "1d227d14e8aa727e95d2c1a818d3b043a337fe2cc7fd924a6957344007fcb895",
       "source": "词条/Statistical-model.md",
-      "sourceSha256": "2737dbf5aefba1a0e39efd9c0220aae15009ea36fdd7778df12221b0b8cd4272"
+      "sourceSha256": "42c87992698efff9b05c25db4580a3232f95f231cefb39040e97351245eb836c"
     },
     {
       "destination": "词条/Statistical-risk.md",
-      "sha256": "7607151d2f6cd4d3923fc7049086fde756db7f13eebaa988c41762ea7f654032",
+      "sha256": "ed1f061163cb89a5978cc5e95add16e3782586c49f9ee030187be3511ce68621",
       "source": "词条/Statistical-risk.md",
-      "sourceSha256": "71efbfe6d686bd1fca45aaaab595d16edff2b4d7f3f0633b3aba71506289de04"
+      "sourceSha256": "488e6751134f16874488e41f0f09ce0972baf82c9b24088e8d6826faef87da3f"
     },
     {
       "destination": "词条/Steinhaus-theorem.md",
@@ -1650,9 +1650,9 @@
     },
     {
       "destination": "词条/Sufficient-statistic.md",
-      "sha256": "00e2045b495f2cf470d0388cf3d78719c9e8d8b5119c332823b9cab36893d725",
+      "sha256": "d27a48b487c35c86d55ca4bcbbc1ec0b52c74b301a097bbbc559e2c8aba82395",
       "source": "词条/Sufficient-statistic.md",
-      "sourceSha256": "5986e85d838512d35110dd448dfc3c5170dd4b6f51131e2ba32fafda3c2eb0dc"
+      "sourceSha256": "99af22f6e7fc759bb0d84e2d5283d22633b5e713fcf619f05b5898f9c7a10242"
     },
     {
       "destination": "词条/Support-of-a-measure.md",
@@ -1704,9 +1704,9 @@
     },
     {
       "destination": "词条/U-statistic.md",
-      "sha256": "37ef1aea218f69679105bc2e6a836800ed151feea828538adee0fab5c344803f",
+      "sha256": "318d47fd1d67d0e4d7d7f61569a679f7f6c5a05981b2562653e2e77edac0d855",
       "source": "词条/U-statistic.md",
-      "sourceSha256": "455d71860bacfa9bf4c5205b0d56e8580ddd54a5c3ea010613b8bae21d52d47d"
+      "sourceSha256": "aa9c6994f219cfd0d725d66c8c713fd722ea2adeac7c1268d0064db043c0222c"
     },
     {
       "destination": "词条/Uniform-integrability.md",
@@ -1782,9 +1782,9 @@
     },
     {
       "destination": "词条索引.md",
-      "sha256": "32983464ddeec420ec8387f3e0459887448bb4dcc3688a351e8300b8bfa546a9",
+      "sha256": "72928029ad17dc8c78d86ec5ad47a30561d4df062fcf99b9ec9ffffcc311e6ea",
       "source": "词条索引.md",
-      "sourceSha256": "5f2ffd20912aaad8de2b7906a2e18690f395f046acf589abd843940b882f6c21"
+      "sourceSha256": "0510543c5762ea83426f5096847370388adbde0e0641ce8f5d8e78ffce8df8dd"
     },
     {
       "destination": "index.md",

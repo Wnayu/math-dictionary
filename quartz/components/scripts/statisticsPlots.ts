@@ -105,7 +105,7 @@ export const statistics: Record<string,Plot> = {
       g.line(samples(0,1,100,mse))
       g.vertical(a,mse(a),"ink")
       g.dot(a,mse(a))
-      return g.finish("n = 10。方差 "+fmt(variance(a),4)+" 与偏差平方 "+fmt(bias2(a),4)+" 相加，均方误差为 "+fmt(mse(a),4)+"。未收缩时为 0.1。","均方误差","方差","偏差平方")
+      return g.finish("n = 10。样本均值乘以 a = "+fmt(a,2)+" 后，方差为 "+fmt(variance(a),4)+"，偏差平方为 "+fmt(bias2(a),4)+"，均方误差为 "+fmt(mse(a),4)+"。样本均值本身的均方误差为 0.1。","均方误差","方差","偏差平方")
     }
   },
   "confidence-set": {
