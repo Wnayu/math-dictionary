@@ -115,5 +115,73 @@ export const illustrations: Record<string, { heading: string; title: string }> =
   "bootstrap": {
     "heading": "反例：均匀分布的样本最大值",
     "title": "样本最大值的自助分布在零点的概率质量"
+  },
+  "equicontinuity": {
+    "heading": "例",
+    "title": "靠近 1 的两个点与固定的函数值差"
+  },
+  "helly-selection": {
+    "heading": "原题中一致收敛的反例",
+    "title": "跳点的位置与一致距离"
+  },
+  "compact-convergence": {
+    "heading": "例",
+    "title": "向右平移的三角形函数"
+  },
+  "gram-matrix": {
+    "heading": "正定性与线性无关",
+    "title": "向量夹角、面积与 Gram 行列式"
+  },
+  "young-convolution": {
+    "heading": "例",
+    "title": "两个区间相交的长度就是卷积值"
+  },
+  "gaussian-wave-packet": {
+    "heading": "单位范数的波包",
+    "title": "同一高斯波包在空间与频率上的宽度"
+  },
+  "heat-kernel": {
+    "heading": "公式",
+    "title": "一维热核的扩散与质量守恒"
+  },
+  "fourier-series": {
+    "heading": "Cesàro 平均",
+    "title": "方波的 Fourier 部分和及其 Cesàro 平均"
+  },
+  "holder-space": {
+    "heading": "指数不能任意提高",
+    "title": "原点处的 Hölder 差商"
+  },
+  "self-similar-set": {
+    "heading": "例",
+    "title": "两个相似副本与维数"
+  },
+  "spectral-radius": {
+    "heading": "正规元与反例",
+    "title": "幂零矩阵的算子范数与谱半径"
+  },
+  "determinantal-process": {
+    "heading": "两个点的相关性",
+    "title": "固定边缘概率时两个点的联合分布"
+  },
+  "benford-law": {
+    "heading": "离散与连续形式",
+    "title": "首位数字占据的对数区间"
+  },
+  "shannon-entropy": {
+    "heading": "例",
+    "title": "独立翻转一个公平比特"
+  },
+  "khintchine-inequality": {
+    "heading": "一阶矩估计",
+    "title": "独立随机符号和的精确分布"
+  },
+  "pareto-distribution": {
+    "heading": "尺度与条件分布",
+    "title": "超过阈值后的 Pareto 尾概率"
+  },
+  "zipf-law": {
+    "heading": "定义",
+    "title": "排名和频率的幂律"
   }
 }

@@ -8,13 +8,11 @@ aliases:
   - "商集"
   - "商空间"
   - "定义良好"
-  - "选择公理"
   - "Equivalence class"
   - "Representative"
   - "Quotient set"
   - "Quotient space"
   - "Well-defined"
-  - "Axiom of choice"
 type: concept
 tags: [measure-theory]
 draft: false
@@ -62,7 +60,7 @@ $$
 
 ## 选择公理
 
-选择公理（axiom of choice）表明，若 $(A_i)_{i\in I}$ 是一族非空集合，则笛卡儿积 $\prod_{i\in I}A_i$ 非空。写成函数的形式，即存在一个选择函数（choice function）$c:I\to\bigcup_{i\in I}A_i$ 满足对每个 $i$ 有 $c(i)\in A_i$。[^3]
+[选择公理（Axiom of choice）](Axiom-of-choice.md)表明，若 $(A_i)_{i\in I}$ 是一族非空集合，则笛卡儿积 $\prod_{i\in I}A_i$ 非空。写成函数的形式，即存在一个选择函数（choice function）$c:I\to\bigcup_{i\in I}A_i$ 满足对每个 $i$ 有 $c(i)\in A_i$。[^3]
 
 将此公理用于商集中的各个等价类，得到一个集合，它与每一个等价类恰交于一点。商集的定义只用到全部等价类，因而不依赖于这样的选取。[^3]
 

@@ -3,8 +3,6 @@ title: "Lebesgue 积分（Lebesgue integral）"
 aliases:
   - "Lebesgue 积分"
   - "Lebesgue integral"
-  - "Cauchy主值"
-  - "Cauchy principal value"
 type: concept
 tags:
   - measure-theory
@@ -76,7 +74,7 @@ $$
 =\lim_{\varepsilon\downarrow0}\left(\int_{-1}^{-\varepsilon}f(x)\,dx+\int_{\varepsilon}^{1}f(x)\,dx\right),
 $$
 
-这里要求右端极限存在且有限。若 $f(x)=1/x$，两部分截断积分分别为 $\log\varepsilon$ 与 $-\log\varepsilon$，所以主值为 $0$。若正半轴改从 $c\varepsilon$ 开始，$c>0$，则两项之和变为 $-\log c$。极限依赖截断方式，而 $\int_{-1}^1f^+\,dx=\int_{-1}^1f^-\,dx=+\infty$。Tao 习题 1.13.12 讨论同一对称截断在分布意义下的应用。[^3]
+这里要求右端极限存在且有限。若 $f(x)=1/x$，两部分截断积分分别为 $\log\varepsilon$ 与 $-\log\varepsilon$，所以主值为 $0$。若正半轴改从 $c\varepsilon$ 开始，$c>0$，则两项之和变为 $-\log c$。极限依赖截断方式，而 $\int_{-1}^1f^+\,dx=\int_{-1}^1f^-\,dx=+\infty$。Tao 习题 1.13.12 讨论同一对称截断在分布意义下的应用，见[柯西主值（Cauchy principal value）](Principal-value.md)。[^3]
 
 给定非负可测函数 $w$，积分 $\nu(E)=\int_E w\,d\mu$ 也定义了一个测度，见[具有密度的测度（measure with density）](Weighted-measure.md)。
 

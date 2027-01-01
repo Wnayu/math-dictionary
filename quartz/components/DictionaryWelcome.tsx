@@ -1,4 +1,5 @@
 import { QuartzComponent, QuartzComponentConstructor } from "./types"
+import { slug as headingId } from "github-slugger"
 import { joinSegments, pathToRoot } from "../util/path"
 import { catalog, subjects } from "./dictionaryCatalog"
 // @ts-expect-error Quartz bundles .inline.ts files as browser script strings.
@@ -20,7 +21,7 @@ export default (() => {
         <nav class="dict-breadcrumb" aria-label="词条位置">
           <a class="internal" href={parent} data-no-popover="true">{item.name}</a>
           <span aria-hidden="true">/</span>
-          <a class="internal" href={parent + "#" + item.topic} data-no-popover="true">{item.topic}</a>
+          <a class="internal" href={parent + "#" + headingId(item.topic)} data-no-popover="true">{item.topic}</a>
         </nav>
         {item.source && (
           <div class="dict-byline">

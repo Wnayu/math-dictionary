@@ -7,8 +7,6 @@ aliases:
   - "Fat Cantor set"
   - "广义 Cantor 集"
   - "Generalized Cantor set"
-  - "Minkowski 维数"
-  - "Minkowski dimension"
 type: concept
 tags:
   - measure-theory
@@ -68,7 +66,7 @@ $$
 
 ## 三进制与四进制 Cantor 集的 Minkowski 维数
 
-对非空有界集 $E\subseteq\mathbb R$，记 $E_\delta=\{x:\inf_{y\in E}|x-y|<\delta\}$。若下列极限存在，则称其为 $E$ 的 Minkowski 维数（Minkowski dimension）[^4]
+对非空有界集 $E\subseteq\mathbb R$，记 $E_\delta=\{x:\inf_{y\in E}|x-y|<\delta\}$。若下列极限存在，则称其为 $E$ 的 [Minkowski 维数（Minkowski dimension）](Minkowski-dimension.md)[^4]
 $$
 \dim_M E=\lim_{\delta\downarrow0}\left(1-\frac{\log m(E_\delta)}{\log\delta}\right).
 $$
