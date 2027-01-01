@@ -78,11 +78,11 @@ export const illustrations: Record<string, { heading: string; title: string }> =
   },
   "lp-space": {
     "heading": "定义",
-    "title": "窄峰在不同范数中的大小"
+    "title": "指示函数倍数的 Lᵖ 范数与拟范数"
   },
   "jensen-inequality": {
     "heading": "定理",
-    "title": "弦线与函数之间的距离"
+    "title": "Jensen 不等式与两点分布的方差"
   },
   "maximum-likelihood-estimator": {
     "heading": "最大值与上确界",

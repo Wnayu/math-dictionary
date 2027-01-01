@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "pages": 298,
   "articles": 287,
-  "mathExpressions": 17812,
+  "mathExpressions": 18213,
   "files": [
     {
       "destination": "二级标题清单.md",
-      "sha256": "4a709b6bed0e46d66a71db50c6a9cb089e40a420fabb4602db0b98e088978576",
+      "sha256": "c0c8511454ff312bd21d0c14f6deb8adedbb8200b5c99e41bc866c54e316a4d1",
       "source": "二级标题清单.md",
-      "sourceSha256": "0b9647f7f3d2005dcfbd6af0dbb7bd16e213ec9fc253fd23bffd0052e7e82905"
+      "sourceSha256": "c506be9234cd257c4d3ee841c3c009973873d0cac398c77fe5b81f1d6b151ef9"
     },
     {
       "destination": "图解索引.md",
-      "sha256": "43540dd7a4340efa55a5917f7d26b8df5997ba230cbba7ceda319193958b313b",
+      "sha256": "88e39b76a1aeb507c87b3cd0af527d59bd23386f54aaa85c28772871fd164c5f",
       "source": "图解索引.md",
-      "sourceSha256": "e9c8b42db880908e8b4df1e44e5b1908f8cd6b5af348b2b8b64e042a0b001e49"
+      "sourceSha256": "3f112c54a11e5864e6b84d728e47121cda3be481bc856992b7802cb42c23be19"
     },
     {
       "destination": "概率论导航.md",
@@ -144,9 +144,9 @@
     },
     {
       "destination": "词条/Bounded-linear-functional.md",
-      "sha256": "9b3b8bf695c005a9f3ed2fde4d88a259ec920bbba2574509815a77a3d45a1a08",
+      "sha256": "d3fd2fe50bf148b2056a2a14f9af6e19ba8c4d2983d48d445ce0427fd7972928",
       "source": "词条/Bounded-linear-functional.md",
-      "sourceSha256": "78435f46274a591323129a1cdee90b38a385ce426e89bb92c3208dd03aba6af7"
+      "sourceSha256": "7f65abd06b57a6349cf1d8f61f8b5aed99ac0c639be444814a05ecd043254532"
     },
     {
       "destination": "词条/Bounded-variation.md",
@@ -222,9 +222,9 @@
     },
     {
       "destination": "词条/Cauchy-Schwarz-inequality.md",
-      "sha256": "fde2fe86cfdf30d47e2fbd8ab447d3006d452378ea8839d57c92d3a36bbf5969",
+      "sha256": "9af40b15720753c3ff12f2f27e02869ce602e33ccb7d8fe48cb07e11cfdddf96",
       "source": "词条/Cauchy-Schwarz-inequality.md",
-      "sourceSha256": "66f886d02c864559f841f223c8f6da5222783c50a790f512f58ad1eda948d96a"
+      "sourceSha256": "e7622460bc2ea2d43e7e1cc22d9cf37b3def24d57853adf1fcf5886e28d294b0"
     },
     {
       "destination": "词条/Central-limit-theorem.md",
@@ -330,9 +330,9 @@
     },
     {
       "destination": "词条/Conjugate-exponent.md",
-      "sha256": "19a1f7dbee08a614c0bdd832ce172f4660aa80ffd188549f8fb3a571d6da5315",
+      "sha256": "07861f9bdb74ec6eb6f59ab46b8ca5dd658af32a555a1175ed064e88f186af09",
       "source": "词条/Conjugate-exponent.md",
-      "sourceSha256": "ab6102694f0d1bdb55193e5606a97b0b3e4b53a552807dc9e800eff7a6d45789"
+      "sourceSha256": "42477885609e4d1493a76352baebbbcba84f0b83a19ef0fec4e50372c94ecfb6"
     },
     {
       "destination": "词条/Consistency-of-estimators.md",
@@ -528,9 +528,9 @@
     },
     {
       "destination": "词条/Essential-supremum.md",
-      "sha256": "9d6b4e97473aad68054f9e5d63c914d0f71848aa7d3499bacdfc3552dc034c40",
+      "sha256": "ac8e547b7f564e6eaec29905181a97611cb8027088812e805279cdfbb19378b9",
       "source": "词条/Essential-supremum.md",
-      "sourceSha256": "209506e265473f9963e1cea670c1d5540ecda18e86b7d6060a8ffd6abe3b8989"
+      "sourceSha256": "522193df2d0b036e647595bf9e4925775104a501bcba3262b33c76e02ed212bd"
     },
     {
       "destination": "词条/Existence-and-uniqueness-of-SDEs.md",
@@ -660,9 +660,9 @@
     },
     {
       "destination": "词条/Holder-inequality.md",
-      "sha256": "f1ac64415e9dea4f188c08b2a512a349d9051a8aa7f8d5da4800fb5ba234568c",
+      "sha256": "7da8db5b99afca7496a63800d51401c046b860bee8bed3c36d86aba5a2d9b199",
       "source": "词条/Holder-inequality.md",
-      "sourceSha256": "b1549240f4193384d5c5df653f78a6bd9102188aab30f1026ffad9fe48fdd8c2"
+      "sourceSha256": "e0dc99720c5a6c4158ac1fda79a22df37e0b1f90aef14509a8bf83f0be251459"
     },
     {
       "destination": "词条/Hypothesis-test.md",
@@ -726,9 +726,9 @@
     },
     {
       "destination": "词条/Jensen-inequality.md",
-      "sha256": "c1b5036cbdc9e0f58d412ff4597173f4de6a57ffa12b42dccba410c6bb4bd653",
+      "sha256": "7f8e53125095a6554f8c52e2057785bd98e95fa6b43b66de2b1d726cabd891f8",
       "source": "词条/Jensen-inequality.md",
-      "sourceSha256": "228acc1b6330669515f6916db4e9c148dc17df4538d08b8c24b3d4bfab134a0e"
+      "sourceSha256": "4cbc7319e774588c773af9133617760fb1134d325d3e991812f06c097c180f56"
     },
     {
       "destination": "词条/Jordan-decomposition-theorem.md",
@@ -936,33 +936,33 @@
     },
     {
       "destination": "词条/Lp-completeness.md",
-      "sha256": "f12391b27e63b45fe41ff49773f0e909e95d92f7dd084098d0a6aa13d9542008",
+      "sha256": "2b62527daf1379ff91b5e350d139453f2e409e8da389e58e16ee5107b4e2f721",
       "source": "词条/Lp-completeness.md",
-      "sourceSha256": "9efbb4c8bbc283e2770299999bf46291de300021f0df5575256a0e9e1c74a057"
+      "sourceSha256": "2234ef11c95662535a2ccd1d20e22b0bb226a6f1003505de4826725e4d800d82"
     },
     {
       "destination": "词条/Lp-density.md",
-      "sha256": "8a53bc0e5bfdc039331a01b76de517417abccd21f0efcfbdef67d759a701d467",
+      "sha256": "120f8e1fafa8a3babde536160a9ad84ad2c490bb4ce130304f7e16e08bc396c3",
       "source": "词条/Lp-density.md",
-      "sourceSha256": "dcef094f7d4f2742ef5ab1fd78281aac542ab15d46cc3a4bbbc1057162e5ef01"
+      "sourceSha256": "962127b5fba2421b63e728f7a181c146d395b433f63e9f64a8f9ae340cea2c21"
     },
     {
       "destination": "词条/Lp-duality.md",
-      "sha256": "877b4a9a66611994c091ec86d8e05d7aa63e5181b1e8289cb9fceb8a4e4285c8",
+      "sha256": "6ef700363f4ef5b4f59dbacaa408d27a238819d10ec288884a8b2cc400930091",
       "source": "词条/Lp-duality.md",
-      "sourceSha256": "9cf0157e701f7a7e124144c3e5d2716fc52a395580e13f8ea7a209ab9bc38c1e"
+      "sourceSha256": "17cae1585561df4ad359268d980d71279594f15b212d3aa376b5a0d957cd05f8"
     },
     {
       "destination": "词条/Lp-inclusions.md",
-      "sha256": "5181f6bd2e3c2603b921a85773c7c1cf8bb59f52903752ee090573eddee0b522",
+      "sha256": "dc1ee0754c15e511725042c1750434107210aa593c1bfef91a2b2dbed089f4aa",
       "source": "词条/Lp-inclusions.md",
-      "sourceSha256": "60a11e327b21faddeb7fdadb17e8df438624bacccd5f3ec0565449eb213bf957"
+      "sourceSha256": "1875b8d537affe40f326441127ee4225970eb20cf363f33860bbfbffb3abea48"
     },
     {
       "destination": "词条/Lp-space.md",
-      "sha256": "02c7db222d26f7db3aa02a93563d4e58f1eac7e5e30da39ad86ea230b595e27d",
+      "sha256": "c82f6f3f70074a1b4624149d909a0400eae324e41d6c448292672f4064339d95",
       "source": "词条/Lp-space.md",
-      "sourceSha256": "b503258e68298ec32984b99dc073ff72191399861f4959aed1402337f23f52a7"
+      "sourceSha256": "8c4297d16392f135ee12b5375800479fabd0c76496c5e9b46b977dbf6ce46e4b"
     },
     {
       "destination": "词条/Lusin-theorem.md",
@@ -1074,9 +1074,9 @@
     },
     {
       "destination": "词条/Minkowski-inequality.md",
-      "sha256": "48fc44ec403be7a53c2fa0359e684c32cae7fc4c091f9a412fc41d9cefcf061f",
+      "sha256": "a02e6d0d78f1c4e1fff4700223430c30158b94a83a3ea80b88c04b7690645b72",
       "source": "词条/Minkowski-inequality.md",
-      "sourceSha256": "b09c9dde1e67a12302b7f543f19a6c36e39b0f6fcb17fde33587934214d28c68"
+      "sourceSha256": "5dac4bd7cae17991c6baffaa1a6dd81c863f200cbf9985c18dfdc6b54e519896"
     },
     {
       "destination": "词条/Mixing-processes.md",
@@ -1782,9 +1782,9 @@
     },
     {
       "destination": "词条索引.md",
-      "sha256": "77d357959333df53169aa1d3111e74b3c2169c70e7c31199c0f1256aabc02922",
+      "sha256": "32983464ddeec420ec8387f3e0459887448bb4dcc3688a351e8300b8bfa546a9",
       "source": "词条索引.md",
-      "sourceSha256": "3d151756fc6cfc10a673c839265ca28d1a3cac0b910ee9b1e26db5f33f1594f2"
+      "sourceSha256": "5f2ffd20912aaad8de2b7906a2e18690f395f046acf589abd843940b882f6c21"
     },
     {
       "destination": "index.md",

@@ -1133,5 +1133,53 @@ export const previousHeadings: Record<string, Record<string, number>> = {
     "至少一个连续函数的版本": 0,
     "一个连续因子和一次跳跃": 1,
     "跳跃与端点": 2
+  },
+  "词条/lp-space": {
+    "同一列函数在不同指数下的大小": 1,
+    "例": 2,
+    "与其他概念的联系": 7
+  },
+  "词条/essential-supremum": {
+    "未必有点达到上界": 2,
+    "本质范数与收敛": 4
+  },
+  "词条/conjugate-exponent": {
+    "为什么倒数之和为一": 1
+  },
+  "词条/holder-inequality": {
+    "一对达到等号的函数": 2,
+    "小集合上的积分估计": 3
+  },
+  "词条/cauchy-schwarz-inequality": {
+    "模长相等时仍可能相消": 1,
+    "应用": 2
+  },
+  "词条/minkowski-inequality": {
+    "平行方向与正交方向": 1,
+    "范数与拟范数": 2
+  },
+  "词条/lp-completeness": {
+    "从-cauchy-列到可求和的误差": 1,
+    "范数收敛与逐点极限": 2,
+    "拟范数情形": 3
+  },
+  "词条/lp-density": {
+    "在实线上先截断再作阶梯逼近": 1,
+    "连续逼近与可分性": 2
+  },
+  "词条/lp-inclusions": {
+    "有限测度的因子可以达到": 1,
+    "一般无限测度空间的包含关系": 3
+  },
+  "词条/bounded-linear-functional": {
+    "局部平均的代价": 2,
+    "积分与点值": 3
+  },
+  "词条/lp-duality": {
+    "从泛函找回密度": 1,
+    "例": 2
+  },
+  "词条/jensen-inequality": {
+    "弦与抛物线之间的差": 1
   }
 }

@@ -103,13 +103,14 @@ export const analysis: Record<string,Plot> = {
     }
   },
   "lp-space":{
-    controls:[["峰高 n",1,30,1,5],["指数 p",1,6,.25,2]],
+    controls:[["峰高 n",1,30,1,5],["指数 p",.5,6,.25,2]],
     draw:([n,p],w)=>{
       const g=new Graph(w,0,1,0,n).axes(even(0,1),even(0,n),"x")
       g.box(0,0,1/n,n,"a",.15)
       g.line([[0,n],[1/n,n],[1/n,0],[1,0]])
       g.line([[0,1],[1,1]],"b",1.8,"4 4")
-      return g.finish("峰高 "+n+"，宽 1/"+n+"，面积为 1。Lᵖ 范数为 n 的 1 − 1/p 次方，当前为 "+fmt(n**(1-1/p),4)+"。本质上确界为 "+n+"。","固定面积的尖峰","常数 1")
+      const name=p<1?"拟范数":"范数"
+      return g.finish("函数在 (0, 1/"+n+") 上取值 "+n+"，在其余点取值 0。积分为 1，Lᵖ "+name+"为 n 的 1 − 1/p 次方，当前为 "+fmt(n**(1-1/p),5)+"。本质上确界为 "+n+"。","指示函数的 n 倍","常数 1")
     }
   },
   "jensen-inequality":{
@@ -121,7 +122,7 @@ export const analysis: Record<string,Plot> = {
       g.line([[-1,1],[2,4]],"b",1.8,"5 3")
       g.line([[m,m*m],[m,h]],"c",3.5)
       g.dot(m,m*m);g.dot(m,h,"b")
-      return g.finish("X 取 −1 或 2。均值为 "+fmt(m)+"，均值的平方为 "+fmt(m*m,4)+"，平方的均值为 "+fmt(h)+"，两者相差 "+fmt(9*p*(1-p),4)+"，恰等于方差。","平方函数","端点连线","Jensen 差值")
+      return g.finish("X 取 −1 或 2。均值为 "+fmt(m)+"，均值的平方为 "+fmt(m*m,4)+"，平方的均值为 "+fmt(h)+"，两者相差 "+fmt(9*p*(1-p),4)+"，恰等于方差。","平方函数","端点连线","方差")
     }
   },
 }
