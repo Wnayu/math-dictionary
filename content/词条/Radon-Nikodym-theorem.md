@@ -93,6 +93,12 @@ $$
 
 对上述非负或有符号测度，$\int_E |f|\,d\mu=|\nu|(E)$，所以 $f$ 在 $|\nu|$ 有限的每个可测集上可积。取实轴上的 Lebesgue 测度 $m$，则 $dm/dm=1$，而 $\int_{\mathbb R}1\,dm=\infty$。因此 $\sigma$-有限性不能保证 $f\in L^1(\mu)$。[^1][^3]
 
+**注**：Terence Tao 合订稿的 Theorem 1.2.4 和 Corollary 1.2.5 在 $\sigma$-有限的假设下写了 $f\in L^1$。[^4] 在本条 $\nu\ll\mu$ 的情形，把 $E=X$ 代入上式可得
+$$
+f\in L^1(\mu)\quad\Longleftrightarrow\quad |\nu|(X)<\infty.
+$$
+若 $\nu$ 是非负测度，右边就是 $\nu(X)<\infty$。在一般的 Lebesgue 分解中，所需条件是绝对连续部分的全变差有限。
+
 ## 相关词条
 
 [Radon–Nikodym 导数（Radon–Nikodym derivative）](Radon-Nikodym-derivative.md) · [Lebesgue 分解定理（Lebesgue decomposition theorem）](Lebesgue-decomposition-theorem.md) · [Hahn 分解定理（Hahn decomposition theorem）](Hahn-decomposition-theorem.md)
@@ -106,3 +112,5 @@ $$
 [^2]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§13.2，第 113–115 页，Theorem 13.4（目标测度有限），第 116 页，Exercises 13.1、13.3。
 
 [^3]: 个人笔记，*Notes on Real Analysis*，§1.4，第 18、23–25 页，Exercise 1.37、Theorem 1.46、Exercise 1.47、Corollary 1.48。这里采用笔记中区分有限与 σ-有限情形的修订陈述。
+
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.2，第 20–21 页，Theorem 1.2.4、Corollary 1.2.5。全空间可积性的限制及反例见本条“密度的可积性”。

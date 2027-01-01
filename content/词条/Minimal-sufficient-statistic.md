@@ -46,6 +46,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.2.2，Definition 2.5 和 Theorem 2.3，第 107–108 页，另见第 111 页 Example 2.16。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.2.2，Definition 2.5 和 Theorem 2.3，第 107–108 页，另见第 111 页 Example 2.16。
 
 [^2]: 个人笔记，*数理统计补充·参数估计部分*，PDF 第 8–9 页，例 1。这里另用有理端点和条件分布证明两个极小性结论。

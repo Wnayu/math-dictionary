@@ -59,6 +59,6 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§4.1.3，第 214–215 页（regular conditional distribution、regular conditional probability），Theorems 4.1.16–4.1.18 及 Example 4.1.6 的续例。书中称这里的标准 Borel 空间为 nice spaces。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，Theorems 5.3（conditional distribution）、5.4（disintegration），第 84–85 页。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，Theorems 5.3（conditional distribution）、5.4（disintegration），第 84–85 页。
 
 [^3]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，第 191 页（probability kernel、regular conditional distribution）。

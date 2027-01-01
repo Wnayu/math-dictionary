@@ -66,6 +66,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 137–138 页，Theorem 5.23（Novikov’s criterion）。将原定理用于停止在 $T$ 的过程。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 137–138 页，Theorem 5.23（Novikov’s criterion）。将原定理用于停止在 $T$ 的过程。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§5.2，第 290–291 页，Example 5.2.6 后的 Novikov criterion（Brownian 积分版本）。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§5.2，第 290–291 页，Example 5.2.6 后的 Novikov criterion（Brownian 积分版本）。

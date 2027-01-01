@@ -30,7 +30,7 @@ $\pi$-系（$\pi$-system）是对两两交封闭的集合族 $\mathcal P$，即 
 2. 若 $A,B\in\mathcal D$ 且 $A\subseteq B$，则 $B\setminus A\in\mathcal D$。
 3. 若 $A_n\in\mathcal D$ 且 $A_n\uparrow A$，则 $A\in\mathcal D$。
 
-等价地，可以要求 $\mathcal D$ 包含 $X$，且对补集与可数不交并封闭。[^2]
+等价地，可以要求 $\mathcal D$ 包含 $X$，且对补集与可数不交并封闭。[^2][^4]
 
 > [!proof]- 两种定义的等价性
 > 在上面三条下，用第 2 条取 $B=X$ 即得补集封闭。若 $A\cap B=\varnothing$，则 $A\subseteq B^c$，从而 $A\cup B=(B^c\setminus A)^c$ 也在 $\mathcal D$ 中。先取有限不交并，再用第 3 条取递增极限即可。
@@ -74,6 +74,8 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，附录 A.1，第 456–457 页，Theorem A.1.4（π–λ Theorem）和定理前的三条定义。
 
-[^2]: Duke University，STA 205，Fall 2009，[集合讲义第 6 页](https://www2.stat.duke.edu/courses/Fall09/sta205/lec/sets.pdf#page=6)，Definitions 0.0.6–0.0.7 与 Theorem 0.0.2（Dynkin）。
+[^2]: Duke University，STA 205，Fall 2009，集合讲义第 6 页，Definitions 0.0.6–0.0.7 与 Theorem 0.0.2（Dynkin）。
 
-[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge University Press，1998，§10.4，第 151 页，术语 Dynkin system 的使用。
+[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge Series in Statistical and Probabilistic Mathematics 3，Cambridge University Press，1998，§10.4，第 151 页，术语 Dynkin system 的使用。
+
+[^4]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），第 74 页，习题 5（π- and λ-systems）的定义及第 (a) 问。

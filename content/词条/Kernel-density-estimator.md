@@ -12,7 +12,7 @@ verified: false
 
 
 
-核密度估计（kernel density estimation，KDE）用一个积分为一的函数平滑[经验分布（Empirical distribution）](Empirical-distribution.md)。每个样本下标对应一项，积分均为 $1/n$，相加得到一个概率密度。[^1][^3]
+核密度估计（kernel density estimation，KDE）可用一个非负且积分为一的核函数平滑[经验分布（Empirical distribution）](Empirical-distribution.md)。每个样本下标对应一项，积分均为 $1/n$，相加得到一个概率密度。[^1][^3][^4]
 
 ## 定义
 
@@ -54,8 +54,10 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§5.1.3，Density estimation，第 330–331 页，式 (5.26)、(5.29) 及 (5.30) 之前的偏差和方差计算。这里 $K,h$ 分别对应书中的 $w,\lambda_n$。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§5.1.3，Density estimation，第 330–331 页，式 (5.26)、(5.29) 及 (5.30) 之前的偏差和方差计算。这里 $K,h$ 分别对应书中的 $w,\lambda_n$。
 
 [^2]: 个人笔记，*Estimation in Nonparametric Models*，§1，第 1–3 页，式 (1.1)–(1.4)、Theorem 1.1 和 Corollary 1.2。笔记以 $(X_i-x)/h$ 为自变量，在对称核下与上式相同。末尾无界核为补充反例。
 
-[^3]: University of Wisconsin–Madison，CS 861，2024 年秋，[Lecture 15: Density Estimation, Prediction Problems](https://pages.cs.wisc.edu/~kandasamy/courses/24fall-cs861/lectures/lec15_dens_est_lower_bounds_for_prediction.pdf)，第 1 页，§1 中的 kernel density estimation（KDE）。
+[^3]: University of Wisconsin–Madison，CS 861，2024 年秋，Lecture 15: Density Estimation, Prediction Problems，第 1 页，§1 中的 kernel density estimation（KDE）。
+
+[^4]: Yen-Chi Chen，[Density Estimation and Regression](https://faculty.washington.edu/yenchic/short_course/17AS_DE_Reg.pdf#page=30)，TIARA Summer School on Astrostatistics，2017，幻灯片第 13 页（PDF 第 30 页），KDE、kernel function、bandwidth。

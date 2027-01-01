@@ -46,7 +46,7 @@ $$
 > [!proof]- 证明
 > $f$ 凸，$f(1)=1$，$f'(1-)=m$。若 $m<1$，则 $s<1$ 时 $f(s)\ge1-m(1-s)>s$。若 $m=1$ 且 $p_1\ne1$，必有某个 $k\ge2$ 使 $p_k>0$，严格凸性给出 $f(s)>s$。若 $m>1$，由左导数定义，存在 $s<1$ 使 $f(s)<s$，即使 $m=\infty$ 也成立。又 $f(0)\ge0$，故 $[0,s)$ 内有根。
 
-**注**　对 $0<m<\infty$，有 $\mathbb EW_n=1$，而 $\mathbb EW_\infty$ 可能小于 $1$。例如次临界时几乎必然在有限代灭绝，故 $W_\infty=0$。对这一非负鞅，$\mathbb EW_\infty=1$ 等价于[一致可积（Uniform integrability）](Uniform-integrability.md)，见[鞅收敛定理（Martingale convergence theorem）](Martingale-convergence-theorem.md)。
+**注**：对 $0<m<\infty$，有 $\mathbb EW_n=1$，而 $\mathbb EW_\infty$ 可能小于 $1$。例如次临界时几乎必然在有限代灭绝，故 $W_\infty=0$。对这一非负鞅，$\mathbb EW_\infty=1$ 等价于[一致可积（Uniform integrability）](Uniform-integrability.md)，见[鞅收敛定理（Martingale convergence theorem）](Martingale-convergence-theorem.md)。
 
 对 $0\le s\le1$，$\mathbb E[s^{Z_{n+1}}\mid\mathcal F_n]=f(s)^{Z_n}$。因此 $Z_n$ 的生成函数为 $f$ 的 $n$ 次复合。取 $s=0$ 即得到灭绝概率的迭代公式。
 

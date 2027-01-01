@@ -103,4 +103,4 @@ $$
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.5，第 64–65 页，乘积测度的构造，第 66–67 页，Theorem 2.36。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，第 9 页，Exercise 1.1.9。这里补充了唯一性的假设和反例。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 9 页，Exercise 1.1.9。这里补充了唯一性的假设和反例。

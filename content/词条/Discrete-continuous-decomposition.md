@@ -89,6 +89,6 @@ $\nu_{\mathrm{ac}}$ 为绝对连续部分（absolutely continuous component）�
 
 [^2]: 个人笔记，*Notes on Real Analysis*，§1.4，第 25 页，Exercise 1.50 及其补充证明、Example 1.51。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.2，第 21–22 页，Exercise 1.2.9 及后文，continuous、pure point、singular continuous。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.2，第 21–22 页，Exercise 1.2.9 及后文，continuous、pure point、singular continuous。
 
 [^4]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§1.2，第 10–11 页，Theorem 1.2.1(iv)–(v)（概率测度的情形，有限非负测度的推导相同）。

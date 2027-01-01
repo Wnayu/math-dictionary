@@ -70,8 +70,8 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§2.7，第 105–108 页，式 (2.7.2) 与 Theorem 2.7.7（指数上界和单侧极限）。
 
-[^2]: Bing-Yi Jing，*Advanced Probability Theory*，July 2012，§11.6，第 219–220 页，Definition 11.6.1（conjugate distribution）、Theorem 11.6.1（均值为零时的严格右尾）。
+[^2]: Bing-Yi Jing，*Advanced Probability Theory*，2012 年 7 月，§11.6，第 219–220 页，Definition 11.6.1（conjugate distribution）、Theorem 11.6.1（均值为零时的严格右尾）。
 
-[^3]: A. W. van der Vaart，*Asymptotic Statistics*，§14.4，第 208–209 页（large deviation principle、rate function、good rate function）。书中使用速度 $n$，这里对 Borel 可测随机元素写出一般速度。
+[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge Series in Statistical and Probabilistic Mathematics 3，Cambridge University Press，1998，§14.4，第 208–209 页（large deviation principle、rate function、good rate function）。书中使用速度 $n$，这里对 Borel 可测随机元素写出一般速度。
 
 [^4]: Thomas Leblé、Sylvia Serfaty，[*Large Deviation Principle for Empirical Fields of Log and Riesz Gases*](https://math.nyu.edu/~serfaty/LdPFevrier-ams.pdf#page=6)，第 6 页（speed、good rate function，度量空间表述）。

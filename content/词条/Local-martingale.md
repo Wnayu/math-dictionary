@@ -67,10 +67,10 @@ verified: false
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§2.2，第 92–93 页，local martingale。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§2.2，第 92–93 页，local martingale。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 61、76–77、148 页，Corollary 3.23、Definition 4.6、Proposition 4.7、Exercise 5.33。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 61、76–77、148 页，Corollary 3.23、Definition 4.6、Proposition 4.7、Exercise 5.33。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 276 页，local martingale、localizing sequence。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 276 页，local martingale、localizing sequence。
 
 [^4]: Philip Protter，[Strict Local Martingales with Jumps](https://arxiv.org/abs/1307.2436)，2014 年修订版，摘要中 strict local martingale 的定义。

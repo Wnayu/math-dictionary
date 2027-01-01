@@ -54,4 +54,4 @@ verified: false
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，Lemma 2.2.2，第 57 页，§2.3，第 67–68 页，Theorem 2.3.2，§3.2 Weak Convergence，第 116 页。
 
-[^2]: Bing-Yi Jing，*Advanced Probability Theory*，July 2012，§6.1 Modes of convergence，第 111 页，Theorems 6.3.1、6.4.1，第 114–115 页。这里区分 $L^p$ 空间中的收敛与仅对差要求的矩条件。
+[^2]: Bing-Yi Jing，*Advanced Probability Theory*，2012 年 7 月，§6.1 Modes of convergence，第 111 页，Theorems 6.3.1、6.4.1，第 114–115 页。这里区分 $L^p$ 空间中的收敛与仅对差要求的矩条件。

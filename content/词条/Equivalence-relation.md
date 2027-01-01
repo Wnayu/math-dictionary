@@ -40,7 +40,13 @@ $$
 
 ## 例：对称差为零测集的等价关系
 
-设 $(X,\mathcal M,\mu)$ 是[有限测度空间（finite measure space）](Finite-measure.md)。在 $\mathcal M$ 上，令 $A\sim B$ 当且仅当 $\mu(A\triangle B)=0$，其中 $A\triangle B=(A\setminus B)\cup(B\setminus A)$。由 $A\triangle C\subseteq(A\triangle B)\cup(B\triangle C)$ 得传递性。该包含关系还表明 $d([A],[B])=\mu(A\triangle B)$ 是商集上的[度量（metric）](Metric-space.md)。事实上若 $A\sim A'$ 且 $B\sim B'$，则 $|\mu(A\triangle B)-\mu(A'\triangle B')|\le\mu(A\triangle A')+\mu(B\triangle B')=0$。[^3]
+设 $(X,\mathcal M,\mu)$ 是[有限测度空间（finite measure space）](Finite-measure.md)。在 $\mathcal M$ 上，令 $A\sim B$ 当且仅当 $\mu(A\triangle B)=0$，其中 $A\triangle B=(A\setminus B)\cup(B\setminus A)$。由 $A\triangle C\subseteq(A\triangle B)\cup(B\triangle C)$ 得传递性。该包含关系还表明 $d([A],[B])=\mu(A\triangle B)$ 是商集上的[度量（metric）](Metric-space.md)。事实上若 $A\sim A'$ 且 $B\sim B'$，则[^3]
+$$
+\begin{aligned}
+&|\mu(A\triangle B)-\mu(A'\triangle B')|\\
+&\qquad\le\mu(A\triangle A')+\mu(B\triangle B')=0.
+\end{aligned}
+$$
 
 在 $[0,1]$ 上取 $A=[0,1/2]$ 和 $B=(0,1/2)$，则 $A\triangle B=\{0,1/2\}$。对[Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)，$[A]=[B]$。对[Dirac 测度（Dirac measure）](Dirac-measure.md) $\delta_0$，则 $d([A],[B])=1$。
 
@@ -66,7 +72,7 @@ $$
 
 ## 参考文献
 
-[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§1.2，第 4–5 页，equivalence class。第 36 页，Theorem 4.16 的证明。
+[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§1.2，第 4–5 页，equivalence class。第 35–36 页，Theorem 4.16 及其证明。
 
 [^2]: 个人笔记，*Notes on Real Analysis*，§2.1，第 35 页，几乎处处相等的函数的等价类。
 

@@ -12,7 +12,7 @@ verified: false
 
 
 
-Slutsky 定理（Slutsky’s theorem）说明，若 $X_n$ 依分布收敛，$Y_n$ 依概率收敛到常数，则这两个变量组成的向量也依分布收敛。加法、乘法及分母极限非零时的除法结论由连续映射定理推出。[^1][^2][^3]
+Slutsky 定理（Slutsky’s theorem）说明，若 $X_n$ 依分布收敛，$Y_n$ 依概率收敛到常数，则这两个变量组成的向量也依分布收敛。加法、乘法及分母极限非零时的除法结论由连续映射定理推出。[^1][^2][^3][^4]
 
 ## 定理
 
@@ -50,6 +50,8 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 125 页，Exercises 3.2.13–3.2.14（和与积），第 196 页，Theorem 3.10.1(vi)。
 
-[^2]: Bing-Yi Jing，*Advanced Probability Theory*，July 2012，第 127 页，Theorem 6.6.4（Slutsky’s Theorem）。另见 Jun Shao，*Mathematical Statistics*，第 2 版，第 60 页，Theorem 1.11。
+[^2]: Bing-Yi Jing，*Advanced Probability Theory*，2012 年 7 月，第 127 页，Theorem 6.6.4（Slutsky’s Theorem）。
 
-[^3]: A. W. van der Vaart，*Asymptotic Statistics*，§2.1，Theorem 2.7(v)、Lemma 2.8，第 10–11 页。$o_P$ 记号见 §2.2，第 12 页。
+[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge Series in Statistical and Probabilistic Mathematics 3，Cambridge University Press，1998，§2.1，Theorem 2.7(v)、Lemma 2.8，第 10–11 页。$o_P$ 记号见 §2.2，第 12 页。
+
+[^4]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），第 60 页，Theorem 1.11（Slutsky’s theorem）。

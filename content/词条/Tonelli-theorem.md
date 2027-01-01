@@ -78,4 +78,4 @@ Folland 习题 46 还问按矩形前测度构造的乘积测度给对角线多�
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.5，第 67 页，Theorem 2.37(a)（Tonelli），第 68–69 页，Exercise 46。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，第 12–13 页，Theorem 1.1.23（Fubini-Tonelli theorem）的非负函数部分。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 12–13 页，Theorem 1.1.23（Fubini-Tonelli theorem）的非负函数部分。

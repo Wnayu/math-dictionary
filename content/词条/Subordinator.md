@@ -86,7 +86,7 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§1.3，第 51–55 页，Theorem 1.3.15，式 (1.23)–(1.24)，Examples 1.3.17–1.3.18、1.3.22。第 56–58 页，Theorem 1.3.25、Proposition 1.3.27。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§1.3，第 51–55 页，Theorem 1.3.15，式 (1.23)–(1.24)，Examples 1.3.17–1.3.18、1.3.22。第 56–58 页，Theorem 1.3.25、Proposition 1.3.27。
 
 [^2]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，第 39–40 页，Theorems 1.2.28–1.2.29、Proposition 1.2.30。
 

@@ -48,4 +48,4 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.2.3，第 109 页（ancillary 和 first-order ancillary）、第 110 页 Proposition 2.1、第 112 页 Theorem 2.4（Basu’s theorem）与 Example 2.18。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.2.3，第 109 页（ancillary 和 first-order ancillary）、第 110 页 Proposition 2.1、第 112 页 Theorem 2.4（Basu’s theorem）与 Example 2.18。

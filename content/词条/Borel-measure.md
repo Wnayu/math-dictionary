@@ -63,4 +63,4 @@ Borel 长度测度 $m_B$ 不完备，其完备化是[Lebesgue 测度（Lebesgue 
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§1.2，第 22 页，Borel sets；§1.5，第 33、35 页，Borel measures、Theorem 1.16 及其后的完备化说明。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，第 151、156、158 页，Definition 1.10.2、Theorem 1.10.10、Exercise 1.10.12，Borel 测度与 Radon 测度。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 151、156、158 页，Definition 1.10.2、Theorem 1.10.10、Exercise 1.10.12，Borel 测度与 Radon 测度。

@@ -26,7 +26,7 @@ $X_{(1)}$ 和 $X_{(n)}$ 分别是样本最小值和最大值，合称样本极�
 
 ## 次序统计量的分布
 
-若样本独立同分布，公共分布函数为 $F$，令 $N_t=\sum_i\mathbf1_{\{X_i\le t\}}$。则 $N_t\sim\operatorname{Bin}(n,F(t))$。由事件的等式 $\{X_{(k)}\le t\}=\{N_t\ge k\}$，
+若样本独立同分布，公共分布函数为 $F$，令 $N_t=\sum_i\mathbf1_{\{X_i\le t\}}$。则 $N_t\sim\operatorname{Bin}(n,F(t))$。由于 $\{X_{(k)}\le t\}=\{N_t\ge k\}$，
 $$
 P(X_{(k)}\le t)=\sum_{j=k}^n\binom nj F(t)^j[1-F(t)]^{n-j}.
 $$
@@ -67,8 +67,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），Example 2.9（Order statistics），第 102 页，单个、两个及全部次序统计量的密度。sample range 见第 255–256、260 页。式 (5.68)–(5.69)，第 352 页。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），Example 2.9（Order statistics），第 102 页，单个、两个及全部次序统计量的密度。sample range 见第 255–256、260 页。式 (5.68)–(5.69)，第 352 页。
 
 [^2]: 个人笔记，*数理统计补充·参数估计部分*，PDF 第 2–3 页第 4 项 (i)–(vi)，计数、均匀样本和极差。联合密度按有序区域积分另证。
 
-[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge University Press，1998，第 314 页，Theorem 21.18 证明后的 sample extremes。
+[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge Series in Statistical and Probabilistic Mathematics 3，Cambridge University Press，1998，第 313–314 页，Theorem 21.18 及其证明后对 sample extremes 的说明。

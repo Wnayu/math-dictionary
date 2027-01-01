@@ -25,7 +25,7 @@ verified: false
 $$
 Z=EZ+\int_0^T H_s\cdot dB_s.
 $$
-$H$ 在 $dt\otimes P$ 几乎处处意义下唯一。对 $0\le t\le T$，$M_t=\mathbb E[Z\mid\mathcal F_t]$ 有连续版本 $M_t=\mathbb E Z+\int_0^t H_s\cdot dB_s$。Le Gall 的陈述以渐进可测过程为被积函数，平方可积时可按初等过程的稠密性选取可预测代表。[^1][^3]
+$H$ 在 $dt\otimes P$ 几乎处处意义下唯一。对 $0\le t\le T$，$M_t=\mathbb E[Z\mid\mathcal F_t]$ 有连续版本 $M_t=\mathbb E Z+\int_0^t H_s\cdot dB_s$。Le Gall 的陈述以渐进可测过程为被积函数，平方可积时可按初等过程的稠密性选取可预测代表。[^1]
 
 对于同一滤过中的[连续局部鞅（continuous local martingale）](Local-martingale.md)，形式为 $M_t=M_0+\int_0^t H_s\cdot dB_s$，其中 $M_0$ 几乎必然为常数，每一有限 $t$ 有 $\int_0^t |H_s|^2\,ds<\infty$ 几乎必然。可先对局部化后有界的鞅应用平方可积版本，由唯一性使相邻停止区间上的被积函数一致。[^1]
 
@@ -53,8 +53,6 @@ $H$ 在 $dt\otimes P$ 几乎处处意义下唯一。对 $0\le t\le T$，$M_t=\ma
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§5.4，第 127–131 页，Theorem 5.18、Lemma 5.19（一维）与第 131 页 Multidimensional extension（多维）。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§5.4，第 127–131 页，Theorem 5.18、Lemma 5.19（一维）与第 131 页 Multidimensional extension（多维）。第 100 页，Definition 5.2、Proposition 5.3。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§5.3，第 303–305 页，Theorems 5.3.5–5.3.6，式 (5.13)–(5.14)。
-
-[^3]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 100 页，Definition 5.2、Proposition 5.3。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§5.3，第 303–305 页，Theorems 5.3.5–5.3.6，式 (5.13)–(5.14)。

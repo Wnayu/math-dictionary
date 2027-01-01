@@ -92,7 +92,16 @@ f(x)=\frac{\gamma}{\pi((x-a)^2+\gamma^2)},\qquad x\in\mathbb R.
 $$
 均值未定义，二阶矩为无穷。下面给出一阶不可积的计算。
 
-归一化常数为 $\Gamma(r)=\int_0^\infty t^{r-1}e^{-t}dt$（$r>0$），$B(r,s)=\int_0^1t^{r-1}(1-t)^{s-1}dt=\Gamma(r)\Gamma(s)/\Gamma(r+s)$。这里 $r,s>0$。一般正态分布记为 $N(m,\sigma^2)$，标准形式是 $N(0,1)$，一般高斯向量和退化协方差见[高斯过程（Gaussian process）](Gaussian-process.md)。
+当 $r,s>0$ 时，密度中的 Gamma 函数与 Beta 函数满足
+$$
+\begin{aligned}
+\Gamma(r)&=\int_0^\infty t^{r-1}e^{-t}\,dt,\\
+B(r,s)&=\int_0^1 t^{r-1}(1-t)^{s-1}\,dt\\
+&=\frac{\Gamma(r)\Gamma(s)}{\Gamma(r+s)}.
+\end{aligned}
+$$
+
+一般正态分布记为 $N(m,\sigma^2)$，标准形式是 $N(0,1)$，一般高斯向量和退化协方差见[高斯过程（Gaussian process）](Gaussian-process.md)。
 
 区间端点是否包含不影响均匀分布；记实直线上的 Lebesgue 测度为 $m$，则 $P_X(B)=m(B\cap[a,b])/(b-a)$。有限集合上的均匀概率仍按集合大小归一化，见[概率测度（Probability measure）](Probability-measure.md)。
 
@@ -113,8 +122,8 @@ Poisson 分布描述一个计数变量，[Poisson 过程（Poisson process）](P
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，Examples 1.2.3、1.6.10–1.6.14，第 12、33–35 页，Example 2.1.17 与 Theorem 2.1.18 的证明，第 51 页，Example 3.3.16，第 131 页。
 
-[^2]: Bing-Yi Jing，*Advanced Probability Theory*，July 2012，§2.10.7，第 45 页（uniform、normal、Cauchy、exponential、binomial、Poisson）。
+[^2]: Bing-Yi Jing，*Advanced Probability Theory*，2012 年 7 月，§2.10.7，第 45 页（uniform、normal、Cauchy、exponential、binomial、Poisson）。
 
-[^3]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003，§1.3，Tables 1.1–1.2，第 18、20 页。指数分布取 $a=0$、$\theta=1/\lambda$。几何分布在 Durrett 的 $0<p<1$ 上定义，并补入 $p=1$ 的退化情形。
+[^3]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§1.3，Tables 1.1–1.2，第 18、20 页。指数分布取 $a=0$、$\theta=1/\lambda$。几何分布在 Durrett 的 $0<p<1$ 上定义，并补入 $p=1$ 的退化情形。
 
 [^4]: Penn State，[*STAT 414: Introduction to Probability Theory*，Lesson 7](https://online.stat.psu.edu/stat414/Lesson07)（probability mass function）。

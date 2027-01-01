@@ -78,8 +78,8 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，第 43–45 页，条件 (L1)–(L3)、Proposition 1.3.1、Theorem 1.3.3。第 64 页，Proposition 1.4.4。第 87–89 页，Theorems 2.1.8、2.1.10（路径修改与增广滤过）。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第 43–45 页，条件 (L1)–(L3)、Proposition 1.3.1、Theorem 1.3.3。第 64 页，Proposition 1.4.4。第 87–89 页，Theorems 2.1.8、2.1.10（路径修改与增广滤过）。
 
 [^2]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，第 24–25 页，式 (1.15)–(1.16)；Proposition 1.2.1、Lemma 1.2.2、Theorem 1.2.3。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 240 页，Corollary 13.8 之后关于 Lévy with respect to a filtration 的定义。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 240 页，Corollary 13.8 之后关于 Lévy with respect to a filtration 的定义。

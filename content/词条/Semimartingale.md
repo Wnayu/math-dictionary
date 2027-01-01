@@ -32,9 +32,9 @@ X_t=X_0+M_t+A_t,
 $$
 其中 $M$ 是从零出发的连续[局部鞅（local martingale）](Local-martingale.md)，$A$ 是从零出发的连续适应过程，且几乎每条路径在每个有限区间上[有界变差（bounded variation）](Bounded-variation.md)，则称 $X$ 为连续半鞅。这样的 $A$ 称为连续有限变差过程（continuous process of finite variation）。该分解在不可区分意义下唯一。[^1]
 
-一般地，设 $X$ 是右连续且有左极限的实值适应过程。如果 $X=X_0+M+A$，其中 $M$ 是从零出发的局部鞅，$A$ 是从零出发的适应有限变差过程，二者均右连续且有左极限，则称 $X$ 为**半鞅**。这里的有限变差指几乎必然在每个紧时间区间上具有有限变差。[^2]
+一般地，设 $X$ 是右连续且有左极限的实值适应过程。如果 $X=X_0+M+A$，其中 $M$ 是从零出发的局部鞅，$A$ 是从零出发的适应有限变差过程，二者均右连续且有左极限，则称 $X$ 为半鞅。这里的有限变差指几乎必然在每个紧时间区间上具有有限变差。[^2]
 
-若可取 $A$ 为[可预测过程（Predictable process）](Predictable-process.md)，则称 $X$ 为**特殊半鞅**（special semimartingale），此时要求 $A$ 可预测的分解称为典范分解（canonical decomposition），且唯一。[^3] 事实上，两个分解中的可预测部分之差是从零出发的可预测有限变差局部鞅，因此连续并恒为零。
+若可取 $A$ 为[可预测过程（Predictable process）](Predictable-process.md)，则称 $X$ 为特殊半鞅（special semimartingale），此时要求 $A$ 可预测的分解称为典范分解（canonical decomposition），且唯一。[^3] 事实上，两个分解中的可预测部分之差是从零出发的可预测有限变差局部鞅，因此连续并恒为零。
 
 若不要求可预测性，速率为 $\lambda>0$ 的 [Poisson 过程（Poisson process）](Poisson-process.md)就有两种不同的分解，$N_t=0+N_t=(N_t-\lambda t)+\lambda t$。前一种取局部鞅为零，后一种取补偿 Poisson 过程为局部鞅。
 
@@ -63,8 +63,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 78、90 页，Theorem 4.8、Definition 4.19。第 106–113 页，Theorem 5.6、§5.1 的连续半鞅积分及 Theorem 5.10。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 78、90 页，Theorem 4.8、Definition 4.19。第 106–113 页，Theorem 5.6、§5.1 的连续半鞅积分及 Theorem 5.10。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§2.7，第 137 页，半鞅定义及 Proposition 2.7.1。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§2.7，第 137 页，半鞅定义及 Proposition 2.7.1。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 418 页，Proposition 22.16。第 436 页，special semimartingale 与 canonical decomposition 的定义。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 418 页，Proposition 22.16。第 436 页，special semimartingale 与 canonical decomposition 的定义。

@@ -58,4 +58,4 @@ $$
 
 [^1]: Terence Tao，[*275A, Notes 5: Variants of the central limit theorem*](https://terrytao.wordpress.com/2015/11/19/275a-notes-5-variants-of-the-central-limit-theorem/)，2015，Proposition 3，式 (6) 及其后关于 $c=2$ 的说明。
 
-[^2]: Bing-Yi Jing，*Advanced Probability Theory*，July 2012，§11.6.2，Definition 11.6.1，第 219 页（conjugate or associated distribution）。
+[^2]: Bing-Yi Jing，*Advanced Probability Theory*，2012 年 7 月，§11.6.2，Definition 11.6.1，第 219 页（conjugate or associated distribution）。

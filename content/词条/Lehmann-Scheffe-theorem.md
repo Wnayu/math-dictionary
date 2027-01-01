@@ -55,6 +55,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§3.1，第 161–162 页，estimable parameter、Definition 3.1 和 Theorem 3.1（Lehmann–Scheffé theorem）。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§3.1，第 161–162 页，estimable parameter、Definition 3.1 和 Theorem 3.1（Lehmann–Scheffé theorem）。
 
 [^2]: 个人笔记，*数理统计补充·参数估计部分*，PDF 第 15–16 页，Lehmann–Scheffé 定理，及第 17–18 页，例 11（Poisson 单点概率）。

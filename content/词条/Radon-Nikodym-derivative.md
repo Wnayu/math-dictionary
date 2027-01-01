@@ -23,7 +23,7 @@ Radon–Nikodym 导数（Radon–Nikodym derivative）是测度 $\nu$ 关于测�
 $$
 \nu(E)=\int_Ef\,d\mu\qquad(E\in\mathcal A),
 $$
-则记 $f=d\nu/d\mu$ 或 $d\nu=f\,d\mu$。这里对 $f$ 的要求随 $\nu$ 而定。[^1][^2][^3]
+则记 $f=d\nu/d\mu$ 或 $d\nu=f\,d\mu$。这里对 $f$ 的要求随 $\nu$ 而定。[^1][^2][^3][^4]
 
 - 对非负测度，取可测函数 $f:X\to[0,+\infty]$。
 - 对有符号测度，要求 $f$ 为扩展实值可测函数，且 $\int f^+\,d\mu$ 和 $\int f^-\,d\mu$ 至少有一个有限。若 $\nu$ 有限，则 $f\in L^1(\mu;\mathbb R)$。
@@ -112,4 +112,6 @@ $$
 
 [^2]: 个人笔记，*Notes on Real Analysis*，§1.4，第 18–19 页，式 (1.3)–(1.5)、Exercises 1.37–1.39。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.2，第 14–15 页，式 (1.6)–(1.7)、Exercises 1.2.1–1.2.4。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.2，第 14–15 页，式 (1.6)–(1.7)、Exercises 1.2.1–1.2.4。
+
+[^4]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§13.2，第 113 页，Radon–Nikodym derivative、density 及 $d\nu=f\,d\mu$ 的记号。

@@ -71,8 +71,8 @@ $$
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第 13–14 页，Proposition 2.8（实直线上的生成族）。
 
-[^2]: 个人笔记，*Notes on Real Analysis*，第 2、3–5、9 页，Example 1.4、Exercise 1.11 及 Exercise 1.22。
+[^2]: 个人笔记，*Notes on Real Analysis*，第 1–5、9 页，Example 1.4、Exercise 1.11 及 Exercise 1.22。
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§1.2，第 22–23 页，Borel sets、Propositions 1.2、1.5。第 38–41 页，Propositions 1.22、1.23 及其后的基数估计。可数序数见第 10 页 Propositions 0.18–0.19。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿，第 5 页，Example 1.1.11 与 Exercise 1.1.4（可数个第二可数空间）。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 5 页，Example 1.1.11 与 Exercise 1.1.4（可数个第二可数空间）。

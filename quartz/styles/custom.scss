@@ -313,3 +313,19 @@ article sup a[data-footnote-ref] {
   &::after {content:"]";}
 }
 article sup a[data-footnote-ref]:hover {text-decoration:underline;}
+
+// Allow KaTeX to wrap an inline equation at its own operator boundaries.
+// Display equations keep their local scroll area on narrow screens.
+@media (max-width: 800px) {
+  .center article {
+    .katex:not(.katex-display > .katex),
+    .katex:not(.katex-display > .katex) > .katex-html {
+      white-space: normal;
+      text-wrap: wrap;
+    }
+    .katex .base {white-space:nowrap}
+    :is(p, li, td, .callout-title, h2, h3) {overflow-wrap: anywhere}
+    .katex {overflow-wrap:normal}
+    .katex-display {max-width:100%; overscroll-behavior-inline:contain}
+  }
+}

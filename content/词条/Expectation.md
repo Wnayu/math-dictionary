@@ -60,4 +60,4 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§1.6 Expected Value，第 28–32 页，Theorems 1.6.1–1.6.3、1.6.9；Lemma 2.2.13，第 63 页。
 
-[^2]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003，第 28–29 页，moment、absolute moment 与 central moment。
+[^2]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），第 28–29 页，moment、absolute moment 与 central moment。

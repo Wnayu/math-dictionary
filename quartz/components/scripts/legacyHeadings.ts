@@ -622,7 +622,8 @@ export const previousHeadings: Record<string, Record<string, number>> = {
   },
   "词条/local-time": {
     "停留时间与二次变差": 1,
-    "增长的位置": 3
+    "增长的位置": 3,
+    "通常时间与二次变差": 1
   },
   "词条/tanaka-formula": {
     "陈述": 0,
@@ -694,7 +695,7 @@ export const previousHeadings: Record<string, Record<string, number>> = {
   },
   "词条/normed-space": {
     "从半范数到范数": 1,
-    "向量的弱收敛": 5
+    "向量的弱收敛": 6
   },
   "词条/inner-product-space": {
     "最好的常数近似": 1
@@ -966,8 +967,8 @@ export const previousHeadings: Record<string, Record<string, number>> = {
   },
   "词条/setwise-convergence": {
     "定义": 0,
-    "无界函数可检测远处的质量": 1,
-    "与弱收敛的关系": 2
+    "无界函数可检测远处的质量": 2,
+    "与弱收敛的关系": 3
   },
   "词条/product-sigma-algebra": {
     "对角线的可测性": 1,
@@ -1151,8 +1152,8 @@ export const previousHeadings: Record<string, Record<string, number>> = {
     "小集合上的积分估计": 3
   },
   "词条/cauchy-schwarz-inequality": {
-    "模长相等时仍可能相消": 1,
-    "应用": 2
+    "模长相等时仍可能相消": 2,
+    "应用": 3
   },
   "词条/minkowski-inequality": {
     "平行方向与正交方向": 1,

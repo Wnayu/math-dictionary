@@ -92,4 +92,4 @@ $$
 
 [^3]: 个人笔记，*Notes on Real Analysis*，§1.4，第 24–25 页，Corollary 1.48 及与 Bass 的证明比较。
 
-[^4]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§1.1.3，第 9–10 页，equivalent measures。
+[^4]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§1.1.3，第 9–10 页，equivalent measures。

@@ -74,9 +74,9 @@ $$
 
 ## 参考文献
 
-[^1]: 个人笔记，*Notes on Real Analysis*，Exercise 2.9；第38页。
+[^1]: 个人笔记，*Notes on Real Analysis*，Exercise 2.9；第 38 页。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3.1，第 35–36 页（essentially bounded、converges essentially uniformly、Exercise 1.3.5），§1.11，第 182 页（essential supremum of $|f|$）。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3.1，第 35–36 页（essentially bounded、converges essentially uniformly、Exercise 1.3.5），§1.11，第 182 页（essential supremum of $|f|$）。
 
 [^3]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第 15 章，第 144 页末，essential supremum 与 essential infimum。
 

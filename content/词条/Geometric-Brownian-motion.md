@@ -17,7 +17,7 @@ verified: false
 
 
 
-**几何 Brownian 运动**（geometric Brownian motion）是带漂移的 Brownian 运动取指数再乘以初值得到的过程。以下用 $r$ 表示 Applebaum 式 (5.31) 中的 $\mu$。[^2]
+几何 Brownian 运动（geometric Brownian motion）是带漂移的 Brownian 运动取指数再乘以初值得到的过程。以下用 $r$ 表示 Applebaum 式 (5.31) 中的 $\mu$。[^2]
 
 ## 定义
 
@@ -44,7 +44,12 @@ $$
 $$
 EX_t=xe^{rt},\qquad \operatorname{Var}(X_t)=x^2e^{2rt}(e^{\sigma^2t}-1).
 $$
-对不相交区间，$X_t/X_s=\exp(\sigma(B_t-B_s)+(r-\sigma^2/2)(t-s))$ 相互独立，并且分布只依赖区间长度。加法增量一般不独立。例如当 $r=0$ 且 $0<s<t$ 时，$E[(X_t-X_s)^2\mid X_s]=X_s^2(e^{\sigma^2(t-s)}-1)$ 随 $X_s$ 改变，而 $X_s-X_0$ 确定 $X_s$。
+对 $0\le s<t$ 有
+$$
+\frac{X_t}{X_s}=\exp\!\left(\sigma(B_t-B_s)
++\left(r-\frac{\sigma^2}{2}\right)(t-s)\right).
+$$
+每个比值只依赖相应区间的 Brownian 增量和区间长度。因此不相交区间上的这些比值相互独立，且每个比值的分布只依赖区间长度。加法增量一般不独立。例如当 $r=0$ 且 $0<s<t$ 时，$E[(X_t-X_s)^2\mid X_s]=X_s^2(e^{\sigma^2(t-s)}-1)$ 随 $X_s$ 改变，而 $X_s-X_0$ 确定 $X_s$。
 
 贴现过程 $e^{-rt}X_t/x=\mathcal E(\sigma B)_t$ 是每个有限时域上的真鞅，见[随机指数（Stochastic exponential）](Stochastic-exponential.md)。若允许退化情形 $\sigma=0$，则 $X_t=xe^{rt}$。若改变初值，$x=0$ 时唯一解恒为零；$x<0$ 时同一公式成立且保持负号，但不再是正值过程。
 
@@ -52,6 +57,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§8.4.2，第 226 页，Geometric Brownian Motion。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§8.4.2，第 226 页，Geometric Brownian Motion。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§5.6，第 329 页，式 (5.31)（geometric Brownian motion）。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§5.6，第 329 页，式 (5.31)（geometric Brownian motion）。

@@ -42,6 +42,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.3.2，Definition 2.8（Unbiasedness），第 119 页，§2.4.1（Point estimators），第 122–123 页，另见第 161 页 Definition 3.1 前的 unbiased estimator。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.3.2，Definition 2.8（Unbiasedness），第 119 页，§2.4.1（Point estimators），第 122–123 页，另见第 161 页 Definition 3.1 前的 unbiased estimator。
 
 [^2]: Guangliang Chen，[*Point Estimation*](https://www.sjsu.edu/faculty/guangliang.chen/Math161a/point_estimation_annotated.pdf#page=10)，San José State University，Math 161A，第 10 张幻灯片（point estimator 与 point estimate）。

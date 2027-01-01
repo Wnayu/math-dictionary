@@ -48,6 +48,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.4.1，式 (2.27)，第 123 页，另见第 118 页 Example 2.22 的式 (2.24)，第 132–133 页 Definition 2.10(iv) 及其后的 consistency in mse。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.4.1，式 (2.27)，第 123 页，另见第 118 页 Example 2.22 的式 (2.24)，第 132–133 页 Definition 2.10(iv) 及其后的 consistency in mse。
 
 [^2]: Carnegie Mellon University，[36-700，Lecture 8，§8.4](https://stat.cmu.edu/~siva/teaching/700/lec8.pdf#page=3)，The Bias–Variance Decomposition，讲义第 8-3 页。

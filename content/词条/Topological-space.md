@@ -110,7 +110,7 @@ $X$ 连通（connected），指不能写成两个互不相交的非空开集的�
 
 [^3]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§1.2，第 3–5 页，Remark 1.3、Proposition 1.4。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿，第 77、82–84、87 页，Definitions 1.6.6、1.6.10、1.6.15、1.6.26。第 113–118 页，Definitions 1.8.4（Base）、1.8.8（Sub-base）、1.8.11（Product spaces）。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 77、82–84、87 页，Definitions 1.6.6、1.6.10、1.6.15、1.6.26。第 113–118 页，Definitions 1.8.4（Base）、1.8.8（Sub-base）、1.8.11（Product spaces）。
 
 [^5]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§4.1，第 113–118 页，neighborhood、boundary、nowhere dense、second countable 和 Exercise 10（连通性）。§§4.4–4.5，第 128–132 页，compact、locally compact。第 38 页，Proposition 1.22（Cantor 集）。
 

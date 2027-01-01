@@ -12,7 +12,7 @@ verified: false
 
 
 
-**Gronwall 不等式**（Gronwall’s inequality）给出满足下述积分不等式的非负函数的上界。[^1]
+Gronwall 不等式（Gronwall’s inequality）给出满足下述积分不等式的非负函数的上界。[^1]
 
 ## 命题
 
@@ -41,6 +41,6 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§6.1，第 358 页，Proposition 6.1.4（Gronwall’s inequality），式 (6.5)。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§6.1，第 358 页，Proposition 6.1.4（Gronwall’s inequality），式 (6.5)。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§8.2，第 212–216 页，Theorem 8.3、Lemma 8.4 与 Picard’s approximation method。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§8.2，第 212–216 页，Theorem 8.3、Lemma 8.4 与 Picard’s approximation method。

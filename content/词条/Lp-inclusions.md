@@ -96,6 +96,6 @@ $$
 
 [^3]: 个人笔记，*Notes on Harmonic Analysis*，Theorem 1.14，第 9 页（log-convexity，权重次序与这里相反）。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3.1，Exercises 1.3.11–1.3.14，第 41 页。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3.1，Exercises 1.3.11–1.3.14，第 41 页。
 
 [^5]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§6.1，第 185–186 页的幂函数例子和 Propositions 6.10–6.12。

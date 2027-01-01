@@ -87,4 +87,4 @@ $$
 
 [^1]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.3，第 56 页，Theorem 2.27(a)–(b) 及其后的局部化说明。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.12.3，第 222–223 页，式 (1.105)、Exercise 1.12.23（Decay transforms to regularity）。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.12.3，第 222–223 页，式 (1.105)、Exercise 1.12.23（Decay transforms to regularity）。

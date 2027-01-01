@@ -48,6 +48,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.2.2，Definition 2.4、Example 2.10，第 103–104 页。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.2.2，Definition 2.4、Example 2.10，第 103–104 页。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 84–85 页，Theorems 5.3–5.4，给定随机元素的条件分布及其积分表达式。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 84–85 页，Theorems 5.3–5.4，给定随机元素的条件分布及其积分表达式。

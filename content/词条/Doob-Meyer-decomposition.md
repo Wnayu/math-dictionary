@@ -34,7 +34,7 @@ Y_t=Y_0+M_t+A_t,
 $$
 其中 $M$ 为一致可积鞅，$M_0=0$，$A$ 是[可预测（predictable）](Predictable-process.md)、右连续、递增的过程，$A_0=0$ 且 $\mathbb E A_T<\infty$。唯一性指任意两组分解的相应过程在同一概率为一的事件上对所有时刻均相等。按 Kallenberg 的术语，$A$ 称为 $Y$ 的补偿过程（compensator）。[^1][^3]
 
-**注**　在 $[0,T]$ 上须考虑所有取值于该区间的停时。Applebaum 在 $[0,\infty)$ 上的 D 类定义则取所有几乎必然有限的停时。把 $Y$ 在 $T$ 之后延拓为 $Y_T$，任意有限停时处的值变为 $Y_{\tau\wedge T}$，就得到上述版本。[^1] 若把可预测性削弱为适应性，唯一性可能失效。例如强度 $\lambda>0$ 的 [Poisson 过程（Poisson process）](Poisson-process.md) $N$ 既可写成 $0+N_t$，也可写成 $(N_t-\lambda t)+\lambda t$。两种递增部分均适应，只有后一种可预测。
+**注**：在 $[0,T]$ 上须考虑所有取值于该区间的停时。Applebaum 在 $[0,\infty)$ 上的 D 类定义则取所有几乎必然有限的停时。把 $Y$ 在 $T$ 之后延拓为 $Y_T$，任意有限停时处的值变为 $Y_{\tau\wedge T}$，就得到上述版本。[^1] 若把可预测性削弱为适应性，唯一性可能失效。例如强度 $\lambda>0$ 的 [Poisson 过程（Poisson process）](Poisson-process.md) $N$ 既可写成 $0+N_t$，也可写成 $(N_t-\lambda t)+\lambda t$。两种递增部分均适应，只有后一种可预测。
 
 ## 离散时间的 Doob 分解
 
@@ -81,10 +81,10 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§2.2.1，第 93–94 页，class D、Theorem 2.2.3、Meyer’s angle-bracket process。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§2.2.1，第 93–94 页，class D、Theorem 2.2.3、Meyer’s angle-bracket process。
 
 [^2]: 个人笔记，*Lecture Notes on Stochastic Processes*，第 32 页，Theorem 2.34、Remark 2.35 及式 (2.15)–(2.18)。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 412 页，Theorem 22.5 及其后对 compensator 的说明。该定理采用局部下鞅的表述。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 412 页，Theorem 22.5 及其后对 compensator 的说明。该定理采用局部下鞅的表述。
 
 [^4]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 225、244 页，Theorem 4.3.2（Doob’s decomposition）和 Theorem 4.6.1（固定可积变量的条件期望族）。

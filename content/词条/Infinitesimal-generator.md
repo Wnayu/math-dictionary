@@ -98,7 +98,7 @@ $$
 > $$
 > 因此 $f\in D(A)$ 且 $Af=g/2$。[^1]
 
-**例**　当 $d\ge2$ 时，下例说明定义域中的函数未必有全部经典二阶偏导数。取光滑截断函数 $\chi$，在原点附近等于 $1$，支集包含在 $|x|<e^{-1}$ 中。置 $f(0)=0$，在 $0<r=|x|<e^{-1}$ 上令
+例　当 $d\ge2$ 时，下例说明定义域中的函数未必有全部经典二阶偏导数。取光滑截断函数 $\chi$，在原点附近等于 $1$，支集包含在 $|x|<e^{-1}$ 中。置 $f(0)=0$，在 $0<r=|x|<e^{-1}$ 上令
 $$
 f(x)=\chi(x)(x_1^2-x_2^2)\log\log(1/r),
 $$
@@ -126,6 +126,6 @@ $$
 
 [^1]: 个人笔记，*Notes on GTM 274*，第 4、9–11 页，Theorem 1.13、式 (2.1)、Theorem 2.6。此处补出了测试函数截断与极限交换的细节。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 159–162 页，Definition 6.9、Propositions 6.10–6.11 及一维 Brownian 运动的例子。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 159–162 页，Definition 6.9、Propositions 6.10–6.11 及一维 Brownian 运动的例子。
 
-[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，第 155–157 页，§3.2（infinitesimal generator）、Theorem 3.2.6、式 (3.8)。正最大值原理见 §3.5.1，第 181 页。
+[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第 155–157 页，§3.2（infinitesimal generator）、Theorem 3.2.6、式 (3.8)。正最大值原理见 §3.5.1，第 181 页。

@@ -64,8 +64,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 38 页，Exercise 2.27（Brownian bridge）。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 38 页，Exercise 2.27（Brownian bridge）。
 
-[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025年8月10日，第103页，未编号 Exercise “Brownian bridges”。
+[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 103 页，未编号 Exercise “Brownian bridges”。
 
 [^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§8.4，第 410–413 页，Theorem 8.4.3 及式 (8.4.3)–(8.4.4)。上文用条件概率核说明原书的条件分布。

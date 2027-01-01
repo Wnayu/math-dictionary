@@ -87,7 +87,7 @@ $$
 $$
 I_{k,j}=[j2^{-k},(j+1)2^{-k}),\qquad f_{2^k+j}=\mathbf1_{I_{k,j}}.
 $$
-这就是打字机序列（typewriter sequence）。[^3] 讲义使用左开右闭区间，这里改用左闭右开区间，并从 $k=0$ 开始列举各层。图中若取 $n=11$，则 $k=3$、$j=3$，函数在 $[3/8,1/2)$ 上取 $1$，在其余各点取 $0$。
+这就是打字机序列（typewriter sequence）。[^3][^5] 佛罗里达大学的讲义使用左开右闭区间，这里改用左闭右开区间，并从 $k=0$ 开始列举各层。图中若取 $n=11$，则 $k=3$、$j=3$，函数在 $[3/8,1/2)$ 上取 $1$，在其余各点取 $0$。
 
 当 $n\to\infty$ 时 $k\to\infty$。对 $0<\varepsilon<1$，
 $$
@@ -137,6 +137,8 @@ $$
 
 [^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.4，第 61–63 页，例 (iv)、Proposition 2.29、Theorem 2.30 以及 Exercise 32。
 
-[^3]: University of Florida，[MAA 6616 Course Notes, Fall 2015](https://people.clas.ufl.edu/mjury/files/6616notes18nov2015.pdf#page=50)，第 50 页，Example 12.5（The Typewriter Sequence）。
+[^3]: University of Florida，MAA 6616 Course Notes, Fall 2015，第 50 页，Example 12.5（The Typewriter Sequence）。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.9，第 132 页，Exercise 1.9.7（Convergence in measure）。其中的集合条件按 $\mu(\{x:|f(x)-g(x)|\ge r\})<\varepsilon$ 读取。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.9，第 132 页，Exercise 1.9.7（Convergence in measure）。其中的集合条件按 $\mu(\{x:|f(x)-g(x)|\ge r\})<\varepsilon$ 读取。
+
+[^5]: Terence Tao，*An Introduction to Measure Theory*，Graduate Studies in Mathematics 126，American Mathematical Society，2011，[§1.5，第 118 页，Example 1.5.5（Typewriter sequence）](https://terrytao.wordpress.com/wp-content/uploads/2012/12/gsm-126-tao5-measure-book.pdf#page=134)。

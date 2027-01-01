@@ -54,6 +54,6 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 276 页，Theorem 5.2.4（Chapman–Kolmogorov equation）。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 152 页，Definition 6.1（transition semigroup）及其后的算子等式。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 152 页，Definition 6.1（transition semigroup）及其后的算子等式。
 
-[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，第 146、149 页，Theorem 3.1.5 和式 (3.4)–(3.5)。
+[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第 146、149 页，Theorem 3.1.5 和式 (3.4)–(3.5)。

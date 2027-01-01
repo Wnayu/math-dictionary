@@ -45,6 +45,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§7.1.1，Pivotal quantities，第 471–473 页，Definition 7.1、式 (7.1)–(7.2) 和 Example 7.1 的位置尺度模型。均匀分布的区间及长度比较由此另行计算。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§7.1.1，Pivotal quantities，第 471–473 页，Definition 7.1、式 (7.1)–(7.2) 和 Example 7.1 的位置尺度模型。均匀分布的区间及长度比较由此另行计算。
 
 [^2]: Charles J. Geyer，[Stat 5102 Notes: More on Confidence Intervals](https://www.stat.umn.edu/geyer/s06/5102/notes/ci.pdf)，2003，§1，The Pivotal Method，式 (1.3)–(1.4)。

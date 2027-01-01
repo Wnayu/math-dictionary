@@ -38,7 +38,7 @@ $$
 $$
 同时将 $P$ 扩张到 $\sigma(\mathcal F\cup\mathcal N)$。前一步得到的 $\sigma(\mathcal F_s\cup\mathcal N)$ 是增广滤过（augmented filtration）在时刻 $s$ 的 $\sigma$-代数。[^5]
 
-**例**　若在标准 [Brownian 运动（Brownian motion）](Brownian-motion.md) 的自然滤过中加入 $B_1$，令 $\mathcal G_t=\sigma(\mathcal F_t^B,B_1)$，则 $0\le t<1$ 时，$B_1-B_t$ 已是 $\mathcal G_t$-可测的非退化随机变量，因而不独立于 $\mathcal G_t$。同时 $E[B_1\mid\mathcal G_t]=B_1$，而 $E[B_1\mid B_t]=B_t$。可见相对于滤过的 Markov 性也可能因扩大滤过而改变。
+例　若在标准 [Brownian 运动（Brownian motion）](Brownian-motion.md) 的自然滤过中加入 $B_1$，令 $\mathcal G_t=\sigma(\mathcal F_t^B,B_1)$，则 $0\le t<1$ 时，$B_1-B_t$ 已是 $\mathcal G_t$-可测的非退化随机变量，因而不独立于 $\mathcal G_t$。同时 $E[B_1\mid\mathcal G_t]=B_1$，而 $E[B_1\mid B_t]=B_t$。可见相对于滤过的 Markov 性也可能因扩大滤过而改变。
 
 ## 适应过程与可预测过程
 
@@ -48,12 +48,12 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 41–43 页，Definitions 3.1、3.3 以及第 42 页关于右连续性和完备性的说明。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 41–43 页，Definitions 3.1、3.3 以及第 42 页关于右连续性和完备性的说明。
 
 [^2]: 个人笔记，*Lecture Notes on Stochastic Processes*，第 23–24 页，Definition 2.1、Remark 2.4。
 
 [^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 217、219 页，§4.2（filtration、adapted、predictable sequence）。
 
-[^4]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§2.1，第 84 页（usual hypotheses）。
+[^4]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§2.1，第 84 页（usual hypotheses）。
 
 [^5]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，第 53 页，式 (U) 及 augmented filtration 的定义。

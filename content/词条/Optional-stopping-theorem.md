@@ -121,8 +121,8 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 222、235、255–256 页，Example 4.2.13、Theorem 4.4.1、Theorems 4.8.1、4.8.3–4.8.5。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§3.4，第 59–61 页，Theorem 3.22、Corollary 3.23（optional stopping）。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§3.4，第 59–61 页，Theorem 3.22、Corollary 3.23（optional stopping）。
 
 [^3]: 个人笔记，*Lecture Notes on Stochastic Processes*，第 43、47–49 页，Lemma 2.62、Theorems 2.63、2.73、2.76、2.79、Remark 2.77。
 
-[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 104 页，Theorem 6.12（optional sampling, Doob）。
+[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 104 页，Theorem 6.12（optional sampling, Doob）。

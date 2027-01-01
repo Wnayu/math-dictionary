@@ -58,6 +58,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 85–86 页，Theorem 4.13。第 101、105 页，Theorem 5.4 与式 (5.6)–(5.8)。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 85–86 页，Theorem 4.13。第 101、105 页，Theorem 5.4 与式 (5.6)–(5.8)。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§4.2.1，第 221–224 页，Lemma 4.2.2、Theorem 4.2.3(2)，Itô’s isometry 见第 223 页。§4.3.1，第 229–230 页，Brownian 积分。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§4.2.1，第 221–224 页，Lemma 4.2.2、Theorem 4.2.3(2)，Itô’s isometry 见第 223 页。§4.3.1，第 229–230 页，Brownian 积分。

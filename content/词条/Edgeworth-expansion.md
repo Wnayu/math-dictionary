@@ -56,4 +56,4 @@ $$
 
 ## 参考文献
 
-[^1]: Bing-Yi Jing，*Advanced Probability Theory*，July 2012，§11.4，第 210–213 页，式 (4.11)–(4.15)、Theorem 11.4.1（Edgeworth expansion for i.i.d. r.v.’s）、Theorem 11.4.2。平滑引理见第 192 页 Lemma 10.7.2。
+[^1]: Bing-Yi Jing，*Advanced Probability Theory*，2012 年 7 月，§11.4，第 210–213 页，式 (4.11)–(4.15)、Theorem 11.4.1（Edgeworth expansion for i.i.d. r.v.’s）、Theorem 11.4.2。平滑引理见第 192 页 Lemma 10.7.2。

@@ -21,9 +21,9 @@ $$
 \widehat\mu(u)=e^{\psi(u)},\qquad
 \psi(u)=ib^Tu-\frac12u^TAu+\int_{z\ne0}(e^{iu^Tz}-1-iu^Tz1_{\{|z|<1\}})\nu(dz),
 $$
-其中 $b\in\mathbb R^d$，$A$ 是实对称半正定矩阵，即 $u^TAu\ge0$ 对所有 $u$ 成立，$\nu$ 为[Lévy 测度（Lévy measure）](Levy-measure.md)。固定截断函数 $h_0(z)=z\mathbf1_{\{|z|<1\}}$ 后，**Lévy 三元组**（Lévy triplet）$(b,A,\nu)$ 唯一。Applebaum 将三项称为 characteristics。[^1][^3][^4]
+其中 $b\in\mathbb R^d$，$A$ 是实对称半正定矩阵，即 $u^TAu\ge0$ 对所有 $u$ 成立，$\nu$ 为[Lévy 测度（Lévy measure）](Levy-measure.md)。固定截断函数 $h_0(z)=z\mathbf1_{\{|z|<1\}}$ 后，Lévy 三元组（Lévy triplet）$(b,A,\nu)$ 唯一。Applebaum 将三项称为 characteristics。[^1][^3][^4]
 
-$\psi$ 称为**特征指数**（characteristic exponent，Applebaum 亦称 Lévy symbol），即 $\widehat\mu$ 满足 $\psi(0)=0$ 的连续对数。若存在两个这样的函数，两者之差连续，取值于 $2\pi i\mathbb Z$，并在原点为零，因而恒为零。逐点取复对数的主值未必连续。
+$\psi$ 称为特征指数（characteristic exponent，Applebaum 亦称 Lévy symbol），即 $\widehat\mu$ 满足 $\psi(0)=0$ 的连续对数。若存在两个这样的函数，两者之差连续，取值于 $2\pi i\mathbb Z$，并在原点为零，因而恒为零。逐点取复对数的主值未必连续。
 
 这里 $\widehat\mu(u)=\int e^{iu^Tx}\,\mu(dx)$。若 $\mu$ 是[Lévy 过程（Lévy process）](Levy-process.md) $L$ 在时刻 $1$ 的分布，则 $Ee^{iu^TL_t}=e^{t\psi(u)}$。若特征函数写成 $e^{-t\Psi(u)}$，则 $\Psi=-\psi$，例如 Kühn 的讲义采用后一符号。[^4]
 
@@ -82,11 +82,11 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，第 xxix 页（Notation，positive definite 表示二次型非负），§1.2.4，第 29–31 页，Theorem 1.2.14、式 (1.12) 和随后关于截断函数与特征指数的说明。第 127–128 页，式 (2.26)、Corollaries 2.4.20–2.4.21。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第 xxix 页（Notation，positive definite 表示二次型非负），§1.2.4，第 29–31 页，Theorem 1.2.14、式 (1.12) 和随后关于截断函数与特征指数的说明。第 127–128 页，式 (2.26)、Corollaries 2.4.20–2.4.21。
 
 [^2]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，式 (1.9)；Theorem 1.1.19 及其前的截断构造，第 11–13 页。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 240 页，Corollary 13.8，式 (7)。第 243–244 页，Theorem 13.12、Lemma 13.13 及证明（从卷积根构造 Lévy 过程）。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 240 页，Corollary 13.8，式 (7)。第 243–244 页，Theorem 13.12、Lemma 13.13 及证明（从卷积根构造 Lévy 过程）。
 
 [^4]: Franziska Kühn，[Introduction to Lévy-type processes I](https://tu-dresden.de/mn/math/stochastik/das-institut/beschaeftigte/franziska-kuehn/ressourcen/dateien/tud-wro-20.pdf#page=26)，2020，第 26 页，Generator of a Lévy process（Lévy triplet 与相反符号的 characteristic exponent）。
 

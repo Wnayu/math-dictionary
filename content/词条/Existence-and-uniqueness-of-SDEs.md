@@ -58,10 +58,10 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§8.2，第 212–216 页，Theorem 8.3、其后的 Remark、Lemma 8.4 及 Picard 逼近。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§8.2，第 212–216 页，Theorem 8.3、其后的 Remark、Lemma 8.4 及 Picard 逼近。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§6.2，第 375–376 页，条件 (C3)、(C4) 与 Theorem 6.2.11。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§6.2，第 375–376 页，条件 (C3)、(C4) 与 Theorem 6.2.11。
 
-[^3]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025年8月10日，第106–107页，Theorem 8.3 后的未编号 Lemma 及其证明。
+[^3]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 106–107 页，Theorem 8.3 后的未编号 Lemma 及其证明。
 
-[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 338–340 页，Picard iteration 及 Proposition 18.6（explosion）。
+[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 338–340 页，Picard iteration 及 Proposition 18.6（explosion）。

@@ -18,7 +18,7 @@ verified: false
 
 设样本 $X$ 的取值空间为 $(\mathcal X,\mathcal A)$，$T:(\mathcal X,\mathcal A)\to(\mathcal T,\mathcal B)$ 为已知的[可测映射（measurable map）](Measurable-function.md)。则 $T(X)$ 是统计量。取恒等映射就得到样本本身，取最大值或平均数则得到实值统计量。[^1]
 
-给定[统计模型（Statistical model）](Statistical-model.md)，记 $P_\theta$ 为样本向量 $X$ 的分布。统计量的抽样分布（sampling distribution）是下列[推前测度（Pushforward measure）](Pushforward-measure.md)。[^2]
+给定[统计模型（Statistical model）](Statistical-model.md)，记 $P_\theta$ 为样本向量 $X$ 的分布。统计量的抽样分布（sampling distribution）是下列[推前测度（Pushforward measure）](Pushforward-measure.md)。[^2][^3]
 $$
 (P_\theta\circ T^{-1})(B)
 =P_\theta\big(\{x:T(x)\in B\}\big),\qquad B\in\mathcal B.
@@ -53,6 +53,8 @@ $\bar X$ 是统计量。若总体均值 $\mu$ 未知，则 $\sqrt n(\bar X-\mu)/
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.1.1，式 (2.1)–(2.2)，第 92 页，§2.2.1，第 100–102 页，statistic 的定义、Example 2.8，另见 Example 2.18（第 112 页）、第 412 页单样本 $t$ 检验和 Definition 7.1（第 471 页）。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.1.1，式 (2.1)–(2.2)，第 92 页，§2.2.1，第 100–102 页，statistic 的定义、Example 2.8，另见 Example 2.18（第 112 页）、第 412 页单样本 $t$ 检验和 Definition 7.1（第 471 页）。
 
-[^2]: Duke University，STA 611，[§8.1，Sampling distribution of a statistic](https://www2.stat.duke.edu/courses/Fall12/sta611/Lecture14.pdf#page=2)，2012 年秋，第 2 张幻灯片（术语 sampling distribution）。
+[^2]: Duke University，STA 611，§8.1，Sampling distribution of a statistic，2012 年秋，第 2 张幻灯片（术语 sampling distribution）。
+
+[^3]: Bodhisattva Sen，[GU4204: Statistical Inference](https://sites.stat.columbia.edu/bodhi/Talks/Lecture-Notes-Sp-2020.pdf#page=39)，Columbia University，2020，§6，第 39 页，The sampling distribution of a statistic。

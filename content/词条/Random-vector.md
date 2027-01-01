@@ -59,6 +59,6 @@ $$
 
 ## 参考文献
 
-[^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§1.3 第 15–16 页（random vector），Theorems 1.3.1、1.3.5、2.1.11–2.1.12，§3.10，Theorems 3.10.4、3.10.6 及 Exercise 3.10.1，第 199–202 页（marginal distributions）。
+[^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§1.3 第 15–16 页（random vector），Theorems 1.3.1、1.3.5。§2.1.2 第 48 页，Theorems 2.1.11–2.1.12。§3.10 第 199–202 页（marginal distributions），Theorems 3.10.4、3.10.6 及 Exercise 3.10.1。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§1.2 Gaussian Vectors，Proposition 1.2，第 4 页。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§1.2 Gaussian Vectors，Proposition 1.2，第 4 页。

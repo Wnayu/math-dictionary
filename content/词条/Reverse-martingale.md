@@ -46,7 +46,7 @@ $$
 > $$\sup_nE[|Y_n|1_{\{|Y_n|>K\}}]\le2E[|Y_0|1_{\{|Y_0|>K/2\}}]\longrightarrow0.$$
 > 因此该族[一致可积（Uniform integrability）](Uniform-integrability.md)，极限有限可积，并由[Vitali 收敛定理（Vitali convergence theorem）](Vitali-convergence-theorem.md)得到 $L^1$ 收敛。[^1] 用 $\limsup_nY_n$ 选择一个 $\mathcal G_\infty$-可测版本（在非有限处置零）。对任意 $A\in\mathcal G_\infty$，有 $\mathbb E[Y_n\mathbf1_A]=\mathbb E[Y_0\mathbf1_A]$，令 $n\to\infty$ 便由条件期望的定义得到所述等式。
 
-**应用**　在样本均值的例子中，$\mathcal G_\infty$ 中的事件在任意有限个坐标的置换下不变。Hewitt–Savage 零一律给出 $\mathbb E[X_1\mid\mathcal G_\infty]=\mathbb E X_1$ 几乎必然，故 $S_n/n\to\mathbb E X_1$ 几乎必然且在 $L^1$ 中成立。[^1]
+应用　在样本均值的例子中，$\mathcal G_\infty$ 中的事件在任意有限个坐标的置换下不变。Hewitt–Savage 零一律给出 $\mathbb E[X_1\mid\mathcal G_\infty]=\mathbb E X_1$ 几乎必然，故 $S_n/n\to\mathbb E X_1$ 几乎必然且在 $L^1$ 中成立。[^1]
 
 [概率论](../概率论导航.md)
 
@@ -54,4 +54,4 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§4.7，第 249–251 页，Theorems 4.7.1–4.7.3、Example 4.7.4（backwards martingale）。一致可积与收敛见第 244–245 页，Theorems 4.6.1、4.6.3。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 205 页，Theorem 11.9 的证明，式 (4) 前使用 reverse martingale。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 205 页，Theorem 11.9 的证明，式 (4) 前使用 reverse martingale。

@@ -82,7 +82,7 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.2.2，Lemma 2.1、Theorem 2.2（The factorization theorem）和式 (2.11)–(2.14)，第 104–106 页。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.2.2，Lemma 2.1、Theorem 2.2（The factorization theorem）和式 (2.11)–(2.14)，第 104–106 页。
 
 [^2]: 个人笔记，*数理统计补充·参数估计部分*，PDF 第 7–9 页，因子分解定理的离散证明和均匀分布的例子。
 

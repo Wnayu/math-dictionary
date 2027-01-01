@@ -109,7 +109,14 @@ $$
 \frac{d\bigl(G_*(m_n|_\Omega)\bigr)}{d(m_n|_{G(\Omega)})}(y)
 =|\det D(G^{-1})(y)|,\qquad m_n\text{-a.e. } y\in G(\Omega).
 $$
-这里 $m_n|_\Omega$ 是[限制测度（Restricted measure）](Restricted-measure.md)，分式表示[Radon–Nikodym 导数（Radon–Nikodym derivative）](Radon-Nikodym-derivative.md)。事实上，对每个 Lebesgue 可测集 $B\subseteq G(\Omega)$，有 $(G_*(m_n|_\Omega))(B)=m_n(G^{-1}(B))=\int_B|\det D(G^{-1})(y)|\,dy$。
+这里 $m_n|_\Omega$ 是[限制测度（Restricted measure）](Restricted-measure.md)，分式表示[Radon–Nikodym 导数（Radon–Nikodym derivative）](Radon-Nikodym-derivative.md)。事实上，对每个 Lebesgue 可测集 $B\subseteq G(\Omega)$，有
+$$
+\begin{aligned}
+(G_*(m_n|_\Omega))(B)
+&=m_n(G^{-1}(B))\\
+&=\int_B|\det D(G^{-1})(y)|\,dy.
+\end{aligned}
+$$
 
 ## 相关词条
 
@@ -121,7 +128,7 @@ $$
 
 [^1]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.6，第 71、73–76 页，Theorems 2.42、2.44、2.47，式 (2.45)、(2.48) 与 Corollary 2.46。上面的证明从线性换元出发，用局部覆盖完成估计。
 
-[^2]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge University Press，1998，第 3 章，第 25–26 页，total derivative 与 partial derivatives。
+[^2]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge Series in Statistical and Probabilistic Mathematics 3，Cambridge University Press，1998，第 3 章，第 25–26 页，total derivative 与 partial derivatives。
 
 [^3]: Texas A&M University，[Lecture Notes for ECON 660 and ECON 460](https://people.tamu.edu/~gtian/Lecture%20Notes%20for%20ECON660%20and%20ECON460-2024-08.pdf#page=130)，§7.7，第 125 页，Note on Jacobian Determinants。
 

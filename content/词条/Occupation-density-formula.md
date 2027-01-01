@@ -59,8 +59,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 244–246 页，Theorem 9.6 及 Corollary 9.7（Density of occupation time formula，包括时间依赖形式）。第 247 页，Proposition 9.9。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 244–246 页，Theorem 9.6 及 Corollary 9.7（Density of occupation time formula，包括时间依赖形式）。第 247 页，Proposition 9.9。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§1.5.3，第 70–71 页，occupation density formula（按通常时间积分）。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§1.5.3，第 70–71 页，occupation density formula（按通常时间积分）。
 
-[^3]: Daniel Revuz 与 Marc Yor，*Continuous Martingales and Brownian Motion*，第 3 版，Springer，1999，第 VI 章 §1，第 224 页，Corollary (1.6)（Occupation times formula）。
+[^3]: Daniel Revuz 与 Marc Yor，*Continuous Martingales and Brownian Motion*，第 3 版，Grundlehren der mathematischen Wissenschaften 293，Springer，1999，第 VI 章 §1，第 224 页，Corollary (1.6)（Occupation times formula）。

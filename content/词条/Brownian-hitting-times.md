@@ -12,7 +12,7 @@ verified: false
 
 
 
-从 $0$ 出发的一维标准[Brownian 运动（Brownian motion）](Brownian-motion.md) $B$ **首次达到水平 $a$ 的时刻**（hitting time，亦称 first passage time）是 $T_a=\inf\{t\ge0:B_t=a\}$，约定 $\inf\varnothing=\infty$。对 $a>0$，路径连续性还给出 $T_a=\inf\{t\ge0:B_t\ge a\}$。[^2][^4]
+从 $0$ 出发的一维标准[Brownian 运动（Brownian motion）](Brownian-motion.md) $B$ 首次达到水平 $a$ 的时刻（hitting time，亦称 first passage time）是 $T_a=\inf\{t\ge0:B_t=a\}$，约定 $\inf\varnothing=\infty$。对 $a>0$，路径连续性还给出 $T_a=\inf\{t\ge0:B_t\ge a\}$。[^2][^4]
 
 ## 首达时刻的分布
 
@@ -96,7 +96,7 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 35–37 页，Theorem 2.21、Corollary 2.22。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 35–37 页，Theorem 2.21、Corollary 2.22。
 
 [^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§7.4，第 372–373 页，式 (7.4.1)、(7.4.3)–(7.4.4)。§7.5，第 376–377 页，Theorems 7.5.3、7.5.5（书中的期望公式取 $x=0$，上文作了平移）。
 

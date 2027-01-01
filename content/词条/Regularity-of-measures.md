@@ -110,6 +110,6 @@ $$
 
 [^3]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第 33–35 页，Proposition 4.14、Corollary 4.15，先在单位区间内讨论。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.10，第 151、156、158 页，Definition 1.10.2、Example 1.10.3、Theorem 1.10.10、Exercises 1.10.12–13。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.10，第 151、156、158 页，Definition 1.10.2、Example 1.10.3、Theorem 1.10.10、Exercises 1.10.12–13。
 
-[^5]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 1 章，第 9 页，locally finite 的邻域定义。
+[^5]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 1 章，第 9 页，locally finite 的邻域定义。

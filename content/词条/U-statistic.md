@@ -80,6 +80,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§§3.2.1–3.2.3，第 174–181 页，Definitions 3.2–3.3、式 (3.11)、(3.14)–(3.15)、(3.20)，Corollary 3.2(iii)、Lemma 3.1 和 Theorem 3.5，乘积核的计算见第 181 页。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§§3.2.1–3.2.3，第 174–181 页，Definitions 3.2–3.3、式 (3.11)、(3.14)–(3.15)、(3.20)，Corollary 3.2(iii)、Lemma 3.1 和 Theorem 3.5，乘积核的计算见第 181 页。
 
-[^2]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge University Press，1998，§11.3，Projection onto Sums，第 157 页，Lemma 11.10 及其前对 Hájek projection 的定义。
+[^2]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge Series in Statistical and Probabilistic Mathematics 3，Cambridge University Press，1998，§11.3，Projection onto Sums，第 157 页，Lemma 11.10 及其前对 Hájek projection 的定义。

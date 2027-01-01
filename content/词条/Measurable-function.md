@@ -41,7 +41,7 @@ f^{-1}(B)\in\mathcal A\qquad(B\in\mathcal B).
 $$
 这里 $f^{-1}(B)=\{x\in X:f(x)\in B\}$ 是集合 $B$ 的逆像（preimage），不要求 $f$ 可逆；$f^{-1}(\mathcal B)=\{f^{-1}(B):B\in\mathcal B\}$ 则是所有这些逆像组成的集合族。对 $S\subseteq X$，$f|_S:S\to Y$ 表示限制函数，仍按 $f|_S(x)=f(x)$ 取值。
 
-单射、满射与双射的集合论定义见[集合代数（Algebra of sets）](Set-algebra.md)。仅在双射时，逆映射 $f^{-1}:Y\to X$ 才由“$f^{-1}(y)$ 是满足 $f(x)=y$ 的唯一 $x$”定义。集合逆像 $f^{-1}(B)$ 始终有意义，不需要这一条件。给定 $y\in Y$，集合 $f^{-1}(\{y\})=\{x:f(x)=y\}$ 称为 $y$ 上的纤维（fiber），允许为空或含多个点。[^4]
+单射、满射与双射的集合论定义见[集合代数（Algebra of sets）](Set-algebra.md)。仅在双射时，逆映射 $f^{-1}:Y\to X$ 才由“$f^{-1}(y)$ 是满足 $f(x)=y$ 的唯一 $x$”定义。集合逆像 $f^{-1}(B)$ 始终有意义，不需要这一条件。给定 $y\in Y$，集合 $f^{-1}(\{y\})=\{x:f(x)=y\}$ 称为 $y$ 上的纤维（fiber），允许为空或含多个点。[^4][^7]
 
 目标为 $\mathbb R$、$\overline{\mathbb R}=[-\infty,+\infty]$ 或 $\mathbb C$ 时，未另说明便使用相应的[Borel σ-代数（Borel sigma-algebra）](Borel-sigma-algebra.md)。[^1][^2]
 
@@ -111,8 +111,10 @@ $$
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.1，第 43–47 页，2.1–2.9、Proposition 2.11，indicator function；第 121、132 页，连续函数空间、support。
 
-[^4]: University of Texas at San Antonio，[Functions: Forward Image](https://mathresearch.utsa.edu/wiki/index.php?title=Functions%3AForward_Image)，preimage、fiber over a point。
+[^4]: University of Texas at San Antonio，Functions: Forward Image，preimage、fiber over a point。
 
 [^5]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§2.2.3，第 62 页，Truncation；§1.3，第 17 页，Exercise 1.3.5。
 
 [^6]: [Preliminaries in real analysis](https://gomezrj.github.io/src/notes/HarmonicAnalysis.pdf#page=3)，第 3 页，Lemma 1.2（Layer-cake formula）及其前关于 super-level sets 的说明。
+
+[^7]: Brendan Fong 与 David I. Spivak，[Seven Sketches in Compositionality: An Invitation to Applied Category Theory](https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/a4175d61479a35340d6307ae5e48ef5a_18-s097iap19textbook.pdf#page=250)，MIT OpenCourseWare 讲义，PDF 第 250 页，式 (7.37) 下方对 fiber over $y$ 的说明。

@@ -105,4 +105,4 @@ $$
 
 [^2]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，附录 A，§A.2，第 190 页，条件期望的正交投影表示。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿，§1.4，第 48–55 页，式 (1.41)，Definition 1.4.1、Lemma 1.4.7、Exercise 1.4.6（Parallelogram law）、Definition 1.4.8、Proposition 1.4.12、Exercises 1.4.12–1.4.13（Orthogonal projections、Orthogonal complement）。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.4，第 48–55 页，式 (1.41)，Definition 1.4.1、Lemma 1.4.7、Exercise 1.4.6（Parallelogram law）、Definition 1.4.8、Proposition 1.4.12、Exercises 1.4.12–1.4.13（Orthogonal projections、Orthogonal complement）。

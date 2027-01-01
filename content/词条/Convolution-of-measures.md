@@ -97,6 +97,6 @@ $$
 
 [^1]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，§1.1.1，第 1–3 页，式 (1.1)–(1.2)、Theorem 1.1.1、Propositions 1.1.3–1.1.4。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§1.2.1，第 21–23 页，Convolution of measures，式 (1.4)–(1.5)、Propositions 1.2.1–1.2.2。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§1.2.1，第 21–23 页，Convolution of measures，式 (1.4)–(1.5)、Propositions 1.2.1–1.2.2。
 
 [^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§2.1.3，第 49–50 页，Theorems 2.1.15–2.1.16，一维分布函数与密度的卷积公式。

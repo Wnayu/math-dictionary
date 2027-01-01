@@ -51,9 +51,9 @@ k=\lfloor nt\rfloor<n,\qquad W_n(1)=S_{n,n},
 $$
 满足 $W_n\Rightarrow B$。这里 $\lfloor u\rfloor$ 是不超过 $u$ 的最大整数，$B$ 为标准[Brownian 运动（Brownian motion）](Brownian-motion.md)；收敛发生在 $C([0,1])$ 的 Borel 概率测度上，使用一致距离 $d(f,g)=\sup_{0\le t\le1}|f(t)-g(t)|$。该路径空间是[Polish 空间（Polish space）](Polish-space.md)。这是 Durrett 的 Theorem 8.2.4（Lindeberg–Feller theorem for martingales）。[^1]
 
-**反例**　取 $m=\lfloor n/2\rfloor$，$n\ge2$，在前例中令 $a_{n,k}=m^{-1/2}\mathbf1_{\{k\le m\}}$。此时 $V_{n,n}=1$ 且条件 Lindeberg 条件成立，但 $W_n(1/2)=W_n(1)$，其分布趋于 $N(0,1)$，而 $B_{1/2}$ 的分布为 $N(0,1/2)$。故仅控制终点不够。
+反例　取 $m=\lfloor n/2\rfloor$，$n\ge2$，在前例中令 $a_{n,k}=m^{-1/2}\mathbf1_{\{k\le m\}}$。此时 $V_{n,n}=1$ 且条件 Lindeberg 条件成立，但 $W_n(1/2)=W_n(1)$，其分布趋于 $N(0,1)$，而 $B_{1/2}$ 的分布为 $N(0,1/2)$。故仅控制终点不够。
 
-若每一行各项独立且取**该行的自然滤过**，则条件方差等于无条件方差，条件 Lindeberg 条件也化为通常的 Lindeberg 条件，参见[Lindeberg–Feller 定理（Lindeberg–Feller theorem）](Lindeberg-Feller-theorem.md)。若只知行内独立，给定更大的滤过后不一定保留这一步。
+若每一行各项独立且取该行的自然滤过，则条件方差等于无条件方差，条件 Lindeberg 条件也化为通常的 Lindeberg 条件，参见[Lindeberg–Feller 定理（Lindeberg–Feller theorem）](Lindeberg-Feller-theorem.md)。若只知行内独立，给定更大的滤过后不一定保留这一步。
 
 > [!proof]- Durrett 的截断与嵌入证明思路
 > 对 $j\ge1$ 取严格递增的 $N_j$，使 $n\ge N_j$ 时 $P(j^2 L_n(1/j)>1/j)\le 1/j$。在 $N_j\le n<N_{j+1}$ 上取 $a_n=1/j$，得到趋零的确定数 $a_n$，使 $a_n^{-2}L_n(a_n)\to0$ 依概率。把每项截断并重新中心化：

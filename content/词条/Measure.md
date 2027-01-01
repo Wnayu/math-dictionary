@@ -164,6 +164,6 @@ $$
 
 [^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§1.3，第 24–27 页，Theorem 1.8。§§1.4–1.5，第 31–35 页，Theorem 1.14、Proposition 1.15、Theorem 1.16。
 
-[^3]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Examples 4.3–4.4、4.10–4.11；Theorems 4.6、4.16–4.17。
+[^3]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第 25–26 页 Examples 4.3–4.4、Theorem 4.6，第 32 页 Examples 4.10–4.11 及第 35–37 页 Theorems 4.16–4.17。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿，§1.1，第 6–7 页，Definition 1.1.12（Measures）、Examples 1.1.13–1.1.15、Exercise 1.1.6（monotonicity、countable subadditivity、monotone convergence for sets）。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.1，第 6–7 页，Definition 1.1.12（Measures）、Examples 1.1.13–1.1.15、Exercise 1.1.6（monotonicity、countable subadditivity、monotone convergence for sets）。

@@ -12,7 +12,7 @@ verified: false
 
 
 
-Neyman–Pearson 引理（Neyman–Pearson lemma）给出两个简单假设之间的最强检验（most powerful test）。这里的最强指在规定的检验水平下，拒绝原假设的概率在指定的备择分布下达到最大。[^1][^3]
+Neyman–Pearson 引理（Neyman–Pearson lemma）给出两个简单假设之间的最强检验（most powerful test）。这里的最强指在规定的检验水平下，拒绝原假设的概率在指定的备择分布下达到最大。[^1][^3][^4]
 
 ## 定理
 
@@ -43,8 +43,10 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§6.1.1，Theorem 6.1(i)–(ii)，式 (6.3)–(6.5)，第 394–395 页，Lemma 6.1，第 397 页。这里取 $0<\alpha<1$，用分位数选取临界值，包含 $c=0$ 的情形。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§6.1.1，Theorem 6.1(i)–(ii)，式 (6.3)–(6.5)，第 394–395 页，Lemma 6.1，第 397 页。这里取 $0<\alpha<1$，用分位数选取临界值，包含 $c=0$ 的情形。
 
 [^2]: 个人笔记，*数理统计补充·假设检验部分*，PDF 第 4–7 页，Neyman–Pearson Lemma 的存在性、最优性和唯一性证明。
 
-[^3]: University of California, Berkeley，STAT 210A，2024 年秋，[Hypothesis Testing and the Neyman–Pearson Lemma](https://stat210a.berkeley.edu/fall-2024/reader/hypothesis-testing.html)，§§3.2–3.3，most powerful test 与 uniformly most powerful test。
+[^3]: University of California, Berkeley，STAT 210A，2024 年秋，Hypothesis Testing and the Neyman–Pearson Lemma，§§3.2–3.3，most powerful test 与 uniformly most powerful test。
+
+[^4]: Cheng Mao，[Hypothesis Testing，MATH 6263](https://cmao35.math.gatech.edu/pdf/testing.pdf#page=11)，Georgia Tech，2022，第 11、13 页，most powerful test at significance level 与 uniformly most powerful test。

@@ -110,7 +110,7 @@ $$
 
 ## 无穷指数的反例
 
-取 $\mathbb N$ 上的计数测度，则 $L^\infty=\ell^\infty$、$L^1=\ell^1$。存在 $\ell^\infty$ 上的有界线性泛函，不能写成与 $\ell^1$ 序列的积分。[^4]
+取 $\mathbb N$ 上的计数测度，则 $L^\infty=\ell^\infty$、$L^1=\ell^1$。存在 $\ell^\infty$ 上的有界线性泛函，不能写成与 $\ell^1$ 序列的积分。[^2]
 
 > [!proof]- 证明
 > 在收敛序列组成的子空间 $c\subset\ell^\infty$ 上，极限泛函 $x\mapsto\lim_n x_n$ 的范数为 $1$。由 Hahn–Banach 定理（Hahn–Banach theorem），它可以保持范数延拓为整个 $\ell^\infty$ 上的线性泛函 $\Lambda$。若 $\Lambda(x)=\sum_n x_n\overline{g_n}$，其中 $g\in\ell^1$，则令 $x=e_k$（仅第 $k$ 项为 $1$，其余为 $0$）得 $\overline{g_k}=\Lambda(e_k)=0$。这对每个 $k$ 成立，因而 $\Lambda$ 必为零。但它对常数序列 $1$ 的值是 $1$，矛盾。
@@ -121,8 +121,6 @@ $$
 
 [^1]: 个人笔记，*Notes on Real Analysis*，第 42–44 页，式 (2.11)–(2.13)、Theorem 2.30、Remark 2.32 及第 46 页第 (3)、(6) 项。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3.2，式 (1.26)–(1.28)、Theorem 1.3.16 与 Remark 1.3.18，第 41–44 页。用 (1.26) 的记号时，(1.27) 中测度的密度为 $\overline g$。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3.2，式 (1.26)–(1.28)、Theorem 1.3.16 与 Remark 1.3.18，第 41–44 页。用 (1.26) 的记号时，(1.27) 中测度的密度为 $\overline g$。§1.5，Theorem 1.5.6，第 67 页及第 71 页关于极限泛函延拓的讨论。
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§6.2，Theorem 6.15 及端点的讨论，第 190–191 页。
-
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.5，Theorem 1.5.6，第 67 页及第 71 页关于极限泛函延拓的讨论。

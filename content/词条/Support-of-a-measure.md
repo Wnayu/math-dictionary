@@ -59,6 +59,6 @@ $$
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第 40 页，Exercise 4.8（support，闭集上的有限测度）。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.1.2，第 6 页，Definition 1.1.12（co-null set、full measure）。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.1.2，第 6 页，Definition 1.1.12（co-null set、full measure）。
 
 [^3]: University of California, Santa Barbara，[Support of Measures](https://web.math.ucsb.edu/~kcraig/math/260R_S26/SupportOfMeasures.pdf#page=1)，§§1–2，concentrated、support。讲义在欧氏空间的 Radon 测度下陈述，上文另证可数基情形。

@@ -12,7 +12,7 @@ verified: false
 
 
 
-Applebaum §6.3 所说的 **Lévy 过程驱动的随机微分方程**（SDEs driven by Lévy processes）具有 $dX_t=H(X_{t-})\,dZ_t$ 的形式，其中 $Z$ 为 [Lévy 过程（Lévy process）](Levy-process.md)。把 $Z$ 作 [Lévy–Itô 分解（Lévy–Itô decomposition）](Levy-Ito-decomposition.md)，即可得到下列更一般方程的一个特例。[^1]
+Applebaum §6.3 所说的 Lévy 过程驱动的随机微分方程（SDEs driven by Lévy processes）具有 $dX_t=H(X_{t-})\,dZ_t$ 的形式，其中 $Z$ 为 [Lévy 过程（Lévy process）](Levy-process.md)。把 $Z$ 作 [Lévy–Itô 分解（Lévy–Itô decomposition）](Levy-Ito-decomposition.md)，即可得到下列更一般方程的一个特例。[^1]
 
 ## Brownian 运动和 Poisson 随机测度驱动的方程
 
@@ -57,10 +57,10 @@ $$
 
 由于 $\nu(\{|z|\ge1\})<\infty$，有限区间内的大跳只有有限次。在相邻大跳之间求解去掉大跳项的方程。到标记为 $z$ 的大跳时，令 $X_s=X_{s-}+G(X_{s-},z)$，再以 $X_s$ 为初值继续。Applebaum 在 Assumption 6.2.8 中另要求对每个大跳标记 $z$，$x\mapsto G(x,z)$ 连续，在此条件下 Theorem 6.2.9 给出唯一的适应 càdlàg 解。[^1]
 
-**补充。** 若仅假设 $G$ 为有限值 Borel 映射，$G(X_{s-},z)$ 仍对可预测 $\sigma$ 代数与标记空间的 Borel $\sigma$ 代数之积可测。大跳时的更新是该时刻可测的有限随机变量。每一步都可对移位后的噪声使用小跳方程的存在唯一性，归纳即得相同结论。这里不推出完整方程的二阶矩有限，例如从零出发、仅有大跳且 $G(x,z)=z$ 时，一次跳跃的二阶矩就可能无穷。局部条件下的结论见 Theorem 6.2.11。[^1]
+**注**：若仅假设 $G$ 为有限值 Borel 映射，$G(X_{s-},z)$ 仍对可预测 $\sigma$ 代数与标记空间的 Borel $\sigma$ 代数之积可测。大跳时的更新是该时刻可测的有限随机变量。每一步都可对移位后的噪声使用小跳方程的存在唯一性，归纳即得相同结论。这里不推出完整方程的二阶矩有限，例如从零出发、仅有大跳且 $G(x,z)=z$ 时，一次跳跃的二阶矩就可能无穷。局部条件下的结论见 Theorem 6.2.11。[^1]
 
 [概率论](../概率论导航.md)
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§6.2，第 363–376 页，式 (6.12)–(6.17)，Theorem 6.2.3、Corollary 6.2.4、Assumption 6.2.8、Theorems 6.2.9、6.2.11（interlacing）。§6.3，第 377–378 页，SDEs driven by Lévy processes，式 (6.24)。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§6.2，第 363–376 页，式 (6.12)–(6.17)，Theorem 6.2.3、Corollary 6.2.4、Assumption 6.2.8、Theorems 6.2.9、6.2.11（interlacing）。§6.3，第 377–378 页，SDEs driven by Lévy processes，式 (6.24)。

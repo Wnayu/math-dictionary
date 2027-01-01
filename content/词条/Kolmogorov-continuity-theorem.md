@@ -12,7 +12,7 @@ verified: false
 
 
 
-Kolmogorov 连续性定理（Kolmogorov’s continuity theorem，Le Gall 称 Kolmogorov’s lemma）从增量的矩估计推出存在一个路径 Hölder 连续的修改。原过程本身的路径可能不连续。[^1][^2] Kallenberg 把相应的条件称为 Kolmogorov–Chentsov criterion。[^4]
+Kolmogorov 连续性定理（Kolmogorov’s continuity theorem，Le Gall 称 Kolmogorov’s lemma）从增量的矩估计推出存在一个路径[Hölder 连续（Hölder continuous）](Metric-space.md#Hölder%20连续)的修改。原过程本身的路径可能不连续。[^1][^2] Kallenberg 把相应的条件称为 Kolmogorov–Chentsov criterion。[^4]
 
 ## 定理
 
@@ -79,10 +79,10 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 24–27 页，Theorem 2.9（Kolmogorov’s lemma）及 Corollary 2.11。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 24–27 页，Theorem 2.9（Kolmogorov’s lemma）及 Corollary 2.11。
 
-[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，2025 年 8 月 10 日，第 10 页，Theorem 2.9（有界矩形）。
+[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 10 页，Theorem 2.9（有界矩形）。
 
 [^3]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，第 202–203 页，Theorem A.2.30 和 Remarks A.2.31–A.2.32（欧氏空间取值情形的证明）。
 
-[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 35 页，Theorem 2.23，另见第 261 页对 Kolmogorov–Chentsov criterion 的说明。
+[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 35 页，Theorem 2.23，另见第 261 页对 Kolmogorov–Chentsov criterion 的说明。

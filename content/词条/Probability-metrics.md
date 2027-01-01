@@ -82,4 +82,4 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，Exercise 2.3.6，第 74 页，Exercises 3.2.6–3.2.9（Lévy metric、Ky Fan metric），第 124 页。证明用到第 118 页 Theorem 3.2.8。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3，Exercise 1.3.6，第 36 页。此处借用 pseudometric 一词，Ky Fan 度量的性质由定义证明。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3，Exercise 1.3.6，第 36 页。此处借用 pseudometric 一词，Ky Fan 度量的性质由定义证明。

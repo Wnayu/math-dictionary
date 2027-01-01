@@ -54,8 +54,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§3.1.3，第 169–171 页，式 (3.3)、(3.5)、Proposition 3.1、式 (3.7)、第 170 页末的重新参数化公式和 Proposition 3.2(ii)。score function 见第 292 页 Example 4.39 前。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§3.1.3，第 169–171 页，式 (3.3)、(3.5)、Proposition 3.1、式 (3.7)、第 170 页末的重新参数化公式和 Proposition 3.2(ii)。score function 见第 292 页 Example 4.39 前。
 
 [^2]: 个人笔记，*数理统计补充·参数估计部分*，§8，PDF 第 18–21 页，得分函数与 Fisher 信息矩阵。
 
-[^3]: 个人笔记，*An Excursion through Maximum Likelihood Estimation*，Proposition 2.1.7(i)–(ii) 及证明，第 27–28 页。
+[^3]: 个人笔记，*An Excursion through Maximum Likelihood Estimation*，2025 年 3 月，Proposition 2.1.7(i)–(ii) 及证明，第 27–28 页。

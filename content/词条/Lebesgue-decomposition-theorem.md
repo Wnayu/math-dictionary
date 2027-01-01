@@ -50,7 +50,7 @@ $\nu_{\mathrm{ac}}$ 称为绝对连续部分（absolutely continuous component�
 > \end{aligned}
 > $$
 > 第一式利用两个绝对连续部分在 $S$ 上都为零，两个奇异部分在 $S^c$ 上都为零。第二式同理。这一证明无需对两个可能无限的量作减法。
->
+
 > [!proof]- 唯一性的另一证明
 > 设另有 $\nu=\widetilde\nu_{\mathrm{ac}}+\widetilde\nu_{\mathrm s}$。由各自的 $\sigma$-有限性可取可数可测划分，使四个测度的全变差在每一块上都有限。在任意一块 $D$ 上作有限测度的减法，得到[^3]
 > $$
@@ -100,4 +100,4 @@ $$
 
 [^3]: 个人笔记，*Notes on Real Analysis*，§1.4，第 23–25 页，Theorem 1.46、Exercise 1.47、Corollary 1.49、Exercise 1.50、Example 1.51。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.2，第 21–23 页，Corollary 1.2.6、Exercise 1.2.9、Theorem 1.2.9。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.2，第 21–23 页，Corollary 1.2.6、Exercise 1.2.9、Theorem 1.2.9。

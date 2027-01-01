@@ -40,11 +40,11 @@ $$
 
 ## 平方误差损失与绝对误差损失
 
-设 $\theta$ 和行动 $a$ 都是实数，允许取任意 $a\in\mathbb R$。若后验二阶矩有限，记后验均值（posterior mean）为 $m_x=\mathbb E[\theta\mid X=x]$，则平方误差损失的后验期望为[^1][^3]
+设 $\theta$ 和行动 $a$ 都是实数，允许取任意 $a\in\mathbb R$。若后验二阶矩有限，记后验均值（posterior mean）为 $m_x=\mathbb E[\theta\mid X=x]$，则平方误差损失的后验期望为[^1][^3][^4]
 $$
 \mathbb E[(\theta-a)^2\mid X=x]=\operatorname{Var}(\theta\mid X=x)+(a-m_x)^2,
 $$
-故唯一的最小点是 $a=m_x$。若采用绝对误差损失（absolute error loss）$|\theta-a|$，且后验一阶绝对矩有限，则所有后验中位数（posterior medians）恰为全部最小点。[^3]
+故唯一的最小点是 $a=m_x$。若采用绝对误差损失（absolute error loss）$|\theta-a|$，且后验一阶绝对矩有限，则所有后验中位数（posterior medians）恰为全部最小点。[^3][^4]
 
 > [!proof]- 证明
 > 令 $H(a)=\int|\theta-a|\,\Pi(d\theta\mid x)$。差商的绝对值不超过 $1$。由[控制收敛定理（Dominated convergence theorem）](Dominated-convergence-theorem.md)，这个凸函数的左右导数分别为
@@ -74,8 +74,10 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§4.1.1，第 231–235 页，Theorem 4.1、Definition 4.1、式 (4.3)–(4.5)、Example 4.1 和 conjugate prior。§4.1.3 第 239 页给出 Bayes rule 与 Bayes estimator 的关系。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§4.1.1，第 231–235 页，Theorem 4.1、Definition 4.1、式 (4.3)–(4.5)、Example 4.1 和 conjugate prior。§4.1.3 第 239 页给出 Bayes rule 与 Bayes estimator 的关系。
 
 [^2]: 个人笔记，*数理统计补充·参数估计部分*，PDF 第 39–42 页，第 11 节，后验分布、二项分布与 Beta 先验、Poisson 分布与 Gamma 先验。
 
-[^3]: Duke University，STA 611，[§7.4，Bayes Estimators](https://www2.stat.duke.edu/courses/Fall18/sta611.01/Lecture/Lecture10.pdf#page=29)，2018 年秋，平方与绝对误差损失下的 posterior mean 和 posterior median。
+[^3]: Duke University，STA 611，§7.4，Bayes Estimators，2018 年秋，平方与绝对误差损失下的 posterior mean 和 posterior median。
+
+[^4]: Erik Sudderth，[Introduction to Machine Learning，Lecture 6](https://cs.brown.edu/courses/cs195-5/spring2012/lectures/2012-02-14_bayesModels.pdf#page=6)，Brown University，2012 年春，第 6 张幻灯片，Optimal Bayesian Estimators。

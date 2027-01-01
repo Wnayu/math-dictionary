@@ -51,6 +51,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.4.3，式 (2.33) 和 Example 2.31，第 129–130 页。第 471 页 level $1-\alpha$ confidence set。§7.1.2，Theorem 7.2 和 Proposition 7.2，第 477 页，取非随机化检验。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.4.3，式 (2.33) 和 Example 2.31，第 129–130 页。第 471 页 level $1-\alpha$ confidence set。§7.1.2，Theorem 7.2 和 Proposition 7.2，第 477 页，取非随机化检验。
 
-[^2]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge University Press，1998，第 19–20 页，正态均值区间及 confidence level 一词。
+[^2]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge Series in Statistical and Probabilistic Mathematics 3，Cambridge University Press，1998，第 19–20 页，正态均值区间及 confidence level 一词。

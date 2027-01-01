@@ -50,7 +50,15 @@ $$
 $$
 U((t,t+a])\longrightarrow a/\mu.
 $$
-Durrett 的 Blackwell 更新定理（Blackwell’s renewal theorem）对闭区间 $[t,t+a]$ 表述。[^1] 对每个 $b>0$，$0\le\limsup_{t\to\infty}U(\{t\})\le\lim_{t\to\infty}U([t,t+b])=b/\mu$。令 $b\downarrow0$，即知半开区间的极限相同。这里给出有限均值情形，原书采用耦合证明。
+Durrett 的 Blackwell 更新定理（Blackwell’s renewal theorem）对闭区间 $[t,t+a]$ 表述。[^1] 对每个 $b>0$，
+$$
+\begin{aligned}
+0\le\limsup_{t\to\infty}U(\{t\})
+&\le\lim_{t\to\infty}U([t,t+b])\\
+&=b/\mu.
+\end{aligned}
+$$
+令 $b\downarrow0$，即知半开区间的极限相同。这里给出有限均值情形，原书采用耦合证明。
 
 ## 反例：等待时间恒等于 2
 
@@ -79,7 +87,7 @@ $$
 > $$
 > 对每个固定 $k$，更新测度因子趋于 $\delta/\mu$。由上述统一上界，支配收敛定理给出右端趋于 $\delta\sum_k a_k/\mu$。分别令 $a_k$ 等于 $h$ 在 $I_k^\delta$ 上的下确界、上确界，则原积分的下极限至少为 $s^\delta/\mu$，上极限至多为 $S^\delta/\mu$。令 $\delta\downarrow0$ 即得结论。[^1]
 
-**应用**　对带符号的函数可在正、负部都直接 Riemann 可积时分别应用该定理。举例而言，在非算术、有限均值条件下，剩余寿命 $R(t)=S_{N(t)+1}-t$ 对 $x\ge0$ 满足 $P(R(t)>x)=\int_{[0,t]}P(\xi_1>t-s+x)\,U(ds)$。被积函数对应于 $h(u)=P(\xi_1>u+x)$，它非负、递减且可积，因而直接 Riemann 可积。故 $P(R(t)>x)\to\mu^{-1}\int_x^\infty P(\xi_1>v)\,dv$。[^1][^3]
+应用　对带符号的函数可在正、负部都直接 Riemann 可积时分别应用该定理。举例而言，在非算术、有限均值条件下，剩余寿命 $R(t)=S_{N(t)+1}-t$ 对 $x\ge0$ 满足 $P(R(t)>x)=\int_{[0,t]}P(\xi_1>t-s+x)\,U(ds)$。被积函数对应于 $h(u)=P(\xi_1>u+x)$，它非负、递减且可积，因而直接 Riemann 可积。故 $P(R(t)>x)\to\mu^{-1}\int_x^\infty P(\xi_1>v)\,dv$。[^1][^3]
 
 [概率论](../概率论导航.md)
 

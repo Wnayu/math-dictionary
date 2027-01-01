@@ -85,4 +85,4 @@ $$
 
 [^3]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§11.2，第 95 页，乘积测度不完备的例子。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.1，第 5 页，Exercises 1.1.4–1.1.5，及第 12–13 页，Theorem 1.1.23。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.1，第 5 页，Exercises 1.1.4–1.1.5，及第 12–13 页，Theorem 1.1.23。

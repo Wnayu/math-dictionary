@@ -58,4 +58,4 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，第 129–130 页，Theorem 2.4.25（有限变差），第 132 页，Theorem 2.5.2（整数阶矩），第 53 页，Example 1.3.18，第 347 页（finite activity、infinite activity）。必要性部分另用 Laplace 泛函推导。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第 129–130 页，Theorem 2.4.25（有限变差），第 132 页，Theorem 2.5.2（整数阶矩），第 53 页，Example 1.3.18，第 347 页（finite activity、infinite activity）。必要性部分另用 Laplace 泛函推导。

@@ -58,8 +58,8 @@ $$
 
 ## 参考文献
 
-[^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§§1.1–1.3（probability spaces, distributions, random variables），§1.6，Theorems 2.2.3、3.4.1，Chapters 4–5。伯努利试验中的计算是这两条定理的特例。
+[^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§§1.1–1.3（probability spaces, distributions, random variables），§1.6，第 57 页 Theorem 2.2.3、第 144 页 Theorem 3.4.1 及第 4–5 章。伯努利试验中的计算是这两条定理的特例。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Theorems 5.4、5.10。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 101 页 Theorem 5.4 及第 113 页 Theorem 5.10。
 
-[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§1.3（Lévy processes），§6.2，式 (6.12)、(6.14) 及 Theorems 6.2.3、6.2.9。
+[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§1.3 第 43 页（Lévy processes）。§6.2 第 364 页式 (6.12)、(6.14)，第 367 页 Theorem 6.2.3 及第 374 页 Theorem 6.2.9。

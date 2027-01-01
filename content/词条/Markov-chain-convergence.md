@@ -20,7 +20,17 @@ Durrett 的收敛定理（convergence theorem）给出从一个初始状态出�
 $$
 \sum_y|p^n(x,y)-\pi(y)|\longrightarrow0.
 $$
-采用总变差距离（total variation distance）$d_{\mathrm{TV}}(\mu,\nu)=\sup_{A\subseteq S}|\mu(A)-\nu(A)|=\tfrac12\sum_{y\in S}|\mu(y)-\nu(y)|$，上述结论就是 $d_{\mathrm{TV}}(p^n(x,\cdot),\pi)\to0$。因此对每个 $y$ 都有 $p^n(x,y)\to\pi(y)$。任意初始分布 $\mu$ 也满足 $d_{\mathrm{TV}}(\mu P^n,\pi)\to0$。[^1]
+对可数状态空间 $S$ 上的概率测度，总变差距离（total variation distance）定义为
+$$
+\begin{aligned}
+d_{\mathrm{TV}}(\mu,\nu)
+&=\sup_{A\subseteq S}|\mu(A)-\nu(A)|\\
+&=\frac12\sum_{y\in S}|\mu(y)-\nu(y)|.
+\end{aligned}
+$$
+第二个等号可通过选取 $A=\{y:\mu(y)\ge\nu(y)\}$ 验证。因为两测度的总质量相同，差值的正部之和等于负部之和，任意子集上差值之和的绝对值均不超过这个共同值。
+
+用这个记号，上述结论就是 $d_{\mathrm{TV}}(p^n(x,\cdot),\pi)\to0$。因此对每个 $y$ 都有 $p^n(x,y)\to\pi(y)$。任意初始分布 $\mu$ 也满足 $d_{\mathrm{TV}}(\mu P^n,\pi)\to0$。[^1]
 
 > [!proof]- 耦合证明
 > 先独立运行 $X_0=x$ 与 $Y_0\sim\pi$ 两条链。其乘积链转移为 $\bar p((u,v),(u',v'))=p(u,u')p(v,v')$。利用非负项求和，

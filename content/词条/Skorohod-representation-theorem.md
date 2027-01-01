@@ -49,6 +49,6 @@ $\stackrel d=$ 表示[同分布（Equality in distribution）](Law-of-a-random-v
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 118–119 页，Theorem 3.2.8。Brownian 运动的停时表示见 §8.1，第 389 页，Theorem 8.1.1。
 
-[^2]: Bing-Yi Jing，*Advanced Probability Theory*，July 2012，第 164 页，Theorem 9.2.2（Skorokhod’s representation theorem）。
+[^2]: Bing-Yi Jing，*Advanced Probability Theory*，2012 年 7 月，第 164 页，Theorem 9.2.2（Skorokhod’s representation theorem）。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 56 页，Theorem 3.30（coupling, Skorohod, Dudley）。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 56 页，Theorem 3.30（coupling, Skorohod, Dudley）。

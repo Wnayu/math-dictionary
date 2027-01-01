@@ -87,8 +87,8 @@ $$
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§1.2，第 22–23 页，Propositions 1.3–1.5 与 Corollary 1.6，另见 §2.5，第 64 页。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.1.1，第 5 页，Example 1.1.11、Exercise 1.1.4。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.1.1，第 5 页，Example 1.1.11、Exercise 1.1.4。
 
-[^5]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 2 页，one-dimensional cylinder sets。
+[^5]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 2 页，one-dimensional cylinder sets。
 
-[^6]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 28 页，Wiener 测度下有限多个坐标的 cylinder set。
+[^6]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 28 页，Wiener 测度下有限多个坐标的 cylinder set。

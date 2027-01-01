@@ -40,7 +40,7 @@ $X_n\Rightarrow X$ 的实值序列必紧。先选 $[-M,M]$ 使极限分布的至
 
 例如，对任何给定的 $M$，当 $n>M$ 时 $\delta_n([-M,M])=0$，故 $(\delta_n)$ 不紧。另一方面，$(\delta_{(-1)^n})$ 紧，却有两个不同的子列极限 $\delta_1$ 和 $\delta_{-1}$。
 
-**注**　Kallenberg 在一般度量空间上用 $\sup_{K\text{ 紧}}\liminf_nP(X_n\in K)=1$ 定义序列的紧性。在完备可分度量空间上它与这里的一致条件等价。[^3]
+**注**：Kallenberg 在一般度量空间上用 $\sup_{K\text{ 紧}}\liminf_nP(X_n\in K)=1$ 定义序列的紧性。在完备可分度量空间上它与这里的一致条件等价。[^3]
 
 [概率论](../概率论导航.md)
 
@@ -48,6 +48,6 @@ $X_n\Rightarrow X$ 的实值序列必紧。先选 $[-M,M]$ 使极限分布的至
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，Theorems 3.2.12–3.2.14，第 121–123 页，实直线上的紧性与矩条件。
 
-[^2]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003，§1.5.2，第 56 页，Proposition 1.17 之前的定义（tightness）。
+[^2]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§1.5.2，第 56 页，Proposition 1.17 之前的定义（tightness）。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 257 页，式 (2) 和 Theorem 14.3 后关于下极限与下确界的说明。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 257 页，式 (2) 和 Theorem 14.3 后关于下极限与下确界的说明。

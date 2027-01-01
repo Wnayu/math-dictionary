@@ -79,10 +79,10 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 156–157 页，Definition 6.5、resolvent equation 及一维 Brownian 运动的例子。与生成元的逆关系见第 160 页 Proposition 6.12。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 156–157 页，Definition 6.5、resolvent equation 及一维 Brownian 运动的例子。与生成元的逆关系见第 160 页 Proposition 6.12。
 
-[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，2025 年 8 月 10 日，第 86–87 页，Definition 6.5 和其后的预解算子性质。
+[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 86–87 页，Definition 6.5 和其后的预解算子性质。
 
 [^3]: 个人笔记，*Notes on GTM 274*，第 2–3、9 页，式 (1.5)–(1.6)、(2.2)–(2.3) 及 Example 2.5。
 
-[^4]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§3.2，第 158–159 页，Theorem 3.2.9 和前面的预解算子定义。
+[^4]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§3.2，第 158–159 页，Theorem 3.2.9 和前面的预解算子定义。

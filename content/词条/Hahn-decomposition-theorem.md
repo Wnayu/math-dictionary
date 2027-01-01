@@ -100,4 +100,4 @@ $$
 
 [^3]: 个人笔记，*Notes on Real Analysis*，§1.4，第 20–22 页，Theorem 1.41、Remark 1.42。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.2.1，第 17–18 页，Theorem 1.2.2 与 Remark 1.2.3。第二种证明中增量集合的并集下标按笔记修正。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.2.1，第 17–18 页，Theorem 1.2.2 与 Remark 1.2.3。第二种证明中增量集合的并集下标按笔记修正。

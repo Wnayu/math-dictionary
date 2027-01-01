@@ -71,4 +71,4 @@ Lévy 测度的总质量无须等于 $1$。它在过程构造和特征指数中�
 
 [^1]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，式 (1.7)–(1.8)，Lemma 1.1.18；第 10 页。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§1.2.4，第 29 页，式 (1.10)–(1.11) 及 Exercise 1.2.13。跳跃计数见 §2.3，第 101–105 页，Theorems 2.3.5–2.3.6 及随后的例子。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§1.2.4，第 29 页，式 (1.10)–(1.11) 及 Exercise 1.2.13。跳跃计数见 §2.3，第 101–105 页，Theorems 2.3.5–2.3.6 及随后的例子。

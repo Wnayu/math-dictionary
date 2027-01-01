@@ -45,7 +45,7 @@ $$
 $$
 \frac1n\sum_{k=1}^n(X_k-\mathbb EX_k)\xrightarrow P0.
 $$
-因为 $\operatorname{Var}(\sum_{k=1}^n X_k)=\sum_{k=1}^n\operatorname{Var}(X_k)$，对中心化的部分和应用 [Chebyshev 不等式](Markov-inequality.md) 即可。此处无需同分布或相互独立。[^1]
+因为 $\operatorname{Var}(\sum_{k=1}^n X_k)=\sum_{k=1}^n\operatorname{Var}(X_k)$，对中心化的部分和应用[Chebyshev 不等式（Chebyshev inequality）](Markov-inequality.md)即可。此处无需同分布或相互独立。[^1]
 
 ## 与强大数定律的关系
 

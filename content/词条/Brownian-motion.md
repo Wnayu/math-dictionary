@@ -22,7 +22,7 @@ verified: false
 
 给定[滤过（Filtration）](Filtration.md) $(\mathcal F_t)$ 时，称 $B$ 为相对于该滤过的 Brownian 运动，还要求 $B$ 适应此滤过且每个 $0\le s<t$ 都有 $B_t-B_s$ 独立于 $\mathcal F_s$。自然滤过及其通常增广具有这一性质。若一开始就把 $B_1$ 加入 $\mathcal F_0$，则 $B_1-B_0$ 不再独立于 $\mathcal F_0$。
 
-在连续路径空间 $C([0,\infty),\mathbb R^d)$ 上取紧集上一致收敛的拓扑及其 Borel $\sigma$-代数。标准 Brownian 运动在该空间上的分布称为 **Wiener 测度**（Wiener measure）。[^1]
+在连续路径空间 $C([0,\infty),\mathbb R^d)$ 上取紧集上一致收敛的拓扑及其 Borel $\sigma$-代数。标准 Brownian 运动在该空间上的分布称为 Wiener 测度（Wiener measure）。[^1]
 
 ## 例：相邻时间区间上的增量
 
@@ -52,7 +52,7 @@ $$
 > \end{aligned}
 > $$
 
-几乎必然地，路径在每个紧区间上对所有 $0<\alpha<1/2$ 都是 Hölder 连续的，却处处不可微，在每个非退化区间上总变差均为无穷大。对固定的 $\alpha$，在上述矩估计中取 $p>1/(1/2-\alpha)$ 即可得到 Hölder 连续性。不可微性和无穷总变差分别见 Durrett 的 Theorem 7.1.6 和 Le Gall 的 Corollary 2.17。[^2][^1] 沿二等分得到的网格，平方增量之和几乎必然收敛到区间长度，见[二次变差（Quadratic variation）](Quadratic-variation.md)。
+几乎必然地，路径在每个紧区间上对所有 $0<\alpha<1/2$ 都是[Hölder 连续（Hölder continuous）](Metric-space.md#Hölder%20连续)的，却处处不可微，在每个非退化区间上总变差均为无穷大。对固定的 $\alpha$，在上述矩估计中取 $p>1/(1/2-\alpha)$ 即可得到 Hölder 连续性。不可微性和无穷总变差分别见 Durrett 的 Theorem 7.1.6 和 Le Gall 的 Corollary 2.17。[^2][^1] 沿二等分得到的网格，平方增量之和几乎必然收敛到区间长度，见[二次变差（Quadratic variation）](Quadratic-variation.md)。
 
 由[强 Markov 性（Strong Markov property）](Strong-Markov-property.md)可证明[反射原理（Reflection principle）](Reflection-principle.md)，进而求出[Brownian 首达时刻（Brownian hitting times）](Brownian-hitting-times.md)的分布。给定终点的条件分布见[Brownian 桥（Brownian bridge）](Brownian-bridge.md)。
 
@@ -64,10 +64,10 @@ Brownian 路径加上一个确定性函数后，其概率律何时与原来的 W
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 20、22、27–28、32、37、50 页，Propositions 2.3、2.5，Corollary 2.11，Definition 2.12，Wiener measure，Corollary 2.17，Definition 2.24 及关于滤过的定义。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 20、22、27–28、32、37、50 页，Propositions 2.3、2.5，Corollary 2.11，Definition 2.12，Wiener measure，Corollary 2.17，Definition 2.24 及关于滤过的定义。
 
 [^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§7.1，第 353–358 页，式 (7.1.1) 及 Theorems 7.1.5–7.1.6。§7.5，第 376–377 页，Theorems 7.5.2、7.5.4、7.5.6。
 
-[^3]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，2025 年 8 月 10 日，第 7、10–11 页，Proposition 2.3、Theorem 2.9、Definition 2.12。
+[^3]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 7、10–11 页，Proposition 2.3、Theorem 2.9、Definition 2.12。
 
-[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 203 页（Wiener process）。
+[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 203 页（Wiener process）。

@@ -28,7 +28,7 @@ $$
 \sum_{[u,v]\in\pi_n}(X_{v\wedge t}-X_{u\wedge t})^2
 \xrightarrow{P}[X]_t.
 $$
-Le Gall 的式 (4.3) 和 Proposition 4.21 对固定时刻、逐次加细的分割作陈述。对以上确定性分割，还可得到**紧区间上一致依概率收敛**（uniform convergence on compact intervals in probability），即对每个 $\varepsilon>0$，误差在 $0\le t\le T$ 上的绝对值上确界超过 $\varepsilon$ 的概率趋于零。[^1]
+Le Gall 的式 (4.3) 和 Proposition 4.21 对固定时刻、逐次加细的分割作陈述。对以上确定性分割，还可得到紧区间上一致依概率收敛（uniform convergence on compact intervals in probability），即对每个 $\varepsilon>0$，误差在 $0\le t\le T$ 上的绝对值上确界超过 $\varepsilon$ 的概率趋于零。[^1]
 
 > [!proof]- 确定性分割上的一致依概率收敛
 > 令 $H_s^{(n)}=X_u$（$u<s\le v$，$[u,v]\in\pi_n$）。将平方差逐项展开，再用 [Itô 公式（Itô formula）](Ito-formula.md)，可得
@@ -74,8 +74,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 32 页，Proposition 2.16。第 79 页，Theorem 4.9 与式 (4.3)。第 90–91 页，Proposition 4.21。第 113 页，Theorem 5.10。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 32 页，Proposition 2.16。第 79 页，Theorem 4.9 与式 (4.3)。第 90–91 页，Proposition 4.21。第 113 页，Theorem 5.10。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§4.4.3，第 257 页，式 (4.15)，适用于式 (4.13) 的 Lévy 型随机积分。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§4.4.3，第 257 页，式 (4.15)，适用于式 (4.13) 的 Lévy 型随机积分。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 438 页，式 (1) 及 Theorem 23.6(ii)、(iv)、(viii)（一般半鞅）。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 438 页，式 (1) 及 Theorem 23.6(ii)、(iv)、(viii)（一般半鞅）。

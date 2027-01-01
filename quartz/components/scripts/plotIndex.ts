@@ -10,11 +10,11 @@ export const illustrations: Record<string, { heading: string; title: string }> =
   },
   "characteristic-function": {
     "heading": "定义",
-    "title": "在复平面上看特征函数的模"
+    "title": "Bernoulli 分布的特征函数及其模"
   },
   "central-limit-theorem": {
     "heading": "独立同分布情形的中心极限定理",
-    "title": "二项分布的标准化"
+    "title": "标准化二项分布与标准正态密度"
   },
   "random-walk": {
     "heading": "赌徒破产问题",
@@ -22,7 +22,7 @@ export const illustrations: Record<string, { heading: string; title: string }> =
   },
   "markov-chain-convergence": {
     "heading": "周期性与时间平均",
-    "title": "平稳分布与周期振荡"
+    "title": "两状态 Markov 链的转移概率与时间平均"
   },
   "poisson-process": {
     "heading": "指数等待时间与到达时刻",
@@ -42,7 +42,7 @@ export const illustrations: Record<string, { heading: string; title: string }> =
   },
   "stochastic-integral": {
     "heading": "左端点和与右端点和",
-    "title": "左端点和与右端点和"
+    "title": "Brownian 运动的左端点和与右端点和"
   },
   "ito-formula": {
     "heading": "Brownian 运动的平方与指数鞅",

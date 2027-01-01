@@ -55,4 +55,4 @@ $$
 
 [^2]: 个人笔记，*Notes on Real Analysis*，第 7、16 页，Definition 1.16、Examples 1.17–1.18（normalised counting measure）、Theorem 1.30(3)。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿，第 6 页，Definition 1.1.12，finite measure space。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 6 页，Definition 1.1.12，finite measure space。

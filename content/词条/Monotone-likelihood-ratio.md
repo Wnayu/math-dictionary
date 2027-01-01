@@ -84,7 +84,7 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§6.1 第 394 页，充分统计量与势函数。Example 6.2，第 396 页。§6.1.2，Definition 6.2、Lemma 6.3、Examples 6.3–6.4、Theorem 6.2(i) 及式 (6.11)，第 397–400 页。共同支撑下的协方差证明为补充。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§6.1 第 394 页，充分统计量与势函数。Example 6.2，第 396 页。§6.1.2，Definition 6.2、Lemma 6.3、Examples 6.3–6.4、Theorem 6.2(i) 及式 (6.11)，第 397–400 页。共同支撑下的协方差证明为补充。
 
 [^2]: 个人笔记，*数理统计补充·假设检验部分*，PDF 第 12–14 页，单调似然比、例 7–8 和 Karlin–Rubin Theorem。
 

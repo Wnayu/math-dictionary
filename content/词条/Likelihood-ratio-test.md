@@ -62,7 +62,7 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§6.4.1，Likelihood ratio tests，第 428–429 页，式 (6.59)–(6.62) 和 Definition 6.6。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§6.4.1，Likelihood ratio tests，第 428–429 页，式 (6.59)–(6.62) 和 Definition 6.6。
 
 [^2]: 个人笔记，*数理统计补充·假设检验部分*，§6，PDF 第 24–25 页，广义似然比的两种写法、例 17 和 TH7。例 17 的拒绝方向按受限似然在分子的约定重新推导。
 

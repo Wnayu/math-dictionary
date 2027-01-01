@@ -65,8 +65,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.1.3，第 96–97 页，Definition 2.2、式 (2.4)–(2.7)、Examples 2.5–2.6，另见第 106 页 Theorem 2.2 的应用及第 110 页 Proposition 2.1。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.1.3，第 96–97 页，Definition 2.2、式 (2.4)–(2.7)、Examples 2.5–2.6，另见第 106 页 Theorem 2.2 的应用及第 110 页 Proposition 2.1。
 
-[^2]: 个人笔记，*An Excursion through Maximum Likelihood Estimation*，§2.1，第 25–26 页，Definition 2.1.1、Remark 2.1.2 和 Definition 2.1.4，指数族、归一化及典范形式。
+[^2]: 个人笔记，*An Excursion through Maximum Likelihood Estimation*，2025 年 3 月，§2.1，第 25–26 页，Definition 2.1.1、Remark 2.1.2 和 Definition 2.1.4，指数族、归一化及典范形式。
 
 [^3]: Martin J. Wainwright 与 Michael I. Jordan，[*Graphical Models, Exponential Families, and Variational Inference*](https://statistics.berkeley.edu/sites/default/files/tech-reports/649.pdf#page=18)，UC Berkeley Technical Report 649，2003，§3.1，式 (13)–(14)（log partition function）。

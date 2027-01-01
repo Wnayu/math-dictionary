@@ -58,7 +58,7 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.4.2，第 126–128 页，Examples 2.28–2.29，特别是第 127 页的 p-value 定义。这里另列嵌套条件、空集情形和相应概率不等式的证明。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.4.2，第 126–128 页，Examples 2.28–2.29，特别是第 127 页的 p-value 定义。这里另列嵌套条件、空集情形和相应概率不等式的证明。
 
 [^2]: 个人笔记，*数理统计补充·假设检验部分*，PDF 第 1 页第 3–4 项。检验的水平和大小按上文区分，临界处用下确界处理。
 

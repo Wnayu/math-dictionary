@@ -79,7 +79,7 @@ $$
 
 [^2]: 个人笔记，*Notes on Real Analysis*，第 16–17 页，Theorem 1.30(3)、(6)，Exercise 1.33。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，第 9–12 页，Definition 1.1.19、Theorem 1.1.20、Exercise 1.1.11。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 9–12 页，Definition 1.1.19、Theorem 1.1.20、Exercise 1.1.11。
 
 [^4]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.3，第 53–54 页，integrable、Proposition 2.23(a)；§3.2，第 89 页，Corollary 3.6，应用于 $|f|$。
 

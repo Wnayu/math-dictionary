@@ -75,4 +75,4 @@ $$
 
 [^3]: 个人笔记，*Notes on Real Analysis*，§1.4，第 22 页，Exercise 1.43。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.2.1，第 19 页，Exercise 1.2.5（Jordan decomposition theorem）。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.2.1，第 19 页，Exercise 1.2.5（Jordan decomposition theorem）。

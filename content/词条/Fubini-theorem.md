@@ -92,4 +92,4 @@ $$
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.5，第 67 页，Theorem 2.37(b)（Fubini），第 68 页，Theorem 2.39 及第 69 页，Exercise 48。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，第 12–13 页，Theorem 1.1.23 的 Fubini 部分。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 12–13 页，Theorem 1.1.23 的 Fubini 部分。

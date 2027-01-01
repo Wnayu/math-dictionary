@@ -55,6 +55,6 @@ $$
 
 ## 参考文献
 
-[^1]: Bing-Yi Jing，*Advanced Probability Theory*，July 2012，§11.4.3 Relationship between moments and cumulants，第 211 页（特征函数的对数），§11.6.2，第 219 页（矩母函数的对数）。
+[^1]: Bing-Yi Jing，*Advanced Probability Theory*，2012 年 7 月，§11.4.3 Relationship between moments and cumulants，第 211 页（特征函数的对数），§11.6.2，第 219 页（矩母函数的对数）。
 
-[^2]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003，§1.3，第 34 页，式 (1.55) 和正态分布的例子（cumulant generating function、cumulants）。
+[^2]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§1.3，第 34 页，式 (1.55) 和正态分布的例子（cumulant generating function、cumulants）。

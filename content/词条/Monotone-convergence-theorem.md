@@ -70,7 +70,7 @@ $$
 
 [^2]: 个人笔记，*Notes on Real Analysis*，第 16 页，Theorem 1.31(1)。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.1.3，第 11 页，Theorem 1.1.21，Monotone convergence for sequences、Monotone convergence for series。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.1.3，第 11 页，Theorem 1.1.21，Monotone convergence for sequences、Monotone convergence for series。
 
 [^4]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.2，第 50–51 页，Theorems 2.14–2.15、Corollary 2.17。
 

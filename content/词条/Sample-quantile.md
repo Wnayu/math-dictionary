@@ -65,8 +65,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§5.3.1，Sample quantiles，第 351–353 页，式 (5.66)、Theorem 5.9、式 (5.68) 以及 Theorem 5.10(iv)、式 (5.70)。强相合性这里用经验分布函数的一致收敛证明。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§5.3.1，Sample quantiles，第 351–353 页，式 (5.66)、Theorem 5.9、式 (5.68) 以及 Theorem 5.10(iv)、式 (5.70)。强相合性这里用经验分布函数的一致收敛证明。
 
 [^2]: 个人笔记，*数理统计补充·参数估计部分*，PDF 第 3–4 页第 5 项，样本中位数和计数变量。偶数样本取平均时，补用相邻两个次序统计量夹逼。
 
-[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge University Press，1998，第 21 章 Quantiles and Order Statistics，第 304–305 页，empirical quantile 与次序统计量的关系。
+[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge Series in Statistical and Probabilistic Mathematics 3，Cambridge University Press，1998，第 21 章 Quantiles and Order Statistics，第 304–305 页，empirical quantile 与次序统计量的关系。

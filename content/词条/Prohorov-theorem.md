@@ -49,6 +49,6 @@ Prohorov 定理（Prohorov’s theorem，也拼作 Prokhorov’s theorem）把�
 
 [^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，Theorems 3.2.12–3.2.14，第 121–123 页（Helly’s selection theorem 和紧性）。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，Theorem 14.3（tightness and relative compactness, Prohorov），第 257 页。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，Theorem 14.3（tightness and relative compactness, Prohorov），第 257 页。
 
-[^4]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003，第 56 页，Proposition 1.17(i)–(ii)。
+[^4]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），第 56 页，Proposition 1.17(i)–(ii)。

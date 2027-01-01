@@ -109,10 +109,10 @@ Glivenko–Cantelli 定理说明，对几乎每条样本序列有 $\widehat\mu_n
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.4.1，Example 2.26，式 (2.28)，第 123–124 页。§5.1.1，式 (5.1)–(5.3)、Theorem 5.1(i)，第 320–322 页，给出基于 DKW 不等式的证明。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.4.1，Example 2.26，式 (2.28)，第 123–124 页。§5.1.1，式 (5.1)–(5.3)、Theorem 5.1(i)，第 320–322 页，给出基于 DKW 不等式的证明。
 
 [^2]: 个人笔记，*数理统计补充·参数估计部分*，PDF 第 1 页第 1–2 项。左极限按严格不等号计算。
 
 [^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，Example 2.4.8、Theorem 2.4.9，第 79–80 页。Theorem 3.10.7，第 200–201 页。§8.4，特别是 Theorem 8.4.3，第 410–413 页。
 
-[^4]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge University Press，1998，第 4 页 empirical measure 与 empirical process。§19.1，第 265–266 页，Theorem 19.1 和式 (19.2)。§19.3，第 277 页，Corollary 19.21。第 305 页，probability integral transformation。
+[^4]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge Series in Statistical and Probabilistic Mathematics 3，Cambridge University Press，1998，第 4 页 empirical measure 与 empirical process。§19.1，第 265–266 页，Theorem 19.1 和式 (19.2)。§19.3，第 277 页，Corollary 19.21。第 305 页，probability integral transformation。

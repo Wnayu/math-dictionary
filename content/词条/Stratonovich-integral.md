@@ -70,8 +70,8 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§4.4.5，第 270–271 页，Theorems 4.4.26、4.4.27（Brownian 积分与端点平均）。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§4.4.5，第 270–271 页，Theorems 4.4.26、4.4.27（Brownian 积分与端点平均）。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 288–289 页，式 (13)，Corollary 15.22（Fisk–Stratonovich integral 与连续半鞅链式法则）。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 288–289 页，式 (13)，Corollary 15.22（Fisk–Stratonovich integral 与连续半鞅链式法则）。
 
 [^3]: Maxim Raginsky，[Stochastic Differential Equations: A Systems-Theoretic Approach](https://maxim.ece.illinois.edu/teaching/spring23/SDE_book.pdf#page=44)，2023 年 5 月 1 日讲义稿，式 (3.3.66)–(3.3.68)。这里取 $b\in C^2$，便于直接对 $b(X)$ 用 Itô 公式。

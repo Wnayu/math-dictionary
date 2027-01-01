@@ -43,7 +43,7 @@ $$
 
 Folland 习题 11 把条件 $\left|\int_E f\,d\mu\right|<\varepsilon$ 对全族一致成立称为 uniformly integrable。[^4] 在非负函数情形，这就是条件 2。Tao 习题 1.1.11 和笔记习题 1.33 讨论单个可积函数在小测度集合上的绝对值积分。[^2][^5]
 
-> [!proof]- 为什么 Folland 的写法也适用于一般复值函数
+> [!proof]- 证明：复值函数情形的等价性
 > 给定 $\varepsilon>0$，按 Folland 的条件对 $\varepsilon/8$ 选择 $\delta$。当 $\mu(E)<\delta$ 时，将 $E$ 依 $\operatorname{Re} f$ 的正负分成两部分，分别用积分的实部估计，得 $\int_E|\operatorname{Re} f|<\varepsilon/4$。对虚部同理。于是 $\int_E|f|<\varepsilon/2$ 对全族成立。反向直接由积分三角不等式得到。
 
 **注**：只要求条件 2 未必能推出条件 1。在单点概率空间上，常函数族 $f_n=n$（$n\ge1$） 满足条件 2，因为测度小于 $1$ 的集合只有空集，但 $\|f_n\|_1=n$。
@@ -97,4 +97,4 @@ $$
 
 [^4]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§3.2，第 92 页，Exercise 11。
 
-[^5]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，第 12 页，Exercise 1.1.11 及第 135 页，Example 1.9.8 与其后的讨论。
+[^5]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 12 页，Exercise 1.1.11 及第 135 页，Example 1.9.8 与其后的讨论。

@@ -31,11 +31,11 @@ export const analysis: Record<string,Plot> = {
         g.line([[1/3,.5],[2/3,.5]],"b",3.1)
         g.dot(1/3,.5,"b",2.8);g.dot(2/3,.5,"b",2.8)
       }
-      return g.finish("第 "+n+" 步有 "+(ls.length-1)+" 段水平区间。其余区间上斜率为 "+fmt(1.5**n,3)+"，上升区间总长为 "+fmt((2/3)**n,4)+"。函数的总增量始终为 1。","分段线性近似",...(n>0?["最早出现的平台"]:[]))
+      return g.finish("第 "+n+" 步有 "+(ls.length-1)+" 段水平区间。其余区间上斜率为 "+fmt(1.5**n,3)+"，上升区间总长为 "+fmt((2/3)**n,4)+"。函数的总增量始终为 1。","分段线性近似",...(n>0?["区间 [1/3, 2/3] 上的常值段"]:[]))
     }
   },
   "simple-function-approximation":{
-    controls:[["精度级数 n",0,6,1,3]],
+    controls:[["分层次数 n",0,6,1,3]],
     draw:([n],w)=>{
       const m=2**n
       const g=unit(w)
@@ -44,14 +44,16 @@ export const analysis: Record<string,Plot> = {
         const a=Math.sqrt(i/m), b=Math.sqrt((i+1)/m), y=i/m
         total+=(b-a)*y
         g.box(a,0,b,y,"a",.15)
-        g.line([[a,y],[b,y],[b,(i+1)/m]],"a",1.8)
+        g.line([[a,y],[b,y]],"a",1.8)
+        g.line([[b,y],[b,(i+1)/m]],"a",.8,"2 3")
+        if (m<=16) {g.dot(a,y,"a",2.5);g.dot(b,y,"a",2.4,true)}
       }
-      g.line(samples(0,1,140,x=>x*x),"b",2,"5 3")
-      return g.finish("将 x² 向下取到 1/"+m+" 的整数倍。阶梯面积为 "+fmt(total,5)+"，离 1/3 还差 "+fmt(1/3-total,5)+"。","简单函数","x²")
+      g.line(samples(0,1,140,x=>x*x),"b",2,"5 3");g.dot(1,1,"a",2.6)
+      return g.finish("将 x² 向下取整到 1/"+m+" 的整数倍。这个简单函数在 [0, 1] 上的积分约为 "+fmt(total,5)+"，与 1/3 的差的绝对值约为 "+fmt(1/3-total,5)+"。","简单函数","x²")
     }
   },
   "layer-cake-formula": {
-    controls:[["切片高度 t",0,1,.01,.36],["幂次 a",1,5,.5,2]],
+    controls:[["水平截面的高度 t",0,1,.01,.36],["幂次 a",1,5,.5,2]],
     draw:([t,a],w)=>{
       const x=t**(1/a),g=unit(w)
       const ps=samples(0,1,170,v=>v**a)
@@ -63,11 +65,11 @@ export const analysis: Record<string,Plot> = {
         g.dot(x,t,"b",3,true);g.dot(1,t,"b",3)
       }
       const slice=t===1 ? "t = 1 时超水平集为空，长度为 0" : "t = "+fmt(t)+"，超水平集为 ("+fmt(x)+", 1]，长度为 "+fmt(1-x)
-      return g.finish(slice+"。对高度累加得到面积 1/(a + 1) ≈ "+fmt(1/(a+1),4)+"。","曲线 y = xᵃ","超水平集的长度")
+      return g.finish(slice+"。对超水平集的长度关于 t 积分，得到面积 1/(a + 1) ≈ "+fmt(1/(a+1),4)+"。","曲线 y = xᵃ","超水平集的长度")
     }
   },
   "fubini-theorem": {
-    controls:[["切片位置 t",0,1,.01,.35]],
+    controls:[["截面位置 t",0,1,.01,.35]],
     draw:([t],w)=>{
       const g=unit(w,"x")
       g.area([[0,0],[1,0],[1,1]],"a",.1)
@@ -86,7 +88,7 @@ export const analysis: Record<string,Plot> = {
       const pts=samples(0,1,320,x=>h*x**n)
       g.area([...pts,[1,0]],"a",.15);g.line(pts)
       g.line([[0,1],[1,1]],"b",1.6,"4 4")
-      return g.finish(v?"高度为 "+h+"，面积始终是 1。每个固定的 x < 1 处函数值趋于 0，但质量集中到了右端。":"高度不超过 1，面积为 1/"+(n+1)+" ≈ "+fmt(1/(n+1),4)+"。常数 1 提供统一的可积上界。",v?"(n + 1)xⁿ":"xⁿ","高度 1")
+      return g.finish(v?"最大值为 "+h+"，积分恒为 1。对每个 0 ≤ x < 1，函数值趋于 0。因此不存在共同的可积控制函数。":"高度不超过 1，面积为 1/"+(n+1)+" ≈ "+fmt(1/(n+1),4)+"。常函数 1 是一个可积控制函数。",v?"(n + 1)xⁿ":"xⁿ","高度 1")
     }
   },
   "convergence-in-measure":{
@@ -96,21 +98,27 @@ export const analysis: Record<string,Plot> = {
       const g=new Graph(w,0,1,0,1.15).axes(even(0,1),[0,1],"x")
       const hit=a<=x&&x<b
       g.box(a,0,b,1,"a",.15)
-      g.line([[0,0],[a,0],[a,1],[b,1],[b,0],[1,0]])
+      if (a>0) g.line([[0,0],[a,0]])
+      g.line([[a,1],[b,1]])
+      if (b<1) g.line([[b,0],[1,0]])
+      if (a>0) g.dot(a,0,"a",3,true)
+      if (b<1) g.dot(b,0,"a",3)
       g.dot(a,1,"a",3);g.dot(b,1,"a",3,true)
       g.vertical(x,1.12,"b");g.dot(x,hit?1:0,"b",4)
-      return g.finish("第 "+k+" 层的第 "+(j+1)+" 个区间，宽 1/"+m+"。在 x = "+fmt(x)+" 处，函数值为 "+(hit?1:0)+"。每层只有一个区间包含这个固定点。","活动区间","固定点处的值")
+      return g.finish("第 "+k+" 层的第 "+(j+1)+" 个区间为 ["+j+"/"+m+", "+(j+1)+"/"+m+")，长度为 1/"+m+"。在 x = "+fmt(x)+" 处，函数值为 "+(hit?1:0)+"。每层只有一个区间包含这个固定点。","指示函数取值为 1 的区间","fₙ(x)")
     }
   },
   "lp-space":{
-    controls:[["峰高 n",1,30,1,5],["指数 p",.5,6,.25,2]],
+    controls:[["函数的最大值 n",1,30,1,5],["指数 p",.5,6,.25,2]],
     draw:([n,p],w)=>{
       const g=new Graph(w,0,1,0,n).axes(even(0,1),even(0,n),"x")
       g.box(0,0,1/n,n,"a",.15)
-      g.line([[0,n],[1/n,n],[1/n,0],[1,0]])
+      g.line([[0,n],[1/n,n]])
+      if(n>1)g.line([[1/n,0],[1,0]])
+      for(const a of [0,1/n]){g.dot(a,n,"a",2.8,true);g.dot(a,0,"a",2.8)}
       g.line([[0,1],[1,1]],"b",1.8,"4 4")
       const name=p<1?"拟范数":"范数"
-      return g.finish("函数在 (0, 1/"+n+") 上取值 "+n+"，在其余点取值 0。积分为 1，Lᵖ "+name+"为 n 的 1 − 1/p 次方，当前为 "+fmt(n**(1-1/p),5)+"。本质上确界为 "+n+"。","指示函数的 n 倍","常数 1")
+      return g.finish("函数在 (0, 1/"+n+") 上取值 "+n+"，在其余点取值 0。积分为 1，Lᵖ "+name+"为 n 的 (1 − 1/p) 次方，约为 "+fmt(n**(1-1/p),5)+"。本质上确界为 "+n+"。","指示函数的 n 倍","常数 1")
     }
   },
   "jensen-inequality":{

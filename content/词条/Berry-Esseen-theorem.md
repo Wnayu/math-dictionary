@@ -61,4 +61,4 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§3.4，Theorem 3.4.17，第 157 页（Berry-Esseen，数值常数 $3$）。
 
-[^2]: Bing-Yi Jing，*Advanced Probability Theory*，July 2012，Lemma 10.7.2（Esseen’s Smoothing Lemma），第 192–193 页，Corollary 11.2.2(2)，第 206 页，Corollary 11.2.4，第 207 页。
+[^2]: Bing-Yi Jing，*Advanced Probability Theory*，2012 年 7 月，Lemma 10.7.2（Esseen’s Smoothing Lemma），第 192–193 页，Corollary 11.2.2(2)，第 206 页，Corollary 11.2.4，第 207 页。

@@ -52,6 +52,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§4.4，第 274–275 页，Definition 4.3(ii)、式 (4.50)–(4.51)、Example 4.29，区分 estimate 与 estimator。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§4.4，第 274–275 页，Definition 4.3(ii)、式 (4.50)–(4.51)、Example 4.29，区分 estimate 与 estimator。
 
-[^2]: 个人笔记，*An Excursion through Maximum Likelihood Estimation*，第 2–5、8–9 页，Definition 1.0.3、Example 1.1.1、Remark 1.1.2、Example 1.1.7 及 Figure 1.1。
+[^2]: 个人笔记，*An Excursion through Maximum Likelihood Estimation*，2025 年 3 月，第 2–5、8–9 页，Definition 1.0.3、Example 1.1.1、Remark 1.1.2、Example 1.1.7 及 Figure 1.1。

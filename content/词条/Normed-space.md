@@ -1,6 +1,10 @@
 ---
 title: "赋范空间（Normed space）"
 aliases:
+  - "一致有界原理"
+  - "Uniform boundedness principle"
+  - "Banach–Steinhaus 定理"
+  - "Banach–Steinhaus theorem"
   - "赋范空间"
   - "Normed space"
   - "向量空间"
@@ -82,6 +86,30 @@ Banach 空间（Banach space）是诱导度量完备的赋范空间，即每个�
 
 对有界线性算子 $T$，收缩算子（contraction）按 $\|T\|\le1$ 理解，即 $\|Tv\|_W\le\|v\|_V$。例如[正交投影（orthogonal projection）](Inner-product-space.md)满足这个不等式。若另要求 $\|Tu-Tv\|\le c\|u-v\|$ 对某个 $0\le c<1$ 及所有 $u,v$ 成立，则排除了非零子空间上的恒等映射。[^3][^5]
 
+## 一致有界原理
+
+设 $V$ 是 Banach 空间，$W$ 是同一标量域上的赋范空间，$(T_\alpha)_{\alpha\in A}$ 是从 $V$ 到 $W$ 的一族有界线性映射，$A\ne\varnothing$。一致有界原理（uniform boundedness principle，又称 Banach–Steinhaus theorem）断言以下两条等价。[^3]
+
+1. 逐点有界（pointwise boundedness）指对每个 $v\in V$ 都有 $\sup_{\alpha\in A}\|T_\alpha v\|_W<\infty$。
+2. 一致有界（uniform boundedness）指 $\sup_{\alpha\in A}\|T_\alpha\|<\infty$，即存在同一个常数 $C<\infty$ 使 $\|T_\alpha v\|_W\le C\|v\|_V$ 对所有 $v$ 和 $\alpha$ 成立。
+
+> [!proof]- 证明
+> 第二条直接推出第一条。设第一条成立。对正整数 $m$，令
+> $$
+> E_m=\bigcap_{\alpha\in A}\{v\in V:\|T_\alpha v\|_W\le m\}.
+> $$
+> 各 $T_\alpha$ 连续，故 $E_m$ 闭。由逐点有界，$\bigcup_m E_m=V$。由于 $V$ 完备，[Baire 纲定理（Baire category theorem）](Metric-space.md#Baire%20纲定理)保证某个 $E_m$ 包含开球 $B(v_0,r)$，其中 $r>0$。
+>
+> 若 $\|v\|_V\le1$，则 $v_0$ 和 $v_0+(r/2)v$ 都在该球内。由线性，
+> $$
+> \frac r2\|T_\alpha v\|_W
+> \le \|T_\alpha(v_0+(r/2)v)\|_W+\|T_\alpha v_0\|_W
+> \le 2m.
+> $$
+> 于是 $\|T_\alpha\|\le4m/r$ 对所有 $\alpha$ 成立。证明中只用到定义域的完备性。
+
+**注**：取所有只有有限个非零项的实数列构成的空间 $V$，赋予范数 $\|v\|_\infty=\sup_j|v_j|$。数列 $(1,1/2,1/3,\ldots)$ 的各个有限截断在 $V$ 中构成 Cauchy 序列，但其逐坐标极限不属于 $V$，故 $V$ 不完备。令 $T_n v=n v_n$。对每个固定的 $v$，$T_n v$ 最终为零。另一方面，$\|T_n\|=n$，因为第 $n$ 项为 $1$ 而其余项为零的向量使上界取到等号。
+
 ## 弱拓扑与弱收敛
 
 由 $V$ 的全部[有界线性泛函（Bounded linear functional）](Bounded-linear-functional.md)组成的空间称为 $V$ 的对偶空间（dual space），记为 $V^*$。$v_n$ 弱收敛（weak convergence）于 $v$，记 $v_n\rightharpoonup v$，指
@@ -112,8 +140,8 @@ $$
 
 [^2]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§1.2，第 4 页，normed linear space。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿，§1.3，第 33–38 页，Lemma 1.3.3 及随后的范数、拟范数与半范数讨论。第 55 页，Exercise 1.4.12 后关于正交投影的说明。§1.9.3，第 136 页，The weak and weak* topologies。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3，第 33–38 页，Lemma 1.3.3 及随后的范数、拟范数与半范数讨论。第 54–55 页，Exercise 1.4.12 及其后关于正交投影的说明。§1.9.3，第 136 页，The weak and weak* topologies。§1.7，第 95 页，Theorem 1.7.5（Uniform boundedness principle）。有限非零项数列的反例为本条补充。
 
 [^4]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§5.1，第 151–154 页（normed vector spaces、seminorm、bounded linear map、isometry）。第 168–169 页（weak topology、weak* topology）。
 
-[^5]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，第 144 页，Theorem 3.1.2(5) 中 contraction 的用法。
+[^5]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第 144 页，Theorem 3.1.2(5) 中 contraction 的用法。

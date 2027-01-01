@@ -32,13 +32,18 @@ $$
 
 若实随机向量 $X\in\mathbb R^d$ 各分量平方可积，$m=\mathbb EX$，协方差矩阵（covariance matrix）为 $\Sigma=\mathbb E[(X-m)(X-m)^T]$。它对称且半正定，即 $a^T\Sigma a\ge0$ 对所有 $a\in\mathbb R^d$ 成立，因为该量等于 $\operatorname{Var}(a^TX)$。[^2]
 
-当两方差均严格正且有限时，相关系数（correlation coefficient）为 $\rho(X,Y)=\operatorname{Cov}(X,Y)/(\sqrt{\operatorname{Var}(X)}\sqrt{\operatorname{Var}(Y)})$，且 $|\rho|\le1$。由[Cauchy–Schwarz 不等式（Cauchy–Schwarz inequality）](Cauchy-Schwarz-inequality.md)知，等号当且仅当两个中心化变量在 $L^2$ 中线性相关。[^2]
+当两方差均严格正且有限时，相关系数（correlation coefficient）为
+$$
+\rho(X,Y)=\frac{\operatorname{Cov}(X,Y)}
+{\sqrt{\operatorname{Var}(X)}\sqrt{\operatorname{Var}(Y)}}.
+$$
+它满足 $|\rho|\le1$。由[Cauchy–Schwarz 不等式（Cauchy–Schwarz inequality）](Cauchy-Schwarz-inequality.md)知，等号当且仅当两个中心化变量在 $L^2$ 中线性相关。[^2]
 
 ## 独立与不相关
 
 对平方可积的实随机变量 $X,Y$，若 $\operatorname{Cov}(X,Y)=0$，则称二者不相关（uncorrelated）。独立蕴含不相关。[^1]
 
-**反例** 设 $X$ 在 $[-1,1]$ 上均匀分布，$Y=X^2$。由 $\mathbb EX=\mathbb EX^3=0$ 得 $\operatorname{Cov}(X,Y)=0$。然而 $\{Y\le1/4\}=\{|X|\le1/2\}$ 的概率为 $1/2$，它与自身不独立，故 $X,Y$ 不独立。
+反例　设 $X$ 在 $[-1,1]$ 上均匀分布，$Y=X^2$。由 $\mathbb EX=\mathbb EX^3=0$ 得 $\operatorname{Cov}(X,Y)=0$。然而 $\{Y\le1/4\}=\{|X|\le1/2\}$ 的概率为 $1/2$，它与自身不独立，故 $X,Y$ 不独立。
 
 若 $(X,Y)$ 是联合高斯向量，则不相关与独立等价。更一般的情形见[高斯过程（Gaussian process）](Gaussian-process.md)。[^3]
 
@@ -65,6 +70,6 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§2.1.2，Example 2.1.14；§2.2，第 56 页，Theorem 2.2.1；Exercise 4.1.7，第 216 页，条件方差分解。
 
-[^2]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003，第 28–29 页，covariance matrix 与 correlation coefficient。
+[^2]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），第 28–29 页，covariance matrix 与 correlation coefficient。
 
-[^3]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§1.2 Gaussian Vectors，Proposition 1.2，第 4 页。
+[^3]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§1.2 Gaussian Vectors，Proposition 1.2，第 4 页。

@@ -1,6 +1,6 @@
 ---
 title: "测度的逐集收敛（Setwise convergence）"
-aliases: ["setwise convergence", "逐集收敛"]
+aliases: ["setwise convergence", "逐集收敛", "Nikodym 收敛定理", "Nikodym convergence theorem", "一致可数可加性", "Uniform countable additivity"]
 tags: [measure-theory]
 type: concept
 draft: false
@@ -12,7 +12,7 @@ verified: false
 
 
 
-测度的逐集收敛（setwise convergence）要求对每个固定的可测集 $A$，实数列 $\mu_n(A)$ 都收敛到 $\mu(A)$。下面以有限正测度为例。术语见 Feinberg、Kasyanov 和 Liang 的定义 2.2。[^3]
+测度的逐集收敛（setwise convergence）要求对每个固定的可测集 $A$，实数列 $\mu_n(A)$ 都收敛到 $\mu(A)$。下面以有限正测度为例。术语见 Feinberg、Kasyanov 和 Liang 期刊版的 Definition 2.2。[^3]
 
 ## 定义与有界可测函数的积分
 
@@ -39,6 +39,41 @@ $$
 
 > [!proof]- 证明
 > 对 $M>0$ 取 $f\wedge M=\min(f,M)$，则 $\int(f\wedge M)\,d\mu=\lim_n\int(f\wedge M)\,d\mu_n\le\liminf_n\int f\,d\mu_n$。令 $M\uparrow\infty$，对左端应用[单调收敛定理（Monotone convergence theorem）](Monotone-convergence-theorem.md)。
+
+## Nikodym 收敛定理
+
+上面的定义预先给定了极限测度。如果只知道每个可测集上的极限存在，所得的集合函数是否仍是测度？
+
+设 $(\nu_n)$ 是 $(X,\mathcal A)$ 上的一列有限[有符号测度（signed measures）](Signed-measure.md)，对所有 $E\in\mathcal A$，极限 $\nu(E)=\lim_{n\to\infty}\nu_n(E)$ 存在且为有限实数。Nikodym 收敛定理（Nikodym convergence theorem）断言 $\nu$ 是有限有符号测度，并且 $(\nu_n)$ 具有一致可数可加性（uniform countable additivity）。这里后一性质指对任意两两不交的可测集列 $(E_j)_{j\ge1}$ 都有[^4]
+$$
+\lim_{m\to\infty}\sup_{n\ge1}\sum_{j>m}|\nu_n(E_j)|=0.
+$$
+
+> [!proof]- 证明
+> 固定一列两两不交的 $E_j$。对每个 $n$，由[全变差测度（total variation measure）](Total-variation-measure.md)有限，
+> $$
+> \sum_{j\ge1}|\nu_n(E_j)|\le |\nu_n|(X)<\infty.
+> $$
+> 假设尾和不能一致趋于零。则可取 $\varepsilon>0$，使对每个正整数 $M$ 都有某个 $n$ 满足 $\sum_{j>M}|\nu_n(E_j)|>\varepsilon$。
+>
+> 置 $J_0=0$。给定 $J_{k-1}$，由于每个 $\nu_n(E_j)$ 都收敛，可取 $N\ge k$ 使对所有 $p,q\ge N$ 都有
+> $$
+> \sum_{j\le J_{k-1}}|\nu_p(E_j)-\nu_q(E_j)|<\varepsilon/16.
+> $$
+> 取 $q_k=N$。先取 $M>J_{k-1}$，使 $n\le N$ 的所有尾和 $\sum_{j>M}|\nu_n(E_j)|$ 都小于 $\varepsilon/16$。由反设可选 $p_k>N$ 使相应尾和大于 $\varepsilon$。
+>
+> 记 $\delta_k=\nu_{p_k}-\nu_{q_k}$，则 $\sum_{j>M}|\delta_k(E_j)|>15\varepsilon/16$。再取 $J_k>M$ 使 $\sum_{j>J_k}|\delta_k(E_j)|<\varepsilon/16$。因此在 $J_{k-1}<j\le J_k$ 内，绝对值之和大于 $7\varepsilon/8$。把正项和负项分开，至少有一组的和的绝对值大于 $7\varepsilon/16$。记这组下标为 $I_k$。
+>
+> 构造同一个可测集 $E=\bigcup_{k\ge1}\bigcup_{j\in I_k} E_j$。对 $\delta_k(E)$，第 $k$ 组以前和以后的项各自贡献的绝对值都小于 $\varepsilon/16$。由两两不交和可数可加性，$|\delta_k(E)|>5\varepsilon/16$。但 $p_k,q_k\to\infty$，这与 $\nu_n(E)$ 收敛矛盾。
+>
+> 最后令 $F=\bigcup_{j\ge1}E_j$。对每个 $m$，先对前 $m$ 项取极限，有
+> $$
+> \left|\nu(F)-\sum_{j=1}^m\nu(E_j)\right|
+> \le\sup_n\sum_{j>m}|\nu_n(E_j)|.
+> $$
+> 右端随 $m\to\infty$ 趋于零，因此 $\nu$ 可数可加。又 $\nu(\varnothing)=0$，且 $\nu$ 只取有限实值，故为有限有符号测度。
+
+**注**：Terence Tao 的定理中用 weakly convergent 指对每个可测集取极限。这里按上文称为逐集收敛。通常的[测度弱收敛（weak convergence of measures）](Weak-convergence-of-measures.md)只检验有界连续函数的积分。[^3][^4]
 
 ## 反例：无界可测函数的积分
 
@@ -83,4 +118,6 @@ $$
 
 [^2]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，§A.2.7，第 193–194 页，概率测度弱收敛的定义。
 
-[^3]: E. A. Feinberg、P. O. Kasyanov、Y. Liang，[Fatou’s Lemma in Its Classical Form and Lebesgue’s Convergence Theorems for Varying Measures with Applications to Markov Decision Processes](https://www.ams.sunysb.edu/~feinberg/public/FKL22020.pdf#page=3)，*Theory of Probability and Its Applications* 65(2)，2020，第 272 页，Definitions 2.2–2.3、Remark 2.2。文中全变差以绝对值不超过 1 的函数取上确界，对概率测度是这里事件上确界的两倍。
+[^3]: E. A. Feinberg、P. O. Kasyanov、Y. Liang，Fatou’s Lemma in Its Classical Form and Lebesgue’s Convergence Theorems for Varying Measures with Applications to Markov Decision Processes，*Theory of Probability and Its Applications* 65(2)，2020，第 272 页，Definitions 2.2–2.3、Remark 2.2。文中全变差以绝对值不超过 1 的函数取上确界，对概率测度是这里事件上确界的两倍。[预印本](https://arxiv.org/pdf/1902.01525#page=2) 第 2–3 页的对应定义编号为 2.3 和 2.4。
+
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.7，第 106–107 页，Theorem 1.7.22（Nikodym convergence theorem）及其证明，uniformly countably additive。此处用两条子列之差证明一致性。

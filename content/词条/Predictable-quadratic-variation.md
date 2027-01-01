@@ -26,9 +26,9 @@ verified: false
 $$
 M_t^2-\langle M\rangle_t
 $$
-是局部鞅。称 $\langle M\rangle$ 为 $M$ 的**可预测二次变差**。Applebaum 用记号 $\langle M,M\rangle$，称其为 Meyer’s angle-bracket process（Meyer 尖括号过程）。[^1][^3]
+是局部鞅。称 $\langle M\rangle$ 为 $M$ 的可预测二次变差。Applebaum 用记号 $\langle M,M\rangle$，称其为 Meyer’s angle-bracket process（Meyer 尖括号过程）。[^1][^3]
 
-这里的[可预测性（predictability）](Predictable-process.md)不可省去。对两个这样的鞅 $M,N$，**可预测协变差**（predictable covariation）是使 $MN-\langle M,N\rangle$ 为局部鞅的、从零出发的可预测局部可积变差过程，由极化给出[^3]
+这里的[可预测性（predictability）](Predictable-process.md)不可省去。对两个这样的鞅 $M,N$，可预测协变差（predictable covariation）是使 $MN-\langle M,N\rangle$ 为局部鞅的、从零出发的可预测局部可积变差过程，由极化给出[^3]
 $$
 \langle M,N\rangle=\tfrac14\bigl(\langle M+N\rangle-\langle M-N\rangle\bigr).
 $$
@@ -64,8 +64,8 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，第 85 页，Exercise 2.1.4。第 93–94 页，Theorem 2.2.3（Doob–Meyer 1）及随后的 Meyer’s angle-bracket process。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第 85 页，Exercise 2.1.4。第 93–94 页，Theorem 2.2.3（Doob–Meyer 1）及随后的 Meyer’s angle-bracket process。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 78–79 页，Theorems 4.8–4.9（连续情形）。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 78–79 页，Theorems 4.8–4.9（连续情形）。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 230 页（离散公式）。第 418 页，Proposition 22.16。第 434 页，Proposition 23.1 及其前的定义。第 438 页，Theorem 23.6(vii)。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 230 页（离散公式）。第 418 页，Proposition 22.16。第 434 页，Proposition 23.1 及其前的定义。第 438 页，Theorem 23.6(vii)。

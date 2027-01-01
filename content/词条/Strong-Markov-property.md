@@ -87,8 +87,8 @@ Le Gall 的 Theorem 6.17 取局部紧、可度量且可写为可数个紧集之�
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 277、368–369 页，Theorem 5.2.5（离散链）和 Theorem 7.3.9（Brownian 运动）。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 34、164、169 页，Theorems 2.20、6.15、6.17。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 34、164、169 页，Theorems 2.20、6.15、6.17。
 
-[^3]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，2025 年 8 月 10 日，第 16、97 页，Theorems 2.20、6.17。
+[^3]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 16、97 页，Theorems 2.20、6.17。
 
 [^4]: 个人笔记，*Lecture Notes on Stochastic Processes*，第 59、115–117 页，Theorems 3.13、5.29。

@@ -108,6 +108,6 @@ $$
 
 [^1]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.7，第 77–80 页，Theorem 2.49、式 (2.50)、Corollaries 2.51–2.52、Propositions 2.53–2.54。Gamma 函数的定义见 §2.3 第 58 页。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 194 页，radial function。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 194 页，radial function。
 
 [^3]: S. Goldstein、J. L. Lebowitz、R. Tumulka、N. Zanghì，[Any Orthonormal Basis in High Dimension is Uniformly Distributed over the Sphere](https://arxiv.org/pdf/1406.2576#page=1)，§1，第 1 页，uniform probability measure。

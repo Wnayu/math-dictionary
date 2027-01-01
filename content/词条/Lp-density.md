@@ -33,7 +33,7 @@ verified: false
 
 ## 紧支撑连续函数
 
-对 $\mathbb R^d$ 上的 Lebesgue 测度，紧支撑连续函数（continuous functions of compact support）构成的空间 $C_c(\mathbb R^d)$ 在 $L^p$ 中稠密，$0<p<\infty$。复值情形分别逼近实部和虚部即可。事实上，连无穷次连续可微且具有紧支撑的函数所成的 $C_c^\infty(\mathbb R^d)$ 也在 $L^p$ 中稠密。[^3]
+对 $\mathbb R^d$ 上的 Lebesgue 测度，紧支撑连续函数（continuous functions of compact support）构成的空间 $C_c(\mathbb R^d)$ 在 $L^p$ 中稠密，$0<p<\infty$。在 $d=1$、$p=1$ 的实值情形，这就是 Bass 的 Theorem 8.4。[^3] 复值情形分别逼近实部和虚部即可。事实上，连无穷次连续可微且具有紧支撑的函数所成的 $C_c^\infty(\mathbb R^d)$ 也在 $L^p$ 中稠密。[^2]
 
 > [!proof]- 证明（连续函数情形）
 > 由简单函数的稠密性，只需逼近有限测度集 $E$ 的指示函数。由[测度的正则性（Regularity of measures）](Regularity-of-measures.md)，给定 $\eta>0$，可取紧集 $K\subset E$ 及开集 $U\supset E$ 使 $m(U\setminus K)<\eta$。若 $K=\varnothing$，取零函数即可。否则取足够小的 $\delta>0$，使 $K$ 的闭 $\delta$ 邻域包含于 $U$。函数 $h(x)=\max(0,1-\operatorname{dist}(x,K)/\delta)$ 连续、有紧支撑，在 $K$ 上为 $1$，在 $U$ 外为 $0$，故 $\int |h-\mathbf1_E|^p\,dx<\eta$。对简单函数的有限个求和项分别逼近即可。关于用大测度集上的连续性作逼近，另见 [Lusin 定理（Lusin’s theorem）](Lusin-theorem.md)。
@@ -59,6 +59,6 @@ $L^\infty$ 的结论不同。对 $\mathbb N$ 上的计数测度，$\ell^\infty$ 
 
 [^1]: 个人笔记，*Notes on Real Analysis*，Exercises 2.2、2.18–2.19 和 Proposition 2.15，第 35、40 页。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3.1，Proposition 1.3.8 和 Exercises 1.3.8–1.3.9，第 38–39 页。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3.1，Proposition 1.3.8 和 Exercises 1.3.8–1.3.9，第 38–39 页。Proposition 1.10.4，第 151 页，及 Exercise 1.13.1(iv)，第 242 页。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，Proposition 1.10.4，第 151 页，及 Exercise 1.13.1(iv)，第 242 页。
+[^3]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§8.2，第 73 页，Theorem 8.4（实轴上对可积实值函数的紧支撑连续逼近）。

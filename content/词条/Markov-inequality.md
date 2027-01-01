@@ -29,7 +29,7 @@ $$
 \mu\{|g|\ge a\}\le a^{-p}\int|g|^p\,d\mu.
 $$
 
-**注**　Bass 的 Lemma 10.4 假设 $1\le p<\infty$。下列证明给出对所有 $0<p<\infty$ 成立的形式。[^1]
+**注**：Bass 的 Lemma 10.4 假设 $1\le p<\infty$。下列证明给出对所有 $0<p<\infty$ 成立的形式。[^1]
 
 > [!proof]- 证明
 > 记 $1_{\{f\ge a\}}$ 为该集合的[指示函数（indicator function）](Measurable-function.md)。点态不等式 $a1_{\{f\ge a\}}\le f$ 两端积分即可；对 $|g|^p$ 使用阈值 $a^p$。
@@ -48,7 +48,7 @@ P(|Z-EZ|\ge a)\le\frac{\operatorname{Var}(Z)}{a^2},
 $$
 其中 $EZ=\int Z\,dP$ 为期望，期望记号见[概率测度（Probability measure）](Probability-measure.md)；$\operatorname{Var}(Z)=\mathbb E|Z-\mathbb EZ|^2$ 为[方差（variance）](Covariance.md)。此式称为 Chebyshev 不等式（Chebyshev’s inequality）。对任意测度空间，[Lp 空间（Lp space）](Lp-space.md)中的 $L^p$ 收敛（$p>0$）也蕴含[依测度收敛（Convergence in measure）](Convergence-in-measure.md)；将第一节的第二个不等式用于 $g=f_n-f$ 即得。
 
-**例**　在 $[0,1]$ 的[Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)下，$g(x)=x$，阈值 $a=1/2$ 时，$\{g\ge1/2\}=[1/2,1]$ 的测度为 $1/2$，而 $p=1$ 的上界为 $1$。这里不等号严格成立。
+例　在 $[0,1]$ 的[Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)下，$g(x)=x$，阈值 $a=1/2$ 时，$\{g\ge1/2\}=[1/2,1]$ 的测度为 $1/2$，而 $p=1$ 的上界为 $1$。这里不等号严格成立。
 
 当 $\int f\,d\mu=+\infty$ 时，Markov 不等式仍成立，右端为 $+\infty$。
 

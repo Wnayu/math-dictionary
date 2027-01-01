@@ -68,6 +68,6 @@ $$
 
 [^1]: 个人笔记，*Notes on Real Analysis*，式 (2.11)、Theorem 2.30、Lemma 2.31，第 42–43 页。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3.2，式 (1.26) 与 Lemma 1.3.17，第 41–43 页，§1.5.1，operator norm 和 Definition 1.5.1（Dual space），第 63–64 页。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3.2，式 (1.26) 与 Lemma 1.3.17，第 41–43 页，§1.5.1，operator norm 和 Definition 1.5.1（Dual space），第 63–64 页。
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§5.5，第 174 页，Theorem 5.25 前关于 conjugate-linear isometry 的说明。

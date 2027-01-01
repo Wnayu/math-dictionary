@@ -57,6 +57,6 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§3.8 Stable Laws，第 185–192 页，Theorem 3.8.2、式 (3.8.11)、Example 3.8.7 和 Theorem 3.8.8。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，第 34–36 页，式 (1.14)、Theorem 1.2.21（strictly stable、index of stability）。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第 34–36 页，式 (1.14)、Theorem 1.2.21（strictly stable、index of stability）。
 
 [^3]: Francesco Mainardi，[*Lévy Stable Distributions in the Theory of Probability*](https://appliedmath.brown.edu/sites/default/files/fractional/32%20LevyStableDistributions.pdf#page=4)，2007，§3，第 4 页，式 (3.1) 后关于 domain of attraction 和归一化的说明。

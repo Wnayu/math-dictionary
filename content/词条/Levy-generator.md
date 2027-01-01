@@ -36,7 +36,7 @@ $C_c^\infty$ 表示无限次连续可微且支集紧的函数；$\nabla f$ 是�
 在小跳区，Taylor 公式使括号内绝对值不超过 $\tfrac12\sup_y\|D^2f(y)\|_{\mathrm{op}}\,|z|^2$，这里 $\|\cdot\|_{\mathrm{op}}$ 是欧氏范数诱导的矩阵算子范数。大跳区由 $2\|f\|_\infty$ 控制。两项分别由 Lévy 测度的小跳二阶条件和大跳质量有限保证可积。缺少线性补偿时，$\int_{|z|<1}|z|\nu(dz)$ 可能无穷，原来的积分会失去意义。
 
 > [!proof]- 由带跳 Itô 公式推导
-> 记右端为 $Gf$。由上面的支配及 $f$ 和各阶导数在无穷远处趋于零，支配收敛给出 $Gf\in C_0$。对 $x+L_t$ 应用[带跳 Itô 公式（Itô formula with jumps）](Jump-Ito-formula.md)。Brownian 积分的被积过程有界，小跳补偿积分的被积函数之模不超过 $\|\nabla f\|_\infty |z|$，故二者在有限时间内均为均值零的平方可积鞅。大跳项的被积函数有界且大跳强度有限，减去其可预测补偿项后也是均值零的鞅。[^2]
+> 记右端为 $Gf$。由上面的支配及 $f$ 和各阶导数在无穷远处趋于零，支配收敛给出 $Gf\in C_0$。对 $x+L_t$ 应用[带跳 Itô 公式（Itô formula with jumps）](Jump-Ito-formula.md)。Brownian 积分的被积过程有界，小跳补偿积分的被积函数之模不超过 $\|\nabla f\|_\infty |z|$，故二者在有限时间内均为均值零的平方可积鞅。大跳项的被积函数有界且大跳强度有限，减去其可预测补偿项后也是均值零的鞅。[^1]
 >
 > 取期望，利用每条右连续且有左极限的路径至多有可数个跳跃时刻，在 $ds$ 积分中可把 $L_{s-}$ 换为 $L_s$，得到
 > $$
@@ -64,6 +64,4 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§3.3，第 163–165 页，Theorem 3.3.3(1)–(3) 与式 (3.13)。原书在 Schwartz 函数类上陈述，这里取其中的光滑紧支集函数。
-
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§4.4，第 251–252 页，Theorem 4.4.7（Itô’s theorem 2）。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§3.3，第 163–165 页，Theorem 3.3.3(1)–(3) 与式 (3.13)。原书在 Schwartz 函数类上陈述，这里取其中的光滑紧支集函数。§4.4，第 251–252 页，Theorem 4.4.7（Itô’s theorem 2）。

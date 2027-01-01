@@ -61,4 +61,4 @@ Doob–Dynkin 引理给出 $\sigma(X)$-可测函数的表示。实值函数 $Y$ 
 
 [^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。§1.3，Exercises 1.3.8–1.3.9，第 18 页，实值情形。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，Lemma 1.13（functional representation, Doob），第 7 页。该版本允许 $Y$ 的取值空间为 Borel 空间。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，Lemma 1.13（functional representation, Doob），第 7 页。该版本允许 $Y$ 的取值空间为 Borel 空间。

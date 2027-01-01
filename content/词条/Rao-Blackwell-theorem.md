@@ -12,7 +12,7 @@ verified: false
 
 
 
-Rao–Blackwell 定理（Rao–Blackwell theorem）说明，在凸损失下，将决策规则对充分统计量取条件期望，风险不会增加。由 $U$ 构造 $\mathbb E_\theta[U\mid S]$ 的这一步称为 Rao–Blackwellization。[^1][^3]
+Rao–Blackwell 定理（Rao–Blackwell theorem）说明，在凸损失下，将决策规则对充分统计量取条件期望，风险不会增加。由 $U$ 构造 $\mathbb E_\theta[U\mid S]$ 的这一步称为 Rao–Blackwellization。[^1][^3][^4]
 
 ## 定理
 
@@ -53,8 +53,10 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.3.2，第 117–118 页，Theorem 2.5(ii)（Rao–Blackwell theorem）。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.3.2，第 117–118 页，Theorem 2.5(ii)（Rao–Blackwell theorem）。
 
 [^2]: 个人笔记，*数理统计补充·参数估计部分*，PDF 第 15–16 页，Rao–Blackwell Theorem 和平方误差下的方差比较。
 
-[^3]: Duke University，STA 732，[*Statistical Inference*，Lecture 05](https://www2.stat.duke.edu/courses/Spring23/sta732.01/Lecture05.pdf#page=13)，2023 年春，幻灯片第 11 页（Rao–Blackwellization）。
+[^3]: Duke University，STA 732，*Statistical Inference*，Lecture 05，2023 年春，幻灯片第 11 页（Rao–Blackwellization）。
+
+[^4]: Victor Panaretos，[Statistical Theory](https://courses.physics.ucsd.edu/2018/Fall/physics210b/REFERENCES/Panaretos_slides.pdf#page=51)，École polytechnique fédérale de Lausanne，PDF 第 51–52 页，Rao–Blackwell 定理及术语 Rao–Blackwellization。

@@ -32,7 +32,7 @@ $$
 $$
 则称 $\varphi_*$ 为大小为 $\alpha$ 的一致最强检验（uniformly most powerful test，UMP 检验），也译作一致最大功效检验。这里必须由同一个 $\varphi_*$ 在所有备择参数处达到最大功效。
 
-**注**：另有教材或讲义定义水平为 $\alpha$ 的 UMP 检验时，只要求 $\operatorname{size}(\varphi_*)\le\alpha$ 并满足同一功效比较式。[^2][^3]
+**注**：另有教材或讲义定义水平为 $\alpha$ 的 UMP 检验时，只要求 $\operatorname{size}(\varphi_*)\le\alpha$ 并满足同一功效比较式。[^2][^3][^4]
 
 ## 例：二项分布的三个检验
 
@@ -54,8 +54,10 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.4.2，式 (2.31)，第 126 页，Example 2.30，第 128 页。§6.1，式 (6.1)–(6.2)、Definition 6.1，第 393–394 页。Example 6.2，式 (6.7)，第 396 页。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.4.2，式 (2.31)，第 126 页，Example 2.30，第 128 页。§6.1，式 (6.1)–(6.2)、Definition 6.1，第 393–394 页。Example 6.2，式 (6.7)，第 396 页。
 
 [^2]: 个人笔记，*数理统计补充·假设检验部分*，PDF 第 1 页第 2–3 项、第 3–4 页例 2 和第 4 页第 5 项。前两个拒绝域取自例 2，概率按二项分布精确计算。
 
-[^3]: University of California, Berkeley，STAT 210A，2024 年秋，[Hypothesis Testing and the Neyman–Pearson Lemma](https://stat210a.berkeley.edu/fall-2024/reader/hypothesis-testing.html)，§3.3，Uniformly most powerful tests。
+[^3]: University of California, Berkeley，STAT 210A，2024 年秋，Hypothesis Testing and the Neyman–Pearson Lemma，§3.3，Uniformly most powerful tests。
+
+[^4]: Cheng Mao，[Hypothesis Testing，MATH 6263](https://cmao35.math.gatech.edu/pdf/testing.pdf#page=9)，Georgia Tech，2022，§1.1.4 与 §1.3.1，第 9、13 页，level of significance 与 uniformly most powerful test。

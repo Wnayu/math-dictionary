@@ -57,7 +57,14 @@ $$
 
 ## 随机变量的分布与期望
 
-随机变量是从概率空间到目标可测空间的[可测映射（measurable mapping）](Measurable-function.md)。其[分布（Law of a random variable）](Law-of-a-random-variable.md)为 $P_X(B)=P(X\in B)=P(\{\omega\in\Omega:X(\omega)\in B\})$，其中 $B$ 是目标空间中的可测集；$P_X$ 也就是[推前测度（Pushforward measure）](Pushforward-measure.md) $X_*P$。当 $X$ 为实值或复值且积分有定义时，期望记为 $E[X]$ 或 $\mathbb E[X]$，定义为 $\int_\Omega X(\omega)\,dP(\omega)$：非负 $X$ 允许值 $+\infty$；实值 $X$ 要求正、负部积分不同时无穷，复值 $X$ 则要求绝对可积。
+随机变量是从概率空间到目标可测空间的[可测映射（measurable mapping）](Measurable-function.md)。其[分布（Law of a random variable）](Law-of-a-random-variable.md)为
+$$
+\begin{aligned}
+P_X(B)&=P(X\in B)\\
+&=P(\{\omega\in\Omega:X(\omega)\in B\}),
+\end{aligned}
+$$
+其中 $B$ 是目标空间中的可测集；$P_X$ 也就是[推前测度（Pushforward measure）](Pushforward-measure.md) $X_*P$。当 $X$ 为实值或复值且积分有定义时，期望记为 $E[X]$ 或 $\mathbb E[X]$，定义为 $\int_\Omega X(\omega)\,dP(\omega)$：非负 $X$ 允许值 $+\infty$；实值 $X$ 要求正、负部积分不同时无穷，复值 $X$ 则要求绝对可积。
 
 **注**：概率为 $1$ 的事件称为几乎必然事件，不必等于整个样本空间。例如 $X$ [均匀分布（uniform distribution）](Common-probability-distributions.md)于 $[0,1]$ 时，事件 $\{X\ne1/2\}$ 的概率为 $1$，但仍排除了一个可能取值。
 
@@ -77,14 +84,14 @@ $$
 
 ## 参考文献
 
-[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第20页。
+[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第 20 页。
 
-[^2]: 个人笔记，*Notes on Real Analysis*，Definition 1.16；Examples 1.18、1.20；式 (1.3)–(1.4)。
+[^2]: 个人笔记，*Notes on Real Analysis*，第 7 页 Definition 1.16、Examples 1.18、1.20 及第 18 页式 (1.3)–(1.4)。
 
 [^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§1.1 Probability Spaces，第 1–2 页，Theorem 1.1.1。分布见 §1.2。
 
-[^4]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003，§1.1，第 1 页（sample space），§1.2.2，第 15 页（probability density function），式 (1.18)。
+[^4]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§1.1，第 1 页（sample space），§1.2.2，第 15 页（probability density function），式 (1.18)。
 
 [^5]: Fredrik Dahlqvist、Alexandra Silva、Dexter Kozen，“Semantics of Probabilistic Programming: A Gentle Introduction”，载 [*Foundations of Probabilistic Programming*](https://doi.org/10.1017/9781108770750)，§1.2，第 13 页（subprobability measures）。
 
-[^6]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.1.2，Definition 1.1.12、Example 1.1.14，第 6 页（normalised counting measure）。
+[^6]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.1.2，Definition 1.1.12、Example 1.1.14，第 6 页（normalised counting measure）。

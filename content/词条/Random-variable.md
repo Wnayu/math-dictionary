@@ -49,4 +49,4 @@ $\sigma(X)=\{X^{-1}(B):B\in\mathcal S\}$ 是使 $X$ 可测的最小的 $\sigma$-
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§1.2 第 10 页，§1.3 Random Variables，第 15–16 页，Theorem 1.3.1、式 (1.3.1)、Examples 1.3.2–1.3.3、Theorem 1.3.4。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 1 章，第 5 页，扩展实直线（extended real line）上的可测函数。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 1 章，第 5 页，扩展实直线（extended real line）上的可测函数。

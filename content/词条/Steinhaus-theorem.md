@@ -53,7 +53,7 @@ $$
 > [!proof]- 证明
 > 如三进制 Cantor 集，每个二进制序列都确定 $K$ 的一个不同点。差集中的每个数都可写成 $\sum_{j\ge1}3d_j4^{-j}$，其中 $d_j\in\{-1,0,1\}$。固定前 $n$ 项后，剩余项的绝对值不超过 $4^{-n}$。故 $K-K$ 可由至多 $3^n$ 个长度为 $2\cdot 4^{-n}$ 的区间覆盖。总长趋于零，所以差集不含非空开区间。
 
-**注**：Banach–Steinhaus 定理又称一致有界原理（uniform boundedness principle），它讨论线性算子族的有界性。[^3]
+**注**：Banach–Steinhaus 定理又称[一致有界原理（uniform boundedness principle）](Normed-space.md#一致有界原理)。它说明定义在 Banach 空间上的有界线性算子族若逐点有界，则算子范数一致有界。[^3]
 
 [分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
@@ -63,4 +63,4 @@ $$
 
 [^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§1.5，第 36、40 页，Theorem 1.18、Exercises 30–31。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，第 294 页，Exercise 1.15.1(i)（四进制集合的定义，差集估计为推论）；第 95 页，Banach–Steinhaus theorem。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 294 页，Exercise 1.15.1(i)（四进制集合的定义，差集估计为推论）；第 95 页，Banach–Steinhaus theorem。

@@ -56,7 +56,7 @@ $$
 > [!proof]- 证明
 > Durrett 的有界系数情形直接由 $\mathbb E[H_k(M_k-M_{k-1})\mid\mathcal F_{k-1}]=H_k\mathbb E[M_k-M_{k-1}\mid\mathcal F_{k-1}]$ 得出。一般情形取 $H_k\mathbf1_{\{|H_k|\le m\}}$，乘积在 $L^1$ 中收敛到原增量，条件期望也在 $L^1$ 中收敛。故零条件均值或相应的符号在极限下保持。
 
-**反例**　若 $X_n$ 为独立同分布、均值为零的非退化可积随机变量，取其自然滤过，则 $\mathbb E X_n=0$ 对每个 $n$ 成立，而 $\mathbb E[X_{n+1}\mid\mathcal F_n]=0$。由于 $P(X_n\ne0)>0$，鞅等式不成立。
+反例　若 $X_n$ 为独立同分布、均值为零的非退化可积随机变量，取其自然滤过，则 $\mathbb E X_n=0$ 对每个 $n$ 成立，而 $\mathbb E[X_{n+1}\mid\mathcal F_n]=0$。由于 $P(X_n\ne0)>0$，鞅等式不成立。
 
 收敛、最大值和停止性质分别见[鞅收敛定理（Martingale convergence theorem）](Martingale-convergence-theorem.md)、[Doob 最大不等式（Doob maximal inequality）](Doob-maximal-inequality.md)与[可选停止定理（Optional stopping theorem）](Optional-stopping-theorem.md)。
 
@@ -68,4 +68,4 @@ $$
 
 [^2]: 个人笔记，*Lecture Notes on Stochastic Processes*，第 23–25 页，Definition 2.1、Examples 2.6–2.7、Theorem 2.9。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 105 页，Corollary 6.14（martingale transforms，一次停时之后乘有界系数）。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 105 页，Corollary 6.14（martingale transforms，一次停时之后乘有界系数）。

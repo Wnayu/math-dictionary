@@ -165,4 +165,4 @@ Terence Tao 在习题 1.2.11 中提出一般空间的推广，笔记习题 1.55 
 
 [^1]: 个人笔记，*Notes on Real Analysis*，第 26–28 页，Theorem 1.54、式 (1.10)–(1.13)、Exercise 1.55。笔记将该推广保留为习题。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.2.3，第 23–25 页，Theorem 1.2.9（Finitary analogue of the Lebesgue–Radon–Nikodym theorem）、式 (1.12)–(1.15)、Exercise 1.2.11。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.2.3，第 23–25 页，Theorem 1.2.9（Finitary analogue of the Lebesgue–Radon–Nikodym theorem）、式 (1.12)–(1.15)、Exercise 1.2.11。

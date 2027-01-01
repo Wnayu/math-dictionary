@@ -41,6 +41,6 @@ $$
 
 [^1]: 个人笔记，*Notes on Real Analysis*，Proposition 2.20、第 42 页对偶指数的定义及 Remark 2.32，第 40、42、44 页，另见第 46 页第 (3) 项。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3.2，第 41 页，式 (1.26) 前对 dual exponent 的定义。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3.2，第 41 页，式 (1.26) 前对 dual exponent 的定义。
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§6.1，第 183 页 6.5 Minkowski’s Inequality 前及第 184 页 Theorem 6.8 后，conjugate exponent 的定义与端点约定。

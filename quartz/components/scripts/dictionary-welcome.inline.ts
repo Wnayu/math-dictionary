@@ -20,20 +20,27 @@ document.addEventListener("nav", () => {
   if (!article) return
   // The route first scrolls to raw Markdown. Re-align after bilingual lines
   // and interactive figures change the heights above a deep link.
-  if (location.hash.length > 1) {
+  let syncAnchor = 0
+  function alignSection() {
+    cancelAnimationFrame(syncAnchor)
     const hash = location.hash
-    const syncAnchor = requestAnimationFrame(() => {
-      if (location.hash !== hash) return
+    if (hash.length < 2 || !article) return
+    syncAnchor = requestAnimationFrame(() => {
+      if (location.hash !== hash || !article.isConnected) return
       let id = hash.slice(1)
       try { id = decodeURIComponent(id) } catch { return }
-      // Legacy anchors on bookmarked pages survive editorial heading changes.
       const index = previousHeadings[slug]?.[id]
       const node = document.getElementById(id) || (typeof index === "number" &&
         article.querySelectorAll<HTMLElement>(":scope > h2")[index])
       if (node) node.scrollIntoView({block:"start",behavior:"instant"})
     })
-    window.addCleanup(() => cancelAnimationFrame(syncAnchor))
   }
+  alignSection()
+  window.addEventListener("hashchange", alignSection)
+  window.addCleanup(() => {
+    window.removeEventListener("hashchange", alignSection)
+    cancelAnimationFrame(syncAnchor)
+  })
   if (slug.endsWith("导航")) {
     for (const a of article.querySelectorAll<HTMLAnchorElement>("li > a.internal")) {
       const key = a.dataset.slug?.split("/").pop()?.toLowerCase()

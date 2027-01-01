@@ -16,7 +16,7 @@ verified: false
 
 ## 定义
 
-设 $(E,\mathcal E,\nu)$ 是 $\sigma$-有限测度空间。相对于满足通常条件的[滤过（Filtration）](Filtration.md) $(\mathcal F_t)$，令 $N$ 是 $(0,\infty)\times E$ 上强度测度为 $ds\,\nu(dz)$ 的 [Poisson 随机测度（Poisson random measure）](Poisson-random-measure.md)。假定计数过程适应，且 $N$ 在 $(s,\infty)\times E$ 上的限制独立于 $\mathcal F_s$。对 $B\in\mathcal E$、$\nu(B)<\infty$，**补偿 Poisson 随机测度**（compensated Poisson random measure）在矩形上的值是
+设 $(E,\mathcal E,\nu)$ 是 $\sigma$-有限测度空间。相对于满足通常条件的[滤过（Filtration）](Filtration.md) $(\mathcal F_t)$，令 $N$ 是 $(0,\infty)\times E$ 上强度测度为 $ds\,\nu(dz)$ 的 [Poisson 随机测度（Poisson random measure）](Poisson-random-measure.md)。假定计数过程适应，且 $N$ 在 $(s,\infty)\times E$ 上的限制独立于 $\mathcal F_s$。对 $B\in\mathcal E$、$\nu(B)<\infty$，补偿 Poisson 随机测度（compensated Poisson random measure）在矩形上的值是
 $$
 \widetilde N((a,b]\times B)=N((a,b]\times B)-(b-a)\nu(B),\qquad 0\le a<b.
 $$
@@ -59,6 +59,6 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，第 105、109 页，compensated Poisson random measure 与 compensated Poisson integral。第 224、228 页，Theorems 4.2.3、4.2.12。第 230–232 页，§4.3.2，式 (4.4)、Exercise 4.3.3、Theorem 4.3.4。第 257 页，式 (4.15)–(4.16)。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第 105、109 页，compensated Poisson random measure 与 compensated Poisson integral。第 224、228 页，Theorems 4.2.3、4.2.12。第 230–232 页，§4.3.2，式 (4.4)、Exercise 4.3.3、Theorem 4.3.4。第 257 页，式 (4.15)–(4.16)。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 434、438 页，Proposition 23.1 与 Theorem 23.6(vii)（可预测补偿）。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 434、438 页，Proposition 23.1 与 Theorem 23.6(vii)（可预测补偿）。

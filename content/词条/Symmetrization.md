@@ -40,18 +40,20 @@ $$
 > $$
 > \sum_j(X_j-\mathbb EX_j)=\mathbb E'\sum_j(X_j-X'_j).
 > $$
-> 函数 $x\mapsto|x|^p$ 在 $p\ge1$ 时凸，由 [条件 Jensen 不等式](Conditional-expectation-properties.md)先对副本积分，再对原变量积分即得结论。若右侧无穷，不等式仍成立。
+> 函数 $x\mapsto|x|^p$ 在 $p\ge1$ 时凸，由[条件 Jensen 不等式（conditional Jensen inequality）](Conditional-expectation-properties.md)先对副本积分，再对原变量积分即得结论。若右侧无穷，不等式仍成立。
 
-令 $\varepsilon_j$ 为相互独立的 Rademacher 随机变量（Rademacher random variables），即各以概率 $1/2$ 取值 $1,-1$，并令整个符号序列与两组变量独立。[^3] 各差 $X_j-X_j'$ 相互独立且分布关于零对称，所以 $(X_j-X'_j)_{j=1}^n$ 与 $(\varepsilon_j(X_j-X'_j))_{j=1}^n$ 同分布。
+令 $\varepsilon_j$ 为相互独立的 Rademacher 随机变量（Rademacher random variables），即各以概率 $1/2$ 取值 $1,-1$，并令整个符号序列与两组变量独立。[^3][^4] 各差 $X_j-X_j'$ 相互独立且分布关于零对称，所以 $(X_j-X'_j)_{j=1}^n$ 与 $(\varepsilon_j(X_j-X'_j))_{j=1}^n$ 同分布。
 
-**例**　若放弃副本的独立性并取 $X'=X$，则右端为零。取 $n=1$ 且 $X$ 为参数 $1/2$ 的 Bernoulli 变量时，左端等于 $2^{-p}>0$，故上述不等式会失败。Terence Tao 在练习 40(iii) 中用独立副本把有限方差的问题化为对称分布的情形。[^2]
+例　若放弃副本的独立性并取 $X'=X$，则右端为零。取 $n=1$ 且 $X$ 为参数 $1/2$ 的 Bernoulli 变量时，左端等于 $2^{-p}>0$，故上述不等式会失败。Terence Tao 在练习 40(iii) 中用独立副本把有限方差的问题化为对称分布的情形。[^2]
 
 [概率论](../概率论导航.md)
 
 ## 参考文献
 
-[^1]: Bing-Yi Jing，*Advanced Probability Theory*，July 2012，§10.2，第 177 页，特征函数的第 8 条性质。
+[^1]: Bing-Yi Jing，*Advanced Probability Theory*，2012 年 7 月，§10.2，第 177 页，特征函数的第 8 条性质。
 
 [^2]: Terence Tao，[*275A, Notes 4: The central limit theorem*](https://terrytao.wordpress.com/2015/11/02/275a-notes-4-the-central-limit-theorem/)，2015，Exercise 40(iii) 的提示（symmetrisation trick、independent copy）。
 
-[^3]: UC Berkeley，[*Statistics 210B*，Spring 2018](https://stat-www.berkeley.edu/~aditya/resources/FullNotes210BSpring2018.pdf#page=24)，§5.1，第 24 页（Rademacher random variable）。
+[^3]: UC Berkeley，*Statistics 210B*，Spring 2018，§5.1，第 24 页（Rademacher random variable）。
+
+[^4]: Cornell University，[Mathematical Foundations of ML，Lecture 3](https://www.cs.cornell.edu/courses/cs4783/2022sp/lec03.pdf#page=12)，PDF 第 12 页，Symmetrization and Rademacher Complexity，Rademacher random variables 的定义。

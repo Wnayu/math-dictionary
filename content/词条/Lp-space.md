@@ -91,6 +91,6 @@ $$
 
 [^1]: 个人笔记，*Notes on Real Analysis*，式 (2.2)、Exercises 2.2、2.5(i)、2.7、Example 2.8 及 Proposition 2.14，第 35–39 页。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3.1，第 31–39 页，Lebesgue space、式 (1.17)、Exercises 1.3.1、1.3.2(i)、1.3.4、Example 1.3.4、Propositions 1.3.7–1.3.8。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3.1，第 31–39 页，Lebesgue space、式 (1.17)、Exercises 1.3.1、1.3.2(i)、1.3.4、Example 1.3.4、Propositions 1.3.7–1.3.8。
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§3.4，第 95–96 页（locally integrable），§6.1，第 181–184 页（$L^p$ spaces）。

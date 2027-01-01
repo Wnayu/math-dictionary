@@ -63,8 +63,8 @@ verified: false
 
 [^2]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第 45 页，Definition 5.9，结合第 19 页 null set 的约定。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿，第 6 页，Definition 1.1.12（almost every、almost surely、co-null set、full measure）。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 6 页，Definition 1.1.12（almost every、almost surely、co-null set、full measure）。
 
 [^4]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§4.1，第 206 页，version of a conditional expectation。
 
-[^5]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§2.2，第 23–24 页，Definition 2.7 后对 modification、indistinguishability 与连续路径的讨论。
+[^5]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§2.2，第 23–24 页，Definition 2.7 后对 modification、indistinguishability 与连续路径的讨论。

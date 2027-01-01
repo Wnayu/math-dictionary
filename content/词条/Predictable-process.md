@@ -35,7 +35,13 @@ $$
 
 ## 例：初等可预测过程
 
-固定 $0<s<t$，令 $H_u=\mathbf1_A\mathbf1_{(s,t]}(u)$，$A\in\mathcal F_s$。若 $M$ 为平方可积鞅，初等随机积分为 $\int_0^t H_u\,dM_u=\mathbf1_A(M_t-M_s)$。由 $A\in\mathcal F_s$ 和鞅性质，$\mathbb E[\mathbf1_A(M_t-M_s)\mid\mathcal F_s]=\mathbf1_A(\mathbb E[M_t\mid\mathcal F_s]-M_s)=0$。
+固定 $0<s<t$，令 $H_u=\mathbf1_A\mathbf1_{(s,t]}(u)$，$A\in\mathcal F_s$。若 $M$ 为平方可积鞅，初等随机积分为 $\int_0^t H_u\,dM_u=\mathbf1_A(M_t-M_s)$。由 $A\in\mathcal F_s$ 和鞅性质，
+$$
+\begin{aligned}
+&\mathbb E[\mathbf1_A(M_t-M_s)\mid\mathcal F_s]\\
+&\quad=\mathbf1_A(\mathbb E[M_t\mid\mathcal F_s]-M_s)=0.
+\end{aligned}
+$$
 
 ## 可预测性、可选性与渐进可测性
 
@@ -50,16 +56,16 @@ $$
 
 若 $X$ 是适应的右连续有左极限过程，约定 $X_{0-}=X_0$，则 $X_-$ 左连续适应，因而可预测。跳跃积分中使用 $X_{t-}$，让被积量取跳跃发生前的值，见[补偿 Poisson 积分（Compensated Poisson integral）](Compensated-Poisson-integral.md)。
 
-**注**　对连续平方可积鞅 $M$，若渐进可测的 $H$ 满足 $\mathbb E\int H_t^2\,d\langle M\rangle_t<\infty$，则其等价类有可预测代表。这里的等价是指 $\mathbb E\int |H_t-\widetilde H_t|^2\,d\langle M\rangle_t=0$，可由初等过程的稠密性及几乎处处收敛子列得到。[^2][^3] 连续局部鞅的情形按停时局部化。带跳过程的被积条件见[随机积分（Stochastic integral）](Stochastic-integral.md)。
+**注**：对连续平方可积鞅 $M$，若渐进可测的 $H$ 满足 $\mathbb E\int H_t^2\,d\langle M\rangle_t<\infty$，则其等价类有可预测代表。这里的等价是指 $\mathbb E\int |H_t-\widetilde H_t|^2\,d\langle M\rangle_t=0$，可由初等过程的稠密性及几乎处处收敛子列得到。[^2][^3] 连续局部鞅的情形按停时局部化。带跳过程的被积条件见[随机积分（Stochastic integral）](Stochastic-integral.md)。
 
 [概率论](../概率论导航.md)
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，第 93、216、218 页，predictable process 与 predictable σ-algebra。§4.1 的带标记过程取标记空间为单点。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第 93、216、218 页，predictable process 与 predictable σ-algebra。§4.1 的带标记过程取标记空间为单点。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，Definition 3.3、Proposition 3.4，第 42–43 页，Definition 5.2、Proposition 5.3，第 100 页（elementary process 及稠密性）。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，Definition 3.3、Proposition 3.4，第 42–43 页，Definition 5.2、Proposition 5.3，第 100 页（elementary process 及稠密性）。
 
-[^3]: Daniel Revuz、Marc Yor，*Continuous Martingales and Brownian Motion*，第 3 版，Springer，1999，第 IV 章 §5，第 171–172 页，Proposition (5.1)、Definitions (5.2)–(5.3)（predictable、optional）。
+[^3]: Daniel Revuz 与 Marc Yor，*Continuous Martingales and Brownian Motion*，第 3 版，Grundlehren der mathematischen Wissenschaften 293，Springer，1999，第 IV 章 §5，第 171–172 页，Proposition (5.1)、Definitions (5.2)–(5.3)（predictable、optional）。
 
-[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 410 页，Lemma 22.1（predictable σ-field）。
+[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 410 页，Lemma 22.1（predictable σ-field）。

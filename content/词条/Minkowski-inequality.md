@@ -83,4 +83,4 @@ $1\le p<\infty$ 时，Minkowski 不等式用于证明 [Lp 完备性（Completene
 
 [^1]: 个人笔记，*Notes on Real Analysis*，Lemma 2.4(iii)、Exercise 2.5，第 36–37 页，反例见第 45 页第 (1) 项。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3.1，Lemma 1.3.3(iii)、式 (1.19)–(1.20)、Exercise 1.3.2 和 Remark 1.3.13，第 33–35、40 页。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3.1，Lemma 1.3.3(iii)、式 (1.19)–(1.20)、Exercise 1.3.2 和 Remark 1.3.13，第 33–35、40 页。

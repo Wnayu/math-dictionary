@@ -70,6 +70,6 @@ $$
 
 [^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.4，第 61–62 页，Theorem 2.30 与 Corollary 2.32。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 40 页，Lemma 3.2（subsequence criterion）。原引理允许取值于一般度量空间的随机元。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 40 页，Lemma 3.2（subsequence criterion）。原引理允许取值于一般度量空间的随机元。
 
 [^4]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§3.2，第 121 页，Theorem 3.2.12 的证明（diagonal argument）。

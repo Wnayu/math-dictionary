@@ -64,8 +64,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 116 页，由 Theorem 5.10 得到的分部积分公式。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 113 页 Theorem 5.10 及第 116 页由此推出的分部积分公式。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§4.4.3，第 257–258 页，式 (4.15) 与 Theorem 4.4.13（Itô’s product formula）。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§4.4.3，第 257–258 页，式 (4.15) 与 Theorem 4.4.13（Itô’s product formula）。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 285 页，Theorem 15.17（integration by parts）。第 438–439 页，式 (1) 与 Theorems 23.6–23.7。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 285 页，Theorem 15.17（integration by parts）。第 438–439 页，式 (1) 与 Theorems 23.6–23.7。

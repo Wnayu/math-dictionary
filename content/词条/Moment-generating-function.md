@@ -41,7 +41,7 @@ P(X\ge x)\le e^{-tx}M_X(t).
 $$
 可以对允许的 $t$ 取下确界。若 $X,Y$ 独立且两者的矩母函数在 $t$ 处均有限，则 $M_{X+Y}(t)=M_X(t)M_Y(t)$；取对数后得到可加的[累积量生成函数（Cumulant generating function）](Cumulant.md)。对独立同分布随机变量之和的应用见[大偏差（Large deviations）](Large-deviations.md)。
 
-**注**　Shao 还给出一个两侧都发散的例子。取 $\mathbb P(N=n)=2^{-n}$（$n\ge1$），令 $Z$ 为与 $N$ 独立的标准正态变量。$X=NZ$ 的每个正整数阶绝对矩都有限，但当 $t\ne0$ 时，$M_X(t)=\sum_{n\ge1}2^{-n}\exp(n^2t^2/2)=\infty$，因为通项不趋于零。[^3]
+**注**：Shao 还给出一个两侧都发散的例子。取 $\mathbb P(N=n)=2^{-n}$（$n\ge1$），令 $Z$ 为与 $N$ 独立的标准正态变量。$X=NZ$ 的每个正整数阶绝对矩都有限，但当 $t\ne0$ 时，$M_X(t)=\sum_{n\ge1}2^{-n}\exp(n^2t^2/2)=\infty$，因为通项不趋于零。[^3]
 
 [概率论](../概率论导航.md)
 
@@ -49,6 +49,6 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§2.7，第 105–106 页，式 (2.7.2)（moment-generating function、独立和的指数上界）。对数正态分布见 Exercise 1.2.6，第 14 页，Laplace transform 的记号见 Exercise 3.8.6，第 193 页。
 
-[^2]: Bing-Yi Jing，*Advanced Probability Theory*，July 2012，§11.6.1，Lemma 11.6.1，第 218 页，§11.6.2，第 219 页。
+[^2]: Bing-Yi Jing，*Advanced Probability Theory*，2012 年 7 月，§11.6.1，Lemma 11.6.1，第 218 页，§11.6.2，第 219 页。
 
-[^3]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003，Definition 1.5(i)、式 (1.53)–(1.54)、Example 1.19 和 Theorem 1.6(ii)，第 33–35 页。
+[^3]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），Definition 1.5(i)、式 (1.53)–(1.54)、Example 1.19 和 Theorem 1.6(ii)，第 33–35 页。

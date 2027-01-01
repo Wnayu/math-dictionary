@@ -53,6 +53,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§3.5.2，The method of moments，第 207–208 页，式 (3.51)、其后的协方差公式及 Example 3.24。一般 $h_j$ 的写法是将同一论证用于变换后的观测。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§3.5.2，The method of moments，第 207–208 页，式 (3.51)、其后的协方差公式及 Example 3.24。一般 $h_j$ 的写法是将同一论证用于变换后的观测。
 
-[^2]: 个人笔记，*数理统计补充·参数估计部分*，§10，PDF 第 38 页，TH11。此处取未中心化的 $Y_i$，协方差须按 Shao 第 207 页减去 $m(\theta)m(\theta)^{\mathsf T}$。
+[^2]: 个人笔记，*数理统计补充·参数估计部分*，§10，PDF 第 38 页，TH11。本条取未中心化的 $Y_i$，计算协方差时须从二阶矩矩阵中减去 $m(\theta)m(\theta)^{\mathsf T}$。

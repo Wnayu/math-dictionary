@@ -64,8 +64,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 112–117 页，Proposition 5.9 及 Theorem 5.10（Itô’s formula），第 117 页的时间变量例子。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 112–117 页，Proposition 5.9 及 Theorem 5.10（Itô’s formula），第 117 页的时间变量例子。
 
-[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，2025 年 8 月 10 日，第 68–72 页，Theorem 5.10，第 72 页关于有限变差分量的一阶可微性说明。
+[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 68–72 页，Theorem 5.10，第 72 页关于有限变差分量的一阶可微性说明。
 
-[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§4.4，第 243 页（Itô’s lemma 的名称），第 246–249 页，Theorem 4.4.3（带漂移 Brownian 积分）。
+[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§4.4，第 243 页（Itô’s lemma 的名称），第 246–249 页，Theorem 4.4.3（带漂移 Brownian 积分）。

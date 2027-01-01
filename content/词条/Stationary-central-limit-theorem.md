@@ -106,7 +106,12 @@ E|X_0|^{2+\delta}<\infty,
 \qquad
 \sum_{n=1}^\infty\alpha_1(n)^{\delta/[2(2+\delta)]}<\infty,
 $$
-其中 $\alpha_1(n)=\sup_{A\in\mathcal F_{-n},\,B\in\sigma(X_0)}|P(A\cap B)-P(A)P(B)|$，则上述函数型结论和方差公式成立。Durrett 的 Theorem 8.3.7 将这一量记作 $\alpha(n)$。这里按[混合过程（Mixing processes）](Mixing-processes.md)中的约定加下标 $1$，以表明第二个 $\sigma$-代数只由 $X_0$ 生成。[^1]
+其中
+$$
+\alpha_1(n)=\sup_{\substack{A\in\mathcal F_{-n}\\B\in\sigma(X_0)}}
+|P(A\cap B)-P(A)P(B)|.
+$$
+在此条件下，上述函数型结论和方差公式成立。Durrett 的 Theorem 8.3.7 将这一量记作 $\alpha(n)$。这里按[混合过程（Mixing processes）](Mixing-processes.md)中的约定加下标 $1$，以表明第二个 $\sigma$-代数只由 $X_0$ 生成。[^1]
 
 > [!proof]- 混合条件推出条件期望可和
 > 条件期望的 $L^2$ 范数有对偶表示

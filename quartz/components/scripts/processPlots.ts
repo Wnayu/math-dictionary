@@ -37,7 +37,7 @@ const jumps: Record<string,Plot> = {
       g.line(points)
       g.line([[0,0],[5,5*lambda]],"b",1.9,"5 3")
       ts.forEach((t,i)=>g.dot(t,i+1,"a",2))
-      return g.finish("对同一组模拟等待时间按 1/λ 缩放。到 t = 5 时累计到达 "+ts.length+" 次，理论均值为 "+fmt(5*lambda)+"，补偿后为 "+fmt(ts.length-5*lambda)+"。","计数 N(t)","均值 λt")
+      return g.finish("将一列独立的标准指数随机变量除以 λ，得到相邻到达时刻之间的等待时间。到 t = 5 时累计到达 "+ts.length+" 次，理论均值为 "+fmt(5*lambda)+"，N(5) − 5λ 为 "+fmt(ts.length-5*lambda)+"。","计数 N(t)","均值 λt")
     }
   },
   "levy-ito-decomposition":{
@@ -46,7 +46,7 @@ const jumps: Record<string,Plot> = {
       const g=new Graph(w,0,1,-jumpRange,jumpRange).axes(even(0,1),even(-jumpRange,jumpRange),"时间 t")
       g.line(jumpLevels[6],"b",1.45,"4 3")
       g.line(jumpLevels[m-1],"a",2.2)
-      return g.finish("模拟中第 j 层的跳幅为 2⁻ʲ，速率为 2ʲ，每层扣去漂移 t。阈值 1/"+2**m+"。到 t = 1，未保留各层的理论方差之和是 1/"+2**m+"。虚线是七层近似。","当前补偿和","七层近似")
+      return g.finish("模拟中第 j 层的跳幅为 2⁻ʲ，速率为 2ʲ，每层减去期望 t。实线保留跳幅至少为 1/"+2**m+" 的各层。t = 1 时，相对于无穷级数的截断误差方差为 1/"+2**m+"。虚线只保留前七层。","前 m 层补偿后的和","七层近似")
     }
   }
 }
@@ -68,10 +68,10 @@ export function dyadic(level:number) {
 const coupling = Array.from({length:11},(_,i)=>dyadic(i+1))
 function motion(key:string): Plot {
   return {
-    controls:[["二分网格的段数",1,11,1,6,x=>String(2**x)]],
+    controls:[["等分区间数",1,11,1,6,x=>String(2**x)]],
     draw:([m],w)=>{
       const {n,xs,squares,left,right,q,l,r,terminal}=coupling[m-1]
-      const caption="同一路径的 "+n+" 等分。"
+      const caption="将 [0, 1] 分为 "+n+" 个等长区间，在同一条模拟路径上计算。"
       const domain=(series:Pt[][], min=0, max=0)=>{
         const ys=series.flat().map(p=>p[1])
         let a=Math.floor(Math.min(min,...ys)*2)/2,b=Math.ceil(Math.max(max,...ys)*2)/2
@@ -83,7 +83,7 @@ function motion(key:string): Plot {
         g.line(coupling[10].xs,"b",1.1)
         g.line(xs,"a",1.9)
         if(n<=32)xs.forEach(([x,y])=>g.dot(x,y,"a",2.4))
-        return g.finish("模拟一个标准布朗运动，将同一组 2048 个独立正态增量按相邻区间合并。"+caption+"所有网格都有 B(1) = "+fmt(terminal,4)+"。","网格连线","最细网格")
+        return g.finish("用 2048 个独立的 N(0, 1/2048) 增量模拟标准 Brownian 运动，并在较粗的网格上合并相邻增量。"+caption+"所有网格都有 B(1) = "+fmt(terminal,4)+"。","网格连线","最细网格")
       }
       if(key==="quadratic-variation") {
         const g=domain([squares],0,1)

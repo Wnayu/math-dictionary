@@ -52,4 +52,4 @@ Cramér–Wold 定理（Cramér–Wold device）适用于任意 $\mathbb R^d$ �
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 144 页，Theorem 3.4.1，第 200 页，Theorems 3.10.5–3.10.7（Cramér–Wold device、The central limit theorem in $\mathbb R^d$）。
 
-[^2]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003，第 56 页，Theorem 1.9(iii)（Cramér–Wold device）。
+[^2]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），第 56 页，Theorem 1.9(iii)（Cramér–Wold device）。

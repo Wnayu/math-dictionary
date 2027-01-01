@@ -45,8 +45,8 @@ verified: false
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 7、23、42、54 页，Definitions 1.5、2.6–2.8、3.2 及 càdlàg 的定义。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 7、23、42、54 页，Definitions 1.5、2.6–2.8、3.2 及 càdlàg 的定义。
 
-[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，2025 年 8 月 10 日，第 3、9、22 页，Definitions 1.5、2.6–2.8、3.2。
+[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 3、9、22 页，Definitions 1.5、2.6–2.8、3.2。
 
-[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§1.1.7，第 19–20 页（stochastic processes），§1.4.2，第 67 页（modification），§2.9，第 139 页（càdlàg 与 càglàd）。
+[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§1.1.7，第 19–20 页（stochastic processes），§1.4.2，第 67 页（modification），§2.9，第 139 页（càdlàg 与 càglàd）。

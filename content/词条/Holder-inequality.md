@@ -82,6 +82,6 @@ $$
 
 [^1]: 个人笔记，*Notes on Real Analysis*，Proposition 2.20、Exercise 2.25，第 40–41 页及第 46 页第 (4) 项。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3.1，Proposition 1.3.11，式 (1.21)–(1.22)，Remark 1.3.14，Exercise 1.3.10，第 39–40 页。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3.1，Proposition 1.3.11，式 (1.21)–(1.22)，Remark 1.3.14，Exercise 1.3.10，第 39–40 页。
 
-[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§6.1，Lemma 6.1、6.2 Hölder’s Inequality 与 Theorem 6.8(a)，第 182–184 页。
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§6.1，Lemma 6.1、Hölder’s Inequality 6.2 与 Theorem 6.8(a)，第 182–184 页。

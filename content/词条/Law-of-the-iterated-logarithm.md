@@ -27,7 +27,11 @@ $$
 
 ## 超过给定阈值的概率与发生次数
 
-令 $a_n=\sqrt{2\sigma^2n\log\log n}$，取 $0<\varepsilon<1$。沿几乎每条路径，$S_n>(1+\varepsilon)a_n$ 只发生有限多次，而 $S_n>(1-\varepsilon)a_n$ 发生无穷多次。对单个 $n$，由 $\operatorname{Var}(S_n)=n\sigma^2$ 与 Chebyshev 不等式却有 $P(S_n>(1-\varepsilon)a_n)\le[2(1-\varepsilon)^2\log\log n]^{-1}\to0$。
+令 $a_n=\sqrt{2\sigma^2n\log\log n}$，取 $0<\varepsilon<1$。沿几乎每条路径，$S_n>(1+\varepsilon)a_n$ 只发生有限多次，而 $S_n>(1-\varepsilon)a_n$ 发生无穷多次。对单个 $n$，由 $\operatorname{Var}(S_n)=n\sigma^2$ 与 Chebyshev 不等式可得
+$$
+P(S_n>(1-\varepsilon)a_n)
+\le\frac{1}{2(1-\varepsilon)^2\log\log n}\to0.
+$$
 
 ## Brownian 运动的重对数律
 
@@ -60,7 +64,7 @@ $$
 
 [中心极限定理（Central limit theorem）](Central-limit-theorem.md)陈述 $S_n/(\sigma\sqrt n)$ 的分布极限；重对数律陈述同一无限序列上的上极限与下极限。两者使用不同量词，不能把路径上无限多次出现的大波动误解为分布不收敛。
 
-**注**　上式假设方差有限且为正。若方差为零，以上中心化的部分和恒为零，不能用此分母标准化。
+**注**：上式假设方差有限且为正。若方差为零，以上中心化的部分和恒为零，不能用此分母标准化。
 
 [概率论](../概率论导航.md)
 
@@ -68,4 +72,4 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§8.5，第 416–419 页，Theorems 8.5.1–8.5.2 及式 (8.5.7)–(8.5.8)，嵌入见第 391 页 Theorem 8.1.2。证明中的几何时刻和常数按这里的记号重算。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 225 页，Corollary 12.8（law of the iterated logarithm, Hartman and Wintner）。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 225 页，Corollary 12.8（law of the iterated logarithm, Hartman and Wintner）。

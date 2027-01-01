@@ -77,4 +77,4 @@ $C([0,1])$ 表示区间上的连续实函数空间。边界 $\partial A=\overlin
 
 [^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 120 页，Theorem 3.2.11，第 196–197 页，Theorem 3.10.1，特别是 (i)、(iii)–(v)。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，Theorem 3.25（Portmanteau theorem），第 53 页。原书用随机元素 $\xi$ 的分布定义 $\xi$-continuity set，此处以 $\mu$ 表示该分布。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，Theorem 3.25（Portmanteau theorem），第 53 页。原书用随机元素 $\xi$ 的分布定义 $\xi$-continuity set，此处以 $\mu$ 表示该分布。

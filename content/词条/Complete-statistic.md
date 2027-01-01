@@ -54,6 +54,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.2.3，Definition 2.6、Proposition 2.1 和 Example 2.15，第 110–111 页。矩母函数的唯一性见 Theorem 1.6(ii)，第 35 页。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.2.3，Definition 2.6、Proposition 2.1 和 Example 2.15，第 110–111 页。矩母函数的唯一性见 Theorem 1.6(ii)，第 35 页。
 
 [^2]: 个人笔记，*数理统计补充·参数估计部分*，PDF 第 9–10 页，例 2，正负部分分别归一化并比较矩母函数。

@@ -44,7 +44,7 @@ $$
 
 设 $X,Y$ 取值于同一个可测空间，分别定义在概率测度为 $P,Q$ 的空间上。若 $P_X=Q_Y$，则称 $X,Y$ 同分布（identically distributed），记作 $X\overset d=Y$。等价地，对每个可测集 $B$ 有 $P(X\in B)=Q(Y\in B)$。
 
-**例** 在 $[0,1)$ 上取均匀概率测度，令 $X(u)=u$，$Y(u)=(u+1/2)\bmod 1$。映射 $Y$ 交换两个半开区间 $[0,1/2)$ 与 $[1/2,1)$，在每个区间上都是平移，因而保持 Lebesgue 测度。故 $X,Y$ 同分布，但对所有 $u$ 都有 $|X(u)-Y(u)|=1/2$。
+例　在 $[0,1)$ 上取均匀概率测度，令 $X(u)=u$，$Y(u)=(u+1/2)\bmod 1$。映射 $Y$ 交换两个半开区间 $[0,1/2)$ 与 $[1/2,1)$，在每个区间上都是平移，因而保持 Lebesgue 测度。故 $X,Y$ 同分布，但对所有 $u$ 都有 $|X(u)-Y(u)|=1/2$。
 
 ## 分布函数与密度
 
@@ -76,6 +76,6 @@ Bernoulli、Poisson、均匀及其他常用分布的参数、质量函数、密�
 
 [^1]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，§A.2.3，第 187 页（probability law, identically distributed）；Theorem A.2.8，第 190 页（Radon–Nikodým）。
 
-[^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§1.2 Distributions，第 10–11 页，§1.3，Theorem 1.6.9（change of variables formula），Theorems 2.1.11、2.4.9（Glivenko–Cantelli theorem）。
+[^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§1.2 Distributions，第 10–11 页。§1.3 第 15–16 页，第 32 页 Theorem 1.6.9（change of variables formula），第 48 页 Theorem 2.1.11 及第 79 页 Theorem 2.4.9（Glivenko–Cantelli theorem）。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 28 页，Lemma 2.9 之前的退化性定义；第 31 页，Corollary 2.17 之前对实随机变量对称性的定义。向量情形沿用同一个分布等式。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 28 页，Lemma 2.9 之前的退化性定义；第 31 页，Corollary 2.17 之前对实随机变量对称性的定义。向量情形沿用同一个分布等式。

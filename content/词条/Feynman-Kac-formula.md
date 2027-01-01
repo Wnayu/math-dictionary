@@ -16,7 +16,7 @@ verified: false
 
 
 
-**Feynman–Kac 公式**（Feynman–Kac formula）用随机过程的期望表示线性抛物型方程的解。先写 Durrett §9.4 的 Brownian 运动情形，再用同一方法推导一般扩散的终值公式。
+Feynman–Kac 公式（Feynman–Kac formula）用随机过程的期望表示线性抛物型方程的解。先写 Durrett §9.4 的 Brownian 运动情形，再用同一方法推导一般扩散的终值公式。
 
 ## Brownian 运动的 Feynman–Kac 公式
 
@@ -70,4 +70,4 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§9.4，第 428–429 页，Feynman–Kac Formula，Theorems 9.4.1、9.4.2 与式 (9.4.2)。上文的 $q,g$ 分别对应书中的 $c,f$。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 181、206–207 页，Exercises 6.26、7.28，指数中带负号的 Feynman–Kac 公式。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 181、206–207 页，Exercises 6.26、7.28，指数中带负号的 Feynman–Kac 公式。

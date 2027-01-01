@@ -65,6 +65,6 @@ $$
 
 [^2]: 个人笔记，*Notes on Real Analysis*，第 16 页，Theorem 1.31(2)。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，第 12 页，Theorem 1.1.21（Fatou’s lemma）。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 11–12 页，Theorem 1.1.21（Fatou’s lemma）。
 
 [^4]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.2，第 52 页，Lemma 2.18 和 Corollary 2.19。

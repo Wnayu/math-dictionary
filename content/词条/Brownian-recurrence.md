@@ -17,7 +17,7 @@ verified: false
 
 
 
-对欧氏空间中的 Brownian 运动，**常返**（recurrence）指几乎必然对每个非空开集 $U$，时刻集 $\{t\ge0:B_t\in U\}$ 无界。**暂留**（transience）指几乎必然最终离开每个有界集，即 $|B_t|\to\infty$。[^1][^2]
+对欧氏空间中的 Brownian 运动，常返（recurrence）指几乎必然对每个非空开集 $U$，时刻集 $\{t\ge0:B_t\in U\}$ 无界。暂留（transience）指几乎必然最终离开每个有界集，即 $|B_t|\to\infty$。[^1][^2]
 
 ## 常返与暂留的维数条件
 
@@ -63,6 +63,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§7.4（Transience and Recurrence of Brownian Motion），第 196–197 页，式 (7.4) 与 Theorem 7.17。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§7.4（Transience and Recurrence of Brownian Motion），第 196–197 页，式 (7.4) 与 Theorem 7.17。
 
 [^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§7.2，第 364 页，Theorem 7.2.8。§9.1，第 422–423 页，Lemma 9.1.3 与 Theorem 9.1.4。

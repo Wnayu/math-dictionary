@@ -72,6 +72,6 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§4.4.2，第 251–256 页，式 (4.13)、条件 (4.14)、Theorem 4.4.7（补偿积分形式）、Corollary 4.4.9 及 Theorem 4.4.10（跳跃和形式）。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§4.4.2，第 251–256 页，式 (4.13)、条件 (4.14)、Theorem 4.4.7（补偿积分形式）、Corollary 4.4.9 及 Theorem 4.4.10（跳跃和形式）。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 438–440 页，Theorem 23.6 及 Theorem 23.7（一般半鞅的变量替换公式）。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 438–440 页，Theorem 23.6 及 Theorem 23.7（一般半鞅的变量替换公式）。

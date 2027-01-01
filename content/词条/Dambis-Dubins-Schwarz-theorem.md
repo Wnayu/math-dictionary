@@ -65,6 +65,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§5.3.2，第 121–123 页，Theorem 5.13、Lemma 5.14。停止后的一致可积性见 Theorem 4.13。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§5.3.2，第 121–123 页，Theorem 5.13、Lemma 5.14。停止后的一致可积性见 Theorem 4.13。
 
-[^2]: Daniel Revuz 与 Marc Yor，*Continuous Martingales and Brownian Motion*，第 3 版，Springer，1999，第 V 章 §1，Theorems (1.6)–(1.7)（严格不等号定义的逆、DDS Brownian motion 及概率空间的扩大）。
+[^2]: Daniel Revuz 与 Marc Yor，*Continuous Martingales and Brownian Motion*，第 3 版，Grundlehren der mathematischen Wissenschaften 293，Springer，1999，第 V 章 §1，第 181–182 页，Theorems (1.6)–(1.7)（严格不等号定义的逆、DDS Brownian motion 及概率空间的扩大）。

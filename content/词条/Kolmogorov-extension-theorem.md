@@ -12,7 +12,7 @@ verified: false
 
 
 
-Kolmogorov 扩张定理（Kolmogorov extension theorem，也称 Kolmogorov consistency theorem）由相容的有限维分布构造随机过程。Durrett 的 Theorem 2.1.21 是可数个实坐标的版本。下述任意指标集、标准 Borel 状态空间的版本取自 Kallenberg。[^1][^2][^3][^4]
+Kolmogorov 扩张定理（Kolmogorov extension theorem，也称 Kolmogorov consistency theorem）由相容的有限维分布构造随机过程。Durrett 的 Theorem 2.1.21 是可数个实坐标的版本。下述任意指标集、标准 Borel 状态空间的版本取自 Kallenberg。[^1][^2][^3][^4][^5]
 
 ## Kolmogorov 扩张定理
 
@@ -46,7 +46,7 @@ $$
 
 由 $X_t-X_s\sim N(0,|t-s|)$，$\mathbb E|X_t-X_s|^4=3|t-s|^2$。在每个紧区间应用[Kolmogorov 连续性定理（Kolmogorov continuity theorem）](Kolmogorov-continuity-theorem.md)可取连续修改。再由右连续修改的不可区分性在整数端点的区间上使各个版本一致，得到[Brownian 运动（Brownian motion）](Brownian-motion.md)。
 
-**注**　乘积 $\sigma$-代数中的每个事件只依赖至多可数个坐标。连续实函数全体作为 $\mathbb R^{[0,\infty)}$ 的子集不属于这一 $\sigma$-代数，因为可以在所选坐标之外把零函数的一个函数值改为 $1$。因此，选择连续修改和在连续路径空间上取分布是构造中的独立步骤。
+**注**：乘积 $\sigma$-代数中的每个事件只依赖至多可数个坐标。连续实函数全体作为 $\mathbb R^{[0,\infty)}$ 的子集不属于这一 $\sigma$-代数，因为可以在所选坐标之外把零函数的一个函数值改为 $1$。因此，选择连续修改和在连续路径空间上取分布是构造中的独立步骤。
 
 [概率论](../概率论导航.md)
 
@@ -54,8 +54,10 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 53–54、464–466 页，Theorems 2.1.21、2.1.22 和 A.3.1。
 
-[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 10–11、19–20、154 页，Kolmogorov extension theorem、Definition 2.1、Proposition 2.3 和 Theorem 6.3。
+[^2]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 10–11、19–20、154 页，Kolmogorov extension theorem、Definition 2.1、Proposition 2.3 和 Theorem 6.3。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 91–92 页，Theorems 5.14、5.16 和式 (13)（projective family）。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 91–92 页，Theorems 5.14、5.16 和式 (13)（projective family）。
 
-[^4]: Zi Yin，[Theorems in Probability](https://web.stanford.edu/~zyin/Theorems.pdf#page=31)，2015 年 9 月 24 日，§8，Kolmogorov consistency theorem 一名。
+[^4]: Zi Yin，Theorems in Probability，2015 年 9 月 24 日，§8，Kolmogorov consistency theorem 一名。
+
+[^5]: Princeton University，[Measure Theory，MAT425 Lecture Notes](https://web.math.princeton.edu/~js129/PDFs/teaching/MAT425_spring_2025/MAT425_Lecture_Notes.pdf#page=116)，2025，§7.6，第 116 页，Kolmogorov extension theorem 与 Kolmogorov consistency theorem 两种名称。

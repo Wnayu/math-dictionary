@@ -59,8 +59,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 87–88 页，Definition 4.14、Propositions 4.15、4.18。第 105–106 页，式 (5.5)、(5.7)、(5.10)，Theorem 5.6。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 87–88 页，Definition 4.14、Propositions 4.15、4.18。第 105–106 页，式 (5.5)、(5.7)、(5.10)，Theorem 5.6。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§4.4.3，第 257–259 页，式 (4.15)、Theorem 4.4.13 与 Exercise 4.4.15。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§4.4.3，第 257–259 页，式 (4.15)、Theorem 4.4.13 与 Exercise 4.4.15。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 438 页，式 (1)，Theorem 23.6（covariation）。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 438 页，式 (1)，Theorem 23.6（covariation）。

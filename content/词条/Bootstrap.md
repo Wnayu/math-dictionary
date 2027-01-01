@@ -49,10 +49,10 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§5.5.3，The bootstrap，第 380–382 页，样本均值的自助方差、Monte Carlo 近似和条件分布估计。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§5.5.3，The bootstrap，第 380–382 页，样本均值的自助方差、Monte Carlo 近似和条件分布估计。
 
 [^2]: 个人笔记，*数理统计补充·参数估计部分*，§13，PDF 第 46–47 页，分布的代入和模拟计算。
 
-[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge University Press，1998，§23.1，第 328–329 页，empirical bootstrap 与 resampling。
+[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge Series in Statistical and Probabilistic Mathematics 3，Cambridge University Press，1998，§23.1，第 328–329 页，empirical bootstrap 与 resampling。
 
 [^4]: MIT OpenCourseWare，14.385，2007 年秋，[Lecture 7](https://ocw.mit.edu/courses/14-385-nonlinear-econometric-analysis-fall-2007/1d284aa8e83019d1f11323d3074af2a1_lecture07.pdf#page=10)，Distribution of Maximum of a Sample。上文取上端点为一，两项差都按非负方向书写。

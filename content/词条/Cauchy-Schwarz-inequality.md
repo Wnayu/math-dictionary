@@ -34,6 +34,18 @@ $$
 >
 > 对实函数也可直接考察非负二次式 $\int(f+tg)^2\,d\mu$（$t\in\mathbb R$）。当 $g\ne0$ 时，判别式不大于零，故 $(\int fg\,d\mu)^2\le\|f\|_2^2\|g\|_2^2$。[^3]
 
+## 内积空间中的形式
+
+在实或复[内积空间（inner product space）](Inner-product-space.md)中，若 $\|x\|=\sqrt{\langle x,x\rangle}$，则任意 $x,y$ 满足
+$$
+|\langle x,y\rangle|\le \|x\|\,\|y\|.
+$$
+这里不要求空间完备。[^2] 若 $y\ne0$，取 $c=\langle x,y\rangle/\|y\|^2$，其中内积对第一变量线性。由 $x-cy$ 与 $y$ 正交，
+$$
+\|x-cy\|^2=\|x\|^2-\frac{|\langle x,y\rangle|^2}{\|y\|^2}\ge0.
+$$
+因此等号成立当且仅当 $x=cy$。若 $y=0$，两端均为零。合起来说，等号条件是 $x,y$ 线性相关，即存在不全为零的标量 $a,b$ 使 $ax+by=0$。
+
 ## 例：两点上的计数测度
 
 在两点计数测度空间上，取 $f=(1,1)$ 和 $g=(1,-1)$。则 $\sum|f_i g_i|=2=\|f\|_2\|g\|_2$，而 $\sum f_i g_i=0$。这说明讨论等号时，要先确定绝对值位于求和号的哪一侧。
@@ -50,6 +62,6 @@ $$
 
 [^1]: 个人笔记，*Notes on Real Analysis*，Proposition 2.20 和式 (2.10)，第 40、42 页。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3.1，第 41 页，式 (1.25)（Cauchy–Schwarz inequality）。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3.1，第 41 页，式 (1.25)（Cauchy–Schwarz inequality）。§1.4，第 49 页，Lemma 1.4.7(i)（实或复内积空间）。
 
 [^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§1.5，第 26 页，Theorem 1.5.3 前的 Remark（实值函数的二次式证明）。

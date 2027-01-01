@@ -121,6 +121,6 @@ Durrett 以左端为两个概率测度的全变差距离（total variation dista
 
 [^3]: 个人笔记，*Notes on Real Analysis*，§1.4，第 23 页，Exercise 1.44。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.2.1，第 19 页，Exercises 1.2.5–1.2.6。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.2.1，第 19 页，Exercises 1.2.5–1.2.6。
 
 [^5]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 117、168 页，概率测度的事件上确界约定。

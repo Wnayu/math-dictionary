@@ -99,4 +99,4 @@ $$
 
 [^3]: Charles C. Pugh，*Real Mathematical Analysis*，[第 108、203 页，习题 31](https://www.lehman.edu/faculty/rbettiol/lehman_teaching/2020mat320/Pugh_Real_Mathematical_Analysis.pdf#page=214)，fat Cantor set。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.15.1，第 293–294 页，Definition 1.15.2、Exercises 1.15.1(i)、1.15.2。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.15.1，第 293–294 页，Definition 1.15.2、Exercises 1.15.1(i)、1.15.2。

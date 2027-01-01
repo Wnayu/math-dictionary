@@ -12,7 +12,7 @@ verified: false
 
 
 
-分布的**无限可分性**（infinite divisibility）要求对于每个正整数 $n$，这个分布都能表示为 $n$ 个独立同分布随机向量之和的分布。各项的分布可以依赖于 $n$。[^1]
+分布的无限可分性（infinite divisibility）要求对于每个正整数 $n$，这个分布都能表示为 $n$ 个独立同分布随机向量之和的分布。各项的分布可以依赖于 $n$。[^1]
 
 ## 定义
 
@@ -46,6 +46,6 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§1.2，第 25–27 页，Proposition 1.2.6、Examples 1.2.8–1.2.10。§1.4，第 64–66 页，Theorem 1.4.5 和 Corollary 1.4.6。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§1.2，第 25–27 页，Proposition 1.2.6、Examples 1.2.8–1.2.10。§1.4，第 64–66 页，Theorem 1.4.5 和 Corollary 1.4.6。
 
 [^2]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§3.9，第 194–195 页，Examples 3.9.2–3.9.5 与 Theorem 3.9.6（一维）。

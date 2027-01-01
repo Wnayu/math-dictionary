@@ -76,6 +76,6 @@ Le Gall 的 Theorem 5.16 陈述了全部 $p>0$ 的双边估计，正文证明一
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 124–126 页，Theorem 5.16（Burkholder–Davis–Gundy inequalities）及其证明。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 124–126 页，Theorem 5.16（Burkholder–Davis–Gundy inequalities）及其证明。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 279–280 页，Proposition 15.7 与 Lemma 15.8（由非负过程的尾概率比较控制各阶矩）。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 279–280 页，Proposition 15.7 与 Lemma 15.8（由非负过程的尾概率比较控制各阶矩）。

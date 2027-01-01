@@ -47,4 +47,4 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§§2.1.1–2.1.2，第 91–96 页，Examples 2.1–2.4、Definition 2.1 和紧随其后的 identifiable、dominated by、nonparametric model 等定义。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§§2.1.1–2.1.2，第 91–96 页，Examples 2.1–2.4、Definition 2.1 和紧随其后的 identifiable、dominated by、nonparametric model 等定义。

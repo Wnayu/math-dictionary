@@ -55,10 +55,10 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§1.5，第 60–61 页，Theorem 1.12(i)–(ii)、式 (1.76)–(1.78) 和 Corollary 1.1。式 (1.78) 取第一个非零导数的阶数 $m=2$ 即得二阶情形。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§1.5，第 60–61 页，Theorem 1.12(i)–(ii)、式 (1.76)–(1.78) 和 Corollary 1.1。式 (1.78) 取第一个非零导数的阶数 $m=2$ 即得二阶情形。
 
 [^2]: 个人笔记，*数理统计补充·参数估计部分*。PDF 第 37 页，例 29。
 
-[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge University Press，1998，第 3 章 Delta Method，第 25–26 页，Theorem 3.1，向量值函数的版本。
+[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge Series in Statistical and Probabilistic Mathematics 3，Cambridge University Press，1998，第 3 章 Delta Method，第 25–26 页，Theorem 3.1，向量值函数的版本。
 
 [^4]: Stanford University，STATS 300B，2019，[Lecture 2](https://web.stanford.edu/class/stats300b/ScribeNotes/2019/lecture-02.pdf#page=4)，§3，Theorem 5（Second Order Delta Method）。

@@ -65,4 +65,4 @@ $$
 
 [^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.4，第 64 页，Exercise 44（Lusin’s Theorem）；另见第 55 页，Theorem 2.26。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.10，第 151、155 页，Definition 1.10.2 和 Theorem 1.10.8（Lusin’s theorem）。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.10，第 151、155 页，Definition 1.10.2 和 Theorem 1.10.8（Lusin’s theorem）。

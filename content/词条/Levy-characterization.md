@@ -52,6 +52,6 @@ $\delta_{ij}$ 是 Kronecker 符号，$i=j$ 时为 $1$，否则为 $0$。这里�
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§5.3.1，第 119–120 页，Theorem 5.12（连续局部鞅，标准协方差）。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§5.3.1，第 119–120 页，Theorem 5.12（连续局部鞅，标准协方差）。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§2.2.1，第 94–95 页，Theorem 2.2.7。另见 §4.4，第 261–262 页，Theorem 4.4.19（Lévy’s characterisation，给定对称半正定协方差矩阵的鞅）。第 xxix 页 Notation 规定 positive definite 允许二次型取零，严格正定另称 strictly positive definite。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§2.2.1，第 94–95 页，Theorem 2.2.7。另见 §4.4，第 261–262 页，Theorem 4.4.19（Lévy’s characterisation，给定对称半正定协方差矩阵的鞅）。第 xxix 页 Notation 规定 positive definite 允许二次型取零，严格正定另称 strictly positive definite。

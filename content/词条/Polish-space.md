@@ -43,10 +43,10 @@ $\mathbb R^d$ 配欧氏度量是 Polish 空间。令 $0<T<\infty$，在 $C([0,T]
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall, *Brownian Motion, Martingales, and Stochastic Calculus*, Graduate Texts in Mathematics 274, Springer, 2016，第 154 页。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 154 页。
 
 [^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§3.1.1，第 144 页，式 (3.1) 后的说明 (2)。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，Theorem 14.3（tightness and relative compactness），第 257 页。单个测度的情形也可取常值序列。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，Theorem 14.3（tightness and relative compactness），第 257 页。单个测度的情形也可取常值序列。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.6，Theorem 1.6.8 (iv)，第 79 页，Heine–Borel theorem for metric spaces。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.6，Theorem 1.6.8 (iv)，第 79 页，Heine–Borel theorem for metric spaces。

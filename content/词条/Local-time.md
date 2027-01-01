@@ -40,15 +40,20 @@ L_t^a(X)=\lim_{\varepsilon\downarrow0}\frac1\varepsilon\int_0^t\mathbf1_{[a,a+\v
 $$
 在所选版本下几乎必然成立。[^1]
 
-## 通常时间与二次变差
+## 按时间积分与按二次变差积分
 
-恒定过程 $X_s=a$ 在 $[0,t]$ 内始终停在 $a$，但 $[X]_t=0$。代入定义也得到 $L_t^a(X)=0$。这说明对一般连续半鞅，计算局部时要保留二次变差这一时间尺度。
+恒定过程 $X_s=a$ 在 $[0,t]$ 内始终停在 $a$，但 $[X]_t=0$。代入定义也得到 $L_t^a(X)=0$。对一般连续半鞅，上述占用密度公式左端的积分是关于 $d[X]_s$ 的。仅知道过程在某一水平上停留的时长，不能确定该水平的局部时。
 
-对标准布朗运动有 $[B]_t=t$，两种积分器一致。Applebaum 讨论的按通常时间计算的占用密度，在此情形下与布朗局部时相符。[^2]
+对从零出发的标准 Brownian 运动 $B$，有 $[B]_t=t$，此时 $d[B]_s=ds$。Applebaum 对 $ds$ 积分定义的占用密度与 Brownian 局部时相符。[^2] 固定 $t>0$，由[Tonelli 定理（Tonelli’s theorem）](Tonelli-theorem.md)，
+$$
+\mathbb E\!\left[\int_0^t\mathbf1_{\{B_s=0\}}\,ds\right]
+=\int_0^t\mathbb P(B_s=0)\,ds=0.
+$$
+因此 $B$ 在零点停留的时长几乎必然为零，却有 $\mathbb E L_t^0(B)=\sqrt{2t/\pi}>0$，见[Tanaka 公式（Tanaka formula）](Tanaka-formula.md)。相比之下，确定性过程 $X_s=s$ 在零点停留的时长也为零，而 $[X]_t=L_t^0(X)=0$。
 
 ## 右局部时与对称局部时
 
-记 $L_t^{a-}=\lim_{b\uparrow a}L_t^b$。**对称局部时**（symmetric local time）为
+记 $L_t^{a-}=\lim_{b\uparrow a}L_t^b$。对称局部时（symmetric local time）为
 $$
 \widetilde L_t^a=\frac12(L_t^a+L_t^{a-})
 =\lim_{\varepsilon\downarrow0}\frac1{2\varepsilon}
@@ -78,8 +83,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 237–239 页，Propositions 9.2–9.3、Theorem 9.4、式 (9.5)、(9.8)。第 243 页关于绝对值过程的注。第 245–249 页，Corollary 9.7、Proposition 9.9 及其后的注、Theorem 9.12。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 237–239 页，Propositions 9.2–9.3、Theorem 9.4、式 (9.5)、(9.8)。第 243 页关于绝对值过程的注。第 245–249 页，Corollary 9.7、Proposition 9.9 及其后的注、Theorem 9.12。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§1.5.3，第 70–71 页（按 $ds$ 定义的 occupation density formula）。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§1.5.3，第 70–71 页（按 $ds$ 定义的 occupation density formula）。
 
 [^3]: Jorge M. Ramirez、Enrique A. Thomann 与 Edward C. Waymire，[Advection–Dispersion Across Interfaces](https://arxiv.org/abs/1310.7643)，式 (3.22)–(3.23) 及两式之间对 right local time 的说明。

@@ -41,7 +41,7 @@ $(\mathbb R,\mathcal B(\mathbb R))$ 是 Borel 可测空间，其中 $\mathcal B(
 
 记 $f^{-1}(B)=\{x\in X:f(x)\in B\}$ 为集合的[逆像（preimage）](Measurable-function.md)。$f:(X,\mathcal A)\to(Y,\mathcal B)$ 可测是指 $f^{-1}(B)\in\mathcal A$ 对所有 $B\in\mathcal B$ 成立。中间可测空间匹配时，两个可测映射的复合仍可测；证明见[可测函数（Measurable function）](Measurable-function.md)。[^2]
 
-对任意 $S\subseteq X$，包含映射 $\iota:S\to X$ 的原像族 $\iota^{-1}(\mathcal A)$ 称为 $\mathcal A$ 在 $S$ 上的限制（restriction），也称迹 $\sigma$-代数（trace $\sigma$-algebra）。由 $\iota^{-1}(A)=A\cap S$ 得[^2][^3][^4]
+对任意 $S\subseteq X$，包含映射 $\iota:S\to X$ 的原像族 $\iota^{-1}(\mathcal A)$ 称为 $\mathcal A$ 在 $S$ 上的限制（restriction），也称迹 $\sigma$-代数（trace $\sigma$-algebra）。由 $\iota^{-1}(A)=A\cap S$ 得[^2][^3][^4][^6]
 $$
 \mathcal A|_S=\{A\cap S:A\in\mathcal A\}.
 $$
@@ -60,8 +60,10 @@ $$
 
 [^2]: 个人笔记，*Notes on Real Analysis*，第 1、5 页，Definition 1.1、Example 1.12。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿，§1.1，第 2–5 页，Definition 1.1.1、Examples 1.1.4（coarser、finer、discrete）、1.1.7（pullback）、1.1.9（restriction）、1.1.10（partition）。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.1，第 2–5 页，Definition 1.1.1、Examples 1.1.4（coarser、finer、discrete）、1.1.7（pullback）、1.1.9（restriction）、1.1.10（partition）。
 
-[^4]: Carlos Brunet Martins-Filho，[*Fundamental Elements of Probability and Asymptotic Theory*](https://spot.colorado.edu/~martinsc/mathstat_notes_fall2022_set1.pdf#page=3)，Econ 7818 讲义，第 3 页，trace σ-algebra。
+[^4]: Carlos Brunet Martins-Filho，*Fundamental Elements of Probability and Asymptotic Theory*，Econ 7818 讲义，第 3 页，trace σ-algebra。
 
 [^5]: Sam Staton 等，[*Semantics for probabilistic programming: higher-order functions, continuous distributions, and soft constraints*](https://www.cs.ubc.ca/~fwood/papers/staton2016semanticslics.pdf#page=2)，§2，discrete measurable space。
+
+[^6]: Texas A&M University，[Real Analysis，Math 607，Homework 5](https://people.tamu.edu/~florent/teaching/course_material/homework/5hw_607.pdf#page=1)，Problem 1(5)，Trace σ-algebra。

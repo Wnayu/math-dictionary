@@ -61,4 +61,4 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§2.4，第 121–127 页，Theorems 2.4.11、2.4.15、2.4.16，Corollaries 2.4.12–2.4.13、2.4.20 及式 (2.25)。极大值的二次矩估计由 Doob 不等式和补偿积分等距推出。另见第 132 页，Theorem 2.5.2。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§2.4，第 121–127 页，Theorems 2.4.11、2.4.15、2.4.16，Corollaries 2.4.12–2.4.13、2.4.20 及式 (2.25)。极大值的二次矩估计由 Doob 不等式和补偿积分等距推出。另见第 132 页，Theorem 2.5.2。

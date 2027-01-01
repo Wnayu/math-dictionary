@@ -68,12 +68,12 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§6.1，第 152–155 页，Definitions 6.1–6.2、Theorem 6.3、Corollary 6.4。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§6.1，第 152–155 页，Definitions 6.1–6.2、Theorem 6.3、Corollary 6.4。
 
-[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，2025 年 8 月 10 日，第 84–85 页，Definition 6.2、Corollary 6.4。
+[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 84–85 页，Definition 6.2、Corollary 6.4。
 
 [^3]: 个人笔记，*Notes on GTM 274*，第 1–2 页，Definition 1.5 及式 (1.1)–(1.4)。
 
 [^4]: 个人笔记，*Lecture Notes on Stochastic Processes*，第 57 页，Theorem 3.10（离散时间的迭代公式）。
 
-[^5]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§3.1，第 143–144、149–150 页，式 (3.1)–(3.2)、(3.5)，Markov process、time-homogeneous。
+[^5]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§3.1，第 143–145、149–150 页，式 (3.1)–(3.2)、(3.5)，Markov process、time-homogeneous。

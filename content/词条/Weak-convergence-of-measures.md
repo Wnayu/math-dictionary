@@ -38,7 +38,7 @@ $$
 
 令 $F_n(x)=\mu_n((-\infty,x])$，$F(x)=\mu((-\infty,x])$。在实直线上，$\mu_n\Rightarrow\mu$ 等价于在 $F$ 的每个连续点 $x$ 都有 $F_n(x)\to F(x)$。[^3] 关于开集、闭集和满足 $\mu(\partial A)=0$ 的 Borel 集 $A$ 的等价叙述，见 [Portmanteau 定理（Portmanteau theorem）](Portmanteau-theorem.md)。紧区间上有限测度的相应结论见 Bass 的 Exercise 7.29。[^2]
 
-**注**　[赋范空间中的弱收敛（weak convergence in a normed space）](Normed-space.md)是指对每个连续线性泛函 $\ell$ 都有 $\ell(x_n)\to\ell(x)$。这是讨论 [Lebesgue 空间（Lp space）](Lp-space.md) 中向量的弱收敛时使用的定义。
+**注**：[赋范空间中的弱收敛（weak convergence in a normed space）](Normed-space.md)是指对每个连续线性泛函 $\ell$ 都有 $\ell(x_n)\to\ell(x)$。这是讨论 [Lebesgue 空间（Lp space）](Lp-space.md) 中向量的弱收敛时使用的定义。
 
 ## 度量空间上的概率分布
 
@@ -60,4 +60,4 @@ $$
 
 [^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§3.2，第 116、119–120 页，Theorems 3.2.9–3.2.11，Theorems 3.10.1–3.10.2，第 196–198 页。
 
-[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 39 页（weak convergence），Theorems 14.3、14.5，第 257、259 页。连续函数序列是对有限维分布不足这一点的直接反例。
+[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 39 页（weak convergence），Theorems 14.3、14.5，第 257、259 页。连续函数序列是对有限维分布不足这一点的直接反例。

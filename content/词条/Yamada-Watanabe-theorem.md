@@ -16,7 +16,7 @@ verified: false
 
 
 
-**Yamada–Watanabe 定理**由弱解的存在性和路径唯一性推出强解的存在性与依分布唯一性。[^1][^2]
+Yamada–Watanabe 定理由弱解的存在性和路径唯一性推出强解的存在性与依分布唯一性。[^1][^2]
 
 ## 陈述
 
@@ -47,6 +47,6 @@ Le Gall 在第 212 页陈述定理。上面的证明采用 Kallenberg 的 Lemmas
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§8.1，第 210–212 页，Definitions 8.1、8.2 及 Theorem（Yamada–Watanabe）。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§8.1，第 210–212 页，Definitions 8.1、8.2 及 Theorem（Yamada–Watanabe）。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 337 页，式 (5)–(6)（Langevin equation）。第 347–348 页，Theorem 18.14、Lemmas 18.15–18.17。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 337 页，式 (5)–(6)（Langevin equation）。第 347–348 页，Theorem 18.14、Lemmas 18.15–18.17。

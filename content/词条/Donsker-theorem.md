@@ -58,4 +58,4 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§8.1，第 389–395 页，Theorems 8.1.1–8.1.2、8.1.4–8.1.5 和 Example 8.1.6（Donsker’s theorem、maxima）。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 12 章 Skorohod Embedding and Invariance Principles，第 220、225 页，Theorem 12.9（functional central limit theorem, Donsker），这里另按 Durrett 使用线性插值。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 12 章 Skorohod Embedding and Invariance Principles，第 220、225 页，Theorem 12.9（functional central limit theorem, Donsker），这里另按 Durrett 使用线性插值。

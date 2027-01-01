@@ -76,4 +76,4 @@ $E$ 既是正集又是负集，当且仅当它是 $\nu$-零集，也当且仅当
 
 [^3]: 个人笔记，*Notes on Real Analysis*，§1.4，第 20 页，Theorem 1.41 的证明。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，第 17–18 页，Theorem 1.2.2 的证明及 Remark 1.2.3。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 17–18 页，Theorem 1.2.2 的证明及 Remark 1.2.3。

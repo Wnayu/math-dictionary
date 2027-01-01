@@ -16,9 +16,9 @@ verified: false
 
 ## 定义
 
-设 $(\mu_t)_{t\ge0}$ 是 $\mathbb R^d$ 上的一族 Borel 概率测度。若 $\mu_0=\delta_0$ 且对所有 $s,t\ge0$ 有 $\mu_{s+t}=\mu_s*\mu_t$，则称这族测度为**卷积半群**。这里 $\delta_0$ 是原点处的点质量，$*$ 表示[测度的卷积（Convolution of measures）](Convolution-of-measures.md)。
+设 $(\mu_t)_{t\ge0}$ 是 $\mathbb R^d$ 上的一族 Borel 概率测度。若 $\mu_0=\delta_0$ 且对所有 $s,t\ge0$ 有 $\mu_{s+t}=\mu_s*\mu_t$，则称这族测度为卷积半群。这里 $\delta_0$ 是原点处的点质量，$*$ 表示[测度的卷积（Convolution of measures）](Convolution-of-measures.md)。
 
-若还有 $\mu_t\Rightarrow\delta_0$（$t\downarrow0$），则称其为**弱连续卷积半群**（weakly continuous convolution semigroup）。这里 $\Rightarrow$ 表示[测度的弱收敛（Weak convergence of measures）](Weak-convergence-of-measures.md)，即对每个有界连续函数 $f$ 都有 $\int f\,d\mu_t\to f(0)$。[^1]
+若还有 $\mu_t\Rightarrow\delta_0$（$t\downarrow0$），则称其为弱连续卷积半群（weakly continuous convolution semigroup）。这里 $\Rightarrow$ 表示[测度的弱收敛（Weak convergence of measures）](Weak-convergence-of-measures.md)，即对每个有界连续函数 $f$ 都有 $\int f\,d\mu_t\to f(0)$。[^1]
 
 ## 例：点质量与平移
 
@@ -51,4 +51,4 @@ $$
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§1.4，第 63–65 页，卷积半群及其弱连续性的定义，Exercise 1.4.2、Proposition 1.4.4、Theorem 1.4.5。另见 Theorem 2.1.8（修改）、第 151 页 Theorem 3.1.9 及第 161 页式 (3.11)。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§1.4，第 63–65 页，卷积半群及其弱连续性的定义，Exercise 1.4.2、Proposition 1.4.4、Theorem 1.4.5。另见第 87 页 Theorem 2.1.8（修改）、第 151 页 Theorem 3.1.9 及第 161 页式 (3.11)。

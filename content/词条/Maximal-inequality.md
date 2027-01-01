@@ -120,4 +120,4 @@ $$
 
 [^2]: Terence Tao，*An Introduction to Measure Theory*，[§1.6](https://terrytao.wordpress.com/wp-content/uploads/2012/12/gsm-126-tao5-measure-book.pdf#page=164)，Theorem 1.6.20、Lemma 1.6.22、Exercise 1.6.19。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.11.3，第 194 页，Exercise 1.11.17 后关于 strong type 和 weak type 的定义。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.11.3，第 194 页，Exercise 1.11.17 后关于 strong type 和 weak type 的定义。

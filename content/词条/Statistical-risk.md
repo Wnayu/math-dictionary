@@ -50,4 +50,4 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§§2.3.1–2.3.2，第 113–116 页，式 (2.17)–(2.22)、Examples 2.19–2.20、Definition 2.7。Bayes risk 的定义见第 120 页。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§§2.3.1–2.3.2，第 113–116 页，式 (2.17)–(2.22)、Examples 2.19–2.20、Definition 2.7。Bayes risk 的定义见第 120 页。

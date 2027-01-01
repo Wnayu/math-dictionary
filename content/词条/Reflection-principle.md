@@ -12,7 +12,7 @@ verified: false
 
 
 
-设从原点出发的一维 Brownian 运动首次达到水平 $a$。将此后路径关于水平线 $y=a$ 反射，所得过程仍与原过程同分布。这一结果称为**反射原理**（reflection principle）。[^3][^1][^2]
+设从原点出发的一维 Brownian 运动首次达到水平 $a$。将此后路径关于水平线 $y=a$ 反射，所得过程仍与原过程同分布。这一结果称为反射原理（reflection principle）。[^3][^1][^2]
 
 ## 最大值与终点的联合分布
 
@@ -45,8 +45,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 35–36 页，Theorem 2.21（最大值与终点的联合概率）。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 35–36 页，Theorem 2.21（最大值与终点的联合概率）。
 
-[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025年8月10日，第 16 页，Theorem 2.21。
+[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 16 页，Theorem 2.21。
 
 [^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§7.4，第 372–373 页，Example 7.4.2（Reflection principle），式 (7.4.4)–(7.4.5)。

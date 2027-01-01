@@ -62,8 +62,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§5.5，第 134–138 页，Theorem 5.22（连续局部鞅版本）及其 Brownian 运动应用。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§5.5，第 134–138 页，Theorem 5.22（连续局部鞅版本）及其 Brownian 运动应用。
 
-[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，2025 年 8 月 10 日，第 80–82 页，附录及第 82 页的 Theorem 5.22。
+[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 80–82 页，附录及第 82 页的 Theorem 5.22。
 
-[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§5.2，第 294–295 页，Theorem 5.2.12（Girsanov，Brownian 积分形式）。多维形式由逐坐标应用连续局部鞅版本及 Lévy 刻画得到。
+[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§5.2，第 294–295 页，Theorem 5.2.12（Girsanov，Brownian 积分形式）。多维形式由逐坐标应用连续局部鞅版本及 Lévy 刻画得到。

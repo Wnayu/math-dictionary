@@ -46,9 +46,17 @@ $$
 $$
 P_tf(x)=\int_{\mathbb R^d}f(x+y)(2\pi t)^{-d/2}e^{-|y|^2/(2t)}\,dy.
 $$
-若 $f\in C_0(\mathbb R^d)$，由支配收敛可知 $P_tf$ 连续且在无穷远处趋于零。又对 $\delta>0$，$\|P_tf-f\|_\infty\le\sup_{|y|\le\delta,x}|f(x+y)-f(x)|+2\|f\|_\infty P(|B_t|>\delta)$。先令 $t\downarrow0$，再令 $\delta\downarrow0$，由 $f$ 的一致连续性得所需结论。[^3]
+若 $f\in C_0(\mathbb R^d)$，由[控制收敛定理（dominated convergence theorem）](Dominated-convergence-theorem.md)可知 $P_tf$ 连续且在无穷远处趋于零。再对任意 $\delta>0$，按 $|B_t|\le\delta$ 与 $|B_t|>\delta$ 分解期望，得到
+$$
+\begin{aligned}
+\|P_tf-f\|_\infty
+&\le\sup_{x,\,|y|\le\delta}|f(x+y)-f(x)|\\
+&\quad+2\|f\|_\infty P(|B_t|>\delta).
+\end{aligned}
+$$
+先令 $t\downarrow0$，再令 $\delta\downarrow0$，由 $f$ 的一致连续性得所需结论。[^3]
 
-**注**　Applebaum 第 150 页 Note 1 讨论了改用 $C_b$ 的约定。上面的平移例子说明，仅知道 $P_t C_b\subseteq C_b$ 时，不能据此断言 $C_b$ 上的强连续性。[^4]
+**注**：Applebaum 第 150 页 Note 1 讨论了改用 $C_b$ 的约定。上面的平移例子说明，仅知道 $P_t C_b\subseteq C_b$ 时，不能据此断言 $C_b$ 上的强连续性。[^4]
 
 Feller 过程的正则版本及强 Markov 性见[强 Markov 性（Strong Markov property）](Strong-Markov-property.md)；关于 $t=0$ 处的导数与半群的 Laplace 变换，分别见[无穷小生成元（Infinitesimal generator）](Infinitesimal-generator.md)和[预解算子（Resolvent）](Resolvent.md)。
 
@@ -56,10 +64,10 @@ Feller 过程的正则版本及强 Markov 性见[强 Markov 性（Strong Markov 
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 158 页，Definition 6.7 及其后的说明。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 158 页，Definition 6.7 及其后的说明。
 
-[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，2025 年 8 月 10 日，第 88 页，Definition 6.7。
+[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 88 页，Definition 6.7。
 
 [^3]: 个人笔记，*Notes on GTM 274*，第 5 页，Definition 1.21、Example 1.24。
 
-[^4]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，第 149–150 页，Feller process、Feller semigroup 与 Note 1。第 153–154 页，§3.2 及 Lemma 3.2.1。
+[^4]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第 149–150 页，Feller process、Feller semigroup 与 Note 1。第 153–154 页，§3.2 及 Lemma 3.2.1。

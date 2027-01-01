@@ -75,6 +75,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 99–101 页，Definition 5.2、Proposition 5.3、Theorem 5.4。第 105–112 页，式 (5.6)–(5.12)、Theorem 5.6、连续半鞅的积分与 Propositions 5.8、5.9。第 113 页，Theorem 5.10。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 99–101 页，Definition 5.2、Proposition 5.3、Theorem 5.4。第 105–112 页，式 (5.6)–(5.12)、Theorem 5.6、连续半鞅的积分与 Propositions 5.8、5.9。第 113 页，Theorem 5.10。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§4.2.1，第 221–224 页，初等过程与等距延拓。§4.3.1，第 229–230 页，Brownian 积分。积分过程的用语见第 137 页，§2.7。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§4.2.1，第 221–224 页，初等过程与等距延拓。§4.3.1，第 229–230 页，Brownian 积分。积分过程的用语见第 137 页，§2.7。

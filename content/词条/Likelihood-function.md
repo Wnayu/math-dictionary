@@ -44,8 +44,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§4.4，第 274–275 页，Definition 4.3(i)、式 (4.51) 前的 log-likelihood function 和 Example 4.29。§6.4.1，第 428 页，式 (6.60)–(6.61) 及 Definition 6.6。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§4.4，第 274–275 页，Definition 4.3(i)、式 (4.51) 前的 log-likelihood function 和 Example 4.29。§6.4.1，第 428 页，式 (6.60)–(6.61) 及 Definition 6.6。
 
-[^2]: 个人笔记，*An Excursion through Maximum Likelihood Estimation*，Definition 1.0.2，第 2 页，Example 1.1.1，第 4 页。
+[^2]: 个人笔记，*An Excursion through Maximum Likelihood Estimation*，2025 年 3 月，Definition 1.0.2，第 2 页，Example 1.1.1，第 4 页。
 
-[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge University Press，1998，§6.1，Likelihood Ratios，第 85–86 页。
+[^3]: A. W. van der Vaart，*Asymptotic Statistics*，Cambridge Series in Statistical and Probabilistic Mathematics 3，Cambridge University Press，1998，§6.1，Likelihood Ratios，第 85–86 页。

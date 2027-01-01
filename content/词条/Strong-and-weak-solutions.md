@@ -24,7 +24,7 @@ verified: false
 
 
 
-给定初值后，**弱解**（weak solution）允许在构造解时同时选取驱动过程。Le Gall 所说的**强解**（strong solution）还要求解适应于驱动过程的完备化自然滤过。[^1][^3]
+给定初值后，弱解（weak solution）允许在构造解时同时选取驱动过程。Le Gall 所说的强解（strong solution）还要求解适应于驱动过程的完备化自然滤过。[^1][^3]
 
 ## 定义
 
@@ -53,7 +53,7 @@ $$
 
 任何解的二次变差都是 $t$，因此都具有 Brownian 分布，依分布唯一性成立。但是 $\beta$ 和 $-\beta$ 在同一驱动 $B$ 下均为解，且不相同，因此路径唯一性失败。零点处符号不相反的差异不影响积分，因为 Brownian 零点集的 Lebesgue 测度为零，见[占用密度公式（Occupation density formula）](Occupation-density-formula.md)。[^1]
 
-**不存在强解。** 对任意解 $X$，由 [Tanaka 公式（Tanaka formula）](Tanaka-formula.md)和积分结合律，
+不存在强解。 对任意解 $X$，由 [Tanaka 公式（Tanaka formula）](Tanaka-formula.md)和积分结合律，
 $$
 |X_t|=B_t+L_t^0(X).
 $$
@@ -65,8 +65,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§8.1，第 211–212 页，Definition 8.2 及随后的例子。第 9 章式 (9.18) 及其证明，注意原书驱动过程的符号。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§8.1，第 211–212 页，Definition 8.2 及随后的例子。第 9 章式 (9.18) 及其证明，注意原书驱动过程的符号。
 
 [^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009。§6.2，第 365 页及 §6.7.3，第 409–410 页，Lévy 驱动方程的强解和弱解。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 336–337 页，strong and weak solutions、uniqueness in law、pathwise uniqueness。第 347 页，Lemma 18.15。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 336–337 页，strong and weak solutions、uniqueness in law、pathwise uniqueness。第 347 页，Lemma 18.15。

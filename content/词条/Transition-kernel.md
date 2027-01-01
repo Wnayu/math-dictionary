@@ -55,12 +55,12 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§6.1，第 151–152 页，Markovian transition kernel 及 Definition 6.1。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§6.1，第 151–152 页，Markovian transition kernel 及 Definition 6.1。
 
 [^2]: 个人笔记，*Notes on GTM 274*，第 1 页，Definition 1.1 与 Remark 1.2。
 
 [^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§5.2，第 273 页，transition probability 和式 (5.2.1)。
 
-[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 19 页，Lemmas 1.37–1.38（probability kernels）。
+[^4]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 19 页，Lemmas 1.37–1.38（probability kernels）。
 
 [^5]: Marcin Szymczak，*Programming Language Semantics as a Foundation for Bayesian Inference*，University of Edinburgh，博士论文，2018，§3.2.4（Subprobability and Probability Kernels）。

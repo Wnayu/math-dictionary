@@ -53,4 +53,4 @@ verified: false
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 120 页，Theorem 3.2.10（Continuous mapping theorem），第 196–197 页，Theorem 3.10.1(vi)。子列论证用 Theorem 2.3.2，第 68 页。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 54 页，Theorem 3.27（continuous mappings），取 $f_n=f$。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 54 页，Theorem 3.27（continuous mappings），取 $f_n=f$。

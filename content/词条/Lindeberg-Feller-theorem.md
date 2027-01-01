@@ -105,4 +105,4 @@ $$
 
 [^2]: 个人练习笔记，*Exercises in Tao’s Notes on Probability Theory*，Problem 73（Lindeberg central limit theorem）及解答，第 111–117 页。
 
-[^3]: Bing-Yi Jing，*Advanced Probability Theory*，July 2012，第 200–202 页，Theorems 11.1.2–11.1.3（Lindeberg-Feller CLT、Lyapunov CLT），式 (1.5)。原书用 $\ge$ 定义阈值事件，与这里对每个 $\varepsilon>0$ 使用 $>$ 等价。
+[^3]: Bing-Yi Jing，*Advanced Probability Theory*，2012 年 7 月，第 200–202 页，Theorems 11.1.2–11.1.3（Lindeberg-Feller CLT、Lyapunov CLT），式 (1.5)。原书用 $\ge$ 定义阈值事件，与这里对每个 $\varepsilon>0$ 使用 $>$ 等价。

@@ -75,8 +75,8 @@ Folland 习题 40 给出另一种充分条件。保留几乎处处收敛的假�
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§10.1，第 86 页，Theorem 10.8。
 
-[^2]: 个人笔记，*Notes on Real Analysis*，§1.3，第 17 页，Theorem 1.31(5)。
+[^2]: 个人笔记，*Notes on Real Analysis*，§1.3，第 16–17 页，Theorem 1.31(5)。
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.4，第 62–63 页，Theorem 2.33（Egoroff’s Theorem）及 Exercises 39–40。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.1，第 11–12 页，Theorem 1.1.21（Convergence theorems）中的 Egorov’s theorem。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.1，第 11–12 页，Theorem 1.1.21（Convergence theorems）中的 Egorov’s theorem。

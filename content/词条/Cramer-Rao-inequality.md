@@ -64,7 +64,7 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§3.1.3，Information inequality，第 169–170 页，Theorem 3.3 和式 (3.3)–(3.6)。一维等号的必要条件见第 172 页 Proposition 3.3(i)。上文在共同支撑下直接展开平方，得到逐点的充要条件。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§3.1.3，Information inequality，第 169–170 页，Theorem 3.3 和式 (3.3)–(3.6)。一维等号的必要条件见第 172 页 Proposition 3.3(i)。上文在共同支撑下直接展开平方，得到逐点的充要条件。
 
 [^2]: 个人笔记，*数理统计补充·参数估计部分*。PDF 第 18–21 页，Cramér–Rao 下界与正则条件。
 

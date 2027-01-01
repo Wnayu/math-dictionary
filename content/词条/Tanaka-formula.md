@@ -60,6 +60,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 236–239 页，Propositions 9.1–9.3，式 (9.5)–(9.8)。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 236–239 页，Propositions 9.1–9.3，式 (9.5)–(9.8)。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§4.4.7，第 278 页，Proposition 4.4.31 后关于一维标准 Brownian 运动的 Tanaka’s formula 及 Exercise 4.4.32。一般连续半鞅的证明采用 Le Gall 的左导数约定。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§4.4.7，第 278 页，Proposition 4.4.31 后关于一维标准 Brownian 运动的 Tanaka’s formula 及 Exercise 4.4.32。一般连续半鞅的证明采用 Le Gall 的左导数约定。

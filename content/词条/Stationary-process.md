@@ -50,4 +50,4 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§6.1，第 331–333 页，Examples 6.1.4–6.1.5，以及 §6.2，第 335 页，Theorem 6.2.1。
 
-[^2]: Jonathan D. Cryer、Kung-Sik Chan，*Time Series Analysis: With Applications in R*，第 2 版，Springer，2008，§2.3，第 16–17 页（严格平稳和二阶平稳）。
+[^2]: Jonathan D. Cryer、Kung-Sik Chan，*Time Series Analysis: With Applications in R*，第 2 版，Springer Texts in Statistics，Springer，2008，§2.3，第 16–17 页（严格平稳和二阶平稳）。

@@ -88,4 +88,4 @@ $$
 
 [^5]: Lawrence W. Baggett，[Chapter V, Integration, Average Behavior](https://spot.colorado.edu/~baggett/chap5.pdf#page=2)，step function 的区间分割定义。
 
-[^6]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3，第 36 页，generalised step function。
+[^6]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3，第 36 页，generalised step function。

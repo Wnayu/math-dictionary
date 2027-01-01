@@ -28,7 +28,7 @@ $$
 
 ## 基本性质
 
-$\varphi_X(0)=1$，$|\varphi_X(t)|\le1$，$\varphi_X(-t)=\overline{\varphi_X(t)}$，且 $\varphi_X$ 在实轴上一致连续。下列第一式假设 $X,Y$ [独立](Independence.md)，第二式对任意实常数 $a,b$ 成立。
+$\varphi_X(0)=1$，$|\varphi_X(t)|\le1$，$\varphi_X(-t)=\overline{\varphi_X(t)}$，且 $\varphi_X$ 在实轴上一致连续。下列第一式假设 $X,Y$ [独立（independent）](Independence.md)，第二式对任意实常数 $a,b$ 成立。
 $$
 \varphi_{X+Y}(t)=\varphi_X(t)\varphi_Y(t),\qquad
 \varphi_{aX+b}(t)=e^{itb}\varphi_X(at).
@@ -73,4 +73,4 @@ $$
 
 [^2]: 个人练习笔记，*Exercises in Tao’s Notes on Probability Theory*，Problem 82（Taylor expansion of characteristic function）及解答，第 127–129 页。
 
-[^3]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003，Definition 1.5(ii)，第 33 页（随机向量的 characteristic function）。
+[^3]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），Definition 1.5(ii)，第 33 页（随机向量的 characteristic function）。

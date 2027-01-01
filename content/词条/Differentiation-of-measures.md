@@ -15,7 +15,7 @@ verified: false
 
 
 
-测度微分（differentiation of measures）研究测度在收缩的邻域上的比值。对欧氏空间中的正则 Borel 测度，以 Lebesgue 测度为分母，这个比值几乎处处收敛到绝对连续部分的[Radon–Nikodym 导数（Radon–Nikodym derivative）](Radon-Nikodym-derivative.md)。[^1][^2]
+测度微分（differentiation of measures）研究测度在收缩的邻域上的比值。对欧氏空间中的正则 Borel 测度，以 Lebesgue 测度为分母，这个比值几乎处处收敛到绝对连续部分的[Radon–Nikodym 导数（Radon–Nikodym derivative）](Radon-Nikodym-derivative.md)。[^1][^2][^3]
 
 ## 关于 Lebesgue 测度的逐点导数
 
@@ -93,4 +93,6 @@ $$
 
 [^1]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§3.4，第 95 页，pointwise derivative，第 98–100 页，Theorems 3.21–3.22、regular 的定义及 Exercise 26。
 
-[^2]: David Pollard，*Besicovitch’s Covering Theorem and Differentiation*，[§5，Differentiation of measures，第 9–12 页](https://www.stat.yale.edu/~pollard/Notes/Besicovitch.pdf#page=10)。该讲义也考察一般参考测度的闭球比值。本文的开球版本与正则性约定采用 Folland。
+[^2]: David Pollard，*Besicovitch’s Covering Theorem and Differentiation*，§5，Differentiation of measures，第 9–12 页。该讲义也考察一般参考测度的闭球比值。本文的开球版本与正则性约定采用 Folland。
+
+[^3]: Lenya Ryzhik，[Lecture notes for Math 205A](https://math.stanford.edu/~ryzhik/STANFORD/STANF205-11/notes-205-11.pdf#page=47)，Stanford University，2011，§6.3，第 47–49 页，Definition 6.15 与 Theorem 6.20。前者用闭球的比值定义上下密度，后者假设分子对应的测度绝对连续。

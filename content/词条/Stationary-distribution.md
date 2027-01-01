@@ -69,4 +69,4 @@ $$
 
 [^2]: 个人笔记，*Lecture Notes on Stochastic Processes*，第 72–76、79 页，Definitions 3.51、3.54、式 (3.17)、Theorems 3.57、3.60、3.63、3.73。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 125–126 页，Lemma 7.11（stationarity and invariance）及 Proposition 7.13（invariant distributions）。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 125–126 页，Lemma 7.11（stationarity and invariance）及 Proposition 7.13（invariant distributions）。

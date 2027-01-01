@@ -72,7 +72,7 @@ $$
 >
 > 固定 $b\in D$，取 $a_m\in D$ 且 $a_m\downarrow-\infty$。由从下连续性，$\mu(( -\infty,b))=\nu(( -\infty,b))$；两测度在 $b$ 均无原子，故半闭半直线的质量也相等。对任意 $x\in\mathbb R$，再取 $b_m\in D$ 且 $b_m\downarrow x$，从上连续性给出 $\mu(( -\infty,x])=\nu(( -\infty,x])$。这些半直线生成 Borel $\sigma$-代数，由[测度唯一性（Uniqueness of measures）](Uniqueness-of-measures.md)得 $\mu=\nu$。
 
-**例**　有密度的分布未必具有绝对可积的特征函数。若 $X$ 在 $[0,1]$ 上服从均匀分布，则 $\varphi_X(t)=(e^{it}-1)/(it)$（$t\ne0$）。对每个 $k\ge1$，在 $[2k\pi+\pi/3,2k\pi+5\pi/3]$ 上有 $|\varphi_X(t)|=2|\sin(t/2)|/t\ge1/t$。这些区间上的积分之和发散。
+例　有密度的分布未必具有绝对可积的特征函数。若 $X$ 在 $[0,1]$ 上服从均匀分布，则 $\varphi_X(t)=(e^{it}-1)/(it)$（$t\ne0$）。对每个 $k\ge1$，在 $[2k\pi+\pi/3,2k\pi+5\pi/3]$ 上有 $|\varphi_X(t)|=2|\sin(t/2)|/t\ge1/t$。这些区间上的积分之和发散。
 
 [概率论](../概率论导航.md)
 

@@ -6,8 +6,6 @@ aliases:
   - "点质量"
   - "Point mass"
   - "Dirac mass"
-  - "Discrete measure"
-  - "离散测度"
 type: concept
 tags:
   - measure-theory
@@ -45,7 +43,7 @@ $$
 > [!proof]- 积分公式的证明
 > 取 $f=\mathbf1_E$，等式就是定义。由有限线性组合得非负简单函数的情形，再取非负简单函数列 $s_n\uparrow f$，由[单调收敛定理（Monotone convergence theorem）](Monotone-convergence-theorem.md)及 $s_n(a)\uparrow f(a)$ 得非负可测函数的情形。对可积函数，分别处理实部、虚部的正负部分。[^1]
 
-在实轴上，非负权重的可数个 Dirac 测度之和是离散测度（discrete measure）。[^1][^5] 在任意可测空间上也可作同一构造。给定点列 $(a_n)$ 及 $w_n\ge0$，对非负可测函数 $f$ 有
+在实轴上，非负权重的可数个 Dirac 测度之和是离散测度（discrete measure）。[^1][^5] 若权重之和有限，所得测度是有限 Borel 测度，见[离散测度与连续测度（discrete and continuous measures）](Discrete-continuous-decomposition.md)。在任意可测空间上也可作同一构造。给定点列 $(a_n)$ 及 $w_n\ge0$，对非负可测函数 $f$ 有
 $$
 \mu=\sum_{n\ge1} w_n\delta_{a_n},\qquad \int f\,d\mu=\sum_{n\ge1}w_nf(a_n).
 $$
@@ -80,7 +78,7 @@ $$
 
 [^2]: 个人笔记，*Notes on Real Analysis*，第 7 页，Examples 1.17、1.19（Dirac 测度及有限凸组合）。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.1.2，第 6 页，Examples 1.1.13、1.1.15（Dirac measure、Dirac mass，有限线性组合）。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.1.2，第 6 页，Examples 1.1.13、1.1.15（Dirac measure、Dirac mass，有限线性组合）。
 
 [^4]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§1.3，第 25 页，point mass、Dirac measure。
 

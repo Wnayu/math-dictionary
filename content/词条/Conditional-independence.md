@@ -53,4 +53,4 @@ $$
 ## 参考文献
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日。第 210–212 页，Theorem 4.1.9 及其后的注、Theorems 4.1.13–4.1.14。第 279 页，Exercise 5.2.1。
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，Springer，第 86–87 页，“conditional independence” 的定义与 Proposition 5.6。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 86–87 页，“conditional independence” 的定义与 Proposition 5.6。

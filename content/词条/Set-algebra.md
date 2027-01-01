@@ -52,7 +52,7 @@ verified: false
 
 集合 $E$ 的分割或划分（partition）是两两不交、并为 $E$ 的非空子集族；若各部分均可测，称可测分割。
 
-对任意可数覆盖 $E=\bigcup_n E_n$，令 $D_1=E_1$、$D_n=E_n\setminus\bigcup_{j<n}E_j$，则 $E=\bigsqcup_nD_n$；删去空项后就是分割。这一操作称为不交化（disjointification）。[^3] 集合的分割与 [Riemann 积分中的区间分割（partition of an interval）](Riemann-Lebesgue-comparison.md)应按对象区分。
+对任意可数覆盖 $E=\bigcup_n E_n$，令 $D_1=E_1$、$D_n=E_n\setminus\bigcup_{j<n}E_j$，则 $E=\bigsqcup_nD_n$；删去空项后就是分割。这一操作称为不交化（disjointification）。[^3][^6] 集合的分割与 [Riemann 积分中的区间分割（partition of an interval）](Riemann-Lebesgue-comparison.md)应按对象区分。
 
 De Morgan 公式（De Morgan's laws）是 $(\bigcup_i A_i)^c=\bigcap_i A_i^c$ 与 $(\bigcap_i A_i)^c=\bigcup_i A_i^c$，对任意指标集成立。集合族对某运算封闭（closed under an operation），指其成员作该运算后的结果仍属于这个集合族。[^2]
 
@@ -72,7 +72,16 @@ $\mathbb N$ 上所有有限集和余有限集组成一个代数。它不对可�
 
 ## 环与半环
 
-集合环（ring）是对有限并和差集封闭的非空集合族，不必包含 $X$。半环（semiring）是对两两交封闭的非空集合族 $\mathcal I$，并要求任意 $A,B\in\mathcal I$ 的差 $A\setminus B$ 能写成有限个两两不交的成员的并。这里把空集列为半环的成员。半环生成的环恰由其成员的有限不交并组成。[^2][^4]
+集合环（ring）是对有限并和差集封闭的非空集合族，不必包含 $X$。半环（semiring）是对两两交封闭的非空集合族 $\mathcal I$，并要求任意 $A,B\in\mathcal I$ 的差 $A\setminus B$ 能写成有限个两两不交的成员的并。这里把空集列为半环的成员。半环生成的环恰由其成员的有限不交并组成。[^2][^4][^5]
+
+> [!proof]- 证明：半环生成的环
+> 记 $\mathcal R$ 为 $\mathcal I$ 中集合的有限不交并所成的族。任取
+> $$
+> E=\bigsqcup_{i=1}^m A_i,\qquad F=\bigsqcup_{j=1}^n B_j,\qquad A_i,B_j\in\mathcal I.
+> $$
+> 先从每个 $A_i$ 中减去 $B_1$。由半环的定义，每个差集都是有限个成员的不交并。不同 $i$ 所得的集合仍然两两不交，因为它们分别包含在不交的 $A_i$ 中。依次减去 $B_2,\ldots,B_n$，得到 $E\setminus F\in\mathcal R$。
+>
+> 由 $E\cup F=(E\setminus F)\sqcup F$ 知 $\mathcal R$ 对有限并封闭，所以它是包含 $\mathcal I$ 的环。任何包含 $\mathcal I$ 的环都对有限并封闭，从而包含 $\mathcal R$。因此 $\mathcal R$ 是包含 $\mathcal I$ 的最小的环。
 
 例如 $\mathbb R^d$ 上由 $\prod_{i=1}^d(a_i,b_i]$ 和空集组成的集合族是半环。两矩形的交仍在其中。对差集，按各坐标的端点将第一个矩形切成有限个小矩形，删除落在第二个矩形内的部分即可。
 
@@ -94,6 +103,10 @@ $\mathbb N$ 上所有有限集和余有限集组成一个代数。它不对可�
 
 [^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§§0.1、0.3，第 1–9 页，集合运算、映射与基数。§1.2，第 21、23–24 页，algebra of sets、Proposition 1.7 及 Exercise 1。§1.5，第 32–33 页，半开区间的有限并。
 
-[^3]: University of Florida，MAA5229，[*Notes on Measure Theory and the Lebesgue Integral*](https://people.clas.ufl.edu/mjury/files/measurenotes12mar2019.pdf#page=5)，Spring 2019，第 5 页，Proposition 2.3（Disjointification）。
+[^3]: University of Florida，MAA5229，*Notes on Measure Theory and the Lebesgue Integral*，Spring 2019，第 5 页，Proposition 2.3（Disjointification）。
 
-[^4]: University of Memphis，Math 7351，[§3，Constructing Measures](https://web0.msci.memphis.edu/~pbalistr/Measure.pdf#page=3)，Spring 2005，semiring 的条件 S1、S2 和其后的引理。
+[^4]: University of Memphis，Math 7351，§3，Constructing Measures，Spring 2005，semiring 的条件 S1、S2 和其后的引理。
+
+[^5]: Kansas State University，[§4，The concept of measure](https://www.math.ksu.edu/about/personal/nagy/real-an/3-04-measure.pdf#page=2)，PDF 第 2–4 页。讲义用递增的有限集合列定义半环，取相邻两项的差即可得到所需的有限不交分解。本条只用有限不交分解证明关于生成环的结论。
+
+[^6]: University of Illinois Urbana-Champaign，[Math 561: Theory of Probability](https://psdey.web.illinois.edu/MATH562FA21/math561sp21.pdf#page=3)，2021 年春，第 1 周第 3 页，disjointification。

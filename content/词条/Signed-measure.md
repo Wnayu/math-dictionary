@@ -81,6 +81,6 @@ $$
 
 [^2]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§12.1，第 103 页，Definition 12.1。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.2.1，第 16 页，Definition 1.2.1（Signed measure）。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.2.1，第 16 页，Definition 1.2.1（Signed measure）。
 
 [^4]: 个人笔记，*Notes on Real Analysis*，§1.4，第 19–20 页，Definition 1.40。

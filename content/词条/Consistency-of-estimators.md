@@ -56,4 +56,4 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§2.5.1，第 132–134 页，Definition 2.10(i)–(iv)、Examples 2.33–2.34。$O_P(1)$ 的定义见第 55 页 Definition 1.9(iii) 及其后的说明。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§2.5.1，第 132–134 页，Definition 2.10(i)–(iv)、Examples 2.33–2.34。$O_P(1)$ 的定义见第 55 页 Definition 1.9(iii) 及其后的说明。

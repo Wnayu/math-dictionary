@@ -72,7 +72,7 @@ $$
 
 [^1]: 个人笔记，*Notes on Real Analysis*，第 7、16 页，Example 1.20 与 Theorem 1.30(8)。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.1，第 7 页，Example 1.1.16 及第 11 页，Theorem 1.1.20 的 Change of variables formula。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.1，第 7 页，Example 1.1.16 及第 10–11 页，Theorem 1.1.20 的 Change of variables formula。
 
 [^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 32 页，Theorem 1.6.9 和紧随其后的记号说明。
 

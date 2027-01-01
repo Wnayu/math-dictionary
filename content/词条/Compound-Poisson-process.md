@@ -89,7 +89,7 @@ Lévy 测度有限、高斯 部分为零的 Lévy 过程可写成确定性线性
 
 ## 参考文献
 
-[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，第 27 页，Proposition 1.2.11。第 49–50 页，式 (1.22) 及 Proposition 1.3.11。
+[^1]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，第 27 页，Proposition 1.2.11。第 49–50 页，式 (1.22) 及 Proposition 1.3.11。
 
 [^2]: 个人笔记，*Notes on Lévy Processes and Stochastic Calculus*，第 8 页，Example 1.1.16。
 

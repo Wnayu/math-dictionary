@@ -89,4 +89,4 @@ $$
 
 [^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.5，第 65 页，Proposition 2.34，第 69 页，Exercise 47。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，第 5 页，Exercise 1.1.5 及第 12–13 页，Theorem 1.1.23。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 5 页，Exercise 1.1.5 及第 12–13 页，Theorem 1.1.23。

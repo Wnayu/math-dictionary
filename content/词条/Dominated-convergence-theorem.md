@@ -78,7 +78,7 @@ $$
 
 [^2]: 个人笔记，*Notes on Real Analysis*，第 16–17 页，Theorem 1.31(3)–(4)、Remark 1.32。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，第 12 页，Theorem 1.1.21 中的 Dominated convergence for sequences、Dominated convergence for series。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，第 11–12 页，Theorem 1.1.21 中的 Dominated convergence for sequences、Dominated convergence for series。
 
 [^4]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.3，第 54–55 页，Theorems 2.24–2.25。
 

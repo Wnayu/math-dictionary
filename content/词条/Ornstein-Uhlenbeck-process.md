@@ -18,7 +18,7 @@ verified: false
 
 
 
-以下取一维 **Ornstein–Uhlenbeck 过程**（Ornstein–Uhlenbeck process，OU 过程）的 Brownian 运动驱动情形。Applebaum 的式 (4.9) 还允许更一般的 Lévy 驱动过程。[^2]
+以下取一维 Ornstein–Uhlenbeck 过程（Ornstein–Uhlenbeck process，OU 过程）的 Brownian 运动驱动情形。Applebaum 的式 (4.9) 还允许更一般的 Lévy 驱动过程。[^2]
 
 ## 定义
 
@@ -56,6 +56,6 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§8.4.1，第 225–226 页，The Ornstein–Uhlenbeck Process。生成元用第 222 页 Theorem 8.7。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§8.4.1，第 225–226 页，The Ornstein–Uhlenbeck Process。生成元用第 222 页 Theorem 8.7。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§4.3，第 242 页，式 (4.9)。§6.3，第 379–380 页，Langevin 方程及 Ornstein–Uhlenbeck process。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§4.3，第 242 页，式 (4.9)。§6.3，第 379–380 页，Langevin 方程及 Ornstein–Uhlenbeck process。

@@ -25,7 +25,7 @@ Hardy–Littlewood 极大函数（Hardy–Littlewood maximal function）在点 $
 $$
 A_rf(x)=\frac1{m(B(x,r))}\int_{B(x,r)}f(y)\,dy.
 $$
-中心 Hardy–Littlewood 极大函数（centered Hardy–Littlewood maximal function）为[^1][^2]
+中心 Hardy–Littlewood 极大函数（centered Hardy–Littlewood maximal function）为[^1][^2][^4]
 $$
 Mf(x)=\sup_{r>0}A_r|f|(x).
 $$
@@ -81,7 +81,7 @@ $$
 
 ## 中心极大函数与非中心极大函数
 
-非中心 Hardy–Littlewood 极大函数（uncentered Hardy–Littlewood maximal function）定义为[^1][^2]
+非中心 Hardy–Littlewood 极大函数（uncentered Hardy–Littlewood maximal function）定义为[^1][^2][^4]
 $$
 M^*f(x)=\sup_{B\ni x}\frac1{m(B)}\int_B|f|\,dm.
 $$
@@ -105,6 +105,8 @@ $$
 
 [^1]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§3.4，第 95–96、100 页，Lemma 3.16、Theorem 3.17 和 Exercise 23，§6.5，第 202、206、208 页，次线性、Corollary 6.35 和 Exercise 43。
 
-[^2]: Philippe Jaming，*Harmonic Analysis, Operator Theory and Control*，Université de Bordeaux，[第 5 章，Definition 5.1](https://www.math.u-bordeaux.fr/~pjaming/enseignement/CoursHA2022.pdf#page=65)，centered 与 uncentered。
+[^2]: Philippe Jaming，*Harmonic Analysis, Operator Theory and Control*，Université de Bordeaux，第 5 章，Definition 5.1，centered 与 uncentered。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.11.3，第 193–194 页，sublinear operators 及非负算子的例子。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.11.3，第 193–194 页，sublinear operators 及非负算子的例子。
+
+[^4]: Feng Liu、Qingying Xue 与 Pu Zhang，[Regularity and continuity of commutators of multilinear maximal operators](https://nyjm.albany.edu/j/2021/27-59v.pdf#page=2)，*New York Journal of Mathematics* 27，2021，第 1525 页。两种极大函数均用开球定义。

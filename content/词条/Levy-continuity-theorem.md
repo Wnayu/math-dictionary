@@ -47,7 +47,7 @@ $$
 
 若 $\mu_n=N(0,n)$，则 $\varphi_n(t)=e^{-nt^2/2}\to1_{\{0\}}(t)$。极限在零点不连续，且对任意固定 $R>0$，$\mu_n([-R,R])=P(|Z|\le R/\sqrt n)\to0$，其中 $Z\sim N(0,1)$。故该族不紧，不存在概率测度的弱极限。
 
-本定理是[中心极限定理（Central limit theorem）](Central-limit-theorem.md)与[Poisson 极限定理（Poisson limit theorem）](Poisson-limit-theorem.md)的基本识别工具。若给定 $\mathbb R^d$ 上的概率测度 $\mu$，则 $\mu_n\Rightarrow\mu$ 等价于对每个 $t\in\mathbb R^d$ 都有 $\varphi_n(t)\to\varphi_\mu(t)$。[^1][^2]
+用特征函数证明[中心极限定理（Central limit theorem）](Central-limit-theorem.md)与[Poisson 极限定理（Poisson limit theorem）](Poisson-limit-theorem.md)时，均可用本定理从特征函数的逐点收敛推出依分布收敛。若给定 $\mathbb R^d$ 上的概率测度 $\mu$，则 $\mu_n\Rightarrow\mu$ 等价于对每个 $t\in\mathbb R^d$ 都有 $\varphi_n(t)\to\varphi_\mu(t)$。[^1][^2][^3]
 
 [概率论](../概率论导航.md)
 
@@ -55,4 +55,6 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 132–133 页，Theorem 3.3.17（Continuity theorem），第 200 页，Theorem 3.10.5。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 63 页，Theorem 4.3（uniqueness and continuity, Lévy）。多维情形另见 Jun Shao，*Mathematical Statistics*，第 2 版，Theorem 1.9(ii)，第 56 页（Lévy–Cramér continuity theorem）。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 63 页，Theorem 4.3（uniqueness and continuity, Lévy）。
+
+[^3]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），第 56 页，Theorem 1.9(ii)（Lévy–Cramér continuity theorem）。

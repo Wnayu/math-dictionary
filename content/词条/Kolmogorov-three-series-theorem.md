@@ -46,7 +46,7 @@ $$
 
 令 $\varepsilon_n$ 独立且各以概率 $1/2$ 取 $\pm1$。对 $X_n=\varepsilon_n/n^\alpha$、$\alpha>0$，取 $A=1$，则 $Y_n=X_n$，且 $P(|X_n|>1)=\mathbb EY_n=0$。方差级数是 $\sum_n n^{-2\alpha}$。因此该随机级数几乎必然收敛当且仅当 $\alpha>1/2$；绝对收敛则当且仅当 $\alpha>1$。
 
-**反例**　若各项共享同一个随机符号 $\varepsilon$，令 $X_n=\varepsilon/n$，则取 $A=1$ 时三个级数都收敛，但 $\sum_nX_n$ 几乎必然发散。因此不能删去独立性假设。
+反例　若各项共享同一个随机符号 $\varepsilon$，令 $X_n=\varepsilon/n$，则取 $A=1$ 时三个级数都收敛，但 $\sum_nX_n$ 几乎必然发散。因此不能删去独立性假设。
 
 [概率论](../概率论导航.md)
 
@@ -54,4 +54,4 @@ $$
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，第 85 页，Example 2.5.7、Theorem 2.5.8（Kolmogorov’s three-series theorem）。必要性的证明见第 150–151 页，Example 3.4.12。
 
-[^2]: 施建华、陈晓平，[《两两 NQD 随机序列的几个改进的强相合性质》](https://xbzrb1.fzu.edu.cn/ch/reader/view_abstract.aspx?file_no=20140504&flag=1)，《福州大学学报（自然科学版）》42(5)，2014，670–677 页。仅据该文中英文关键词核对“三级数定理”的译名。
+[^2]: 施建华、陈晓平，《两两 NQD 随机序列的几个改进的强相合性质》，《福州大学学报（自然科学版）》42(5)，2014，670–677 页。中英文关键词给出“三级数定理”的译名。独立情形的定理及证明见 Durrett。

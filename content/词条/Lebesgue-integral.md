@@ -29,7 +29,7 @@ $$
 $$
 \int f\,d\mu=\sup\left\{\int s\,d\mu:0\le s\le f,\ s\text{ 为简单函数}\right\}.
 $$
-该积分总在 $[0,\infty]$ 中有定义。[^1]
+该积分总在 $[0,\infty]$ 中有定义。[^1][^6]
 
 对实值或扩展实值可测函数，使用[可测函数（Measurable function）](Measurable-function.md)中定义的正部 $f^+$、负部 $f^-$。按 Bass 定义 6.1 的式 (6.3)，若两项积分至少有一项有限，定义[^1]
 $$
@@ -69,7 +69,7 @@ $$
 
 若正部和负部的积分都为 $+\infty$，Lebesgue 积分没有定义。此时对称截断仍可能有有限极限。
 
-例如，对在每个 $[-1,-\varepsilon]$ 与 $[\varepsilon,1]$ 上均可积的函数 $f$，围绕零点作对称截断的 Cauchy 主值（Cauchy principal value）定义为[^4]
+例如，对在每个 $[-1,-\varepsilon]$ 与 $[\varepsilon,1]$ 上均可积的函数 $f$，围绕零点作对称截断的 Cauchy 主值（Cauchy principal value）定义为[^4][^5]
 
 $$
 \operatorname{p.v.}\!\int_{-1}^{1}f(x)\,dx
@@ -92,6 +92,10 @@ $$
 
 [^2]: 个人笔记，*Notes on Real Analysis*，第 15–16 页，Definition 1.29、Theorem 1.30(1)–(5)。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.1.3，第 9–11 页，Definition 1.1.19 与 Theorem 1.1.20；第 247 页，Exercise 1.13.12（Principal value of $1/x$）。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.1.3，第 9–11 页，Definition 1.1.19 与 Theorem 1.1.20；第 247 页，Exercise 1.13.12（Principal value of $1/x$）。
 
-[^4]: Duke University，[Math 551 Lecture Notes，第 9 页](https://services.math.duke.edu/~jtwong/math551-2019/lectures/ComplexVariables2_techniques.pdf#page=9)，Indented contours, principal values（Cauchy principal value）。
+[^4]: Duke University，Math 551 Lecture Notes，第 9 页，Indented contours, principal values（Cauchy principal value）。
+
+[^5]: NIST，*Digital Library of Mathematical Functions*，[§1.4(v)，Cauchy Principal Values，式 (1.4.24)](https://dlmf.nist.gov/1.4.E24)。
+
+[^6]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.2，第 49–50 页，非负简单函数和一般非负可测函数的积分定义。

@@ -54,4 +54,4 @@ $$
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§10.1，第 83–85 页，Definition 10.1、Proposition 10.2(1)、Examples 10.3、10.6。
 
-[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.3，Theorem 2.24，§2.4，第 60–62 页，尤其是 Theorem 2.33。
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.3，第 54 页 Theorem 2.24，§2.4，第 60–62 页，尤其是 Theorem 2.33。

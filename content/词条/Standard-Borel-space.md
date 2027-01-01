@@ -42,4 +42,4 @@ verified: false
 
 [^1]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§2.1，第 53–54 页。作者使用 nice space 并注明 standard Borel space 这一名称。见 Theorem 2.1.22，以及第 215 页 Theorems 4.1.17–4.1.18。
 
-[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 7 页，Lemma 1.13 之前的 Borel isomorphic 与 Borel space 的定义。
+[^2]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 7 页，Lemma 1.13 之前的 Borel isomorphic 与 Borel space 的定义。

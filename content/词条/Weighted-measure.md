@@ -90,7 +90,7 @@ $$
 
 [^2]: 个人笔记，*Notes on Real Analysis*，第 18 页，式 (1.3)–(1.4)、Exercise 1.36。
 
-[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.2，第 14 页，式 (1.5)–(1.6)、Exercises 1.2.1–1.2.2。
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.2，第 14 页，式 (1.5)–(1.6)、Exercises 1.2.1–1.2.2。
 
 [^4]: Universität Münster，*Theory of Measure and Integration*，[§12，式 (12.2)、Definition 12.1](https://www.uni-muenster.de/Stochastik/loewe/measure.pdf#page=70)，measure with density。
 

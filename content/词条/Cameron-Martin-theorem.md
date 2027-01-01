@@ -50,8 +50,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 139–140 页，Proposition 5.24（Cameron–Martin formula，一维无限时间区间）。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 139–140 页，Proposition 5.24（Cameron–Martin formula，一维无限时间区间）。
 
-[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，2025 年 8 月 10 日，第 18–19 页，Proposition 5.24 及随后的讨论，第 80–81 页的附录。
+[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 18–19 页，Proposition 5.24 及随后的讨论，第 80–81 页的附录。
 
-[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§5.2，第 296–297 页，Cameron–Martin space 及 Theorem 5.2.15（Cameron–Martin–Maruyama）。
+[^3]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§5.2，第 296–297 页，Cameron–Martin space 及 Theorem 5.2.15（Cameron–Martin–Maruyama）。

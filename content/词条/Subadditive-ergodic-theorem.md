@@ -46,15 +46,15 @@ $$
 ## 次可加遍历定理的证明
 
 > [!proof]- 证明
-> **期望的极限。** 置 $X_{m,m}=0$。由第 1、3 项，$X_{0,n}^+\le\sum_{j=0}^{n-1}X_{j,j+1}^+$ 可积，第 4 项保证负部也可积。记 $a_n=\mathbb EX_{0,n}$，则 $a_{m+n}\le a_m+a_n$。写 $n=qk+r$，$0\le r<k$，有 $a_n\le qa_k+a_r$，故 $\limsup_n a_n/n\le a_k/k$。因此 $a_n/n\to\gamma=\inf_{k\ge1} a_k/k$，且 $\gamma$ 有限。
+> 期望的极限。 置 $X_{m,m}=0$。由第 1、3 项，$X_{0,n}^+\le\sum_{j=0}^{n-1}X_{j,j+1}^+$ 可积，第 4 项保证负部也可积。记 $a_n=\mathbb EX_{0,n}$，则 $a_{m+n}\le a_m+a_n$。写 $n=qk+r$，$0\le r<k$，有 $a_n\le qa_k+a_r$，故 $\limsup_n a_n/n\le a_k/k$。因此 $a_n/n\to\gamma=\inf_{k\ge1} a_k/k$，且 $\gamma$ 有限。
 >
-> **上极限。** 固定 $k$，有
+> 上极限。 固定 $k$，有
 > $$
 > X_{0,n}\le X_{0,k}+\sum_{j=1}^{q-1}X_{jk,(j+1)k}+X_{qk,n}.
 > $$
 > 对每个 $r<k$ 及 $\varepsilon>0$，由同分布及可积性，$\sum_{q\ge1}P(|X_{qk,qk+r}|>\varepsilon q)=\sum_{q\ge1}P(|X_{0,r}|>\varepsilon q)<\infty$。故由 Borel–Cantelli 引理，余项除以 $n$ 后几乎必然趋零。由[遍历定理（Ergodic theorem）](Ergodic-theorem.md)，中间各项的平均趋于某个可积变量 $B_k$，$\mathbb E B_k=a_k$。从而 $H=\limsup_n X_{0,n}/n\le B_k/k$，$\mathbb E H\le\gamma$，且 $H^+$ 可积。若第 2 项中的序列皆遍历，则 $B_k=a_k$ 几乎必然，故 $H\le\gamma$。
 >
-> **下极限。** 记 $L_m=\liminf_{n\to\infty}X_{m,m+n}/n$，$L=L_0$。由第 1 项 $L\le L_m$，由第 3 项二者同分布，故几乎必然对一切 $m$ 有 $L=L_m$。固定 $\varepsilon>0$、$b>0$，令 $Z=\varepsilon+\max(L,-b)$，$Y_{m,n}=X_{m,n}-(n-m)Z$。因 $L^+\le H^+$，$Z$ 可积。对每个 $m$，$Z$ 可以用 $L_m$ 表示，故 $(Y_{m,m+j})_{j\ge1}$ 的分布也与 $m$ 无关。同时 $\liminf_{j\to\infty}Y_{m,m+j}/j\le-\varepsilon$，所以
+> 下极限。 记 $L_m=\liminf_{n\to\infty}X_{m,m+n}/n$，$L=L_0$。由第 1 项 $L\le L_m$，由第 3 项二者同分布，故几乎必然对一切 $m$ 有 $L=L_m$。固定 $\varepsilon>0$、$b>0$，令 $Z=\varepsilon+\max(L,-b)$，$Y_{m,n}=X_{m,n}-(n-m)Z$。因 $L^+\le H^+$，$Z$ 可积。对每个 $m$，$Z$ 可以用 $L_m$ 表示，故 $(Y_{m,m+j})_{j\ge1}$ 的分布也与 $m$ 无关。同时 $\liminf_{j\to\infty}Y_{m,m+j}/j\le-\varepsilon$，所以
 > $$
 > T_m=\inf\{j\ge1:Y_{m,m+j}\le0\}<\infty\quad\text{几乎必然}.
 > $$
@@ -65,7 +65,7 @@ $$
 > $$
 > 这一步只用逐路径不等式。首项和的期望至多 $n\varepsilon$，末项和的期望至多 $K\mathbb E Y_{0,1}^+$。除以 $n$ 并取极限，得 $\gamma\le 2\varepsilon+\mathbb E[\max(L,-b)]$。令 $\varepsilon\downarrow0$、$b\uparrow\infty$，由负部的单调收敛知 $\mathbb E L\ge\gamma$。结合 $L\le H$ 和 $\mathbb E H\le\gamma$，得到 $L=H=X_\infty$ 几乎必然，极限可积且期望为 $\gamma$。遍历情形再用 $H\le\gamma$ 即得 $X_\infty=\gamma$。
 >
-> **$L^1$ 收敛。** 也可直接用一致可积性完成最后一步。记 $U_n=X_{0,n}/n$、$V_j=X_{j,j+1}^+$。由 $U_n^+\le n^{-1}\sum_{j=0}^{n-1}V_j$ 和凸性，
+> $L^1$ 收敛。 也可直接用一致可积性完成最后一步。记 $U_n=X_{0,n}/n$、$V_j=X_{j,j+1}^+$。由 $U_n^+\le n^{-1}\sum_{j=0}^{n-1}V_j$ 和凸性，
 > $$
 > \sup_n\mathbb E(U_n^+-b)^+\le \mathbb E(V_0-b)^+\to0.
 > $$
@@ -75,7 +75,7 @@ $$
 
 设 $(\xi_j)_{j\ge1}$ 严格平稳，$S_n=\sum_{j=1}^n\xi_j$，$X_{m,n}=|\{S_{m+1},\ldots,S_n\}|$，其中竖线表示不同点的个数。将各点同时减去 $S_m$ 不改变点数，故 $X_{m,m+k}$ 只依赖 $\xi_{m+1},\ldots,\xi_{m+k}$，满足第 2、3 项。两段访问点集合的并给出次可加性，且 $0\le X_{m,n}\le n-m$，故 $X_{0,n}/n$ 有几乎必然及 $L^1$ 极限。这是 Durrett 的 Example 6.4.3。[^1]
 
-**注**　上界 $0\le X_{0,n}\le n$ 本身无法保证极限存在。例如确定数列 $n\mathbf1_{\{n\text{ 为奇数}\}}$ 除以 $n$ 后在 $0,1$ 之间交替。
+**注**：上界 $0\le X_{0,n}\le n$ 本身无法保证极限存在。例如确定数列 $n\mathbf1_{\{n\text{ 为奇数}\}}$ 除以 $n$ 后在 $0,1$ 之间交替。
 
 [概率论](../概率论导航.md)
 

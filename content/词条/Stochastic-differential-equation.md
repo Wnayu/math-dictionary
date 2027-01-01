@@ -24,7 +24,7 @@ verified: false
 
 
 
-以下讨论由 [Brownian 运动（Brownian motion）](Brownian-motion.md)驱动的**随机微分方程**（stochastic differential equation，SDE）。微分式 $dX_t=b(t,X_t)\,dt+\sigma(t,X_t)\,dB_t$ 表示下列积分等式。[^1][^2]
+以下讨论由 [Brownian 运动（Brownian motion）](Brownian-motion.md)驱动的随机微分方程（stochastic differential equation，SDE）。微分式 $dX_t=b(t,X_t)\,dt+\sigma(t,X_t)\,dB_t$ 表示下列积分等式。[^1][^2]
 
 ## 定义
 
@@ -44,7 +44,7 @@ $$
 
 ## 漂移、扩散与生成元
 
-依 Applebaum 式 (6.30) 前后的约定，称 $b$ 为**漂移系数**（drift coefficient），称 $a=\sigma\sigma^{\mathsf T}$ 为**扩散系数**（diffusion coefficient）。$\sigma$ 是乘在 $dB$ 前的矩阵。时间齐次且满足书中 Lipschitz 条件时，相应的解称为 **Itô 扩散**（Itô diffusion）。[^2] 由随机积分的[二次协变差（Quadratic covariation）](Quadratic-covariation.md)公式，
+依 Applebaum 式 (6.30) 前后的约定，称 $b$ 为漂移系数（drift coefficient），称 $a=\sigma\sigma^{\mathsf T}$ 为扩散系数（diffusion coefficient）。$\sigma$ 是乘在 $dB$ 前的矩阵。时间齐次且满足书中 Lipschitz 条件时，相应的解称为 Itô 扩散（Itô diffusion）。[^2] 由随机积分的[二次协变差（Quadratic covariation）](Quadratic-covariation.md)公式，
 $$
 [X^i,X^j]_t=\int_0^t a_{ij}(s,X_s)ds.
 $$
@@ -58,7 +58,7 @@ $$
 
 [强解与弱解（Strong and weak solutions）](Strong-and-weak-solutions.md)的定义规定了概率空间、驱动过程与解的滤过之间的关系。Lipschitz 条件下的强解存在与路径唯一性见[随机微分方程的存在唯一性（Existence and uniqueness of SDEs）](Existence-and-uniqueness-of-SDEs.md)。
 
-若只在**爆炸时刻**（explosion time） $\zeta$ 之前定义解，则用 $\tau_n=\inf\{t:|X_t|\ge n\}$ 等退出时刻逐步构造，$\zeta=\lim_n\tau_n$；全局解要求 $\zeta=\infty$ 几乎必然。局部 Lipschitz 本身不保证这一点。[^2][^3]
+若只在爆炸时刻（explosion time） $\zeta$ 之前定义解，则用 $\tau_n=\inf\{t:|X_t|\ge n\}$ 等退出时刻逐步构造，$\zeta=\lim_n\tau_n$；全局解要求 $\zeta=\infty$ 几乎必然。局部 Lipschitz 本身不保证这一点。[^2][^3]
 
 ## 相关方程
 
@@ -68,8 +68,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，§8.1，第 210–211 页，Definitions 8.1–8.2。§8.3，第 220–224 页，Theorem 8.7 及其后的说明。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，§8.1，第 210–211 页，Definitions 8.1–8.2。§8.3，第 220–224 页，Theorem 8.7 及其后的说明。
 
-[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge University Press，2009，§6.2，第 363–365、375–376 页，式 (6.12)–(6.14)、explosion time。§6.3，第 380–381 页，式 (6.30) 及 Theorem 6.3.1（drift coefficient、diffusion coefficient、Itô diffusion）。
+[^2]: David Applebaum，*Lévy Processes and Stochastic Calculus*，第 2 版，Cambridge Studies in Advanced Mathematics 116，Cambridge University Press，2009，§6.2，第 363–365、375–376 页，式 (6.12)–(6.14)、explosion time。§6.3，第 380–381 页，式 (6.30) 及 Theorem 6.3.1（drift coefficient、diffusion coefficient、Itô diffusion）。
 
-[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Springer，1997，第 18 章，第 335–337、340 页，式 (1)–(4)、(13) 和 Proposition 18.6。
+[^3]: Olav Kallenberg，*Foundations of Modern Probability*，第 1 版，Probability and Its Applications，Springer，1997，第 18 章，第 335–337、340 页，式 (1)–(4)、(13) 和 Proposition 18.6。

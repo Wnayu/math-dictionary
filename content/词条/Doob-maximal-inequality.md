@@ -75,4 +75,4 @@ $$
 
 [^2]: 个人笔记，*Lecture Notes on Stochastic Processes*，第 37–38 页，式 (2.23)、(2.26)。
 
-[^3]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 53–54 页，Proposition 3.15(ii)（Doob’s inequality in Lp）。
+[^3]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 53–54 页，Proposition 3.15(ii)（Doob’s inequality in Lp）。

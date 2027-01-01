@@ -65,7 +65,7 @@ $$
 
 ## 参考文献
 
-[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer，2003（2007 年第 4 次印刷修订），§5.1.2，Empirical likelihoods，第 323–325 页，式 (5.8)、Theorem 5.3、式 (5.9)–(5.10)。上文按不同观测值合并重数，用 Jensen 不等式证明一般情形。
+[^1]: Jun Shao，*Mathematical Statistics*，第 2 版，Springer Texts in Statistics，Springer，2003（2007 年第 4 次印刷修订），§5.1.2，Empirical likelihoods，第 323–325 页，式 (5.8)、Theorem 5.3、式 (5.9)–(5.10)。上文按不同观测值合并重数，用 Jensen 不等式证明一般情形。
 
 [^2]: 个人笔记，*An Excursion through Maximum Likelihood Estimation*，2025 年 3 月，§6.1，第 150–151 页，Theorem 6.1.1 和 Remarks 6.1.2–6.1.3。重复观测时按单点质量重新写出分母。
 

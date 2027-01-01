@@ -28,7 +28,11 @@ $$
 
 ## 半开区间及端点的测度
 
-若 $F:\mathbb R\to\mathbb R$ 单调不减且右连续，规定 $\mu_0((a,b])=F(b)-F(a)$。当 $a<c<b$ 时，$(a,b]=(a,c]\sqcup(c,b]$，且 $F(b)-F(a)=[F(c)-F(a)]+[F(b)-F(c)]$。在延拓得到的[Lebesgue–Stieltjes 测度（Lebesgue–Stieltjes measure）](Lebesgue-Stieltjes-measure.md)下，$\{c\}$ 的测度为 $F(c)-F(c-)$，其中 $F(c-)=\lim_{t\uparrow c}F(t)$。若用 $(a,c]$ 和 $[c,b]$，两项相加就会将这一点的测度计入两次。
+若 $F:\mathbb R\to\mathbb R$ 单调不减且右连续，规定 $\mu_0((a,b])=F(b)-F(a)$。当 $a<c<b$ 时，$(a,b]=(a,c]\sqcup(c,b]$，相应的增量满足
+$$
+F(b)-F(a)=[F(c)-F(a)]+[F(b)-F(c)].
+$$
+在延拓得到的[Lebesgue–Stieltjes 测度（Lebesgue–Stieltjes measure）](Lebesgue-Stieltjes-measure.md)下，$\{c\}$ 的测度为 $F(c)-F(c-)$，其中 $F(c-)=\lim_{t\uparrow c}F(t)$。若用 $(a,c]$ 和 $[c,b]$，两项相加就会将这一点的测度计入两次。
 
 ## 实轴上由递增右连续函数定义的前测度
 

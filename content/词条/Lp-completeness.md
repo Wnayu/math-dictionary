@@ -74,6 +74,6 @@ $L^p$ 的完备性（completeness of $L^p$）是指每个 $L^p$ 中的 [Cauchy �
 
 [^1]: 个人笔记，*Notes on Real Analysis*，Exercise 2.5(i)、Proposition 2.14、第 46 页第 (3) 项，第 37、39、46 页。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3.1，Exercise 1.3.2(i)、Exercise 1.3.7、Proposition 1.3.7 和 Remark 1.3.10，第 34、37–39 页。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.3.1，Exercise 1.3.2(i)、Exercise 1.3.7、Proposition 1.3.7 和 Remark 1.3.10，第 34、37–39 页。
 
 [^3]: East Tennessee State University，[§7.3，The Riesz–Fischer Theorem](https://faculty.etsu.edu/gardnerr/5210/notes/7-3.pdf#page=4)，第 4 页（定理名称与几乎处处收敛的子列）。

@@ -57,8 +57,8 @@ $$
 
 ## 参考文献
 
-[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Springer，2016，第 4–5、7–8、11–12 页，式 (1.1)、Proposition 1.2、Definitions 1.4、1.6、1.12、Theorems 1.9、1.11。另见第 32 页 Corollary 2.17。
+[^1]: Jean-François Le Gall，*Brownian Motion, Martingales, and Stochastic Calculus*，Graduate Texts in Mathematics 274，Springer，2016，第 4–5、7–8、11–12 页，式 (1.1)、Proposition 1.2、Definitions 1.4、1.6、1.12、Theorems 1.9、1.11。另见第 32 页 Corollary 2.17。
 
-[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，2025 年 8 月 10 日，第 2–5 页，式 (1.1)、Proposition 1.2、Definitions 1.4、1.6、1.12。
+[^2]: Russell Lyons，*Stochastic Calculus: Lecture notes based on the book by J.-F. Le Gall*，课程讲义，2025 年 8 月 10 日，第 2–5 页，式 (1.1)、Proposition 1.2、Definitions 1.4、1.6、1.12。
 
 [^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§7.1，第 355 页，用 Gaussian process 的有限维分布定义刻画 Brownian 运动。

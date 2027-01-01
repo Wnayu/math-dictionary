@@ -63,4 +63,4 @@ $$
 
 [^3]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第 106–107 页，Examples 12.6–12.7。
 
-[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.2.1，第 18 页，Remark 1.2.3 后关于 supported on 和 mutually singular 的定义。
+[^4]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.2.1，第 18 页，Remark 1.2.3 后关于 supported on 和 mutually singular 的定义。

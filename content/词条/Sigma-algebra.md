@@ -24,7 +24,7 @@ verified: false
 $$
 A_n\in\mathcal A\ (n\ge1)\quad\Longrightarrow\quad\bigcup_{n=1}^{\infty}A_n\in\mathcal A.
 $$
-这里 $2^X$ 是所有子集组成的幂集，$X\setminus A$ 是 $A$ 在 $X$ 中的补集；集合运算记号见[集合代数（Algebra of sets）](Set-algebra.md)。由[De Morgan 公式（De Morgan's laws）](Set-algebra.md)，它也包含空集，并对可数交、有限并、有限交和差集封闭。$\sigma$-域（sigma-field）是同义词。[^1][^3]
+这里 $2^X$ 是所有子集组成的幂集，$X\setminus A$ 是 $A$ 在 $X$ 中的补集；集合运算记号见[集合代数（Algebra of sets）](Set-algebra.md)。由[De Morgan 公式（De Morgan's laws）](Set-algebra.md)，它也包含空集，并对可数交、有限并、有限交和差集封闭。$\sigma$-域（sigma-field）是同义词。[^1][^3][^4]
 
 ## 有限集合上的 σ-代数与划分
 
@@ -62,6 +62,8 @@ $$
 
 [^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§2.1，第 11–12 页，Definition 2.1、Examples 2.2–2.6 与 Lemma 2.7。
 
-[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订草稿，§1.1，第 2–5 页，Definition 1.1.1、Examples 1.1.4、1.1.5、1.1.10 及 Exercise 1.1.3。
+[^2]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，合订稿，§1.1，第 2–5 页，Definition 1.1.1、Examples 1.1.4、1.1.5、1.1.10 及 Exercise 1.1.3。
 
 [^3]: Rick Durrett，*Probability: Theory and Examples*，Version 5，2019 年 1 月 11 日，§1.1，第 1 页，σ-field 与 σ-algebra。
+
+[^4]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§1.2，第 21 页，σ-algebra 的定义及可数集与余可数集的例子。
