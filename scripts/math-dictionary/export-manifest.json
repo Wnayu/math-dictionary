@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "pages": 298,
   "articles": 287,
-  "mathExpressions": 19010,
+  "mathExpressions": 19161,
   "files": [
     {
       "destination": "二级标题清单.md",
-      "sha256": "fb262cb5f7894f95865d1f165c12434eecced5a7504719221531dd12fb5a01bf",
+      "sha256": "0fe336c68170b3cb8730229c609986b2c0d9a9ae2670237793a16f9e00e84832",
       "source": "二级标题清单.md",
-      "sourceSha256": "f6697614717ea3a6fd2aa9e21a923908851e7853307cc8440cadc923f23a2110"
+      "sourceSha256": "7f21fed51fe7d4fb3ca59e9409cdd516c3435767af4e77116e73d1d41f6168c8"
     },
     {
       "destination": "图解索引.md",
-      "sha256": "6106c694b3b7a9039829d6368ac8fb856bdbd5bc6d9367053f6fd3be24034385",
+      "sha256": "7aaa8e3e0209d895433c0d7617aba06d7f257e496413efa6e3d5d575e10d3ca5",
       "source": "图解索引.md",
-      "sourceSha256": "02363fffeccfcbd6da09084922e3517078fe23189982cb440d45ffb020e0e5a0"
+      "sourceSha256": "8568d4805c44805f056942151f547d5ff0e7de66dd4213f767cae64560890687"
     },
     {
       "destination": "概率论导航.md",
@@ -36,15 +36,15 @@
     },
     {
       "destination": "统计学参考文献.md",
-      "sha256": "af4c0082b7317a3dabcb85e13d7aa63a6e5c4faab2c062cd64a62f75ce351cbe",
+      "sha256": "1ee050bcc07f5dc4459e1fa9722dfde8f9edf2cdfb956cf72fe716143ba35208",
       "source": "统计学参考文献.md",
-      "sourceSha256": "21f47404b7520f4a9a92a4008c6e144178cdd65647c1b551239a2b88c0effe3e"
+      "sourceSha256": "6a9a4885ddacb1c3bd694089c87745f70311b4fcfe056108b87a2c6ca120a783"
     },
     {
       "destination": "统计学导航.md",
-      "sha256": "91cd4f63afa7b64d35be057b971db8c5007a0b102cc4712e3c0f06b62fef9e6e",
+      "sha256": "e31f20f5ef169a08c5d84747cfd33d119887f3777038095ee31ed497a036c58f",
       "source": "统计学导航.md",
-      "sourceSha256": "2fc49ff1c2fb1b627abc8e1739021790da58d376d3487c567af3bf03307eb5eb"
+      "sourceSha256": "9f4bacb53a39344a303e209ff4b8b2c3b6269877f8b07d09772547dd1e12dd9a"
     },
     {
       "destination": "范围与来源.md",
@@ -54,9 +54,9 @@
     },
     {
       "destination": "记号索引.md",
-      "sha256": "032a4f55241304edfabdf4a14f6e3971ae8953264498213ad2dedebe47f46597",
+      "sha256": "baac399c007e1e6910a0e2bb75e4761527c16a4df873b2b0f5339bf32095bf21",
       "source": "记号索引.md",
-      "sourceSha256": "ec784d7e87580bb74840f2f05c09df9ca962419e82b05c97096b82c651fd4d7a"
+      "sourceSha256": "0248a57a94ff5a08f6191bb45df3ad94645f1bd3a9f0b31902039d8e3378a6be"
     },
     {
       "destination": "词条/Absolute-continuity-of-functions.md",
@@ -114,9 +114,9 @@
     },
     {
       "destination": "词条/Bootstrap.md",
-      "sha256": "5e48f4e851af42d954fa494e9f75b15037cb0ad9f01a9473fe8b0e949d34f0d1",
+      "sha256": "7354873aed916b14fba1a614f08b7fdf3784ebc4d04d2837511337ee642d50db",
       "source": "词条/Bootstrap.md",
-      "sourceSha256": "abcb294152e5668f5f7d0e134a62f111fd0457d71f19f0d3f1a80d9fd2f76d7c"
+      "sourceSha256": "0b9097bf0ba2724c7c8cda69e6ad1348f243bdfb869219e424cf281d143ba57f"
     },
     {
       "destination": "词条/Borel-Cantelli-lemma.md",
@@ -504,15 +504,15 @@
     },
     {
       "destination": "词条/Empirical-distribution.md",
-      "sha256": "29bc06f5e456335e65acf4890ef33cdc62420d506a74269d50a15f1dd16d08b5",
+      "sha256": "9bb2fabd4b34af6f3953f1384b43b57c0cb27df715843b50b886516539ae3cea",
       "source": "词条/Empirical-distribution.md",
-      "sourceSha256": "4d0c371976df67b962e08896aff346fcb0b7a66e9955de093d006f563b1cb865"
+      "sourceSha256": "2bcb16a665252447bd7d3e884dab8e4898f30a5d40962673ff3e0539c20c2a45"
     },
     {
       "destination": "词条/Empirical-likelihood.md",
-      "sha256": "1cce17102552a55952370b2460b8ba8b4bbdd4af421e31624cc1439101454527",
+      "sha256": "bb1391440d755cc1409d29c9a6b8019673785d64e467b972208e81ebd16a0c57",
       "source": "词条/Empirical-likelihood.md",
-      "sourceSha256": "b9929d883d38a956a0df3da072fe9f77d28a9706cc3470be455be99fb1a8ab60"
+      "sourceSha256": "0ccc26d78c2bd28d2200240f7f360fb3b074ab78efe008a624d238b911f0f98a"
     },
     {
       "destination": "词条/Equivalence-relation.md",
@@ -744,9 +744,9 @@
     },
     {
       "destination": "词条/Kernel-density-estimator.md",
-      "sha256": "d3e6c095300bce7a9649383ad3f94a1a60775f8c814bf80fac2c67c775790143",
+      "sha256": "4c4b18539b337f45efbf7bc1f0554b2633a38c17763e43bbbd040283aaa63e89",
       "source": "词条/Kernel-density-estimator.md",
-      "sourceSha256": "0efc5fb54f07e7b05217c2248cf3335ee894254a0652cfa7a27d7ca7240b31af"
+      "sourceSha256": "1ae16ae9ba62a92401881e11ab5deea564a3632db7820ba41a83f78ea7b66f58"
     },
     {
       "destination": "词条/Kolmogorov-continuity-theorem.md",
@@ -1158,9 +1158,9 @@
     },
     {
       "destination": "词条/Order-statistic.md",
-      "sha256": "aff8a2a70688b140edba1b2662da8262f221d4b73412f83595fe0660931d0f7b",
+      "sha256": "715dd1eb4bd247bb361a5985d193400b13ff6007f75ef36039e4987f0d0b2ec0",
       "source": "词条/Order-statistic.md",
-      "sourceSha256": "4da88079cd1d72cf03c0f1d1fa2206cb2179464249f20993da5b00446154a9c6"
+      "sourceSha256": "c034e3e4de8ed00bd3d5368ffb265aa42b56d91a2ab0adfb9e006c521d11e165"
     },
     {
       "destination": "词条/Ornstein-Uhlenbeck-process.md",
@@ -1428,9 +1428,9 @@
     },
     {
       "destination": "词条/Sample-quantile.md",
-      "sha256": "c96ed4a9628a12eaf0c7f538cd9e286dedc5ab3c57ecc46f1da3708d5972e65e",
+      "sha256": "a9821892c8e5f2fde421836ad711e9313c9c45bb0aeb374ad15b83e91ef9c095",
       "source": "词条/Sample-quantile.md",
-      "sourceSha256": "b7d9284fb9737f188fcd192df163b8de5a15b9f845dcf3d63deb41afb7e559e0"
+      "sourceSha256": "515cef0a59ed7c9ec503aee2bd36dab935d38b36078c31b892557b2e4e43c77c"
     },
     {
       "destination": "词条/Scheffe-lemma.md",
@@ -1782,9 +1782,9 @@
     },
     {
       "destination": "词条索引.md",
-      "sha256": "fce83bf623eda1e5d41f8315c85bab1c641c1458d4ab8ac2f71371fd6bb5b5b6",
+      "sha256": "f1bd49bff84f7deb068f67a1383e3dc0a9b010e6624d41cda6bf5f90dbe49e14",
       "source": "词条索引.md",
-      "sourceSha256": "50120e17d5600f356b8a3486c2716c58a1561003d729b830f07257403488866c"
+      "sourceSha256": "d1805dab3b01a3c7d01deb66319be1df04c48a2a88709cee808812f816b4ca07"
     },
     {
       "destination": "index.md",

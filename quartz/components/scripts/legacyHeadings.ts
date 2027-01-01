@@ -1283,5 +1283,28 @@ export const previousHeadings: Record<string, Record<string, number>> = {
   },
   "词条/pivotal-quantity": {
     "均匀分布的上端点": 2
+  },
+  "词条/empirical-distribution": {
+    "重复观测与分位数": 1,
+    "与其他分布收敛的关系": 5
+  },
+  "词条/order-statistic": {
+    "从计数推出分布": 1
+  },
+  "词条/sample-quantile": {
+    "左端点约定": 0,
+    "分位点附近的计数": 2
+  },
+  "词条/kernel-density-estimator": {
+    "带宽怎样改变曲线": 1,
+    "为什么要求-hto0-且-nhtoinfty": 2
+  },
+  "词条/bootstrap": {
+    "均值的方差可以直接算": 1,
+    "样本最大值会出什么问题": 2
+  },
+  "词条/empirical-likelihood": {
+    "重复观测只分配一次质量": 1,
+    "给均值加上约束": 2
   }
 }

@@ -101,19 +101,19 @@ export const illustrations: Record<string, { heading: string; title: string }> =
     "title": "正态均值置信区间的覆盖概率"
   },
   "empirical-distribution": {
-    "heading": "重复观测与分位数",
-    "title": "相同的观测怎样形成跳跃"
+    "heading": "例：重复观测与样本分位数",
+    "title": "经验分布函数在重复观测值处的跳跃"
   },
   "sample-quantile": {
-    "heading": "左端点约定",
-    "title": "沿阶梯寻找分位数"
+    "heading": "分位数的定义",
+    "title": "经验分布函数与样本分位数"
   },
   "kernel-density-estimator": {
-    "heading": "带宽怎样改变曲线",
-    "title": "如何选择平滑带宽"
+    "heading": "例：高斯核与带宽",
+    "title": "高斯核密度估计与带宽"
   },
   "bootstrap": {
-    "heading": "样本最大值会出什么问题",
-    "title": "最大值的自助分布为什么失效"
+    "heading": "反例：均匀分布的样本最大值",
+    "title": "样本最大值的自助分布在零点的概率质量"
   }
 }
