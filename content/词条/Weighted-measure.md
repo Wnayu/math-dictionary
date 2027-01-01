@@ -12,7 +12,7 @@ verified: false
 
 
 
-若对每个可测集 $E$ 都有 $\nu(E)=\int_Ew\,d\mu$，其中 $w$ 为非负可测函数，则称 $\nu$ 关于 $\mu$ 具有密度 $w$（measure with density $w$ with respect to $\mu$）。[^4] Terence Tao 将这样得到的测度写成 $m_f$，见式 (1.5)–(1.6)。[^3]
+若对每个可测集 $E$ 都有 $\nu(E)=\int_Ew\,d\mu$，其中 $w$ 为非负可测函数，则称 $\nu$ 关于 $\mu$ 具有密度 $w$（measure with density $w$ with respect to $\mu$）。[^4] Terence Tao 将这样得到的测度写成 $m_f$，记为 $dm_f=f\,dm$。原稿式 (1.5) 右端印作 $d\mu$，按前文固定的 $m$ 和式 (1.6)，此处写成 $m_f(E)=\int_E f\,dm$。[^3]
 
 ## 定义
 

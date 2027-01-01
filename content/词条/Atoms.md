@@ -34,7 +34,7 @@ verified: false
 
 ## σ-有限测度的正点质量
 
-$\mathbb R^d$ 上的 $\sigma$-有限非负 Borel 测度只有至多可数个正点质量。[^1] 有限测度的点质量可数性证明、离散部分的构造及三部分分解，集中见[离散—连续分解（Discrete and continuous decomposition of measures）](Discrete-continuous-decomposition.md)。 具体地，将空间写成 $\bigcup_n E_n$，其中 $\mu(E_n)<\infty$。每组 $\{x\in E_n:\mu(\{x\})\ge1/k\}$ 至多含 $k\mu(E_n)$ 个点，再对 $n,k\ge1$ 取并即可。
+$\mathbb R^d$ 上的 $\sigma$-有限非负 Borel 测度只有至多可数个正点质量。[^1] 有限测度的点质量可数性证明、离散部分的构造及三部分分解，见[离散测度与连续测度（discrete and continuous measures）](Discrete-continuous-decomposition.md)。具体地，将空间写成 $\bigcup_n E_n$，其中 $\mu(E_n)<\infty$。每组 $\{x\in E_n:\mu(\{x\})\ge1/k\}$ 至多含 $k\mu(E_n)$ 个点，再对 $n,k\ge1$ 取并即可。
 
 **注**：此处的“原子”是一个可测集。“点质量”是单点可测时 $\mu(\{x\})$ 的数值。在一般可测空间中，前者不能只用后者判断。
 

@@ -15,47 +15,59 @@ verified: false
 
 
 
-有符号测度允许集合具有负的“质量”，同时保留[测度（Measure）](Measure.md)的可数可加性。其结构由[Hahn 分解（Hahn decomposition）](Hahn-decomposition-theorem.md)和[Jordan 分解（Jordan decomposition）](Jordan-decomposition-theorem.md)描述：空间可分成正、负区域，而测度可唯一写成两个互相奇异的非负测度之差。[^1]
+有符号测度（signed measure）是可数可加的集合函数，允许取负值。[Hahn 分解定理（Hahn decomposition theorem）](Hahn-decomposition-theorem.md)把空间分成一个正集和一个负集，[Jordan 分解定理（Jordan decomposition theorem）](Jordan-decomposition-theorem.md)则把有符号测度写成两个互相奇异的非负测度之差。[^1]
 
 ## 定义
 
-在[可测空间（Measurable space）](Measurable-space.md) $(X,\mathcal A)$ 上，有符号测度是集合函数
+设 $(X,\mathcal A)$ 为[可测空间（Measurable space）](Measurable-space.md)。有符号测度是集合函数[^1][^3]
 $$
 \nu:\mathcal A\longrightarrow[-\infty,+\infty]
 $$
-满足 $\nu(\varnothing)=0$，不同时取 $+\infty$ 和 $-\infty$，并且对两两不交的 $E_j\in\mathcal A$ 有
+满足 $\nu(\varnothing)=0$，至多取 $+\infty,-\infty$ 中的一个值，并且对任意两两不交的可测集列 $(E_j)_{j\ge1}$ 有
 $$
 \nu\left(\bigcup_{j=1}^{\infty}E_j\right)=\sum_{j=1}^{\infty}\nu(E_j).
 $$
 当左侧有限时，右侧级数绝对收敛（absolutely convergent），即 $\sum_{j=1}^{\infty}|\nu(E_j)|<\infty$。这使可数可加性不依赖列举顺序。
 
-**注**：本文沿用 Folland 与个人笔记允许任意一侧无穷的约定；Bass 第12章采用不取 $-\infty$ 的约定，另一种情形可对 $-\nu$ 应用其结论。[^1][^2]
+**注**：Folland、Tao 及笔记定义 1.40 均允许出现 $+\infty$ 或 $-\infty$。Bass 定义 12.1 的值域为 $(-\infty,+\infty]$。若 $\nu$ 取 $-\infty$，可先对 $-\nu$ 使用后一约定。[^1][^2][^3][^4]
 
-## 相消与可加性
+## 例：有符号测度取零的集合
 
-在 $\{a,b,c\}$ 上给三个点分别赋权 $3,-5,2$，集合的值定义为其点权之和。全空间的值为 $0$，其中有些子集仍有正值或负值。若把权改为 $+\infty,-\infty,2$，集合 $\{a,b\}$ 就无法按可加性赋值。这解释了定义对无穷值的限制。
+在三点集 $X=\{a,b,c\}$ 上取幂集为 $\sigma$-代数。令 $\nu=3\delta_a-5\delta_b+2\delta_c$，其中 $\delta_a$ 为 $a$ 处的[Dirac 测度（Dirac measure）](Dirac-measure.md)。则 $\nu(X)=0$，但 $\nu(\{a\})>0$ 且 $\nu(\{b\})<0$。若改令 $\nu(\{a\})=+\infty$、$\nu(\{b\})=-\infty$，则无法用可加性定义 $\nu(\{a,b\})$。
 
-## 由密度和测度差构造
+## 测度之差和具有密度的有符号测度
 
-若 $\mu$ 是非负测度，$f$ 是实值可测函数，记 $f^+=\max(f,0)$、$f^-=\max(-f,0)$ 为函数的[正、负部分（positive and negative parts）](Measurable-function.md)，且 $\int f^+d\mu$、$\int f^-d\mu$ 至少一个有限，则
+若 $\mu$ 为非负测度，$f:X\to[-\infty,\infty]$ 可测，记 $f^+=\max(f,0)$、$f^-=\max(-f,0)$。若 $\int f^+\,d\mu$ 和 $\int f^-\,d\mu$ 至少有一个有限，Folland 称 $f$ 为广义 $\mu$-可积函数（extended $\mu$-integrable function）。[^1] 此时
 $$
 \nu(E)=\int_Ef\,d\mu
 $$
-定义有符号测度；这一[密度记号（density notation）](Weighted-measure.md)也写作 $\nu=f\mu$。例如 $\nu(E)=\int_E x\,dx$ （$dx$ 表示一维 [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)）在 $[-1,1]$ 上有 $\nu([-1,1])=0$，但 $\nu([0,1])=1/2$。因此“集合的测度为零”可能只是正负抵消，不能直接视为[零集（Null set）](Null-set.md)。
+定义了有符号测度，记为 $\nu=f\mu$ 或 $d\nu=f\,d\mu$。
 
-若 $\mu_1,\mu_2$ 是非负测度，且至少一个是有限测度，则 $\mu_1-\mu_2$ 有意义并给出有符号测度。两个任意无限测度之差则可能出现未定义的 $\infty-\infty$。
+> [!proof]- 证明
+> 将 $\nu$ 写成 $f^+\mu-f^-\mu$。每一项都是[具有密度的非负测度（positive measure with density）](Weighted-measure.md)，其中至少一项有限。对不交序列，两项分别可数可加，且两个和至少有一个有限，故可以作差。若并集的 $\nu$ 值有限，则两项在该并集上的值均有限，因而 $\sum_j|\nu(E_j)|\le \int_{\cup_j E_j}|f|\,d\mu<\infty$。
 
-## 有限性与积分
+例如在 $[-1,1]$ 上令 $\nu(E)=\int_E x\,dx$。则 $\nu([-1,1])=0$ 而 $\nu([0,1])=1/2$，所以 $[-1,1]$ 不是[有符号测度的零集（null set for a signed measure）](Positive-and-negative-sets.md)。
 
-写 [Jordan 分解（Jordan decomposition）](Jordan-decomposition-theorem.md) $\nu=\nu^+-\nu^-$，其中 $\nu^+,\nu^-$ 是测度的正、负部分，区别于上一节函数的 $f^+,f^-$。定义[全变差测度（Total variation measure）](Total-variation-measure.md) $|\nu|=\nu^++\nu^-$。称 $\nu$ 有限或 $\sigma$-有限，是指 $|\nu|$ 具有相应性质。有限性等价于 $\nu(E)\in\mathbb R$ 对每个 $E\in\mathcal A$ 成立。[^1]
+一般地，若非负测度 $\mu_1,\mu_2$ 中至少一个有限，则 $\mu_1-\mu_2$ 是有符号测度。若两者都无限，则在 $X$ 上会出现未定义的 $\infty-\infty$。
 
-对 $f\in L^1(|\nu|)$，即相对于全变差测度绝对可积的函数（见 [Lp 空间（Lp space）](Lp-space.md)），定义
+## 递增和递减集合列的测度
+
+若 $E_k\uparrow E$，则 $\nu(E_k)\to\nu(E)$。若 $E_k\downarrow E$ 且 $\nu(E_1)$ 有限，也有 $\nu(E_k)\to\nu(E)$。[^1]
+
+> [!proof]- 证明
+> 递增时，将 $E$ 分为 $E_1$ 和 $E_{k+1}\setminus E_k$，所求极限就是可数可加性中的部分和极限。递减时，$E_1$ 的每个可测子集均有有限的 $\nu$ 值，否则由可加性和不能同时取两种无穷值，$\nu(E_1)$ 也将是无穷值。将递增情形用于 $E_1\setminus E_k$，再从 $\nu(E_1)$ 中减去即可。
+
+## 有限性与对有符号测度的积分
+
+写 Jordan 分解 $\nu=\nu^+-\nu^-$。测度的正变差 $\nu^+$ 与负变差 $\nu^-$ 均为非负测度。定义[全变差测度（Total variation measure）](Total-variation-measure.md) $|\nu|=\nu^++\nu^-$。称 $\nu$ 有限或 $\sigma$-有限，是指 $|\nu|$ 具有相应性质。有限性等价于 $\nu(E)\in\mathbb R$ 对每个 $E\in\mathcal A$ 成立，因为 $\nu^+(X)$ 和 $\nu^-(X)$ 分别等于在 Hahn 分解两部分上 $\nu$ 值的绝对值。[^1]
+
+由于 $\int|f|\,d|\nu|=\int|f|\,d\nu^++\int|f|\,d\nu^-$，有 $L^1(|\nu|)=L^1(\nu^+)\cap L^1(\nu^-)$。对该空间中的 $f$，规定积分并由三角不等式得到[^1]
 $$
 \int f\,d\nu=\int f\,d\nu^+-\int f\,d\nu^-,\qquad
 \left|\int f\,d\nu\right|\leq\int|f|\,d|\nu|.
 $$
 
-**注**：所以可积性的控制对象是 $|\nu|$，不是可能发生抵消的数 $\nu(X)$。
+**注**：在上述三点例子中，$\nu(X)=0$，但 $|\nu|(X)=3+5+2=10$。
 
 ## 相关词条
 
@@ -65,6 +77,10 @@ $$
 
 ## 参考文献
 
-[^1]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，Proposition 3.1；Theorems 3.3–3.4；第3章 Exercise 3；第85–86、88页。
+[^1]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§3.1，第 85–88 页，signed measure、extended $\mu$-integrable function、Proposition 3.1、Theorems 3.3–3.4、Exercises 1、3。
 
-[^2]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Definition 12.1。
+[^2]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§12.1，第 103 页，Definition 12.1。
+
+[^3]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.2.1，第 16 页，Definition 1.2.1（Signed measure）。
+
+[^4]: 个人笔记，*Notes on Real Analysis*，§1.4，第 19–20 页，Definition 1.40。

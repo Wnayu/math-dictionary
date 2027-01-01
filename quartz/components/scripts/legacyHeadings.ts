@@ -1019,5 +1019,66 @@ export const previousHeadings: Record<string, Record<string, number>> = {
     "质量相乘后按和合并": 1,
     "基本性质": 2,
     "例": 4
+  },
+  "词条/signed-measure": {
+    "相消与可加性": 1,
+    "由密度和测度差构造": 2,
+    "有限性与积分": 4
+  },
+  "词条/positive-and-negative-sets": {
+    "检查所有可测子集": 1,
+    "密度与正集": 2,
+    "零集与测度值为零的区别": 3,
+    "封闭性质": 4
+  },
+  "词条/hahn-decomposition-theorem": {
+    "划分何处可以改变": 1,
+    "例": 2
+  },
+  "词条/jordan-decomposition-theorem": {
+    "如何去掉共同的质量": 1,
+    "正负变差的表示与极小性": 2
+  },
+  "词条/total-variation-measure": {
+    "细分为什么能找回质量": 1,
+    "密度与积分": 3
+  },
+  "词条/absolute-continuity-of-measures": {
+    "不用有界密度也能给出误差界": 1,
+    "有限测度的定量刻画": 2,
+    "等价测度与互相奇异": 4
+  },
+  "词条/mutually-singular-measures": {
+    "找出分离两测度的集合": 1,
+    "例": 2,
+    "互相奇异与拓扑支撑": 3
+  },
+  "词条/radon-nikodym-derivative": {
+    "改换参考测度": 1,
+    "换测度积分与链式法则": 2,
+    "例": 3
+  },
+  "词条/radon-nikodym-theorem": {
+    "为什么密度只在几乎处处意义下唯一": 1,
+    "绝对连续性与密度表示": 2
+  },
+  "词条/lebesgue-decomposition-theorem": {
+    "同一测度随参照而变": 1
+  },
+  "词条/discrete-continuous-decomposition": {
+    "离散与连续": 0,
+    "如何从分布函数读出离散部分": 1,
+    "三部分分解": 2
+  },
+  "词条/complex-measure": {
+    "不同相位怎样相加": 2,
+    "密度和结构": 5
+  },
+  "词条/polar-decomposition-of-measures": {
+    "从密度中分出相位": 1,
+    "相位函数的表示": 2
+  },
+  "词条/finitary-lebesgue-decomposition": {
+    "三个分量同时出现": 2
   }
 }
