@@ -93,12 +93,12 @@ export const illustrations: Record<string, { heading: string; title: string }> =
     "title": "样本均值乘以常数后的均方误差"
   },
   "power-function": {
-    "heading": "五次试验的三个拒绝规则",
-    "title": "三条检验规则的势函数"
+    "heading": "例：二项分布的三个检验",
+    "title": "二项分布的势函数与检验大小"
   },
   "confidence-set": {
-    "heading": "已知方差的正态均值",
-    "title": "重复抽样的区间覆盖率"
+    "heading": "例：已知方差的正态总体均值",
+    "title": "正态均值置信区间的覆盖概率"
   },
   "empirical-distribution": {
     "heading": "重复观测与分位数",

@@ -1256,5 +1256,32 @@ export const previousHeadings: Record<string, Record<string, number>> = {
     "一阶展开": 0,
     "bernoulli-样本的对数优势": 1,
     "当一阶项消失": 2
+  },
+  "词条/hypothesis-test": {
+    "一次额外的随机化": 2
+  },
+  "词条/power-function": {
+    "五次试验的三个拒绝规则": 2
+  },
+  "词条/p-value": {
+    "为什么原假设下偏小的值不常见": 1,
+    "离散数据的跳跃": 3
+  },
+  "词条/neyman-pearson-lemma": {
+    "正态平移": 1
+  },
+  "词条/monotone-likelihood-ratio": {
+    "单侧检验": 2,
+    "二项族": 3
+  },
+  "词条/likelihood-ratio-test": {
+    "平移指数样本": 2
+  },
+  "词条/confidence-set": {
+    "从检验反推区间": 1,
+    "已知方差的正态均值": 2
+  },
+  "词条/pivotal-quantity": {
+    "均匀分布的上端点": 2
   }
 }
