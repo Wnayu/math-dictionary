@@ -36,7 +36,7 @@ $$
 **注**：当 $n\ge2$ 时，一维 Lebesgue $\sigma$-代数的 $n$ 重乘积严格小于 $\mathcal L^n$。[^2][^3]
 
 > [!proof]- 证明
-> 取不可 Lebesgue 测的 $V\subseteq[0,1]$，如[Vitali 集（Vitali set）](Vitali-set.md)。集合 $V\times\{0\}^{n-1}$ 包含在零测的线段 $[0,1]\times\{0\}^{n-1}$ 中，故属于 $\mathcal L^n$。若它属于乘积 $\sigma$-代数，则把后 $n-1$ 个坐标固定为零得到的[集合与函数的截面（Sections of sets and functions）](Section-of-a-set.md) $V$ 必在 $\mathcal L$ 中，矛盾。参见[完备化乘积测度（Completed product measure）](Completed-product-measure.md)。
+> 取不可 Lebesgue 测的 $V\subseteq[0,1]$，如[Vitali 集（Vitali set）](Vitali-set.md)。集合 $V\times\{0\}^{n-1}$ 包含在零测的线段 $[0,1]\times\{0\}^{n-1}$ 中，故属于 $\mathcal L^n$。若它属于乘积 $\sigma$-代数，则把后 $n-1$ 个坐标固定为零得到的[集合与函数的截面（Sections of sets and functions）](Section-of-a-set.md) $V$ 必在 $\mathcal L$ 中，矛盾。参见[乘积测度的完备化（completion of the product measure）](Completed-product-measure.md)。
 
 ## 平移不变性与伸缩公式
 

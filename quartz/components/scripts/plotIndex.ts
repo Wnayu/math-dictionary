@@ -65,8 +65,8 @@ export const illustrations: Record<string, { heading: string; title: string }> =
     "title": "幂函数的超水平集与积分"
   },
   "fubini-theorem": {
-    "heading": "定理",
-    "title": "三角形内的两种积分顺序"
+    "heading": "例：三角形区域上的累次积分",
+    "title": "三角形的水平截面、竖直截面与面积"
   },
   "dominated-convergence-theorem": {
     "heading": "例：幂函数与归一化后的幂函数",
