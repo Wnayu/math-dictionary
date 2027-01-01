@@ -1080,5 +1080,58 @@ export const previousHeadings: Record<string, Record<string, number>> = {
   },
   "词条/finitary-lebesgue-decomposition": {
     "三个分量同时出现": 2
+  },
+  "词条/vitali-covering-lemma": {
+    "有限球族版本": 0,
+    "放大因子从何而来": 1,
+    "任意球族的体积选择版本": 2
+  },
+  "词条/hardy-littlewood-maximal-function": {
+    "远处的平均仍有贡献": 1,
+    "可测性与基本性质": 2,
+    "中心与非中心版本": 3
+  },
+  "词条/maximal-inequality": {
+    "弱型界为何容许不可积的尾部": 1,
+    "推论": 2,
+    "弱型估计与强型有界性": 3
+  },
+  "词条/lebesgue-point": {
+    "平均值正确仍可能失败": 1,
+    "与密度点的联系": 2,
+    "与代表函数选择的关系": 4
+  },
+  "词条/lebesgue-differentiation-theorem": {
+    "球平均版本": 0,
+    "在跳跃点会得到什么": 1,
+    "规则收缩集合版本": 2
+  },
+  "词条/differentiation-of-measures": {
+    "相对于-lebesgue-测度的导数": 0,
+    "绝对连续部分与原子": 2,
+    "测度微分与绝对连续部分": 3
+  },
+  "词条/monotone-function-differentiation": {
+    "一次跳跃留下的差额": 1,
+    "与-stieltjes-测度的联系": 2
+  },
+  "词条/bounded-variation": {
+    "净增量与总变差": 1,
+    "jordan-型分解与基本性质": 2,
+    "与测度的对应": 3,
+    "与连续性的关系": 6
+  },
+  "词条/absolute-continuity-of-functions": {
+    "有限区间族怎样一起控制": 1,
+    "积分表示": 2
+  },
+  "词条/fundamental-theorem-of-lebesgue-calculus": {
+    "原函数可以有折点": 1,
+    "绝对连续性与导数的积分表示": 2
+  },
+  "词条/integration-by-parts": {
+    "至少一个连续函数的版本": 0,
+    "一个连续因子和一次跳跃": 1,
+    "跳跃与端点": 2
   }
 }

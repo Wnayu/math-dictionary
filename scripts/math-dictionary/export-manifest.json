@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "pages": 298,
   "articles": 287,
-  "mathExpressions": 17242,
+  "mathExpressions": 17812,
   "files": [
     {
       "destination": "二级标题清单.md",
-      "sha256": "c994c34a5cc635b17b658b5a32cf421c953f22c28d2f5386ffb94d22911ef872",
+      "sha256": "4a709b6bed0e46d66a71db50c6a9cb089e40a420fabb4602db0b98e088978576",
       "source": "二级标题清单.md",
-      "sourceSha256": "98947471ba2805b8be3a378fc8737c68177cae5f29abdac3d4ec9f8661877b38"
+      "sourceSha256": "0b9647f7f3d2005dcfbd6af0dbb7bd16e213ec9fc253fd23bffd0052e7e82905"
     },
     {
       "destination": "图解索引.md",
@@ -30,9 +30,9 @@
     },
     {
       "destination": "测度论导航.md",
-      "sha256": "fa54ee86d9ecb611fab4dc6e8c319d9f01eb14fcaec0916a83f2bbbdf69fb1db",
+      "sha256": "b3c1ee18677139269f8984fba8e0631553fe1f74411e161ced2e319ad3aa3263",
       "source": "测度论导航.md",
-      "sourceSha256": "f9b8da75bc1a34a2df5b5db5219067da150bec8dd75c49573e91c5a439e8f556"
+      "sourceSha256": "a71caeb78b53ba6fef4b5c3a7c86b42f8ec7d1aaa771820d8004032ddc2f0f41"
     },
     {
       "destination": "统计学参考文献.md",
@@ -48,9 +48,9 @@
     },
     {
       "destination": "范围与来源.md",
-      "sha256": "3be563c53c86ba4ec7a606e0819cd139f217f1b104800319ad0cb3b0380a0041",
+      "sha256": "c35cf1ee0c30a737212442afda79ba409a05905334c24b1eca66184b2eac36ed",
       "source": "范围与来源.md",
-      "sourceSha256": "98b48f256d93c46670cd3b93fdc39f65b07a93d8fb59f276f203e91727b63a65"
+      "sourceSha256": "e2516981eeb95fb6b2f73cade264cfef72168824bedd2564af7d1c8d56b9427c"
     },
     {
       "destination": "记号索引.md",
@@ -60,9 +60,9 @@
     },
     {
       "destination": "词条/Absolute-continuity-of-functions.md",
-      "sha256": "37b8552741ac8dd6a7aea3db01f7148f339fbee7aaa8a4914924ce89f4bad05f",
+      "sha256": "b26ba9817d4caf9592269f7d23737009506bae71431f2d713d21a3ccb0a657a6",
       "source": "词条/Absolute-continuity-of-functions.md",
-      "sourceSha256": "72abc6571358c3a18a2fe8602e1bb7a0530bdeafdacbcba4152d9fe418fd5151"
+      "sourceSha256": "8961177922bc5e8b746de59e2726cf2fc343b09461396ffb26039443d2010e9b"
     },
     {
       "destination": "词条/Absolute-continuity-of-measures.md",
@@ -150,9 +150,9 @@
     },
     {
       "destination": "词条/Bounded-variation.md",
-      "sha256": "439fec91d343c923e9483648fb016da56058ac0511fb409d56295a83c2ddc81b",
+      "sha256": "dc3f8c6617b024921ef9f23805f0e000d854ae6ef6b68ce9a2b73972ca237686",
       "source": "词条/Bounded-variation.md",
-      "sourceSha256": "8ef27455fd7aa3a08383af201924e3499f43253265ff928d658426a610874da7"
+      "sourceSha256": "7a1d85de88bf82cce2ef821a4c527d00f227c38bf46bfba5924ff03690c3fbac"
     },
     {
       "destination": "词条/Branching-process.md",
@@ -426,9 +426,9 @@
     },
     {
       "destination": "词条/Differentiation-of-measures.md",
-      "sha256": "4573c1a75974691fdc9c369c929ef2a05e16cf67e1f38ed897ead1046bbbaae7",
+      "sha256": "2c8302e02460efc11e121434002ceb7b376616bff928636bc6c3ff3fe30199e1",
       "source": "词条/Differentiation-of-measures.md",
-      "sourceSha256": "fd1e19667b80f29ac7698f77ad22d28636eb2684c59c5219bfed0a45a8a27bd1"
+      "sourceSha256": "707809ae238556f2fc028a769abf74e92ad1fe463144c58c40d430c377d942b3"
     },
     {
       "destination": "词条/Differentiation-under-integral.md",
@@ -606,9 +606,9 @@
     },
     {
       "destination": "词条/Fundamental-theorem-of-Lebesgue-calculus.md",
-      "sha256": "246ae2111ecad63c5c8219c6d882aa824bf10fc8364eb5316134b911ba9507b8",
+      "sha256": "59b0a295e376938357d17510459c916dc1a01a263442b2e371f5629644edac4d",
       "source": "词条/Fundamental-theorem-of-Lebesgue-calculus.md",
-      "sourceSha256": "e6287c20c75b31a8ca6679a2eea1ba0d97f49edafbd580b440980f1a23157aa2"
+      "sourceSha256": "0d3a5f36cd28d0e10c18e7faf4fa84f9d211e034fe5e03f3c43587bd51652bde"
     },
     {
       "destination": "词条/Gaussian-process.md",
@@ -648,9 +648,9 @@
     },
     {
       "destination": "词条/Hardy-Littlewood-maximal-function.md",
-      "sha256": "7f40cb746a8e272e57517f95fa166722f3fe3320cf8c8a5f86b037e8babe3935",
+      "sha256": "02c6b217ed44134c36437d480d015dafc30c0b933cc10b4c920ce540b3d2c2db",
       "source": "词条/Hardy-Littlewood-maximal-function.md",
-      "sourceSha256": "bb463d57f47e2d488034a3c71c7351cb591eca3aba88ea507a69433d6d8f36d9"
+      "sourceSha256": "625d5e43c13ba5a7c07f918647884abfab0526cf04135979ee498dc43878a46b"
     },
     {
       "destination": "词条/Hoeffding-inequality.md",
@@ -708,9 +708,9 @@
     },
     {
       "destination": "词条/Integration-by-parts.md",
-      "sha256": "da3b4d40c13bc8db5469652b867186028ed33cf040af7acee111bf5ac97c50b4",
+      "sha256": "c23c09b685db4d60599f306c9d2972d91b55f09fb3958e5a0a6c248974e5761f",
       "source": "词条/Integration-by-parts.md",
-      "sourceSha256": "7490e3543d660ef904d5a6e54c53aed3f42a3909953f36d204405dd972b97fa3"
+      "sourceSha256": "2fe5d66b8ce2b054337fced78024ba1c2605f26515b37c5bf91138ed9e9f590b"
     },
     {
       "destination": "词条/Ito-formula.md",
@@ -816,9 +816,9 @@
     },
     {
       "destination": "词条/Lebesgue-differentiation-theorem.md",
-      "sha256": "ba143bb77d0280a4d525beaa906d693661e9515773bfdced9eb42c95ccf6013f",
+      "sha256": "56bda3ddbe9208b371d8f82aeebb5a729a394d93069d97658e7187b24e6f0047",
       "source": "词条/Lebesgue-differentiation-theorem.md",
-      "sourceSha256": "60484df713ab490dccc382199a5c797b236e6f931c13661d7a7cc560faaea020"
+      "sourceSha256": "44b886aa91e87fb9d0c7037aaf336a99a70c86119bda66bce416032df6072159"
     },
     {
       "destination": "词条/Lebesgue-integral.md",
@@ -834,9 +834,9 @@
     },
     {
       "destination": "词条/Lebesgue-point.md",
-      "sha256": "4d9e482d4c0e1cadcbe935a1e969f42f11c1a21aded24c25a5d3f06b17162a78",
+      "sha256": "40db1010964e20849c7a4bb42a0ea9bdfa4c39d7e0b0c98c086db89ac79cf166",
       "source": "词条/Lebesgue-point.md",
-      "sourceSha256": "3692f73e80e59f68b73a3547d89194b68054e40ad97b7c84cc16f79c69df0d43"
+      "sourceSha256": "158352be9a617c38ce9b236f21c4da37ff4d38c2e0f08f31e707859dec6d1941"
     },
     {
       "destination": "词条/Lehmann-Scheffe-theorem.md",
@@ -1020,9 +1020,9 @@
     },
     {
       "destination": "词条/Maximal-inequality.md",
-      "sha256": "7e0b31f35eac20420526518763a4161a5a978bd7e6bd4cf7a24eeb78284d25f8",
+      "sha256": "2a496e7d4c64f60d8aff2159ab88075c0a43043b454d3110a4edefd91e48d937",
       "source": "词条/Maximal-inequality.md",
-      "sourceSha256": "6c5e5528d10602d1dfdc389d99a04735395f793c54f62a099b4746a8b1d91335"
+      "sourceSha256": "98f63c9c65ec98399d40e2f058f6c56acde29b9dedff4f54016e8385c4c532c3"
     },
     {
       "destination": "词条/Maximum-likelihood-estimator.md",
@@ -1104,9 +1104,9 @@
     },
     {
       "destination": "词条/Monotone-function-differentiation.md",
-      "sha256": "1527633ce1a36bfbbe21a421cd4803b5c9785e644002bd690e6e01853d654300",
+      "sha256": "761f27fb0233a1d372eb5d508a3dc12960c2892487871883caee50e104b5d75b",
       "source": "词条/Monotone-function-differentiation.md",
-      "sourceSha256": "3b0d4f331eb2773e4a713874e32f1550318df7ddb21757545edd033122efab28"
+      "sourceSha256": "c53b2ff00e0364f4cad7e2e3f593633e092752bd7c12fca1dc81b7eaa1120d00"
     },
     {
       "destination": "词条/Monotone-likelihood-ratio.md",
@@ -1734,9 +1734,9 @@
     },
     {
       "destination": "词条/Vitali-covering-lemma.md",
-      "sha256": "b909e9a239b773e3ed0d87af2d41ac120a33bdf1951156fab804fc111f1e6d65",
+      "sha256": "760cdbc582dd0170a91145a02afa891179f2dee65baff9a4aa2752562a9c9851",
       "source": "词条/Vitali-covering-lemma.md",
-      "sourceSha256": "d7613ad8456c071826f0dd131e99aa3333ea76ec515b08705c3e662730d3491d"
+      "sourceSha256": "0ee2e6803988bab213fb288b12a4b91eedc56ed7577cba89e07567d30cdc6189"
     },
     {
       "destination": "词条/Vitali-set.md",
@@ -1782,9 +1782,9 @@
     },
     {
       "destination": "词条索引.md",
-      "sha256": "a63e9fd602655cca8e0e38acee375b3c00fbcbe46fd43c3dd6501139e12a8cb4",
+      "sha256": "77d357959333df53169aa1d3111e74b3c2169c70e7c31199c0f1256aabc02922",
       "source": "词条索引.md",
-      "sourceSha256": "59a2cb6a7f09bae14843df5bb71ecaeec38a61b851e7afdb675f9155adc1dd44"
+      "sourceSha256": "3d151756fc6cfc10a673c839265ca28d1a3cac0b910ee9b1e26db5f33f1594f2"
     },
     {
       "destination": "index.md",
