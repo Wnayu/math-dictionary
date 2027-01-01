@@ -1226,5 +1226,35 @@ export const previousHeadings: Record<string, Record<string, number>> = {
   "词条/bayes-estimator": {
     "两种损失": 1,
     "poisson-均值的收缩": 2
+  },
+  "词条/likelihood-function": {
+    "只观察成功次数": 2
+  },
+  "词条/maximum-likelihood-estimator": {
+    "最大点也可能有一整段": 3
+  },
+  "词条/fisher-information": {
+    "独立样本的信息为什么相加": 1
+  },
+  "词条/cramer-rao-inequality": {
+    "共同支撑与移动端点": 2
+  },
+  "词条/em-algorithm": {
+    "迭代": 0,
+    "为什么观测似然不会下降": 1,
+    "两个分量的混合比例": 2
+  },
+  "词条/method-of-moments": {
+    "为什么分母是-n": 1,
+    "渐近方差里的中心化": 2
+  },
+  "词条/consistency-of-estimators": {
+    "有偏但相合": 1,
+    "无偏但不相合": 2
+  },
+  "词条/delta-method": {
+    "一阶展开": 0,
+    "bernoulli-样本的对数优势": 1,
+    "当一阶项消失": 2
   }
 }

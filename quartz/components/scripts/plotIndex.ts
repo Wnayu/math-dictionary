@@ -86,7 +86,7 @@ export const illustrations: Record<string, { heading: string; title: string }> =
   },
   "maximum-likelihood-estimator": {
     "heading": "最大值与上确界",
-    "title": "全成功、全失败和内点最大值"
+    "title": "五次 Bernoulli 试验的似然函数"
   },
   "mean-squared-error": {
     "heading": "例：样本均值的常数倍",

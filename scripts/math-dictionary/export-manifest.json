@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "pages": 298,
   "articles": 287,
-  "mathExpressions": 18606,
+  "mathExpressions": 18778,
   "files": [
     {
       "destination": "二级标题清单.md",
-      "sha256": "2d4becc13a615e039ab4f17ea0e506c677353ae8ddddc6b80a5d126c8f6c9a47",
+      "sha256": "6ac909783accd7e9198c55dd92c5a7e0bc4c2b3508a37f3c5868f3e1e18e9367",
       "source": "二级标题清单.md",
-      "sourceSha256": "cd8685510efbed4b531c863bc7b29ea41f06252346711d7a4b53cb019b670002"
+      "sourceSha256": "0f6bcbd232361553fa8c0fb27670f1d8791be466330632c5cd8f10904b3065ff"
     },
     {
       "destination": "图解索引.md",
-      "sha256": "42feeffb2587d67d613636bc923685cacfa763b7d631a34bf45e23ee52391fad",
+      "sha256": "135bef1c3f9b40342315f11737040fc242c72454fd7bd4aaa13c994529f86e18",
       "source": "图解索引.md",
-      "sourceSha256": "f06b5cbff85cdc2ee82c43271295150475e6b79208110ebb5e7c40681cb6b1f2"
+      "sourceSha256": "b2c3a317d56ecde503f1fc8a4ca032cfb4e210c55676e2ec40a4d7e8e50cb0da"
     },
     {
       "destination": "概率论导航.md",
@@ -336,9 +336,9 @@
     },
     {
       "destination": "词条/Consistency-of-estimators.md",
-      "sha256": "f5def0ff05be9d94308e29b1fc4bfc2e63f22f15943bb642a2e4d14448f33a83",
+      "sha256": "71a1959c026bc25a15c8294cab04a089c57c0619ea7c9b361a1ae84d9697dead",
       "source": "词条/Consistency-of-estimators.md",
-      "sourceSha256": "470afcbe3f480f476149be9d6d120b77ec1c0347df9411cf65156a382b7efd32"
+      "sourceSha256": "c84b6ca38712ecc489ae87d5ef46746597fb2ea4619895ffb478d0122fdac2de"
     },
     {
       "destination": "词条/Continuity-of-measures.md",
@@ -402,9 +402,9 @@
     },
     {
       "destination": "词条/Cramer-Rao-inequality.md",
-      "sha256": "0cc9bf7ecdd250bd6b5aa12aa83581d978a6848819f65b5a1913bf24c685e87d",
+      "sha256": "6700ed73dffbb483e35d3b6105beae2d51336c8eef90f24a6b560bfd44a8a443",
       "source": "词条/Cramer-Rao-inequality.md",
-      "sourceSha256": "c283e83440535b9fb6cb358ce9104b457b19af0ce8c18be59db16e38615607ed"
+      "sourceSha256": "7799a4d4d37d569772c0876edc16f97c7c1082116ce7b2fec1273713d65768a8"
     },
     {
       "destination": "词条/Cumulant.md",
@@ -420,9 +420,9 @@
     },
     {
       "destination": "词条/Delta-method.md",
-      "sha256": "52a9fa471697db4c9bc0cd51164c2c62c62e3eeba25be6e1f25fdb9ade27f208",
+      "sha256": "1f6da5fc5be80093fd2e6276c22f6c71d05cd42d640a3e0cedd40605b9bd92fb",
       "source": "词条/Delta-method.md",
-      "sourceSha256": "a176646bc21a5be72ce8b2385b35db813d2076806e8a210ba527a8e5c6d40d1b"
+      "sourceSha256": "355cc4dafe8e2f46ac6e9e4152c73af3c3e1cbad0e74f32010ae2c6740066a1d"
     },
     {
       "destination": "词条/Differentiation-of-measures.md",
@@ -486,9 +486,9 @@
     },
     {
       "destination": "词条/EM-algorithm.md",
-      "sha256": "1200c63b169634a865c11a6df5593b69d12ca4504334d4f7e57aad485f441dc4",
+      "sha256": "3d080cfe7c9c5554c88f2a539d18d814f80ae258fe42023d0271e76a9f942317",
       "source": "词条/EM-algorithm.md",
-      "sourceSha256": "298b24fd76ebf4a9631be9034431349d4308b3b68c1d16d4aad145bcbefbe1a4"
+      "sourceSha256": "ad0223cc02427c4903e99234a1cd7eabdd9db41a38bd3675493c50f4c5bb838f"
     },
     {
       "destination": "词条/Edgeworth-expansion.md",
@@ -594,9 +594,9 @@
     },
     {
       "destination": "词条/Fisher-information.md",
-      "sha256": "c6ff6062f9b3717bc3e5df51836e5d0a7529c1370efd8486db6533b5d2b5caac",
+      "sha256": "58da31a69b66518f0430a202e9d82f675a41b17430e88e6c1c42548ab5edafc4",
       "source": "词条/Fisher-information.md",
-      "sourceSha256": "6a643e925891a5c1349ee0b030e6eae9fc7955315dd552cb8e8c2a49ad54e1e0"
+      "sourceSha256": "398b65632eeabde905a76b085e198b795d2a1991edff0491e108c2539e7666db"
     },
     {
       "destination": "词条/Fubini-theorem.md",
@@ -900,9 +900,9 @@
     },
     {
       "destination": "词条/Likelihood-function.md",
-      "sha256": "6d3554fcb92564b4e8e2497c94c3f441ecad8b83509eff7dd5e9ec9d5fc7d496",
+      "sha256": "86011e0d42a0e8ca4edb225937f7ab9b39137b04b9be9caa8afdc1dce76e0780",
       "source": "词条/Likelihood-function.md",
-      "sourceSha256": "36b95c4120997da530d095e2a199dbbdfee7d6a797a25c61e35cd5419850365d"
+      "sourceSha256": "c0c315f0395e552c4dba1503cee176cf697ee56d8987d6a5b730d0a9f5976da4"
     },
     {
       "destination": "词条/Likelihood-ratio-test.md",
@@ -1026,9 +1026,9 @@
     },
     {
       "destination": "词条/Maximum-likelihood-estimator.md",
-      "sha256": "6803818222d2c6c6ec5260021e4fc76e94e60645273f4a07bf182f57ad57a5ff",
+      "sha256": "2951cbd53fb17ada4aeae9fe00ca7d05327fc832b7e69e1db7911d23537ebc86",
       "source": "词条/Maximum-likelihood-estimator.md",
-      "sourceSha256": "cd486169fdda5777c51f4428e0245842b76c59abdb14f2fd768bf186202828b6"
+      "sourceSha256": "19cde4fb2ff8c973a5cd34e339aa033f4feab81af66a174b5a9b9b5c887c0af1"
     },
     {
       "destination": "词条/Mean-squared-error.md",
@@ -1056,9 +1056,9 @@
     },
     {
       "destination": "词条/Method-of-moments.md",
-      "sha256": "ad677d6f65767ebe132343533adeadbc35c841c0050d5df1162a504c5bfd7226",
+      "sha256": "2f362b714bde6f8bb26c3a7f6e22b9cfd8061ac3b6b1fd977463fd91810018d3",
       "source": "词条/Method-of-moments.md",
-      "sourceSha256": "b564c6c24380cfaa554c575901146d830478d5b7f7dd21ed957d803e3294b640"
+      "sourceSha256": "12f5503e5bfe0520bc1fc39674b434fc1a0edf1a2ab92512d9c923ac9623b3cd"
     },
     {
       "destination": "词条/Metric-space.md",
@@ -1782,9 +1782,9 @@
     },
     {
       "destination": "词条索引.md",
-      "sha256": "72928029ad17dc8c78d86ec5ad47a30561d4df062fcf99b9ec9ffffcc311e6ea",
+      "sha256": "c0cd9f3295aefe1ff4a94b431ea70694ce7af6af8671b7d0b384a136140e67d1",
       "source": "词条索引.md",
-      "sourceSha256": "0510543c5762ea83426f5096847370388adbde0e0641ce8f5d8e78ffce8df8dd"
+      "sourceSha256": "5f2dba176aba555cb2e712757dca998071bfe1fa838ab71b7a33c84ee965bbb7"
     },
     {
       "destination": "index.md",
