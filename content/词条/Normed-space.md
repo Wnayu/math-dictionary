@@ -84,7 +84,7 @@ Banach 空间（Banach space）是诱导度量完备的赋范空间，即每个�
 
 ## 弱拓扑与弱收敛
 
-令 $V^*$ 为 $V$ 的全部[有界线性泛函（Bounded linear functional）](Bounded-linear-functional.md)组成的空间，称为 $V$ 的对偶空间（dual space）。$v_n$ 弱收敛（weak convergence）于 $v$，记 $v_n\rightharpoonup v$，指
+由 $V$ 的全部[有界线性泛函（Bounded linear functional）](Bounded-linear-functional.md)组成的空间称为 $V$ 的对偶空间（dual space），记为 $V^*$。$v_n$ 弱收敛（weak convergence）于 $v$，记 $v_n\rightharpoonup v$，指
 $$
 \ell(v_n)\longrightarrow\ell(v)\qquad\text{对每个 }\ell\in V^*.
 $$

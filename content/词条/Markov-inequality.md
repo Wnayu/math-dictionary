@@ -54,7 +54,7 @@ $$
 
 ## 相关词条
 
-[Lebesgue 积分（Lebesgue integral）](Lebesgue-integral.md) · [Lebesgue 空间（Lp space）](Lp-space.md) · [非负函数积分为零的条件](Integral-zero-criterion.md)
+[Lebesgue 积分（Lebesgue integral）](Lebesgue-integral.md) · [Lebesgue 空间（Lp space）](Lp-space.md) · [函数几乎处处为零的判定（criteria for a function to be zero a.e.）](Integral-zero-criterion.md)
 
 [分析学](../测度论导航.md)
 

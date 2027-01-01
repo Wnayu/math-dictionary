@@ -57,7 +57,7 @@ $$
 
 ## 有限测度与对称 Lévy 测度
 
-每个去心空间上的有限测度都是 Lévy 测度。以下给出一维对称测度（symmetric measure）的例子。取 $\nu(dx)=c|x|^{-1-\alpha}\,dx$。这里 $dx$ 是 Lebesgue 测度，等式表示以该函数为密度的[测度（Measure defined by a density）](Weighted-measure.md)，$c>0$、$0<\alpha<2$：小跳部分积分为 $2c\int_0^1x^{1-\alpha}dx<\infty$，大跳质量为 $2c\int_1^\infty x^{-1-\alpha}dx<\infty$，但总质量无穷。这里“对称”指对每个去心空间中的 Borel 集 $B$，$\nu(-B)=\nu(B)$，其中 $-B=\{-x:x\in B\}$，即测度在反射 $x\mapsto-x$ 下不变。
+每个去心空间上的有限测度都是 Lévy 测度。以下给出一维对称测度（symmetric measure）的例子。取 $\nu(dx)=c|x|^{-1-\alpha}\,dx$。这里 $dx$ 是 Lebesgue 测度，等式给出了[具有密度的测度（measure with density）](Weighted-measure.md)，$c>0$、$0<\alpha<2$：小跳部分积分为 $2c\int_0^1x^{1-\alpha}dx<\infty$，大跳质量为 $2c\int_1^\infty x^{-1-\alpha}dx<\infty$，但总质量无穷。这里“对称”指对每个去心空间中的 Borel 集 $B$，$\nu(-B)=\nu(B)$，其中 $-B=\{-x:x\in B\}$，即测度在反射 $x\mapsto-x$ 下不变。
 
 ## 小跳的一阶与二阶可积性
 

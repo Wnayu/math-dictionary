@@ -24,42 +24,47 @@ verified: false
 
 
 
-Lebesgue 积分延伸了有界闭区间上的 Riemann 积分，并精确解释了 Riemann 积分对不连续点的限制。讨论反常积分时，则必须重新区分绝对可积与条件收敛。
+闭区间上的有界实函数 Riemann 可积，当且仅当它几乎处处连续。此时它也 Lebesgue 可积，并且两种积分相等。[^3] 反常 Riemann 积分还涉及区间端点处的极限，条件收敛时未必有有限的 Lebesgue 积分。
 
-## 定义
+## 分割、Darboux 和与振幅
 
 对有界实函数 $f:[a,b]\to\mathbb R$（$a<b$），分割（partition of an interval）是有限严格递增点列 $P=(a=x_0<x_1<\cdots<x_n=b)$。令
 $$
 m_j=\inf_{x\in[x_{j-1},x_j]}f(x),\qquad
 M_j=\sup_{x\in[x_{j-1},x_j]}f(x).
 $$
-Darboux 下和、上和（lower and upper Darboux sums）分别为
+Darboux 下和与上和（lower and upper Darboux sums）分别定义为[^3][^4]
 $$
 L(f,P)=\sum_{j=1}^n m_j(x_j-x_{j-1}),\qquad
 U(f,P)=\sum_{j=1}^n M_j(x_j-x_{j-1}).
 $$
-如果 $\sup_P L(f,P)=\inf_P U(f,P)$，称 $f$ Riemann 可积（Riemann integrable），共同值就是其 Riemann 积分。等价地，对每个 $\varepsilon>0$，存在分割 $P$ 使 $U(f,P)-L(f,P)<\varepsilon$。细分（refinement）指在原分割中增加点而保留原有点；下和不减，上和不增。对应的下、上阶梯函数在各小区间内部取 $m_j,M_j$，在分割点取 $f$ 的值；分割点不影响积分。[阶梯函数（step function）](Simple-function.md)的定义见基础词条。
+如果 $\sup_P L(f,P)=\inf_P U(f,P)$，称 $f$ Riemann 可积（Riemann integrable），共同值就是其 Riemann 积分。等价地，对每个 $\varepsilon>0$，存在分割 $P$ 使 $U(f,P)-L(f,P)<\varepsilon$。细分（refinement）指在原分割中增加点而保留原有点；下和不减，上和不增。对应的下、上阶梯函数在各小区间内部取 $m_j,M_j$，在分割点取 $f$ 的值；分割点不影响积分。见[阶梯函数（step function）](Simple-function.md)。
 
-$f$ 在点 $x$ 的振幅（oscillation）定义为
+点 $x$ 处的振幅（oscillation of $f$ at $x$）定义为[^4]
 $$
 \omega_f(x)=\inf_{\delta>0}
 \left(\sup_{y\in[a,b]\cap(x-\delta,x+\delta)}f(y)
 -\inf_{y\in[a,b]\cap(x-\delta,x+\delta)}f(y)\right).
 $$
-它为零当且仅当 $f$ 在 $x$ 连续（端点采用区间的相对拓扑）；[连续性（continuity）](Metric-space.md)使用明确的 $\varepsilon$–$\delta$ 条件。下文的“振幅至少为 $\eta$”就是集合 $\{x:\omega_f(x)\ge\eta\}$。
+$\omega_f(x)=0$ 当且仅当 $f$ 在 $x$ 连续。在端点处，邻域与 $[a,b]$ 取交。事实上，邻域内振幅小于 $\varepsilon$ 时，其中每个 $y$ 满足 $|f(y)-f(x)|<\varepsilon$。反过来，若邻域内 $|f(y)-f(x)|<\varepsilon/3$，则该邻域内的振幅至多为 $2\varepsilon/3$。
 
-## Lebesgue 判别准则（Lebesgue criterion）
+## Riemann 可积的 Lebesgue 判别准则
 
-设 $f:[a,b]\to\mathbb R$ 有界。则 $f$ Riemann 可积当且仅当其不连续点集的 Lebesgue 测度为零。在这种情形下，$f$ Lebesgue 可测，两种积分相等。[^1]
+Lebesgue 判别准则（Lebesgue criterion）如下。设 $f:[a,b]\to\mathbb R$ 有界。则 $f$ Riemann 可积当且仅当不连续点集 $D$ 满足 $m(D)=0$，这里 $m$ 为[Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)。此时 $f$ 为 Lebesgue 可测函数，两种积分相等。[^1][^3][^4]
 
-> [!proof]- 证明思路
-> 对分割 $P$ 构造下、上阶梯函数 $s_P\le f\le t_P$。若 Riemann 可积，可取递增细分使两者积分差趋于零；单调极限与积分零判别给出上下极限几乎处处相等，继而推出可测性、积分相等和几乎处处连续。
+> [!proof]- 用振幅证明可积性与几乎处处连续的等价性
+> 记 $D_\eta=\{x:\omega_f(x)\ge\eta\}$，其中 $\eta>0$。若 $x\notin D_\eta$，它有一个相对开邻域，其中函数值的上确界与下确界之差小于 $\eta$，该邻域中的每个点都不在 $D_\eta$ 中。因此 $D_\eta$ 闭，且 $D=\bigcup_{n\ge1}D_{1/n}$。
 >
-> 反向用振幅：对每个 $\eta>0$，振幅至少为 $\eta$ 的点形成闭集。若不连续点集为零集，这些闭集可以用总长度任意小的有限区间覆盖；其余紧集上用局部小振幅选取有限分割，使上、下和之差任意小。
-
+> 若 $f$ Riemann 可积，则对任意分割 $P$，除去有限个分割点，$D_\eta$ 包含在 $M_j-m_j\ge\eta$ 的那些小区间之并内。因此 $\eta m(D_\eta)\le U(f,P)-L(f,P)$。右端可任意小，故每个 $D_\eta$ 都是零集，于是 $m(D)=0$。
+>
+> 反之，设 $m(D)=0$ 且 $|f|\le M$。给定 $\varepsilon>0$，取 $\eta>0$ 使 $\eta(b-a)<\varepsilon/2$，再取开集 $O\supseteq D_\eta$ 使 $m(O)<\varepsilon/[4(M+1)]$。对每个 $x\in[a,b]\setminus O$ 选相对开邻域，使其上的振幅小于 $\eta$。这些邻域连同 $O$ 覆盖 $[a,b]$。
+>
+> 取足够细的等分，使每个闭小区间都包含在上面某个开集中。若做不到，就可以取长度趋零且不包含于任何一个覆盖成员的小区间，由紧性选出一列左端点收敛到 $x$。所选右端点也趋于 $x$，于是整个小区间最终都位于含 $x$ 的某个开集中，矛盾。
+>
+> 对包含于 $O$ 的小区间，振幅至多为 $2M$，这些区间的长度之和至多为 $m(O)$。其他小区间上的振幅小于 $\eta$。故 $U(f,P)-L(f,P)\le 2Mm(O)+\eta(b-a)<\varepsilon$。
 
 > [!proof]- Riemann 可积时的可测性与积分相等
-> 按个人练习 Problem 19 的上下阶梯函数方法，补出先证明可测性的步骤。[^2] 先设 $f$ 为实值，$|f|\le M$。由 Riemann 可积性，取逐次细分的分割 $P_n$，使 $U(f,P_n)-L(f,P_n)<2^{-n}$。令 $s_n,t_n$ 为对应上下阶梯函数，在分割点都取 $f$ 的值；每个分割只有有限个端点，因此这些函数仍可测，且
+> 下面沿用个人练习 Problem 19 的上下阶梯函数方法。[^2] 设 $f$ 为实值，$|f|\le M$。由 Riemann 可积性，取逐次细分的分割 $P_n$，使 $U(f,P_n)-L(f,P_n)<2^{-n}$。令 $s_n,t_n$ 为对应上下阶梯函数，在分割点都取 $f$ 的值；每个分割只有有限个端点，因此这些函数仍可测，且
 > $$
 > -M\le s_n\le s_{n+1}\le f\le t_{n+1}\le t_n\le M.
 > $$
@@ -68,13 +73,13 @@ $$
 > \int_a^b(t-s)\,dm=\lim_n\int_a^b(t_n-s_n)\,dm
 > =\lim_n[U(f,P_n)-L(f,P_n)]=0.
 > $$
-> 因 $t-s\ge0$，有 $s=t$ 几乎处处；而 $s\le f\le t$，故 $f=s$ 几乎处处。Lebesgue 测度的[完备性（completeness）](Complete-measure.md)保证 $f$ 可测，再由有界性得到 $\int|f|\,dm\le M(b-a)<\infty$。
+> 因 $t-s\ge0$，由[函数几乎处处为零的判定（criteria for a function to be zero a.e.）](Integral-zero-criterion.md)得 $s=t$ 几乎处处；而 $s\le f\le t$，故 $f=s$ 几乎处处。Lebesgue 测度的[完备性（completeness）](Complete-measure.md)保证 $f$ 可测，再由有界性得到 $\int|f|\,dm\le M(b-a)<\infty$。
 >
 > 最后，$\int f\,dm$ 和 Riemann 积分都夹在 $L(f,P_n)$ 与 $U(f,P_n)$ 之间，二者之差的绝对值至多为 $2^{-n}$，因此相等。复值函数分别对实部和虚部使用该论证；不能直接对复数取用于序比较的上下确界。
 
-## 稠密的不连续点也可以允许
+## 例：不连续点恰为有理数的函数
 
-在 $[0,1]$ 上令 $f(p/q)=1/q$，其中分数已经约分且 $q>0$，在无理点令 $f=0$。给定 $\varepsilon>0$，函数值大于 $\varepsilon$ 的点只有有限个，因此在每个无理点连续。它在有理点都不连续，仍由判别准则 Riemann 可积，积分为零。
+在 $[0,1]$ 上令 $f(p/q)=1/q$，其中分数已经约分且 $q>0$，在无理点令 $f=0$。给定 $\varepsilon>0$，函数值大于或等于 $\varepsilon$ 的点只有有限个，因此在每个无理点连续。它在有理点都不连续，仍由判别准则 Riemann 可积，积分为零。[^1]
 
 ## Riemann 可积与 Lebesgue 可积的关系
 
@@ -86,21 +91,35 @@ $$
 $$
 \int_a^\infty f(x)\,dx:=\lim_{R\to\infty}\int_a^R f(x)\,dx
 $$
-收敛，是指右侧存在有限实数极限；有限端点处的奇性则以相应单侧极限定义。若 $\int_a^\infty |f(x)|\,dx<\infty$，称为绝对收敛；若原积分收敛而绝对值积分发散，称为条件收敛（conditional convergence）。两端均无界时须分别考察两侧反常积分，不用对称截断极限替代。
+收敛，是指右侧存在有限实数极限；有限端点处的奇性则以相应单侧极限定义。若 $\int_a^\infty |f(x)|\,dx<\infty$，称为绝对收敛；若原积分收敛而绝对值积分发散，称为条件收敛（conditional convergence）。两端均无界时须分别考察两侧反常积分，不用对称截断极限替代。[^5]
 
+在 $[1,\infty)$ 上，$\sin x/x$ 的反常 Riemann 积分条件收敛，故它在该半轴上不 Lebesgue 可积。[^3] 若 $f$ 绝对可积，则由[控制收敛定理（Dominated convergence theorem）](Dominated-convergence-theorem.md)可知截断积分的极限等于整个半轴上的 Lebesgue 积分。
 
-**注**：以下 $dx$ 表示对一维 [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)积分。函数 $\sin x/x$ 在 $(1,\infty)$ 的反常 Riemann 积分收敛，但 $\int_1^\infty|\sin x|/x\,dx=\infty$，所以它不 Lebesgue 可积。不能把反常积分的条件收敛自动视为有限 Lebesgue 积分。绝对可积时，借助控制收敛，截断区间上的积分才可安全趋于整个区域的积分。[^3]
+> [!proof]- 正弦函数例子的计算
+> 分部积分得
+> $$
+> \int_1^R\frac{\sin x}{x}\,dx=\cos 1-\frac{\cos R}{R}-\int_1^R\frac{\cos x}{x^2}\,dx.
+> $$
+> 因为 $x^{-2}$ 在 $[1,\infty)$ 上可积，右端存在有限极限。另一方面，对每个整数 $k\ge1$，
+> $$
+> \int_{k\pi}^{(k+1)\pi}\frac{|\sin x|}{x}\,dx\ge\frac{2}{(k+1)\pi}.
+> $$
+> 对 $k$ 求和即得绝对值积分发散。
 
 ## 相关词条
 
-[Lebesgue积分（Lebesgue integral）](Lebesgue-integral.md) · [零集（Null set）](Null-set.md) · [Lusin定理（Lusin theorem）](Lusin-theorem.md)
+[Lebesgue积分（Lebesgue integral）](Lebesgue-integral.md) · [零集（Null set）](Null-set.md) · [Lusin定理（Lusin’s theorem）](Lusin-theorem.md)
 
 [分析学](../测度论导航.md)
 
 ## 参考文献
 
-[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Theorem 9.1；第77–78页。
+[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§9.1，第 77–79 页，Theorem 9.1、Examples 9.2–9.3。
 
-[^2]: 个人练习笔记，*Exercises in Tao's Notes on Probability Theory*，Problem 19 及其解答。
+[^2]: 个人练习笔记，*Exercises in Tao’s Notes on Probability Theory*，第 29–31 页，Problem 19。
 
-[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，2nd ed.，Wiley，1999，第2章 Exercise 59。
+[^3]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.3，第 56–57 页，Darboux 上下和与 Theorem 2.28(a)–(b)；第 59 页，Exercise 23；第 77 页，Exercise 59。
+
+[^4]: University of Toronto，[MAT237Y1，Darboux’s construction of Riemann’s integral，第 20 页](https://www.math.toronto.edu/campesat/ens/1920/darboux.pdf#page=20)，oscillation、Lebesgue criterion。
+
+[^5]: John K. Hunter，[The Riemann Integral，Definition 1.74](https://www.math.ucdavis.edu/~hunter/m125b/ch1.pdf#page=44)，absolutely convergent、conditionally convergent。

@@ -27,7 +27,7 @@ verified: false
 
 ## 几乎必然收敛与依概率收敛
 
-仍设 $g$ 为 Borel 可测函数且 $P(X\in D_g)=0$。若 $X_n\to X$ 几乎必然，则在同时满足 $X_n(\omega)\to X(\omega)$ 和 $X(\omega)\notin D_g$ 的概率为 $1$ 的事件上，$g(X_n(\omega))\to g(X(\omega))$。若 $X_n\xrightarrow{P}X$，任取子列都有进一步几乎必然收敛的子列，对其使用前述结论，再用[依测度收敛的子列原理（Subsequence principle）](Subsequence-principle.md)可得 $g(X_n)\xrightarrow{P}g(X)$。
+仍设 $g$ 为 Borel 可测函数且 $P(X\in D_g)=0$。若 $X_n\to X$ 几乎必然，则在同时满足 $X_n(\omega)\to X(\omega)$ 和 $X(\omega)\notin D_g$ 的概率为 $1$ 的事件上，$g(X_n(\omega))\to g(X(\omega))$。若 $X_n\xrightarrow{P}X$，任取子列都有进一步几乎必然收敛的子列，对其使用前述结论，再用[子列判据（subsequence criterion）](Subsequence-principle.md)可得 $g(X_n)\xrightarrow{P}g(X)$。
 
 ## 例：指示函数
 

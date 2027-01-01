@@ -64,7 +64,7 @@ Terence Tao 的定义 1.10.2 假定 $X$ 是局部紧 Hausdorff 空间并且是 $
 $$
 K\subseteq E\subseteq U,\qquad \mu(U\setminus K)<\varepsilon.
 $$
-这一有限误差形式尤其便于证明[Lusin 定理（Lusin theorem）](Lusin-theorem.md)及连续函数的积分逼近。
+这一有限误差形式尤其便于证明[Lusin 定理（Lusin’s theorem）](Lusin-theorem.md)及连续函数的积分逼近。
 
 > [!proof]- 实直线上的证明
 > 若 $\mu(E)<\infty$，取半开区间的可数覆盖 $E\subseteq\bigcup_{j\ge1}(a_j,b_j]$，使测度之和小于 $\mu(E)+\varepsilon/2$。由右连续性可取 $c_j>b_j$，使 $F(c_j)-F(b_j)<\varepsilon2^{-j-1}$。开集 $U=\bigcup_j(a_j,c_j)$ 包含 $E$，且 $\mu(U)<\mu(E)+\varepsilon$。若 $\mu(E)=\infty$，外正则等式由单调性成立。
@@ -98,7 +98,7 @@ $$
 
 ## 相关词条
 
-[Borel 测度（Borel measure）](Borel-measure.md) · [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md) · [完备测度（complete measure）](Complete-measure.md) · [Lusin 定理（Lusin theorem）](Lusin-theorem.md)
+[Borel 测度（Borel measure）](Borel-measure.md) · [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md) · [完备测度（complete measure）](Complete-measure.md) · [Lusin 定理（Lusin’s theorem）](Lusin-theorem.md)
 
 [分析学](../测度论导航.md)
 

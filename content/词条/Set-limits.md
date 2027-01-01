@@ -40,7 +40,7 @@ $$
 
 ## 指示函数与测度不等式
 
-以 $1_E$ 表示集合 $E$ 的[指示函数（indicator function）](Measurable-function.md)，逐点有 $1_{\liminf E_n}=\liminf1_{E_n}$，$1_{\limsup E_n}=\limsup1_{E_n}$。因此集合列有极限等价于指示函数列逐点收敛。由 [Fatou 引理（Fatou lemma）](Fatou-lemma.md)，
+以 $1_E$ 表示集合 $E$ 的[指示函数（indicator function）](Measurable-function.md)，逐点有 $1_{\liminf E_n}=\liminf1_{E_n}$，$1_{\limsup E_n}=\limsup1_{E_n}$。因此集合列有极限等价于指示函数列逐点收敛。由 [Fatou 引理（Fatou’s lemma）](Fatou-lemma.md)，
 $$
 \mu(\liminf E_n)\le\liminf\mu(E_n).
 $$

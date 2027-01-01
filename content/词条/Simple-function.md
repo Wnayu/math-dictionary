@@ -17,7 +17,7 @@ verified: false
 
 
 
-简单函数只取有限个值，因此它的积分可由有限次加法定义。一般的[非负积分（integral of a nonnegative function）](Lebesgue-integral.md)由简单函数从下逼近得到。[^4]
+简单函数（simple function）是有限个可测集的指示函数的线性组合。Folland 要求系数为有限的实数或复数。[^4] 非负可测函数的[Lebesgue 积分（Lebesgue integral）](Lebesgue-integral.md)可通过这类函数从下逼近来定义。
 
 ## 定义
 
@@ -25,21 +25,23 @@ verified: false
 $$
 s=\sum_{j=1}^m a_j1_{E_j},\qquad E_j\in\mathcal A.
 $$
-这里 $1_{E_j}$ 是在 $E_j$ 上取 $1$、其余点取 $0$ 的[指示函数（indicator function）](Measurable-function.md)，也记作 $\mathbf1_{E_j}$；$m$ 是有限项数。规范表示取 $a_j$ 为不同函数值、$E_j=\{s=a_j\}$；此时各 $E_j$ 两两不交。[^1][^2]
+这里 $1_{E_j}$ 是在 $E_j$ 上取 $1$、其余点取 $0$ 的[指示函数（indicator function）](Measurable-function.md)，也记作 $\mathbf1_{E_j}$；$m$ 是有限项数。Folland 称下列表示为标准表示（standard representation）。取 $a_j$ 为不同函数值、$E_j=\{s=a_j\}$；此时各 $E_j$ 两两不交且并为 $X$。若 $0$ 是函数值，标准表示中也包含系数为零的那一项。[^4][^1][^2]
 
-**注**：本词条默认简单函数的系数有限。非负函数可以取 $+\infty$，但逼近它的简单函数仍可取有限值。
+**注**：非负可测函数可以取 $+\infty$，但逼近它的非负简单函数仍可取有限值。个人练习 Problem 12 还允许非负表示的系数为 $+\infty$。下文的表示无关性证明也适用于该约定。[^3]
 
-## 重叠集合如何改写为分割
+## 例：两个指示函数的线性组合
 
 令 $s=2\mathbf1_A+3\mathbf1_B$。在 $A\setminus B$、$B\setminus A$、$A\cap B$ 上，它分别取 $2,3,5$，在并集外为零。若 $\mu(A)=4,\mu(B)=3,\mu(A\cap B)=1$，按分割算得 $2\cdot3+3\cdot2+5=17$，按原表示算得 $2\cdot4+3\cdot3=17$。
 
-## 与阶梯函数的关系
+## 简单函数与区间上的阶梯函数
 
-实直线上，阶梯函数（step function）指存在有限个分割点，使函数在相邻分割点之间的每个开区间上为常数（若定义域为全实线，也包括两端的无界区间），分割点处可以单独赋有限值。它只有有限个函数值，故是简单函数；但一般简单函数的水平集 $\{x:s(x)=a\}$ 仅要求可测，不要求由这些区间和端点组成。因此简单函数不必是阶梯函数。区间分割及其上、下阶梯逼近见 [Riemann 与 Lebesgue 积分（Riemann and Lebesgue integrals）](Riemann-Lebesgue-comparison.md)。
+对于 $[a,b]$ 上的实值函数，阶梯函数（step function）指存在分割 $a=x_0<\cdots<x_n=b$，使函数在每个 $(x_{i-1},x_i)$ 上为常数。分割点处可另行赋值。[^5] 对全实轴作同样的定义时，还要求在两端无界区间上各为常数。因此每个这样的阶梯函数都是简单函数。上下阶梯函数见[Riemann 与 Lebesgue 积分（Riemann and Lebesgue integrals）](Riemann-Lebesgue-comparison.md)。
 
-## 积分
+例如 $\mathbf1_{\mathbb Q\cap[0,1]}$ 是简单函数，却在每个正长度的开子区间内都同时取到 $0$ 和 $1$，故不可能是上述意义下的阶梯函数。Tao 在讨论 $L^p$ 范数时还使用 generalised step function 指形如 $A\mathbf1_E$ 的函数，那里不要求 $E$ 是区间。[^6]
 
-若 $a_j\ge0$，定义
+## 非负简单函数的积分
+
+若 $s=\sum_{j=1}^m a_j\mathbf1_{E_j}$ 具有非负系数，先在标准表示下定义[^1][^2][^4]
 $$
 \int s\,d\mu=\sum_j a_j\mu(E_j),\qquad 0\cdot\infty:=0.
 $$
@@ -50,7 +52,7 @@ $$
 > $$
 > s=\sum_{i=1}^m a_i1_{E_i}=\sum_{j=1}^n b_j1_{F_j},\qquad a_i,b_j\ge0.
 > $$
-> 用有限个集合 $E_i,F_j$ 及其补集的所有非空交，组成 $X$ 的[有限可测分割（finite measurable partition）](Set-algebra.md) $\{A_1,\ldots,A_\ell\}$。每个 $E_i,F_j$ 都是若干 $A_k$ 的不交并。令
+> 对 $E_1,\ldots,E_m,F_1,\ldots,F_n$ 的每一个集合，取它本身或其补集，再把所取集合全部交起来。将各种选择所得的非空交记为 $A_1,\dots,A_\ell$，它们给出 $X$ 的有限可测分割。每个 $E_i,F_j$ 都是若干 $A_k$ 的不交并。令
 > $$
 > I_k=\{i:A_k\subseteq E_i\},\qquad J_k=\{j:A_k\subseteq F_j\}.
 > $$
@@ -66,7 +68,7 @@ $$
 > $$
 > 所有系数非负，所以即使某些单元有无穷测度，也只涉及 $[0,\infty]$ 内的加法，并沿用 $0\cdot\infty=0$，不发生 $\infty-\infty$。[^3]
 
-**注**：简单不等于阶梯：$1_{\mathbb Q}$ 是简单函数，但它的水平集不是有限个区间。简单函数也未必可积：$1_{\mathbb R}$ 只有一个值，却在 Lebesgue 测度下有无穷积分。对于有限系数的简单函数，可积当且仅当每个非零水平集有有限测度。
+**注**：在标准表示下，$\int |s|\,d\mu=\sum_j |a_j|\mu(E_j)$。因而有限系数的简单函数可积，当且仅当每个非零函数值对应的集合都有有限测度。例如 $\mathbf1_{\mathbb R}$ 只取一个值，却对实轴上的 Lebesgue 测度不可积。
 
 ## 相关词条
 
@@ -76,10 +78,14 @@ $$
 
 ## 参考文献
 
-[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Definition 5.13；式 (6.1)、(6.5)；Exercise 6.2。
+[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，第 47、53–55 页，Definition 5.13、式 (6.1) 与 (6.5)、Exercise 6.2。
 
-[^2]: 个人笔记，*Notes on Real Analysis*，Definition 1.29(1)。
+[^2]: 个人笔记，*Notes on Real Analysis*，第 15 页，Definition 1.29(1)。
 
-[^3]: 个人练习笔记，*Exercises in Tao’s Notes on Probability Theory*，Problem 12。
+[^3]: 个人练习笔记，*Exercises in Tao’s Notes on Probability Theory*，第 9–11 页，Problem 12。
 
-[^4]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§2.1，第 46 页，标准表示与 §2.2，Proposition 2.13。
+[^4]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.1，第 46 页，simple function、standard representation；§2.2，第 49 页，Proposition 2.13。
+
+[^5]: Lawrence W. Baggett，[Chapter V, Integration, Average Behavior](https://spot.colorado.edu/~baggett/chap5.pdf#page=2)，step function 的区间分割定义。
+
+[^6]: Terence Tao，*An epsilon of room: pages from year three of a mathematical blog*，§1.3，第 36 页，generalised step function。

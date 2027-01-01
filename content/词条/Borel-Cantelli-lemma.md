@@ -39,7 +39,7 @@ Borel–Cantelli 引理把集合或事件的测度之和，与“无穷多次发
 
 事实上，第二个结论只要求两两独立。Durrett 的 Theorem 2.3.9 给出更强的结论。若 $s_n=\sum_{j=1}^nP(E_j)\to\infty$，在两两独立的条件下有 $\sum_{j=1}^n1_{E_j}/s_n\to1$ 几乎必然成立。上面的乘积证明则用了相互独立。[^2]
 
-**注**：没有独立性时，测度之和发散不推出无穷多次发生：在配备 [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)的 $(0,1)$ 上令 $E_n=(0,1/n)$，各测度之和发散而上极限为空。第一部分常用于证明[依测度收敛的子列原则（Subsequence principle）](Subsequence-principle.md)。
+**注**：没有独立性时，测度之和发散不推出无穷多次发生：在配备 [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)的 $(0,1)$ 上令 $E_n=(0,1/n)$，各测度之和发散而上极限为空。第一部分常用于证明[子列判据（subsequence criterion）](Subsequence-principle.md)。
 
 ## 例：独立指数随机变量的上极限
 

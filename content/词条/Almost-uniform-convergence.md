@@ -15,29 +15,40 @@ verified: false
 
 
 
-几乎一致收敛允许先删去一个任意小测度的集合，再在剩余部分上要求[一致收敛（Uniform convergence）](Metric-space.md)，即对每个误差容限存在一个对剩余全部点都适用的序号。删去的集合可依赖容许的测度误差，但选定后须对整个尾序列有效。[^2]
+几乎一致收敛（almost uniform convergence）要求对任意 $\eta>0$，都能删去一个测度小于 $\eta$ 的集合，使余集上有[一致收敛（uniform convergence）](Metric-space.md)。[^2]
 
 ## 定义
 
-在测度空间 $(X,\mathcal A,\mu)$ 上，对可测函数 $f_n,f$，若对每个 $\eta>0$，存在可测集 $E$ 满足 $\mu(E)<\eta$，并使
+在测度空间 $(X,\mathcal A,\mu)$ 上，对实值或复值可测函数 $f_n,f$，若对每个 $\eta>0$，存在可测集 $E$ 满足 $\mu(E)<\eta$，并使
 $$
 \sup_{x\in X\setminus E}|f_n(x)-f(x)|\longrightarrow0,
 $$
-则称 $f_n\to f$ 几乎一致（almost uniformly）。这里 $X\setminus E=E^c$ 是 $E$ 在 $X$ 中的补集；补集与差集记号见[集合代数（Set algebra）](Set-algebra.md)。[^1]
+则称 $f_n$ 几乎一致收敛于 $f$。若余集为空，一致收敛的条件自动满足。明确写出量词，就是对每个 $\eta>0$，可取一个测度小于 $\eta$ 的可测集 $E$，使得[^1][^2]
+$$
+\forall\varepsilon>0\quad\exists N\quad
+\forall n\ge N\quad\forall x\in X\setminus E,\qquad
+|f_n(x)-f(x)|<\varepsilon.
+$$
+$E$ 可以依赖 $\eta$，但与 $\varepsilon$ 无关。记 $E^c=X\setminus E$。
 
-## 先固定删去的集合
+## 例：幂函数列
 
-在 $[0,1]$ 上取 $f_n(x)=x^n$。给定 $\eta>0$，选定 $0<\delta<\min(\eta,1)$ 并删去 $(1-\delta,1]$。在余集上有 $\sup_x x^n=(1-\delta)^n$。同一个 $\delta$ 适用于所有 $n$ 和所有精度要求，只有达到精度所需的起始项随精度改变。
+在配备 Lebesgue 测度的 $[0,1]$ 上取 $f_n(x)=x^n$。给定 $\eta>0$，选定 $0<\delta<\min(\eta,1)$ 并删去 $(1-\delta,1]$。在余集上有 $\sup_x x^n=(1-\delta)^n$。同一个 $\delta$ 适用于所有 $n$ 和所有精度要求，只有达到精度所需的起始项随精度改变。
 
-## 与其他收敛的关系
+## 几乎处处收敛与依测度收敛
 
-几乎一致收敛总蕴含[依测度收敛（Convergence in measure）](Convergence-in-measure.md)：固定误差阈值 $\varepsilon$ 后，足够大的 $n$ 的[超水平集（Superlevel set）](Measurable-function.md) $\{|f_n-f|>\varepsilon\}$ 包含于 $E$，故其测度的上极限小于任意 $\eta$。
+在任意测度空间中，几乎一致收敛蕴含[几乎处处收敛（Almost everywhere convergence）](Almost-everywhere-convergence.md)，也蕴含[依测度收敛（Convergence in measure）](Convergence-in-measure.md)。[^2]
 
-它也蕴含[几乎处处收敛（Almost everywhere convergence）](Almost-everywhere-convergence.md)。取 $\mu(E_k)<1/k$ 且在 $E_k^c$ 上一致收敛；所有不收敛点包含于 $\bigcap_kE_k$，该交集测度为零。有限测度空间上的逆向由[Egorov 定理（Egorov theorem）](Egorov-theorem.md)保证。
+> [!proof]- 证明
+> 对每个 $k$，取满足 $\mu(E_k)<1/k$ 且在 $E_k^c$ 上一致收敛的例外集。所有不收敛点都在 $\bigcap_k E_k$ 内，这个交集的测度为零。
+>
+> 另取 $\eta,\varepsilon>0$。由定义，对充分大的 $n$ 有 $\{|f_n-f|>\varepsilon\}\subseteq E$，所以该集合的测度小于 $\eta$。由 $\eta$ 的任意性即得依测度收敛。
 
-关于 [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)，$x^n$ 在 $[0,1]$ 上几乎一致趋于零，但在 $[0,1)$ 上不一致趋于零。具体误差估计见[Egorov 定理（Egorov theorem）](Egorov-theorem.md)中的例子。
+在有限测度空间上，[Egorov 定理（Egorov’s theorem）](Egorov-theorem.md)给出第一个蕴含的逆命题。第二个蕴含的逆命题即使在概率空间上也不成立，见[打字机序列（typewriter sequence）](Convergence-in-measure.md)。
 
-**注**：几乎处处收敛推出几乎一致收敛的有限测度假设不能直接省去；无穷测度空间的反例也集中在[Egorov 定理（Egorov theorem）](Egorov-theorem.md)中说明。
+在上面的幂函数例子中，不能把“任意小测度的集合”改为“零集”。若 $m(E)=0$，则 $(1-\delta,1)\setminus E$ 对每个 $0<\delta<1$ 都非空，从而 $\sup_{x\in[0,1]\setminus E}x^n=1$ 对所有 $n$ 成立。
+
+**注**：无穷测度空间上的反例及加上可积控制条件后的结论，见[Egorov 定理（Egorov’s theorem）](Egorov-theorem.md)。
 
 ## 相关词条
 
@@ -47,6 +58,6 @@ $$
 
 ## 参考文献
 
-[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，Theorem 10.8；第86页。
+[^1]: Richard F. Bass，*Real Analysis for Graduate Students*，version 4.3，2022，§10.1，第 86 页，Theorem 10.8。
 
-[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Pure and Applied Mathematics，Wiley，1999。§2.4，Theorem 2.33 与 Exercise 39，第 62–63 页。
+[^2]: Gerald B. Folland，*Real Analysis: Modern Techniques and Their Applications*，第 2 版，Wiley，1999，§2.4，第 62–63 页，Theorem 2.33 后关于 almost uniform convergence 的定义与 Exercise 39。

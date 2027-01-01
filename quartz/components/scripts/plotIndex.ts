@@ -58,23 +58,23 @@ export const illustrations: Record<string, { heading: string; title: string }> =
   },
   "simple-function-approximation": {
     "heading": "定理",
-    "title": "二进制阶梯怎样逼近曲线"
+    "title": "平方函数的简单函数逼近"
   },
   "layer-cake-formula": {
-    "heading": "水平切片",
-    "title": "用水平切片计算面积"
+    "heading": "例：幂函数的超水平集",
+    "title": "幂函数的超水平集与积分"
   },
   "fubini-theorem": {
     "heading": "定理",
     "title": "三角形内的两种积分顺序"
   },
   "dominated-convergence-theorem": {
-    "heading": "一个可以先算出误差的例子",
-    "title": "逐点收敛时积分为何可能不收敛"
+    "heading": "例：幂函数与归一化后的幂函数",
+    "title": "幂函数的积分与控制收敛"
   },
   "convergence-in-measure": {
-    "heading": "与逐点收敛的关系",
-    "title": "打字机序列经过一个固定点"
+    "heading": "打字机序列（Typewriter sequence）",
+    "title": "打字机序列与依测度收敛"
   },
   "lp-space": {
     "heading": "定义",

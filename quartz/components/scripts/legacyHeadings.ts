@@ -851,5 +851,122 @@ export const previousHeadings: Record<string, Record<string, number>> = {
   "词条/steinhaus-theorem": {
     "用交叠长度读出差集": 1,
     "集合测度与差集的内点": 2
+  },
+  "词条/measurable-function": {
+    "粗略观测下的可测函数": 1,
+    "基本可测函数": 2
+  },
+  "词条/borel-measurable-function": {
+    "处处不连续仍能可测": 1,
+    "与-lebesgue-可测性的关系": 2,
+    "borel-版本borel-version": 3
+  },
+  "词条/simple-function": {
+    "重叠集合如何改写为分割": 1,
+    "与阶梯函数的关系": 2,
+    "积分": 3
+  },
+  "词条/simple-function-approximation": {
+    "为什么既要取整又要截断": 1,
+    "可积逼近": 2
+  },
+  "词条/lebesgue-integral": {
+    "按高度切分一个平方函数": 1,
+    "例": 3
+  },
+  "词条/integrable-function": {
+    "小区间上的大函数": 1,
+    "例": 2,
+    "有限测度与本质有界函数的可积性": 3
+  },
+  "词条/integral-zero-criterion": {
+    "非负函数的判别": 0,
+    "只检查可数个阈值": 1,
+    "对所有集合积分": 2,
+    "单个积分与逐集积分的区别": 3
+  },
+  "词条/monotone-convergence-theorem": {
+    "积分也可以趋于无穷": 1,
+    "非负级数": 2
+  },
+  "词条/fatou-lemma": {
+    "严格不等式也能来自振荡": 1,
+    "积分界与-lp-收敛": 2
+  },
+  "词条/dominated-convergence-theorem": {
+    "一个可以先算出误差的例子": 1,
+    "有界收敛与级数": 2,
+    "共同可积控制与积分有界性": 3
+  },
+  "词条/lusin-theorem": {
+    "定理": 0,
+    "保留大部分点上的跳跃函数": 1,
+    "限制连续性与逐点连续性的区别": 2
+  },
+  "词条/riemann-lebesgue-comparison": {
+    "定义": 0,
+    "lebesgue-判别准则lebesgue-criterion": 1,
+    "稠密的不连续点也可以允许": 2
+  },
+  "词条/layer-cake-formula": {
+    "水平切片": 1,
+    "例": 2,
+    "概率形式": 3
+  },
+  "词条/differentiation-under-integral": {
+    "缺少控制时导数会漏掉什么": 1,
+    "连续性版本": 2
+  },
+  "词条/almost-everywhere-convergence": {
+    "怎样选同一个例外集": 1,
+    "与其他收敛的关系": 2
+  },
+  "词条/convergence-in-measure": {
+    "高度与宽度": 1,
+    "与逐点收敛的关系": 3
+  },
+  "词条/convergence-in-l1": {
+    "为何要先取绝对值": 1,
+    "直接后果": 2,
+    "scheffé-型判据scheffé-type-criterion": 3
+  },
+  "词条/almost-uniform-convergence": {
+    "先固定删去的集合": 1,
+    "与其他收敛的关系": 2
+  },
+  "词条/subsequence-principle": {
+    "抽取定理": 0,
+    "如何定量选取下标": 1,
+    "有限测度空间上的等价刻画": 2,
+    "对角子列的抽取": 3
+  },
+  "词条/egorov-theorem": {
+    "依测度收敛为何不够": 1,
+    "与一致收敛的关系": 2,
+    "几乎处处收敛与几乎一致收敛": 3
+  },
+  "词条/uniform-integrability": {
+    "等价判据": 1,
+    "没有共同控制函数的情形": 2,
+    "与控制函数和-lp-有界性的关系": 3,
+    "函数值尾部与空间尾部": 4
+  },
+  "词条/vitali-convergence-theorem": {
+    "定理": 0,
+    "怎样使用概率空间的版本": 1,
+    "lp-有界性与-l1-收敛": 2,
+    "尾部积分控制与-l1-收敛": 3
+  },
+  "词条/scheffe-lemma": {
+    "定理": 0,
+    "重叠面积": 1,
+    "实值与复值函数的版本": 2,
+    "概率密度": 3,
+    "积分收敛与-l1-收敛": 4
+  },
+  "词条/setwise-convergence": {
+    "定义": 0,
+    "无界函数可检测远处的质量": 1,
+    "与弱收敛的关系": 2
   }
 }

@@ -44,7 +44,7 @@ verified: false
 
 若 $X$ 为关于零对称的非退化随机变量，$X_n=-X$ 与 $X$ 同分布，但存在 $\varepsilon>0$ 使 $P(|X_n-X|>\varepsilon)=P(2|X|>\varepsilon)>0$，所以不依概率趋于 $X$。然而，当依分布极限是常数 $c$ 时，$X_n\Rightarrow c$ 等价于 $X_n\xrightarrow Pc$：用 [Portmanteau 定理（Portmanteau theorem）](Portmanteau-theorem.md)控制闭集 $\{|x-c|\ge\varepsilon\}$ 即得。
 
-依概率收敛与几乎必然收敛子列的等价叙述见[子列原则（Subsequence principle）](Subsequence-principle.md)。
+依概率收敛与几乎必然收敛子列的等价叙述见[子列判据（subsequence criterion）](Subsequence-principle.md)。
 
 把随机变量送入函数后是否保留收敛，见[连续映射定理（Continuous mapping theorem）](Continuous-mapping-theorem.md)；连续性须针对极限分布说明。度量化这些收敛方式的具体定义见[概率度量（Probability metrics）](Probability-metrics.md)。
 

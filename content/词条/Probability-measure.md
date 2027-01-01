@@ -53,7 +53,7 @@ $$
 
 若 $\Omega$ 非空有限且 $\mathcal F=2^\Omega$，$P(A)=|A|/|\Omega|$ 是均匀概率，这里的 $|A|$、$|\Omega|$ 表示有限集合的[元素个数（cardinality）](Set-algebra.md)。更一般地，离散分布可写为 $P=\sum_np_n\delta_{x_n}$，$\delta_{x_n}$ 是点 $x_n$ 处的 [Dirac 测度（Dirac measure）](Dirac-measure.md)，其中 $p_n\ge0$、$\sum_np_n=1$。[^6]
 
-以 $m$ 表示实直线上的 [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)。若 $f\ge0$ 是 Lebesgue 可测函数且 $\int_{\mathbb R}f\,dm=1$，则 $P(A)=\int_A f\,dm$ 定义[绝对连续概率分布（absolutely continuous probability distribution）](Absolute-continuity-of-measures.md)。一般地，相对于指定参考测度 $\mu$ 的概率密度（probability density）是满足 $f\ge0$、$\int f\,d\mu=1$ 的可测函数，并通过 $P(A)=\int_A f\,d\mu$ 定义概率测度。[^4]它是[由密度定义测度（measure defined by a density）](Weighted-measure.md)的特例。[Cantor 概率测度（Cantor probability measure）](Cantor-function.md)则没有[点原子（point atom）](Atoms.md)，却不具有 Lebesgue 密度；离散分布与有密度分布并未穷尽所有情况。
+以 $m$ 表示实直线上的 [Lebesgue 测度（Lebesgue measure）](Lebesgue-measure.md)。若 $f\ge0$ 是 Lebesgue 可测函数且 $\int_{\mathbb R}f\,dm=1$，则 $P(A)=\int_A f\,dm$ 定义[绝对连续概率分布（absolutely continuous probability distribution）](Absolute-continuity-of-measures.md)。一般地，相对于指定参考测度 $\mu$ 的概率密度（probability density）是满足 $f\ge0$、$\int f\,d\mu=1$ 的可测函数，并通过 $P(A)=\int_A f\,d\mu$ 定义概率测度。[^4] 这是[具有密度的测度（measure with density）](Weighted-measure.md)的特例。[Cantor 概率测度（Cantor probability measure）](Cantor-function.md)则没有[点原子（point atom）](Atoms.md)，却不具有 Lebesgue 密度；离散分布与有密度分布并未穷尽所有情况。
 
 ## 随机变量的分布与期望
 

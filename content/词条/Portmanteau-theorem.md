@@ -67,7 +67,7 @@ $C([0,1])$ 表示区间上的连续实函数空间。边界 $\partial A=\overlin
 
 若不假定总质量收敛，单独的第二项或第三项可能成立，而第一项失败。例如，取 $\mu=\delta_0$。若 $\mu_n=0$，则第二项成立，若 $\mu_n=2\delta_0$，则第三项成立。两种情形中取 $f=1$ 都能看出第一项失败。
 
-[测度的正则性（Regularity of measures）](Regularity-of-measures.md) · [层蛋糕公式（Layer-cake formula）](Layer-cake-formula.md) · [Fatou 引理（Fatou lemma）](Fatou-lemma.md)
+[测度的正则性（Regularity of measures）](Regularity-of-measures.md) · [层蛋糕公式（Layer-cake formula）](Layer-cake-formula.md) · [Fatou 引理（Fatou’s lemma）](Fatou-lemma.md)
 
 [概率论](../概率论导航.md) · [分析学](../测度论导航.md) · [测度（Measure）](Measure.md)
 
