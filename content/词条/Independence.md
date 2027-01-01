@@ -52,16 +52,20 @@ $$
 > [!proof]- 证明
 > 由独立性，对任意 Borel 集 $B_1,\ldots,B_n$，有
 > $$
-> \mu(B_1\times\cdots\times B_n)
-> =P\!\left(\bigcap_{j=1}^n\{X_j\in B_j\}\right)
-> =\prod_{j=1}^n\mu_j(B_j).
+> \begin{aligned}
+> &\mu(B_1\times\cdots\times B_n)\\
+> &\quad=P\!\left(\bigcap_{j=1}^n\{X_j\in B_j\}\right)\\
+> &\quad=\prod_{j=1}^n\mu_j(B_j).
+> \end{aligned}
 > $$
 > 两个概率测度在所有这样的矩形上相等。矩形对有限交封闭且生成 $\mathcal B(\mathbb R^n)$，由[测度唯一性（uniqueness of measures）](Uniqueness-of-measures.md)即得第二个条件。这是 Durrett 的 Theorem 2.1.11。[^2]
 >
 > 若第二个条件成立，则有界性保证乘积函数可积。反复应用 [Fubini 定理（Fubini theorem）](Fubini-theorem.md)，得到
 > $$
-> \int_{\mathbb R^n}\prod_{j=1}^n f_j(x_j)\,d\mu(x)
-> =\prod_{j=1}^n\int_{\mathbb R}f_j(x_j)\,d\mu_j(x_j).
+> \begin{aligned}
+> &\int_{\mathbb R^n}\prod_{j=1}^n f_j(x_j)\,d\mu(x)\\
+> &\quad=\prod_{j=1}^n\int_{\mathbb R}f_j(x_j)\,d\mu_j(x_j).
+> \end{aligned}
 > $$
 > 这就是第三个条件。也可对 $f_j(X_j)$ 应用 Durrett 的 Theorems 2.1.10、2.1.13。[^2]
 >

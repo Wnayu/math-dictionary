@@ -8,7 +8,7 @@ export default (() => {
     const base=pathToRoot(fileData.slug!)
     return (
       <div class="search" data-root={base} data-list={joinSegments(base,"static/dictionary-terms.json")}>
-        <button type="button" class="search-button" aria-label="搜索" aria-haspopup="dialog" aria-controls="term-search">
+        <button type="button" disabled class="search-button" aria-label="搜索" aria-haspopup="dialog" aria-controls="term-search">
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
             <circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/>
           </svg>

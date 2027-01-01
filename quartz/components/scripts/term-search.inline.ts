@@ -1,4 +1,4 @@
-import { fold, prepare, rank, type Candidate } from "./termRank"
+import { fold, prepare, rank, sectionFor, type Candidate } from "./termRank"
 
 declare const fetchData: Promise<Record<string, { content?: string }>>
 let terms: Candidate[] | undefined
@@ -52,15 +52,17 @@ document.addEventListener("nav",()=>{
     }
     links=rank(terms,q,texts).map((term,i)=>{
       const a=document.createElement("a")
-      a.href=root+term.slug
+      const section=sectionFor(term,q)
+      a.href=root+term.slug+(section?"#"+encodeURIComponent(section.id):"")
       a.id="term-result-"+i
       a.setAttribute("role","option")
       a.tabIndex=-1
       a.setAttribute("aria-selected","false")
       const name=document.createElement("span")
-      name.textContent=term.title
+      const alias=section?.aliases.find(a=>fold(a)===fold(q))
+      name.textContent=alias??term.title
       const topic=document.createElement("small")
-      topic.textContent=term.subject+" / "+term.topic
+      topic.textContent=section ? term.title.split("（")[0]+" / "+section.title : term.subject+" / "+term.topic
       a.append(name,topic)
       a.addEventListener("pointermove",()=>select(i))
       a.addEventListener("click",()=>dialog.close())
@@ -86,6 +88,7 @@ document.addEventListener("nav",()=>{
     }
   }
   open.addEventListener("click",show,opt)
+  open.disabled=false
   close.addEventListener("click",()=>dialog.close(),opt)
   dialog.addEventListener("click",e=>{
     const r=dialog.getBoundingClientRect()

@@ -1,5 +1,5 @@
 import TermSearch from "./quartz/components/TermSearch"
-import { catalog } from "./quartz/components/dictionaryCatalog"
+import { catalog, sectionLinks } from "./quartz/components/dictionaryCatalog"
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import { PageTypeDispatcher } from "./quartz/plugins/pageTypes/dispatcher"
 import DictionaryNavigation from "./quartz/components/DictionaryNavigation"
@@ -26,13 +26,19 @@ config.plugins.emitters.push({
   name: "DictionaryTerms",
   async *emit(ctx, content) {
     const terms = []
-    for (const [,file] of content) {
+    for (const [tree,file] of content) {
       const slug = file.data.slug!
       const item = catalog.get(slug)
       if (!slug?.startsWith("词条/") || slug.endsWith("/index") || !file.data.frontmatter) continue
-      const aliases = file.data.frontmatter.aliases
-      terms.push({slug, title: file.data.frontmatter.title,
-        aliases: Array.isArray(aliases) ? aliases.map(String) : [],
+      const raw = file.data.frontmatter.aliases
+      const aliases = Array.isArray(raw) ? raw.map(String) : []
+      const ids = new Set(tree.children.flatMap(n =>
+        n.type === "element" && n.tagName === "h2" ? [n.properties.id] : []))
+      const sections = sectionLinks[slug]?.flatMap(([id, title, ...keys]) => {
+        const existing = keys.filter(key => aliases.includes(key))
+        return ids.has(id) && existing.length ? [{ id, title, aliases: existing }] : []
+      })
+      terms.push({slug, title: file.data.frontmatter.title, aliases, sections,
         subject: item?.name ?? "词条", topic: item?.topic ?? ""})
     }
     terms.sort((a,b) => a.slug.localeCompare(b.slug))

@@ -40,7 +40,14 @@ body { font-size:16px; line-height:1.8; }
   .center { min-width: 0; max-width: 100%; }
   footer { min-width: 0; font-size: .8rem; padding-bottom: .6rem; }
 }
-footer p { margin: 0; }
+.page #quartz-body > footer {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:.25rem 1.4rem;
+  p, ul { margin:0; padding:0; }
+}
+.search > button.search-button:disabled {cursor:progress;}
 .page-title { font: 700 1.52rem/1.45 var(--dict-serif); letter-spacing: .07em; margin:0; }
 .page-title a { display:flex; align-items:center; gap:.55rem; color:var(--dark); }
 .page-title a::before {

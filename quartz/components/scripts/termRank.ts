@@ -4,6 +4,7 @@ export type Term = {
   aliases: string[]
   subject: string
   topic: string
+  sections?: { id: string; title: string; aliases: string[] }[]
 }
 export type Candidate = Term & { forms: string[], names: string[] }
 
@@ -21,6 +22,13 @@ export function prepare(terms: Term[]): Candidate[] {
     const forms = [...new Set([...names,...t.aliases.map(fold)])].filter(Boolean)
     return { ...t, names, forms }
   })
+}
+// A title match should always lead to the start of the article.
+export function sectionFor(term: Candidate, query: string) {
+  const q = fold(query)
+  if (!q || term.names.includes(q)) return undefined
+  return term.sections?.find(section =>
+    section.aliases.some(a => term.aliases.includes(a) && fold(a) === q))
 }
 export function rank(terms: Candidate[], query: string, body?: Map<string,string>, limit = 16) {
   const q = fold(query)

@@ -7,7 +7,7 @@ import { parse } from "yaml"
 
 const src = fileURLToPath(new URL("../../quartz/components/scripts/termRank.ts", import.meta.url))
 const code = await build({ entryPoints:[src],platform:"node",write:false,format:"esm",bundle:true })
-const { prepare, rank, fold } = await import("data:text/javascript;base64,"+Buffer.from(code.outputFiles[0].contents).toString("base64"))
+const { prepare, rank, fold, sectionFor } = await import("data:text/javascript;base64,"+Buffer.from(code.outputFiles[0].contents).toString("base64"))
 const directory = new URL("../../content/词条/",import.meta.url)
 const terms = []
 for (const file of await readdir(directory)){
@@ -47,4 +47,16 @@ test("Body matches can supplement, never outrank, an exact title",()=>{
   const body=new Map([["bootstrap",fold("Martingale rarelyseenword")]])
   assert.equal(rank(data,"martingale",body)[0].slug,"martingale")
   assert.equal(rank(data,"rarelyseenword",body)[0].slug,"bootstrap")
+})
+
+test("Only full aliases with an existing section override the article URL",()=>{
+  const [term]=prepare([{
+    title:"度量空间（Metric space）", slug:"词条/metric-space", subject:"分析学", topic:"集合与空间",
+    aliases:["Baire 纲定理","Baire category theorem","Hölder 连续"],
+    sections:[{id:"baire-纲定理",title:"Baire 纲定理",aliases:["Baire 纲定理","Baire category theorem","obsolete","Metric space"]}]
+  }])
+  for (const q of ["Baire 纲定理","BAIRE category theorem"])
+    assert.equal(sectionFor(term,q)?.id,"baire-纲定理")
+  for (const q of ["Baire","Metric space","度量空间","Hölder 连续","obsolete",""])
+    assert.equal(sectionFor(term,q),undefined)
 })

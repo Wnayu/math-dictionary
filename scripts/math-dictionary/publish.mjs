@@ -22,6 +22,7 @@ const CONFIG_FILES = [
   'quartz/components/scripts/analysisPlots.ts',
   'quartz/components/scripts/graph.ts',
   'quartz/components/scripts/plotIndex.ts',
+  'quartz/components/scripts/legacyHeadings.ts',
   'quartz/components/scripts/plots.ts',
   'quartz/components/scripts/probabilityPlots.ts',
   'quartz/components/scripts/processPlots.ts',
